@@ -12,6 +12,9 @@ abstract interface class PurchaseBackend {
 
   abstract void Function(String error)? onPurchaseError;
 
+  /// Fires when the user backs out of the store sheet.
+  abstract void Function(String sku)? onPurchaseCanceled;
+
   bool get isAvailable;
   Future<void> initialize();
 
@@ -51,6 +54,7 @@ class IAPService implements PurchaseBackend {
   void Function(String error)? onPurchaseError;
 
   /// Fires when the user closes the store sheet without buying.
+  @override
   void Function(String sku)? onPurchaseCanceled;
 
   bool _isAvailable = false;

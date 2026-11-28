@@ -102,7 +102,7 @@ Sent with every event.
 ## Events
 
 Each event says which question of the plan (`04-PLAN-analytika` §1) it
-answers. Value lists: `deck` is `kDeckIds` (the 15 bundled deck slugs plus
+answers. Value lists: `deck` is `kDeckIds` (the 18 bundled deck slugs plus
 `other`), `style` is the style registry in `lib/models/card_style.dart` plus
 `other`, `l2` is `kCardLangs` (the card languages of the bundled decks plus
 `other`).

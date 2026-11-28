@@ -66,6 +66,9 @@ class FakeStore implements PurchaseBackend {
   void Function(String error)? onPurchaseError;
 
   @override
+  void Function(String sku)? onPurchaseCanceled;
+
+  @override
   bool get isAvailable => true;
 
   @override
