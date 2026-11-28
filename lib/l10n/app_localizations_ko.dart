@@ -140,7 +140,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get styleSectionTitle => '이미지 스타일';
 
   @override
-  String get confirmBuyNote => '구입하면 덱 전체가 잠금 해제돼요. 모든 언어와 모든 스타일을 쓸 수 있어요. 이 조합은 홈 화면에 추가돼요.';
+  String get confirmBuyNote =>
+      '구입하면 덱 전체가 잠금 해제돼요. 모든 언어와 모든 스타일을 쓸 수 있어요. 이 조합은 홈 화면에 추가돼요.';
 
   @override
   String get confirmAddNote => '이 조합은 홈 화면에 추가돼요. 다른 언어나 스타일은 언제든지 추가할 수 있어요.';
@@ -555,5 +556,45 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => '불가리아어';
+
+  @override
+  String get langDa => '덴마크어';
+
+  @override
+  String get langHr => '크로아티아어';
+
+  @override
+  String get langIt => '이탈리아어';
+
+  @override
+  String get langNb => '노르웨이어';
+
+  @override
+  String get langNl => '네덜란드어';
+
+  @override
+  String get langPl => '폴란드어';
+
+  @override
+  String get langRo => '루마니아어';
+
+  @override
+  String get langSk => '슬로바키아어';
+
+  @override
+  String get langSl => '슬로베니아어';
+
+  @override
+  String get langSr => '세르비아어';
+
+  @override
+  String get langSv => '스웨덴어';
+
+  @override
+  String get langUk => '우크라이나어';
 }

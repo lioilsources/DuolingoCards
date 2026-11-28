@@ -146,10 +146,12 @@ class AppLocalizationsCs extends AppLocalizations {
   String get styleSectionTitle => 'Styl obrázků';
 
   @override
-  String get confirmBuyNote => 'Nákup odemkne celý balíček — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
+  String get confirmBuyNote =>
+      'Nákup odemkne celý balíček — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
 
   @override
-  String get confirmAddNote => 'Tahle kombinace se přidá na domovskou obrazovku. Kdykoli později můžeš přidat další jazyk nebo styl.';
+  String get confirmAddNote =>
+      'Tahle kombinace se přidá na domovskou obrazovku. Kdykoli později můžeš přidat další jazyk nebo styl.';
 
   @override
   String get purchaseFailedToStart => 'Nákup se nepodařilo zahájit.';
@@ -572,5 +574,45 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Nákup odemkne všechny balíčky, i ty přidané později — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
+  String get confirmBuyAllNote =>
+      'Nákup odemkne všechny balíčky, i ty přidané později — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
+
+  @override
+  String get langBg => 'Bulharština';
+
+  @override
+  String get langDa => 'Dánština';
+
+  @override
+  String get langHr => 'Chorvatština';
+
+  @override
+  String get langIt => 'Italština';
+
+  @override
+  String get langNb => 'Norština';
+
+  @override
+  String get langNl => 'Nizozemština';
+
+  @override
+  String get langPl => 'Polština';
+
+  @override
+  String get langRo => 'Rumunština';
+
+  @override
+  String get langSk => 'Slovenština';
+
+  @override
+  String get langSl => 'Slovinština';
+
+  @override
+  String get langSr => 'Srbština';
+
+  @override
+  String get langSv => 'Švédština';
+
+  @override
+  String get langUk => 'Ukrajinština';
 }

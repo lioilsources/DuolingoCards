@@ -18,7 +18,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get homeEmptyTitle => 'Noch keine Decks';
 
   @override
-  String get homeReorderHint => 'Halte ein Deck gedrückt und ziehe es, um die Reihenfolge zu ändern';
+  String get homeReorderHint =>
+      'Halte ein Deck gedrückt und ziehe es, um die Reihenfolge zu ändern';
 
   @override
   String get homeBrowseStore => 'Zum Deck-Shop';
@@ -143,10 +144,12 @@ class AppLocalizationsDe extends AppLocalizations {
   String get styleSectionTitle => 'Bildstil';
 
   @override
-  String get confirmBuyNote => 'Mit dem Kauf schaltest du das ganze Deck frei – alle Sprachen und alle Stile. Diese Kombination wird zu deinem Startbildschirm hinzugefügt.';
+  String get confirmBuyNote =>
+      'Mit dem Kauf schaltest du das ganze Deck frei – alle Sprachen und alle Stile. Diese Kombination wird zu deinem Startbildschirm hinzugefügt.';
 
   @override
-  String get confirmAddNote => 'Diese Kombination wird zu deinem Startbildschirm hinzugefügt. Du kannst jederzeit eine weitere Sprache oder einen weiteren Stil hinzufügen.';
+  String get confirmAddNote =>
+      'Diese Kombination wird zu deinem Startbildschirm hinzugefügt. Du kannst jederzeit eine weitere Sprache oder einen weiteren Stil hinzufügen.';
 
   @override
   String get purchaseFailedToStart => 'Der Kauf konnte nicht gestartet werden.';
@@ -155,7 +158,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get addedToHome => 'Zum Startbildschirm hinzugefügt.';
 
   @override
-  String get downloadFailed => 'Download fehlgeschlagen. Bitte versuche es erneut.';
+  String get downloadFailed =>
+      'Download fehlgeschlagen. Bitte versuche es erneut.';
 
   @override
   String get deckNotPurchased => 'Dieses Deck wurde noch nicht gekauft.';
@@ -308,7 +312,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get styleWatercolor => 'Aquarell';
 
   @override
-  String get styleWatercolorDesc => 'Fließende Farbflächen, durchscheinendes Papier';
+  String get styleWatercolorDesc =>
+      'Fließende Farbflächen, durchscheinendes Papier';
 
   @override
   String get styleFlag => 'Flaggen';
@@ -374,7 +379,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get styleVanGogh => 'Van Gogh';
 
   @override
-  String get styleVanGoghDesc => 'Postimpressionistische, wirbelnde Pinselstriche';
+  String get styleVanGoghDesc =>
+      'Postimpressionistische, wirbelnde Pinselstriche';
 
   @override
   String get styleVectorFlat => 'Flache Vektorgrafik';
@@ -571,5 +577,45 @@ class AppLocalizationsDe extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'Bulgarisch';
+
+  @override
+  String get langDa => 'Dänisch';
+
+  @override
+  String get langHr => 'Kroatisch';
+
+  @override
+  String get langIt => 'Italienisch';
+
+  @override
+  String get langNb => 'Norwegisch';
+
+  @override
+  String get langNl => 'Niederländisch';
+
+  @override
+  String get langPl => 'Polnisch';
+
+  @override
+  String get langRo => 'Rumänisch';
+
+  @override
+  String get langSk => 'Slowakisch';
+
+  @override
+  String get langSl => 'Slowenisch';
+
+  @override
+  String get langSr => 'Serbisch';
+
+  @override
+  String get langSv => 'Schwedisch';
+
+  @override
+  String get langUk => 'Ukrainisch';
 }

@@ -555,12 +555,52 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => '保加利亚语';
+
+  @override
+  String get langDa => '丹麦语';
+
+  @override
+  String get langHr => '克罗地亚语';
+
+  @override
+  String get langIt => '意大利语';
+
+  @override
+  String get langNb => '挪威语';
+
+  @override
+  String get langNl => '荷兰语';
+
+  @override
+  String get langPl => '波兰语';
+
+  @override
+  String get langRo => '罗马尼亚语';
+
+  @override
+  String get langSk => '斯洛伐克语';
+
+  @override
+  String get langSl => '斯洛文尼亚语';
+
+  @override
+  String get langSr => '塞尔维亚语';
+
+  @override
+  String get langSv => '瑞典语';
+
+  @override
+  String get langUk => '乌克兰语';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
 class AppLocalizationsZhHant extends AppLocalizationsZh {
-  AppLocalizationsZhHant(): super('zh_Hant');
+  AppLocalizationsZhHant() : super('zh_Hant');
 
   @override
   String get appTitle => 'Lexify';
@@ -1109,5 +1149,45 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => '保加利亞文';
+
+  @override
+  String get langDa => '丹麥文';
+
+  @override
+  String get langHr => '克羅埃西亞文';
+
+  @override
+  String get langIt => '義大利文';
+
+  @override
+  String get langNb => '挪威文';
+
+  @override
+  String get langNl => '荷蘭文';
+
+  @override
+  String get langPl => '波蘭文';
+
+  @override
+  String get langRo => '羅馬尼亞文';
+
+  @override
+  String get langSk => '斯洛伐克文';
+
+  @override
+  String get langSl => '斯洛維尼亞文';
+
+  @override
+  String get langSr => '塞爾維亞文';
+
+  @override
+  String get langSv => '瑞典文';
+
+  @override
+  String get langUk => '烏克蘭文';
 }

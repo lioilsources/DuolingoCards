@@ -146,10 +146,12 @@ class AppLocalizationsHe extends AppLocalizations {
   String get styleSectionTitle => 'סגנון תמונות';
 
   @override
-  String get confirmBuyNote => 'הקנייה פותחת את כל החפיסה — כל השפות וכל הסגנונות. השילוב הזה יתווסף למסך הבית שלך.';
+  String get confirmBuyNote =>
+      'הקנייה פותחת את כל החפיסה — כל השפות וכל הסגנונות. השילוב הזה יתווסף למסך הבית שלך.';
 
   @override
-  String get confirmAddNote => 'השילוב הזה יתווסף למסך הבית שלך. אפשר להוסיף שפה או סגנון נוספים בכל עת.';
+  String get confirmAddNote =>
+      'השילוב הזה יתווסף למסך הבית שלך. אפשר להוסיף שפה או סגנון נוספים בכל עת.';
 
   @override
   String get purchaseFailedToStart => 'לא ניתן להתחיל את הרכישה.';
@@ -565,5 +567,45 @@ class AppLocalizationsHe extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'בולגרית';
+
+  @override
+  String get langDa => 'דנית';
+
+  @override
+  String get langHr => 'קרואטית';
+
+  @override
+  String get langIt => 'איטלקית';
+
+  @override
+  String get langNb => 'נורווגית';
+
+  @override
+  String get langNl => 'הולנדית';
+
+  @override
+  String get langPl => 'פולנית';
+
+  @override
+  String get langRo => 'רומנית';
+
+  @override
+  String get langSk => 'סלובקית';
+
+  @override
+  String get langSl => 'סלובנית';
+
+  @override
+  String get langSr => 'סרבית';
+
+  @override
+  String get langSv => 'שוודית';
+
+  @override
+  String get langUk => 'אוקראינית';
 }

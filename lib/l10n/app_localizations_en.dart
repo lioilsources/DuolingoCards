@@ -143,10 +143,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get styleSectionTitle => 'Image style';
 
   @override
-  String get confirmBuyNote => 'Buying unlocks the whole deck — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyNote =>
+      'Buying unlocks the whole deck — every language and every style. This combination will be added to your home screen.';
 
   @override
-  String get confirmAddNote => 'This combination will be added to your home screen. You can add another language or style at any time.';
+  String get confirmAddNote =>
+      'This combination will be added to your home screen. You can add another language or style at any time.';
 
   @override
   String get purchaseFailedToStart => 'The purchase could not be started.';
@@ -563,5 +565,45 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'Bulgarian';
+
+  @override
+  String get langDa => 'Danish';
+
+  @override
+  String get langHr => 'Croatian';
+
+  @override
+  String get langIt => 'Italian';
+
+  @override
+  String get langNb => 'Norwegian';
+
+  @override
+  String get langNl => 'Dutch';
+
+  @override
+  String get langPl => 'Polish';
+
+  @override
+  String get langRo => 'Romanian';
+
+  @override
+  String get langSk => 'Slovak';
+
+  @override
+  String get langSl => 'Slovenian';
+
+  @override
+  String get langSr => 'Serbian';
+
+  @override
+  String get langSv => 'Swedish';
+
+  @override
+  String get langUk => 'Ukrainian';
 }

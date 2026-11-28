@@ -18,7 +18,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get homeEmptyTitle => 'Aún no tienes mazos';
 
   @override
-  String get homeReorderHint => 'Mantén pulsado un mazo y arrástralo para cambiar el orden';
+  String get homeReorderHint =>
+      'Mantén pulsado un mazo y arrástralo para cambiar el orden';
 
   @override
   String get homeBrowseStore => 'Ver la tienda de mazos';
@@ -143,10 +144,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get styleSectionTitle => 'Estilo de imagen';
 
   @override
-  String get confirmBuyNote => 'Al comprar desbloqueas el mazo completo: todos los idiomas y todos los estilos. Esta combinación se añadirá a tu pantalla de inicio.';
+  String get confirmBuyNote =>
+      'Al comprar desbloqueas el mazo completo: todos los idiomas y todos los estilos. Esta combinación se añadirá a tu pantalla de inicio.';
 
   @override
-  String get confirmAddNote => 'Esta combinación se añadirá a tu pantalla de inicio. Puedes añadir otro idioma u otro estilo cuando quieras.';
+  String get confirmAddNote =>
+      'Esta combinación se añadirá a tu pantalla de inicio. Puedes añadir otro idioma u otro estilo cuando quieras.';
 
   @override
   String get purchaseFailedToStart => 'No se pudo iniciar la compra.';
@@ -567,5 +570,45 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'Búlgaro';
+
+  @override
+  String get langDa => 'Danés';
+
+  @override
+  String get langHr => 'Croata';
+
+  @override
+  String get langIt => 'Italiano';
+
+  @override
+  String get langNb => 'Noruego';
+
+  @override
+  String get langNl => 'Neerlandés';
+
+  @override
+  String get langPl => 'Polaco';
+
+  @override
+  String get langRo => 'Rumano';
+
+  @override
+  String get langSk => 'Eslovaco';
+
+  @override
+  String get langSl => 'Esloveno';
+
+  @override
+  String get langSr => 'Serbio';
+
+  @override
+  String get langSv => 'Sueco';
+
+  @override
+  String get langUk => 'Ucraniano';
 }

@@ -18,7 +18,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get homeEmptyTitle => 'Belum ada dek';
 
   @override
-  String get homeReorderHint => 'Tekan lama dek lalu seret untuk mengubah urutan';
+  String get homeReorderHint =>
+      'Tekan lama dek lalu seret untuk mengubah urutan';
 
   @override
   String get homeBrowseStore => 'Jelajahi Toko Dek';
@@ -143,10 +144,12 @@ class AppLocalizationsId extends AppLocalizations {
   String get styleSectionTitle => 'Gaya gambar';
 
   @override
-  String get confirmBuyNote => 'Pembelian membuka seluruh dek — semua bahasa dan semua gaya. Kombinasi ini akan ditambahkan ke layar utama.';
+  String get confirmBuyNote =>
+      'Pembelian membuka seluruh dek — semua bahasa dan semua gaya. Kombinasi ini akan ditambahkan ke layar utama.';
 
   @override
-  String get confirmAddNote => 'Kombinasi ini akan ditambahkan ke layar utama. Kamu bisa menambah bahasa atau gaya lain kapan saja.';
+  String get confirmAddNote =>
+      'Kombinasi ini akan ditambahkan ke layar utama. Kamu bisa menambah bahasa atau gaya lain kapan saja.';
 
   @override
   String get purchaseFailedToStart => 'Pembelian tidak dapat dimulai.';
@@ -308,7 +311,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get styleWatercolor => 'Cat air';
 
   @override
-  String get styleWatercolorDesc => 'Sapuan warna mengalir, kertas tampak di baliknya';
+  String get styleWatercolorDesc =>
+      'Sapuan warna mengalir, kertas tampak di baliknya';
 
   @override
   String get styleFlag => 'Bendera';
@@ -566,5 +570,45 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'Bahasa Bulgaria';
+
+  @override
+  String get langDa => 'Bahasa Denmark';
+
+  @override
+  String get langHr => 'Bahasa Kroasia';
+
+  @override
+  String get langIt => 'Bahasa Italia';
+
+  @override
+  String get langNb => 'Bahasa Norwegia';
+
+  @override
+  String get langNl => 'Bahasa Belanda';
+
+  @override
+  String get langPl => 'Bahasa Polandia';
+
+  @override
+  String get langRo => 'Bahasa Rumania';
+
+  @override
+  String get langSk => 'Bahasa Slovakia';
+
+  @override
+  String get langSl => 'Bahasa Slovenia';
+
+  @override
+  String get langSr => 'Bahasa Serbia';
+
+  @override
+  String get langSv => 'Bahasa Swedia';
+
+  @override
+  String get langUk => 'Bahasa Ukraina';
 }

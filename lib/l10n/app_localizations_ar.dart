@@ -155,10 +155,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get styleSectionTitle => 'نمط الصور';
 
   @override
-  String get confirmBuyNote => 'الشراء يفتح المجموعة كاملة — كل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
+  String get confirmBuyNote =>
+      'الشراء يفتح المجموعة كاملة — كل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
 
   @override
-  String get confirmAddNote => 'ستُضاف هذه التركيبة إلى شاشتك الرئيسية. يمكنك إضافة لغة أو نمط آخر في أي وقت.';
+  String get confirmAddNote =>
+      'ستُضاف هذه التركيبة إلى شاشتك الرئيسية. يمكنك إضافة لغة أو نمط آخر في أي وقت.';
 
   @override
   String get purchaseFailedToStart => 'تعذّر بدء عملية الشراء.';
@@ -578,5 +580,45 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'البلغارية';
+
+  @override
+  String get langDa => 'الدنماركية';
+
+  @override
+  String get langHr => 'الكرواتية';
+
+  @override
+  String get langIt => 'الإيطالية';
+
+  @override
+  String get langNb => 'النرويجية';
+
+  @override
+  String get langNl => 'الهولندية';
+
+  @override
+  String get langPl => 'البولندية';
+
+  @override
+  String get langRo => 'الرومانية';
+
+  @override
+  String get langSk => 'السلوفاكية';
+
+  @override
+  String get langSl => 'السلوفينية';
+
+  @override
+  String get langSr => 'الصربية';
+
+  @override
+  String get langSv => 'السويدية';
+
+  @override
+  String get langUk => 'الأوكرانية';
 }

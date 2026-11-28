@@ -38,8 +38,45 @@ const _studyPrefs = 'card_priorities_$_studyDeck';
 const _pointer = 4242;
 Offset _dragAt = Offset.zero;
 
+/// Tap the [Text] or [RichText] that reads [text], with real pointer events.
+/// The driver's own tap pumps a frame after the gesture, and on some store
+/// screens in Hindi that frame never came. The last match wins: an open menu
+/// is later in the tree than the DropdownButton whose IndexedStack also lays
+/// out every item.
+Future<String> _tapText(String text) async {
+  RenderBox? box;
+  void visit(Element e) {
+    final w = e.widget;
+    final s = w is Text
+        ? w.data ?? w.textSpan?.toPlainText()
+        : w is RichText
+        ? w.text.toPlainText()
+        : null;
+    final r = e.renderObject;
+    if (s == text && r is RenderBox && r.hasSize && r.attached) {
+      box = r;
+    }
+    e.visitChildren(visit);
+  }
+
+  WidgetsBinding.instance.rootElement?.visitChildren(visit);
+  if (box == null) return 'missing';
+  final at = box!.localToGlobal(box!.size.center(Offset.zero));
+  GestureBinding.instance.handlePointerEvent(
+    PointerDownEvent(pointer: _pointer + 1, position: at),
+  );
+  await Future<void>.delayed(const Duration(milliseconds: 50));
+  GestureBinding.instance.handlePointerEvent(
+    PointerUpEvent(pointer: _pointer + 1, position: at),
+  );
+  return 'ok';
+}
+
 Future<String> _handle(String? message) async {
   final view = PlatformDispatcher.instance.views.first;
+  if (message != null && message.startsWith('tap:')) {
+    return _tapText(message.substring(4));
+  }
   switch (message) {
     // Everything the host needs to find widgets by their visible text.
     case 'strings':
@@ -49,14 +86,22 @@ Future<String> _handle(String? message) async {
       final decks = LanguageDeckService.instance;
       Future<String> title(String slug) async =>
           (await decks.load(slug)).title(locale.languageCode);
+      // The detail screen's default L2 is the deck's first language that is
+      // not the device's (DeckStoreDetailScreen.initState) — Arabic, except on
+      // an Arabic phone. The pick likewise must not be the learner's own.
+      final ui = locale.languageCode;
+      final pets = await decks.load('animals-pets');
+      final l2 = pets.availableLanguages.firstWhere(
+        (l) => l.split('-').first != ui,
+      );
       return jsonEncode({
         'store': l10n.homeStoreTooltip,
         'watercolor': l10n.styleWatercolor,
-        'pets': await title('animals-pets'),
+        'pets': pets.title(ui),
         'flags': await title('geo-flags'),
         'weather': await title('weather'),
-        'l2': langDisplayName('ar', l10n),
-        'l2pick': langDisplayName('ja', l10n),
+        'l2': langDisplayName(l2, l10n),
+        'l2pick': langDisplayName(ui == 'ja' ? 'ko' : 'ja', l10n),
       });
     // Weight every other card of the study deck to zero, so the draw can only
     // return [_studyCard]. Done after the home shot — the tile's progress bar
@@ -65,11 +110,12 @@ Future<String> _handle(String? message) async {
       final deck = await LanguageDeckService.instance.load(_studyDeck);
       final prefs = await SharedPreferences.getInstance();
       await prefs.setString(
-          _studyPrefs,
-          jsonEncode({
-            for (final c in deck.cards)
-              c.priorityId: {'priority': c.priorityId == _studyCard ? 10 : 0},
-          }));
+        _studyPrefs,
+        jsonEncode({
+          for (final c in deck.cards)
+            c.priorityId: {'priority': c.priorityId == _studyCard ? 10 : 0},
+        }),
+      );
       return 'ok';
     case 'unpin':
       await (await SharedPreferences.getInstance()).remove(_studyPrefs);
@@ -79,17 +125,30 @@ Future<String> _handle(String? message) async {
       final size = view.physicalSize / view.devicePixelRatio;
       _dragAt = size.center(Offset.zero);
       GestureBinding.instance.handlePointerEvent(
-          PointerDownEvent(pointer: _pointer, position: _dragAt));
+        PointerDownEvent(pointer: _pointer, position: _dragAt),
+      );
       for (var i = 0; i < 14; i++) {
         await Future<void>.delayed(const Duration(milliseconds: 16));
         _dragAt += const Offset(8, 0);
-        GestureBinding.instance.handlePointerEvent(PointerMoveEvent(
-            pointer: _pointer, position: _dragAt, delta: const Offset(8, 0)));
+        GestureBinding.instance.handlePointerEvent(
+          PointerMoveEvent(
+            pointer: _pointer,
+            position: _dragAt,
+            delta: const Offset(8, 0),
+          ),
+        );
       }
+      return 'ok';
+    // Pop the top route the way a system back gesture would. The host used to
+    // tap the BackButton, but in Hindi that tap never returned on the store's
+    // deck detail; a pop needs no hit test and no settled frame.
+    case 'back':
+      await WidgetsBinding.instance.handlePopRoute();
       return 'ok';
     case 'release':
       GestureBinding.instance.handlePointerEvent(
-          PointerUpEvent(pointer: _pointer, position: _dragAt));
+        PointerUpEvent(pointer: _pointer, position: _dragAt),
+      );
       return 'ok';
   }
   return 'unknown';
@@ -109,25 +168,25 @@ Future<ThemeData?> _themeWithLentEmoji() async {
   final bytes = (await font.readAsBytes()).buffer.asByteData();
   await (FontLoader(_emoji)..addFont(Future.value(bytes))).load();
 
-  TextStyle? lend(TextStyle? s) => s?.copyWith(
-      fontFamilyFallback: [...?s.fontFamilyFallback, _emoji]);
+  TextStyle? lend(TextStyle? s) =>
+      s?.copyWith(fontFamilyFallback: [...?s.fontFamilyFallback, _emoji]);
   TextTheme all(TextTheme t) => t.copyWith(
-        displayLarge: lend(t.displayLarge),
-        displayMedium: lend(t.displayMedium),
-        displaySmall: lend(t.displaySmall),
-        headlineLarge: lend(t.headlineLarge),
-        headlineMedium: lend(t.headlineMedium),
-        headlineSmall: lend(t.headlineSmall),
-        titleLarge: lend(t.titleLarge),
-        titleMedium: lend(t.titleMedium),
-        titleSmall: lend(t.titleSmall),
-        bodyLarge: lend(t.bodyLarge),
-        bodyMedium: lend(t.bodyMedium),
-        bodySmall: lend(t.bodySmall),
-        labelLarge: lend(t.labelLarge),
-        labelMedium: lend(t.labelMedium),
-        labelSmall: lend(t.labelSmall),
-      );
+    displayLarge: lend(t.displayLarge),
+    displayMedium: lend(t.displayMedium),
+    displaySmall: lend(t.displaySmall),
+    headlineLarge: lend(t.headlineLarge),
+    headlineMedium: lend(t.headlineMedium),
+    headlineSmall: lend(t.headlineSmall),
+    titleLarge: lend(t.titleLarge),
+    titleMedium: lend(t.titleMedium),
+    titleSmall: lend(t.titleSmall),
+    bodyLarge: lend(t.bodyLarge),
+    bodyMedium: lend(t.bodyMedium),
+    bodySmall: lend(t.bodySmall),
+    labelLarge: lend(t.labelLarge),
+    labelMedium: lend(t.labelMedium),
+    labelSmall: lend(t.labelSmall),
+  );
   final base = AppTheme.light();
   return base.copyWith(
     textTheme: all(base.textTheme),

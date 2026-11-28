@@ -18,7 +18,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get homeEmptyTitle => 'Henüz deste yok';
 
   @override
-  String get homeReorderHint => 'Sırayı değiştirmek için desteye uzun basıp sürükleyin';
+  String get homeReorderHint =>
+      'Sırayı değiştirmek için desteye uzun basıp sürükleyin';
 
   @override
   String get homeBrowseStore => 'Deste Mağazasına göz at';
@@ -143,10 +144,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get styleSectionTitle => 'Görsel stili';
 
   @override
-  String get confirmBuyNote => 'Satın alma tüm desteyi açar — her dili ve her stili. Bu kombinasyon ana ekranınıza eklenecek.';
+  String get confirmBuyNote =>
+      'Satın alma tüm desteyi açar — her dili ve her stili. Bu kombinasyon ana ekranınıza eklenecek.';
 
   @override
-  String get confirmAddNote => 'Bu kombinasyon ana ekranınıza eklenecek. İstediğiniz zaman başka bir dil veya stil ekleyebilirsiniz.';
+  String get confirmAddNote =>
+      'Bu kombinasyon ana ekranınıza eklenecek. İstediğiniz zaman başka bir dil veya stil ekleyebilirsiniz.';
 
   @override
   String get purchaseFailedToStart => 'Satın alma başlatılamadı.';
@@ -565,5 +568,45 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'Bulgarca';
+
+  @override
+  String get langDa => 'Danca';
+
+  @override
+  String get langHr => 'Hırvatça';
+
+  @override
+  String get langIt => 'İtalyanca';
+
+  @override
+  String get langNb => 'Norveççe';
+
+  @override
+  String get langNl => 'Felemenkçe';
+
+  @override
+  String get langPl => 'Lehçe';
+
+  @override
+  String get langRo => 'Rumence';
+
+  @override
+  String get langSk => 'Slovakça';
+
+  @override
+  String get langSl => 'Slovence';
+
+  @override
+  String get langSr => 'Sırpça';
+
+  @override
+  String get langSv => 'İsveççe';
+
+  @override
+  String get langUk => 'Ukraynaca';
 }

@@ -1,27 +1,21 @@
 {
   "@@locale": "hi",
-
   "appTitle": "Lexify",
-
   "homeStoreTooltip": "डेक स्टोर",
   "homeEmptyTitle": "अभी कोई डेक नहीं",
   "homeReorderHint": "क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें",
   "homeBrowseStore": "डेक स्टोर देखें",
   "homeDownloadingDecks": "आपके डेक तैयार हो रहे हैं…",
-
   "badgeFree": "मुफ़्त",
   "badgeUnlocked": "अनलॉक",
   "badgePurchased": "खरीदा गया",
   "badgeNew": "नया",
   "badgePaidDeck": "पेड डेक",
-
   "tileCardsAndPair": "{count, plural, one{{count} कार्ड} other{{count} कार्ड}} · {l1} → {l2}",
   "tileCardsAndLanguages": "{cards, plural, one{{cards} कार्ड} other{{cards} कार्ड}} · {langs, plural, one{{langs} भाषा} other{{langs} भाषाएँ}}",
-
   "legendKnown": "{count} आते हैं",
   "legendLearning": "{count} सीख रहे हैं",
   "legendUnknown": "{count} नहीं आते",
-
   "storeTitle": "डेक स्टोर",
   "storeRestorePurchases": "खरीदारी बहाल करें",
   "storeSearchHint": "डेक खोजें…",
@@ -29,7 +23,6 @@
   "storeNoDecks": "कोई डेक उपलब्ध नहीं है।",
   "storeNothingFound": "कुछ नहीं मिला।",
   "retry": "फिर से कोशिश करें",
-
   "buy": "खरीदें",
   "buyFor": "{price} में खरीदें",
   "add": "जोड़ें",
@@ -39,22 +32,18 @@
   "next": "अगला",
   "study": "सीखें",
   "download": "डाउनलोड करें",
-
   "confirmLanguagesLabel": "भाषाएँ",
   "styleSectionTitle": "चित्र शैली",
   "confirmBuyNote": "खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।",
   "confirmAddNote": "यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।",
-
   "purchaseFailedToStart": "खरीदारी शुरू नहीं हो सकी।",
   "addedToHome": "आपकी होम स्क्रीन पर जोड़ दिया गया।",
   "downloadFailed": "डाउनलोड नहीं हो सका। कृपया फिर से कोशिश करें।",
   "deckNotPurchased": "यह डेक अभी खरीदा नहीं गया है।",
   "downloading": "डाउनलोड हो रहा है… {percent}%",
   "activeCount": "{count, plural, one{{count} सक्रिय} other{{count} सक्रिय}}",
-
   "pickerIKnow": "आता है",
   "pickerLearning": "सीख रहे हैं",
-
   "reportIssue": "समस्या बताएँ",
   "issueTranslation": "अनुवाद",
   "issueImage": "चित्र",
@@ -72,12 +61,10 @@
   "feedbackBodyStyle": "शैली: {style}",
   "feedbackBodyIssue": "समस्या का प्रकार: {issue}",
   "feedbackClipboardTo": "प्रति: {email}",
-
   "pronounce": "उच्चारण सुनें",
   "installVoice": "आवाज़ इंस्टॉल करें",
   "noVoiceInstalled": "\"{lang}\" के लिए कोई आवाज़ इंस्टॉल नहीं है। सेटिंग्ज़ → ऐक्सेसिबिलिटी → बोली गई सामग्री → आवाज़ें में जाकर एक आवाज़ जोड़ें, फिर से कोशिश करें।",
   "playPronunciation": "उच्चारण चलाएँ",
-
   "swipeNext": "अगला",
   "swipeBack": "वापस",
   "showTranslation": "अनुवाद दिखाएँ",
@@ -85,7 +72,6 @@
   "noCards": "कोई कार्ड नहीं",
   "deckHasNoCards": "इस डेक में कोई कार्ड नहीं है।",
   "flashcards": "फ़्लैशकार्ड",
-
   "stylePhoto": "फ़ोटो",
   "stylePhotoDesc": "साफ़ तस्वीर, असली जैसी",
   "styleInk": "ब्रश और स्याही",
@@ -154,7 +140,6 @@
   "styleMoebiusDesc": "साफ़ कॉमिक रेखाएँ और चमकीले सपाट रंग",
   "styleHiroshige": "काष्ठ छापा",
   "styleHiroshigeDesc": "हल्के रंग-ढाल वाला जापानी परिदृश्य प्रिंट",
-
   "langAr": "अरबी",
   "langCs": "चेक",
   "langDe": "जर्मन",
@@ -172,9 +157,21 @@
   "langTr": "तुर्की",
   "langVi": "वियतनामी",
   "langZhCN": "चीनी",
-
   "allDecksTitle": "All decks",
   "allDecksSubtitle": "Every deck, including ones added later",
   "allDecksCredited": "{count, plural, =1{You already own 1 deck, we've credited it} other{You already own {count} decks, we've credited them}}",
-  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen."
+  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.",
+  "langBg": "बल्गेरियाई",
+  "langDa": "डेनिश",
+  "langHr": "क्रोएशियाई",
+  "langIt": "इतालवी",
+  "langNb": "नॉर्वेजियाई",
+  "langNl": "डच",
+  "langPl": "पोलिश",
+  "langRo": "रोमानियाई",
+  "langSk": "स्लोवाक",
+  "langSl": "स्लोवेनियाई",
+  "langSr": "सर्बियाई",
+  "langSv": "स्वीडिश",
+  "langUk": "यूक्रेनियाई"
 }

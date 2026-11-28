@@ -14,6 +14,8 @@ flutter analyze && flutter test      # gate
 flutter gen-l10n                     # lib/l10n/app_*.arb → app_localizations*.dart
 make screenshots                     # každá obrazovka v každém UI jazyce (booted iOS simulátor) → build/screenshots/
 make site-screenshots                # šest shotů pro olin.now → ../ol1n.now/apps/lexify/screenshots/raw/mobile/ios/
+make store-screenshots               # stejná procházka v 19 UI jazycích, s titulky, rozměry pro App Store + Play → store/listing_screenshots/
+python3 tools/check_listing.py       # fastlane/metadata/<locale>/: limity subtitle, keywords, promo textu
 make site-screenshots-macos          # totéž na Mac buildu → build/site_screenshots_macos/
 
 make build-tool                      # quiz-generator/bin/content (git-ignored)

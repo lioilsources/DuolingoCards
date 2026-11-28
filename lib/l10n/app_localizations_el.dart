@@ -18,7 +18,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get homeEmptyTitle => 'Δεν υπάρχουν τράπουλες ακόμα';
 
   @override
-  String get homeReorderHint => 'Πατήστε παρατεταμένα μια τράπουλα και σύρετέ τη για αλλαγή σειράς';
+  String get homeReorderHint =>
+      'Πατήστε παρατεταμένα μια τράπουλα και σύρετέ τη για αλλαγή σειράς';
 
   @override
   String get homeBrowseStore => 'Δείτε το κατάστημα τράπουλων';
@@ -143,10 +144,12 @@ class AppLocalizationsEl extends AppLocalizations {
   String get styleSectionTitle => 'Στυλ εικόνων';
 
   @override
-  String get confirmBuyNote => 'Η αγορά ξεκλειδώνει όλη την τράπουλα — κάθε γλώσσα και κάθε στυλ. Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη.';
+  String get confirmBuyNote =>
+      'Η αγορά ξεκλειδώνει όλη την τράπουλα — κάθε γλώσσα και κάθε στυλ. Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη.';
 
   @override
-  String get confirmAddNote => 'Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη. Μπορείτε να προσθέσετε άλλη γλώσσα ή στυλ οποιαδήποτε στιγμή.';
+  String get confirmAddNote =>
+      'Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη. Μπορείτε να προσθέσετε άλλη γλώσσα ή στυλ οποιαδήποτε στιγμή.';
 
   @override
   String get purchaseFailedToStart => 'Δεν ήταν δυνατή η έναρξη της αγοράς.';
@@ -290,7 +293,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get stylePhoto => 'Φωτογραφία';
 
   @override
-  String get stylePhotoDesc => 'Καθαρή φωτογραφία, πιο κοντά στην πραγματικότητα';
+  String get stylePhotoDesc =>
+      'Καθαρή φωτογραφία, πιο κοντά στην πραγματικότητα';
 
   @override
   String get styleInk => 'Πινέλο και μελάνι';
@@ -308,7 +312,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get styleWatercolor => 'Ακουαρέλα';
 
   @override
-  String get styleWatercolorDesc => 'Απλωμένα χρώματα, το χαρτί φαίνεται από κάτω';
+  String get styleWatercolorDesc =>
+      'Απλωμένα χρώματα, το χαρτί φαίνεται από κάτω';
 
   @override
   String get styleFlag => 'Σημαίες';
@@ -569,5 +574,45 @@ class AppLocalizationsEl extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'Βουλγαρικά';
+
+  @override
+  String get langDa => 'Δανικά';
+
+  @override
+  String get langHr => 'Κροατικά';
+
+  @override
+  String get langIt => 'Ιταλικά';
+
+  @override
+  String get langNb => 'Νορβηγικά';
+
+  @override
+  String get langNl => 'Ολλανδικά';
+
+  @override
+  String get langPl => 'Πολωνικά';
+
+  @override
+  String get langRo => 'Ρουμανικά';
+
+  @override
+  String get langSk => 'Σλοβακικά';
+
+  @override
+  String get langSl => 'Σλοβενικά';
+
+  @override
+  String get langSr => 'Σερβικά';
+
+  @override
+  String get langSv => 'Σουηδικά';
+
+  @override
+  String get langUk => 'Ουκρανικά';
 }

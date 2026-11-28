@@ -289,6 +289,15 @@ site-screenshots:
 	xcrun simctl spawn "$(SITE_SIM)" defaults delete -g AppleLocale; \
 	xcrun simctl status_bar "$(SITE_SIM)" clear; exit $$rc
 
+# The same walk in all 19 UI languages, sized for App Store Connect and Play:
+# store/listing_screenshots/<lang>/<target>/ (git-ignored). A store locale without its own
+# screenshots shows the English ones. LANGS="ja ko" redoes only those.
+SHOTS_SIM ?= Lexify-Shots-iPhone
+
+.PHONY: store-screenshots
+store-screenshots:
+	SIM="$(SHOTS_SIM)" tools/store_screenshots.sh $(LANGS)
+
 # The same walk on the Mac build, for the page's desktop gallery. Sizing and
 # capturing the window needs Accessibility and Screen Recording for the
 # terminal, and the Mac awake and unlocked.

@@ -18,7 +18,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeEmptyTitle => 'अभी कोई डेक नहीं';
 
   @override
-  String get homeReorderHint => 'क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें';
+  String get homeReorderHint =>
+      'क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें';
 
   @override
   String get homeBrowseStore => 'डेक स्टोर देखें';
@@ -143,10 +144,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get styleSectionTitle => 'चित्र शैली';
 
   @override
-  String get confirmBuyNote => 'खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।';
+  String get confirmBuyNote =>
+      'खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।';
 
   @override
-  String get confirmAddNote => 'यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।';
+  String get confirmAddNote =>
+      'यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।';
 
   @override
   String get purchaseFailedToStart => 'खरीदारी शुरू नहीं हो सकी।';
@@ -561,5 +564,45 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get langBg => 'बल्गेरियाई';
+
+  @override
+  String get langDa => 'डेनिश';
+
+  @override
+  String get langHr => 'क्रोएशियाई';
+
+  @override
+  String get langIt => 'इतालवी';
+
+  @override
+  String get langNb => 'नॉर्वेजियाई';
+
+  @override
+  String get langNl => 'डच';
+
+  @override
+  String get langPl => 'पोलिश';
+
+  @override
+  String get langRo => 'रोमानियाई';
+
+  @override
+  String get langSk => 'स्लोवाक';
+
+  @override
+  String get langSl => 'स्लोवेनियाई';
+
+  @override
+  String get langSr => 'सर्बियाई';
+
+  @override
+  String get langSv => 'स्वीडिश';
+
+  @override
+  String get langUk => 'यूक्रेनियाई';
 }
