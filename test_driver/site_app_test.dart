@@ -126,8 +126,8 @@ Future<void> main() async {
       await goBack();
 
       // Style picker: a paid deck in its illustrated look.
-      await openFromStore(t('weather'));
-      await tap(t('watercolor'));
+      await openFromStore(t('machines'));
+      await tap(t('clay'));
       await shot('akvarel_style');
       await goBack();
       await goBack();
@@ -135,11 +135,11 @@ Future<void> main() async {
       // Study: a card at rest, then mid-swipe with the heart showing.
       await driver.scrollUntilVisible(
         find.byType('ReorderableListView'),
-        find.text(t('pets')),
+        find.text(t('dinos')),
         dyScroll: -250,
       );
       await driver.requestData('pin');
-      await tap(t('pets'));
+      await tap(t('dinos'));
       await driver.waitFor(find.byType('LanguageDeckStudyScreen'));
       await shot('card');
       await driver.requestData('drag');

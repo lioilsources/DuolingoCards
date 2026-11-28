@@ -21,19 +21,20 @@ import 'package:duolingo_cards/utils/language_names.dart';
 /// fonts, emoji and the status bar are what a phone shows), with the driver
 /// extension on and a learner's home screen already set up.
 ///
-/// Home shows three free decks, each in a different language pair and look.
+/// Home shows the new dinosaurs deck and two free ones, each in a different
+/// language pair and look.
 /// The learner's own language is the device's, so a Czech run teaches from
 /// Czech and an English one (the App Store listing) from English.
 const _home = [
-  ('numbers-1-10', 'es', 'ink'),
-  ('geo-flags', 'de', 'flag'),
-  ('animals-pets', 'en', 'photo'),
+  ('dinosaurs', 'es', 'photo'),
+  ('numbers-1-10', 'de', 'ink'),
+  ('geo-flags', 'fr', 'flag'),
 ];
 
 /// The card the study shots show. The study screen draws at random, and the
 /// draw once landed on the deck's darkest picture.
-const _studyDeck = 'animals-pets';
-const _studyCard = 'pet.hamster';
+const _studyDeck = 'dinosaurs';
+const _studyCard = 'dino.t_rex';
 const _studyPrefs = 'card_priorities_$_studyDeck';
 
 const _pointer = 4242;
@@ -97,7 +98,7 @@ Future<String> _handle(String? message) async {
       );
       return jsonEncode({
         'store': l10n.homeStoreTooltip,
-        'watercolor': l10n.styleWatercolor,
+        'clay': l10n.styleClaymation,
         'pets': pets.title(ui),
         'flags': await title('geo-flags'),
         'weather': await title('weather'),
