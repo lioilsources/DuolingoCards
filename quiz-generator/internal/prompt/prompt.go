@@ -67,6 +67,11 @@ type Style struct {
 	// steps ControlNet stays applied. Releasing it before the end lets the style
 	// model finish the surface (brushwork, shading) unconstrained. 0 → default.
 	ControlEnd float64
+	// Checkpoint overrides the backend's SDXL checkpoint for this style. Some
+	// media are beyond Illustrious (an anime model): claymation, linocut and
+	// chalk on a blackboard only take on Juggernaut XL, which shares the SDXL
+	// architecture and so the same ControlNet. Empty → the backend default.
+	Checkpoint string
 }
 
 // Prompt is the expanded result for one (brief, style) pair.
@@ -214,13 +219,13 @@ var (
 	StyleInk = Style{
 		Name:    "ink",
 		Backend: BackendIllustrious,
-		PositiveSuffix: "(ink brush painting:1.5), (sumi-e brushwork:1.3), " +
-			"(black ink outlines:1.2), expressive loose brushstrokes, wet ink bleeding into fibres, " +
-			"dry brush texture, large areas of empty washi paper, minimal restrained composition, " +
-			"single accent of vermilion seal",
+		PositiveSuffix: "(sumi-e:1.4), (ink wash painting:1.4), (black ink outlines:1.2), " +
+			"expressive loose brushwork texture, ink bleeding into paper fibres, " +
+			"large areas of empty washi paper, minimal restrained composition",
 		ExtraNegative: "(photorealistic:1.4), (photograph:1.3), 3d render, hdr, realistic texture, " +
-			"digital vector, flat solid fill, smooth gradient, " +
-			"busy background, hard mechanical outlines, (rice:1.2), bowl of rice, food",
+			"digital vector, flat solid fill, smooth gradient, busy background, " +
+			"(paintbrush:1.6), (brush:1.4), calligraphy brush, pen, ink bottle, art supplies, hand, holding, " +
+			"(rice:1.2), bowl of rice, food",
 		Img2Img:         true,
 		BaseStyle:       "photo",
 		Denoise:         0.90,
@@ -381,14 +386,15 @@ var (
 	StyleLabLinocut = Style{
 		Name:            "linocut",
 		Backend:         BackendIllustrious,
-		PositiveSuffix:  "(linocut print:1.5), (high contrast:1.3), monochrome, thick white gouged grooves, solid black ink areas, carving marks, thick outlines, uneven pressed ink, paper texture",
+		PositiveSuffix:  "(black and white linocut print:1.6), (high contrast:1.4), monochrome, thick white gouged grooves, solid black ink areas, carving marks, thick outlines, paper texture",
 		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, color, colorful, smooth gradient, soft shading",
 		Img2Img:         true,
 		BaseStyle:       "photo",
-		Denoise:         0.88,
+		Denoise:         1.0,
 		ControlNet:      true,
-		ControlStrength: 0.72,
-		ControlEnd:      0.52,
+		ControlStrength: 0.85,
+		ControlEnd:      0.70,
+		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
 	}
 	StyleLabCrayon = Style{
 		Name:            "crayon",
@@ -417,23 +423,24 @@ var (
 	StyleLabClaymation = Style{
 		Name:            "claymation",
 		Backend:         BackendIllustrious,
-		PositiveSuffix:  "(clay (medium):1.5), (plasticine claymation:1.4), stop-motion puppet look, thumbprints in clay, lumpy hand-shaped surface, matte saturated color, depth of field",
-		ExtraNegative:   "(photograph of real object:1.2), painterly, brush stroke, flat color, sketch, lineart",
+		PositiveSuffix:  "(claymation:1.6), (plasticine figure:1.4), 3d clay render, stop-motion puppet look, thumbprints in clay, lumpy hand-shaped surface, matte saturated color, depth of field",
+		ExtraNegative:   "anime, 2d, flat illustration, lineart, painterly, brush stroke, sketch",
 		Img2Img:         true,
 		BaseStyle:       "photo",
-		Denoise:         0.88,
+		Denoise:         0.85,
 		ControlNet:      true,
 		ControlStrength: 0.72,
-		ControlEnd:      0.52,
+		ControlEnd:      0.50,
+		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
 	}
 	StyleLabStickerCollage = Style{
 		Name:            "sticker-collage",
 		Backend:         BackendIllustrious,
 		PositiveSuffix:  "(sticker (medium):1.5), (die-cut sticker:1.3), collage, thick white outline, glossy, overlapping layers, peeling edges, colorful",
-		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, brush stroke, paper texture, monochrome",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, brush stroke, paper texture, monochrome, (text:1.4), letters, words, logo, label",
 		Img2Img:         true,
 		BaseStyle:       "photo",
-		Denoise:         0.88,
+		Denoise:         0.80,
 		ControlNet:      true,
 		ControlStrength: 0.72,
 		ControlEnd:      0.52,
@@ -477,14 +484,15 @@ var (
 	StyleLabChalkboard = Style{
 		Name:            "chalkboard",
 		Backend:         BackendIllustrious,
-		PositiveSuffix:  "(chalk drawing:1.5), (chalkboard:1.4), white and pastel chalk strokes, dusty soft edges, smudge, eraser haze, black background, sketch",
+		PositiveSuffix:  "(chalk drawing on a black chalkboard:1.6), (black background:1.4), white and pastel chalk strokes, dusty soft edges, smudge, eraser haze",
 		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, white background, paper, digital vector, glossy",
 		Img2Img:         true,
 		BaseStyle:       "photo",
-		Denoise:         0.88,
+		Denoise:         1.0,
 		ControlNet:      true,
-		ControlStrength: 0.72,
-		ControlEnd:      0.52,
+		ControlStrength: 0.80,
+		ControlEnd:      0.60,
+		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
 	}
 	StyleLabBlueprint = Style{
 		Name:            "blueprint",
