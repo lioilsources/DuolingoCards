@@ -44,20 +44,21 @@ never shows them on the store — and each is 1242x2208, a canonical App Store s
 | `com.ol1n.duolingocards.deck.animals_sea` | Deck Marine Animals | Marine Animals | `animals-sea.png` |
 | `com.ol1n.duolingocards.deck.animals_wild` | Deck Wild animals | Wild animals | `animals-wild.png` |
 | `com.ol1n.duolingocards.deck.body_parts` | Deck Parts of the Body | Parts of the Body | `body-parts.png` |
-| `com.ol1n.duolingocards.deck.construction_machines` | Deck Construction Machines | Construction Machines | `construction-machines.png` (chybí) |
+| `com.ol1n.duolingocards.deck.construction_machines` | Deck Construction Machines | Construction Machines | `construction-machines.png` |
 | `com.ol1n.duolingocards.deck.emotions` | Deck Emotions | Emotions | `emotions.png` |
-| `com.ol1n.duolingocards.deck.dinosaurs` | Deck Dinosaurs | Dinosaurs | `dinosaurs.png` (chybí) |
+| `com.ol1n.duolingocards.deck.dinosaurs` | Deck Dinosaurs | Dinosaurs | `dinosaurs.png` |
 | `com.ol1n.duolingocards.deck.food_fruits` | Deck Fruit | Fruit | `food-fruits.png` |
 | `com.ol1n.duolingocards.deck.food_vegetables` | Deck Vegetables | Vegetables | `food-vegetables.png` |
 | `com.ol1n.duolingocards.deck.weather` | Deck Weather | Weather | `weather.png` |
-| `com.ol1n.duolingocards.deck.cars_iconic` | Deck Iconic Cars | Iconic Cars | `cars-iconic.png` (chybí) |
+| `com.ol1n.duolingocards.deck.cars_iconic` | Deck Iconic Cars | Iconic Cars | `cars-iconic.png` |
 
 ## All decks bundle (complete-the-set) — manual step, NOT DONE YET
 
-> Status: none of these five products exists in App Store Connect or Play
-> Console yet. The app already asks the store for them and simply hides the
-> offer while the store returns nothing. Create them by hand; IDs and the
-> number of tiers are irreversible once created.
+> Status (2026-11-28): all five products exist in both stores. On Play they are
+> ACTIVE at the prices below. In App Store Connect they are MISSING_METADATA:
+> each has its price, 175 territories, en-US + cs localizations and a review
+> note, but no review screenshot yet. While the store returns nothing the app
+> hides the offer. IDs and the number of tiers are irreversible.
 
 Five non-consumables that unlock the **same** content: every paid deck,
 including decks added later. The app offers exactly one, chosen by how many
