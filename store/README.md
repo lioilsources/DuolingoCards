@@ -17,7 +17,7 @@ A mismatch does not fail loudly: `queryProductDetails` just returns the id under
 |---|---|
 | Type | Non-Consumable |
 | Availability | All territories |
-| Price | your choice — not stored in this repo; the app reads it from the store |
+| Price | your choice — not stored in this repo; the app reads it from the store. New decks from 2026-11 (dinosaurs, cars, construction machines and later ones): **$0.99** (Tier 1) |
 | Tax Category | App Store Software (default) |
 | Description (en) | `50 illustrated cards in 17 languages.` |
 | Review notes | see below |
@@ -44,10 +44,48 @@ never shows them on the store — and each is 1242x2208, a canonical App Store s
 | `com.ol1n.duolingocards.deck.animals_sea` | Deck Marine Animals | Marine Animals | `animals-sea.png` |
 | `com.ol1n.duolingocards.deck.animals_wild` | Deck Wild animals | Wild animals | `animals-wild.png` |
 | `com.ol1n.duolingocards.deck.body_parts` | Deck Parts of the Body | Parts of the Body | `body-parts.png` |
+| `com.ol1n.duolingocards.deck.construction_machines` | Deck Construction Machines | Construction Machines | `construction-machines.png` (chybí) |
 | `com.ol1n.duolingocards.deck.emotions` | Deck Emotions | Emotions | `emotions.png` |
+| `com.ol1n.duolingocards.deck.dinosaurs` | Deck Dinosaurs | Dinosaurs | `dinosaurs.png` (chybí) |
 | `com.ol1n.duolingocards.deck.food_fruits` | Deck Fruit | Fruit | `food-fruits.png` |
 | `com.ol1n.duolingocards.deck.food_vegetables` | Deck Vegetables | Vegetables | `food-vegetables.png` |
 | `com.ol1n.duolingocards.deck.weather` | Deck Weather | Weather | `weather.png` |
+| `com.ol1n.duolingocards.deck.cars_iconic` | Deck Iconic Cars | Iconic Cars | `cars-iconic.png` (chybí) |
+
+## All decks bundle (complete-the-set) — manual step, NOT DONE YET
+
+> Status: none of these five products exists in App Store Connect or Play
+> Console yet. The app already asks the store for them and simply hides the
+> offer while the store returns nothing. Create them by hand; IDs and the
+> number of tiers are irreversible once created.
+
+Five non-consumables that unlock the **same** content: every paid deck,
+including decks added later. The app offers exactly one, chosen by how many
+paid decks the user already owns, and shows that product's store price (plus
+tier 0's price struck through on tiers 1-4). Defined in `assets/catalog.json`
+under `all_decks`; the choice is `lib/services/set_ladder.dart`.
+
+| Tier | Product ID (App Store = Play) | Price (USD price point) | Offered when owned decks |
+|---|---|---|---|
+| 0 | `com.ol1n.duolingocards.decks_all` | 4.99 | 0 |
+| 1 | `com.ol1n.duolingocards.decks_all_s1` | 3.99 | 1 |
+| 2 | `com.ol1n.duolingocards.decks_all_s2` | 2.99 | 2 |
+| 3 | `com.ol1n.duolingocards.decks_all_s3` | 1.99 | 3 |
+| 4 | `com.ol1n.duolingocards.decks_all_s4` | 0.99 | 4 or more |
+
+- Type: Non-Consumable (App Store) / one-time product (Play), all territories.
+  Prices are USD price points; let the store convert other currencies, do not
+  hand-tune local prices.
+- Same display name (en: `All decks`) and the same paywall review screenshot
+  for all five.
+- **Do not** enable tiers 1-4 as promoted in-app purchases, or they could be
+  bought from the App Store page at the reduced price.
+
+Review notes text (same for all five):
+
+> Complete-the-set pricing: these products unlock identical content. The app
+> offers exactly one of them, chosen by how many items the customer already
+> owns, so earlier purchases are credited.
 
 ## Localizations
 

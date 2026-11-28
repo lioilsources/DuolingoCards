@@ -36,6 +36,9 @@ class AppLocalizationsCs extends AppLocalizations {
   String get badgePurchased => 'Zakoupeno';
 
   @override
+  String get badgeNew => 'Nové';
+
+  @override
   String get badgePaidDeck => 'Placený balíček';
 
   @override
@@ -429,6 +432,28 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get langZhCN => 'Čínština';
+
+  @override
+  String get allDecksTitle => 'Všechny balíčky';
+
+  @override
+  String get allDecksSubtitle => 'Každý balíček, i ty přidané později';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Už máš $count balíčků, odečetli jsme je',
+      few: 'Už máš $count balíčky, odečetli jsme je',
+      one: 'Už máš 1 balíček, odečetli jsme ho',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Nákup odemkne všechny balíčky, i ty přidané později — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
 
   @override
   String get settingsTitle => 'Nastavení';

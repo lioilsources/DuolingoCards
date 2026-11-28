@@ -100,13 +100,14 @@ flutter_launcher_icons:
   ios: true
   image_path: "assets/icon/icon_master.png"
   remove_alpha_ios: true
-  background_color_ios: "#E1D5BD"
-  adaptive_icon_background: "#E1D5BD"
+  background_color_ios: "#1F90EE"
+  adaptive_icon_background: "#1F90EE"
   adaptive_icon_foreground: "assets/icon/icon_foreground.png"
   min_sdk_android: 21
   macos:
     generate: true
-    image_path: "assets/icon/icon_master.png"
+    # macOS draws no mask: the squircle and its margin are in the image.
+    image_path: "assets/icon/icon_macos.png"
   windows:
     generate: true
     image_path: "assets/icon/icon_master.png"
@@ -130,7 +131,9 @@ flutter:
   assets:
     # No-backend content (v2): bundled catalog + built deck packs.
     # Each deck bundles its deck.json plus a 3-card preview per style;
-    # the full image set arrives from the CDN on first open. A preview
+    # the full image set arrives from the CDN on first open. Free decks
+    # bundle their default style whole, so first launch has a full home
+    # (test/free_decks_bundled_test.dart). A preview
     # folder missing from this list is NOT bundled, which silently makes
     # the style undeliverable — `content build` trusts these paths.
     - assets/catalog.json
@@ -168,9 +171,13 @@ flutter:
     - assets/decks/body-parts.json
     - assets/previews/body-parts/photo/
     - assets/previews/body-parts/watercolor/
+    - assets/decks/construction-machines.json
+    - assets/previews/construction-machines/photo/
     - assets/decks/emotions.json
     - assets/previews/emotions/photo/
     - assets/previews/emotions/watercolor/
+    - assets/decks/dinosaurs.json
+    - assets/previews/dinosaurs/photo/
     - assets/decks/food-fruits.json
     - assets/previews/food-fruits/photo/
     - assets/previews/food-fruits/pastel/
@@ -180,6 +187,8 @@ flutter:
     - assets/decks/weather.json
     - assets/previews/weather/photo/
     - assets/previews/weather/watercolor/
+    - assets/decks/cars-iconic.json
+    - assets/previews/cars-iconic/photo/
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

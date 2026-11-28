@@ -37,6 +37,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get badgePurchased => 'Куплено';
 
   @override
+  String get badgeNew => 'Новинка';
+
+  @override
   String get badgePaidDeck => 'Платная колода';
 
   @override
@@ -435,6 +438,27 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get langZhCN => 'Китайский';
+
+  @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
 
   @override
   String get settingsTitle => 'Настройки';

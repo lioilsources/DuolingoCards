@@ -36,6 +36,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get badgePurchased => '구입함';
 
   @override
+  String get badgeNew => '신규';
+
+  @override
   String get badgePaidDeck => '유료 덱';
 
   @override
@@ -420,6 +423,27 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get langZhCN => '중국어';
+
+  @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
 
   @override
   String get settingsTitle => '설정';

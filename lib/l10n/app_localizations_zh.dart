@@ -36,6 +36,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get badgePurchased => '已购买';
 
   @override
+  String get badgeNew => '新';
+
+  @override
   String get badgePaidDeck => '付费卡组';
 
   @override
@@ -421,6 +424,27 @@ class AppLocalizationsZh extends AppLocalizations {
   String get langZhCN => '中文';
 
   @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
   String get settingsTitle => '设置';
 
   @override
@@ -461,6 +485,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get badgePurchased => '已購買';
+
+  @override
+  String get badgeNew => '新';
 
   @override
   String get badgePaidDeck => '付費卡組';
@@ -846,6 +873,27 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get langZhCN => '中文';
+
+  @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
 
   @override
   String get settingsTitle => '設定';

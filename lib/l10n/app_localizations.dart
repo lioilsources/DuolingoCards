@@ -184,6 +184,12 @@ abstract class AppLocalizations {
   /// **'Purchased'**
   String get badgePurchased;
 
+  /// Store tile badge on a deck published in the last 14 days.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get badgeNew;
+
   /// No description provided for @badgePaidDeck.
   ///
   /// In en, this message translates to:
@@ -837,6 +843,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Chinese'**
   String get langZhCN;
+
+  /// Bundle offer on a paid deck's page: one purchase unlocks every paid deck.
+  ///
+  /// In en, this message translates to:
+  /// **'All decks'**
+  String get allDecksTitle;
+
+  /// No description provided for @allDecksSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Every deck, including ones added later'**
+  String get allDecksSubtitle;
+
+  /// Under the All decks price when earlier single-deck purchases lowered it.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{You already own 1 deck, we\'ve credited it} other{You already own {count} decks, we\'ve credited them}}'**
+  String allDecksCredited(int count);
+
+  /// No description provided for @confirmBuyAllNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.'**
+  String get confirmBuyAllNote;
 
   /// No description provided for @settingsTitle.
   ///

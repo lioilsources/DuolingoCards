@@ -1,26 +1,21 @@
 {
   "@@locale": "ru",
-
   "appTitle": "Lexify",
-
   "homeStoreTooltip": "Магазин колод",
   "homeEmptyTitle": "Колод пока нет",
   "homeReorderHint": "Удерживайте колоду и перетащите, чтобы изменить порядок",
   "homeBrowseStore": "Открыть магазин колод",
   "homeDownloadingDecks": "Готовим ваши колоды…",
-
   "badgeFree": "Бесплатно",
   "badgeUnlocked": "Открыто",
   "badgePurchased": "Куплено",
+  "badgeNew": "Новинка",
   "badgePaidDeck": "Платная колода",
-
   "tileCardsAndPair": "{count, plural, one{{count} карточка} few{{count} карточки} many{{count} карточек} other{{count} карточки}} · {l1} → {l2}",
   "tileCardsAndLanguages": "{cards, plural, one{{cards} карточка} few{{cards} карточки} many{{cards} карточек} other{{cards} карточки}} · {langs, plural, one{{langs} язык} few{{langs} языка} many{{langs} языков} other{{langs} языка}}",
-
   "legendKnown": "Знаю: {count}",
   "legendLearning": "Учу: {count}",
   "legendUnknown": "Не знаю: {count}",
-
   "storeTitle": "Магазин колод",
   "storeRestorePurchases": "Восстановить покупки",
   "storeSearchHint": "Поиск колод…",
@@ -28,7 +23,6 @@
   "storeNoDecks": "Нет доступных колод.",
   "storeNothingFound": "Ничего не найдено.",
   "retry": "Повторить",
-
   "buy": "Купить",
   "buyFor": "Купить за {price}",
   "add": "Добавить",
@@ -38,22 +32,18 @@
   "next": "Далее",
   "study": "Учить",
   "download": "Скачать",
-
   "confirmLanguagesLabel": "Языки",
   "styleSectionTitle": "Стиль картинок",
   "confirmBuyNote": "Покупка открывает всю колоду — все языки и все стили. Эта комбинация появится на главном экране.",
   "confirmAddNote": "Эта комбинация появится на главном экране. Другой язык или стиль можно добавить в любое время.",
-
   "purchaseFailedToStart": "Не удалось начать покупку.",
   "addedToHome": "Добавлено на главный экран.",
   "downloadFailed": "Не удалось скачать. Попробуйте ещё раз.",
   "deckNotPurchased": "Эта колода не куплена.",
   "downloading": "Загрузка… {percent}%",
   "activeCount": "{count, plural, one{{count} активна} few{{count} активны} many{{count} активны} other{{count} активны}}",
-
   "pickerIKnow": "Знаю",
   "pickerLearning": "Учу",
-
   "reportIssue": "Сообщить о проблеме",
   "issueTranslation": "Перевод",
   "issueImage": "Картинка",
@@ -71,12 +61,10 @@
   "feedbackBodyStyle": "Стиль: {style}",
   "feedbackBodyIssue": "Тип проблемы: {issue}",
   "feedbackClipboardTo": "Кому: {email}",
-
   "pronounce": "Произнести",
   "installVoice": "Установить голос",
   "noVoiceInstalled": "Голос для языка «{lang}» не установлен. Добавьте его в «Настройки» → «Универсальный доступ» → «Устный контент» → «Голоса» и попробуйте снова.",
   "playPronunciation": "Воспроизвести произношение",
-
   "swipeNext": "ДАЛЕЕ",
   "swipeBack": "НАЗАД",
   "showTranslation": "Показать перевод",
@@ -84,7 +72,6 @@
   "noCards": "Нет карточек",
   "deckHasNoCards": "В этой колоде нет карточек.",
   "flashcards": "Карточки",
-
   "stylePhoto": "Фото",
   "stylePhotoDesc": "Чёткая фотография, ближе всего к жизни",
   "styleInk": "Кисть и тушь",
@@ -115,7 +102,6 @@
   "styleMuchaDesc": "Орнаментальный модерн с золотыми акцентами",
   "styleVanGogh": "Ван Гог",
   "styleVanGoghDesc": "Постимпрессионистские вихревые мазки",
-
   "langAr": "Арабский",
   "langCs": "Чешский",
   "langDe": "Немецкий",
@@ -133,6 +119,10 @@
   "langTr": "Турецкий",
   "langVi": "Вьетнамский",
   "langZhCN": "Китайский",
+  "allDecksTitle": "All decks",
+  "allDecksSubtitle": "Every deck, including ones added later",
+  "allDecksCredited": "{count, plural, =1{You already own 1 deck, we've credited it} other{You already own {count} decks, we've credited them}}",
+  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.",
   "settingsTitle": "Настройки",
   "statsToggle": "Анонимная статистика использования",
   "statsToggleSubtitle": "Помогает улучшать приложение. Без аккаунта, без идентификатора, без того, что вы вводите. При отключении удаляется и то, что ещё не отправлено."

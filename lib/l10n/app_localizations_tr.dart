@@ -37,6 +37,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get badgePurchased => 'Satın alındı';
 
   @override
+  String get badgeNew => 'Yeni';
+
+  @override
   String get badgePaidDeck => 'Ücretli deste';
 
   @override
@@ -426,6 +429,27 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get langZhCN => 'Çince';
+
+  @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
 
   @override
   String get settingsTitle => 'Ayarlar';

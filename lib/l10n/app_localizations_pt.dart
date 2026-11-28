@@ -37,6 +37,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get badgePurchased => 'Comprado';
 
   @override
+  String get badgeNew => 'Novo';
+
+  @override
   String get badgePaidDeck => 'Baralho pago';
 
   @override
@@ -428,6 +431,27 @@ class AppLocalizationsPt extends AppLocalizations {
   String get langZhCN => 'Chinês';
 
   @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
   String get settingsTitle => 'Ajustes';
 
   @override
@@ -469,6 +493,9 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get badgePurchased => 'Comprado';
+
+  @override
+  String get badgeNew => 'Novo';
 
   @override
   String get badgePaidDeck => 'Baralho pago';
@@ -860,6 +887,27 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get langZhCN => 'Chinês';
+
+  @override
+  String get allDecksTitle => 'All decks';
+
+  @override
+  String get allDecksSubtitle => 'Every deck, including ones added later';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You already own $count decks, we\'ve credited them',
+      one: 'You already own 1 deck, we\'ve credited it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
 
   @override
   String get settingsTitle => 'Definições';
