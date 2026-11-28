@@ -2,222 +2,353 @@ lang: de
 pivot: false
 title: Wildtiere
 cards:
-  animal.aardvark:
-    label: Maulwurf
-    summary: Nachtaktiver afrikanischer Insektopher mit Schweineschnauzbart, grabender Bautyp.
-    info: Der Kappmarder ist die einzige noch existierende Art der Ordnung Tubulidentaten und hat keine eng verwandten Arten mehr. Seine nächtliche Lebensweise sowie starke Krallen und ein klebriger Zunge sind Anpassungen an das Jagen von Ameisen und Termiten. Die verlassenen Höhlen dieses Tieres nutzen zahlreiche andere Tiere.
-  animal.armadillo:
-    label: Neunechsennashorn
-    summary: Kleiner Säugetier im Panzer aus knöcherne Schuppen.
-    info: Der Neunechsenpanzer ist der einzige Säuger mit einem echten Knochensteg. Bei Bedrohung rollen sich einige Arten zu einer Kugel zusammen und graben hervorragend schnell – sie können ein Loch innerhalb von weniger als zwei Minuten ausheben.
-  animal.baboon:
-    label: Affe
-    summary: Ein großafrikanischer Primat mit markantem Schnabel und sozialem Leben.
-    info: Babune sind eine Gruppe großer Primaten aus den afrikanischen Savannen und felsigen Gebieten. Sie leben gesellig mit einer klaren Hierarchie innerhalb der Herden sowie durch ein reiches Repertoire an Geräuschen und Gesten miteinander kommunizieren können.
-  animal.bear:
-    label: Bär
-    summary: Ein großer allbeißender Säugetierart aus der Familie der Katzen.
-    info: Der Braunbär ist die größte Landraubkatze Europas und asiens mit einem Gewicht von bis zu 700 Kilogramm. Er ernährt sich als Allesfresser von Fischen, Beeren, Honig sowie Kleinsäugern. Im Winter verbringt er den Winterschlaf; währenddessen gebären Weibchen ihre Jungen.
-  animal.beaver:
-    label: Europäischer Biber
-    summary: Großer Nager baute Hängebrücken und erschaffe Sumpflebensräume.
-    info: Der Europäische Biber ist der zweitgrößte Nagetierart weltweit und baut Dämme aus Zweigen und Schlamm an Flüssen, wobei er Tümpel sowie Feuchtgebiete schafft – Lebensraum für viele Tierarten. Er hat einen flachen hornbedeckten Schwanz, große orangefarbene Schneidezähne und eine wasserdichte Felldeckung.
-  animal.bison:
-    label: Bisons
-    summary: Großes nordamerikanisches Rind mit charakteristischer buschiger Mähne.
-    info: Der Amerikanische Bison ist das schwerste Landtier Nordamericas. Im 19. Jahrhundert war er fast ausgestorben – von geschätzten 30 bis 60 Millionen Tieren blieben weniger als tausend übrig. Dank Schutzprogrammen hat sich die Population wieder erholt und beträgt etwa eine halbe Million Individuen.
-  animal.buffalo:
-    label: afrikischer Buschbüffel
-    summary: Großes Böckergut aus Afrika, das in Stämmen lebt; ein Mitglied des Big-Five.
-    info: Der afrikatische Buschbüffel ist einer der gefährlichsten Säugetiere Afrikas und Teil des sogenannten Big Five. Er lebt in Herden mit hunderten bis tausenden Tieren und kann durch gemeinsame Verteidigung sogar Löwen vertreiben.
-  animal.camel:
-    label: Kamel
-    summary: Wüstensäugetier mit Kämmern zur Speicherung von Fett.
-    info: Der Einhorncamel oder Dromedar ist perfekt an das Leben im Wüstenraum angepasst; sein Rückenkamm speichert Fett und nicht Wasser als Energiequelle. Es kann über 100 Liter Flüssigkeit auf einmal trinken und Wochen ohne Wasseraufnahme überleben.
-  animal.capybara:
-    label: kapibara
-    summary: Größtes Säugetier auf dem Planeten mit einer halb unter Wasser liegenden Lebensweise.
-    info: Die Kapp-Bar ist das größte noch existierende Nagetier der Welt und erwachsene Exemplare wiegen zwischen 35 bis 66 Kilogramm.
-  animal.cheetah:
-    label: Geopard
-    summary: Schnellstes Landtiere mit Höchstgeschwindigkeiten bis über 110 km/h.
-    info: Der Geparde ist das schnellste Landtier und beschleunigt innerhalb von drei Sekunden auf über 100 Kilometer pro Stunde. Im Gegensatz zu anderen großen Katzen kann er nicht brummen, sondern stößt stattdessen Schnurrenlauter aus. Seine schlank gebaute Körperform sowie seine zurückgebildeten Krallen sind Anpassungen an Geschwindigkeit statt Kraft.
-  animal.chimpanzee:
-    label: Schimpanse
-    summary: Eine intelligente Primatenart, die unserem menschlichen Verhältnis am nächsten steht.
-    info: Der Schimpansen ist gemeinsam mit dem Bonobo unser engstes Tierverwandter und teilt sich etwa 98,7 Prozent der DNS mit uns Menschen.
-  animal.coyote:
-    label: Raubtier
-    summary: Adaptierte nordamerikanische Raubeier, welche auf menschliche Nähe reagieren kann.
-    info: |-
-      {"hint":"mittelgroßes nordamerikanisches Caniden (Canis latrans)","info":"Der Fuchs ist eine anpassungsfähige Hunderatte aus Nordamerika.
-      Im Gegensatz zum Wolf hat er sich auch am Leben neben Menschen angepasst und breitet sich bis hin zu Städten aus.
-      In der Mythologie der US-Ureinwohner spielt er die Rolle eines gerissenen Scherzkecks.
-      Er kommuniziert durch Jaulen vor allem bei Dämmerungszeiten und nachts.","label":"Fuchs","summary":"Nordamerikanische Raubkatte mit Anpassungen für das städtische Leben."}
-  animal.deer:
-    label: Rothirsch
-    summary: Elegant getappter Säugetier mit Hörnern beim männlichen Geschlecht.
-    info: Der Rothirsch ist der am weitest verbreitete grobe Hirschart Europas. Männchen tragen Geweihe, die jedes Jahr abgestoßen und erneut nachwachsen – es handelt sich um das schnellste wachsende Tiergewebe überhaupt. Im Herbst brüllen sie laut auf und kämpfen gegeneinander um Weibchen wie z.B. Stiere.
-  animal.elephant:
-    label: Elefant
-    summary: Das größte Land-Säugetier mit Rüssel und großen Ohren.
-    info: Der afrikanische Elefant ist das größte Land-Säugetier auf der Welt. Mit seinem Rüssel atmet, trinkt, riecht und greift er nach Nahrung. Elefanten leben in Herden, die von der ältesten Weibchen angeführt werden, und sind für ihre gute Erinnerung bekannt.
-  animal.fennec_fox:
-    label: fennec
-    summary: Kleinster Hunderaubtier mit riesig Ohr
-    info: |-
-      Der Fennec ist die kleinsten Raubkatze der Welt und an das Leben im sahara-Wüste angepasst
-      Seine riesigen Ohren dienen dazu Körpertemperatur abgeben zu können sowie ein exzellentes Gehör aufweisen
-      die Nieren sind so effizient dass er ohne direkte Wasseraufnahme überleben kann ; Feuchtigkeit gewinnt er aus seiner Nahrung
-  animal.fox:
-    label: Fuchs
-    summary: Schlaue kleine Hundeart mit dichter Schwanzdecke und rötlichbrauner Fellfarbe.
-    info: Die Rotfuchs ist die verbreitetste Hunderatte der Welt und eine ausgezeichnete Anpassungsgabe – sie wohnhaft im Wald, auf den Steppen sowie Städten. Sie wird für ihre List bekannt, welche Märchen und Sagen weltweit besungen haben.
-  animal.gazelle:
-    label: Thomsgazelle
-    summary: Schlanke schnelle Antilope afrikanischer Savanne.
-    info: Die Thomsgazelle ist eine der am weitest verbreiteten Gazellen Afrikas und kann Geschwindigkeiten von über 80 Stundenkilometern erreichen sowie typische Sprünge ausführen als Warnsignal vor Raubtieren.
-  animal.giant_anteater:
-    label: Großer Ameisenbär
-    summary: Ein großer, beizender Säugetier mit langer Schnauze.
-    info: Der Große Ameisenbär ist die größte Art der Ameisenbären und kommt in Mittel- und Südamerika vor. Er hat keine Zähne; er zerstört mit seinen starken Krallen Bäume oder Erdhaufen um an Kolonien zu gelangen und fängt bis zu sechsundsechzig Zentimeter lange klebrige Tiere zum Fressen auf.
-  animal.giant_panda:
-    label: Großer Panda
-    summary: Schwarzweißbärenart aus China mit ausschließlich bamussbasierter Ernährung.
-    info: Die Große Pandabär ist ein Endemischer Tier aus Südwestchina und weltweit bekannter Symbol der Naturschutzarbeit. Fast 99% ihrer Nahrung besteht aus Bambus, obwohl sie sich anatomisch als Fleischfresser klassifiziert lässt.
-  animal.giraffe:
-    label: Giraffe
-    summary: Das höchste Landtier mit sehr langem Hals.
-    info: Die Giraffe ist das höchste Landtier der Welt; Männchen erreichen eine Höhe von über fünf Metern. Der lange Hals ermöglicht es ihr, an Blätter von Akazien zu gelangen, die ihre Hauptnahrungsquelle sind.
-  animal.gorilla:
-    label: Gorille
-    summary: Größter Primaten auf der Welt – ein großer Affe aus Gleichgewichts-Afrikas.
-    info: Der Gorilla ist der größte Primat und kommt aus dem tropischen Westafrika bis nach Uganda im Osten. Er ernährt sich hauptsächlich von Blättern, Triebe sowie Früchten.
-  animal.hippopotamus:
-    label: Nilpfeil
-    summary: Großer halbwassern Tier aus Afrika mit riesigen Kiefern.
-    info: Der Nilpferd ist nach dem Elefanten und Nashorn das drittgrößte Landtier der Welt. Tagsüber verbringt es die meiste Zeit im Wasser zum Schutz vor Überhitzung; Nachts geht er an Land um zu fressen.
-  animal.hyena:
-    label: Gepard
-    summary: Fleischfressender Jäger mit Streifenmuster auf afrikanischen Savannen.
-    info: Die Gepard ist der größte Vertreter ihrer Familie und trotz ihres Rufes kein Primärtierfresser; über 60 Prozent seiner Nahrung erlegt sie selbst. Weibchen sind dominanter und größer als Männchen. Ihr Lachen drückt tatsächlich Erregung oder Angst aus – nicht Freude.
-  animal.jaguar:
-    label: Jaguar
-    summary: Größtes Raubkatze Nordamerikas mit rauteförmigem Fellmustern.
-    info: Der Jaguar ist die drittgrößte Katzenart der Welt und das einzige große Raubtier beider Amerika. Im Gegensatz zum Leopard hat er kleine Punkte innerhalb seiner rautenförmigen Flecken. Er schwimmt hervorragend und fischt nach Fischen sowie Kaiman-Echsen oder Kapibaren.
-  animal.kangaroo:
-    label: Wombat
-    summary: Großes australisches Säugtier mit starken Hinterläufen.
-    info: Der Rote Kanguru ist das größte australische Beuteltier und das höchste springende Tier der Welt; es kann Sprünge von über nine Metern weit machen. Weibchen tragen ihre Jungen im Bauchbeutel für etwa six Monate lang. Das Kangaroo ist ein Symbol Australiens und erscheint auch auf dem staatlichen Wappen des Landes.
-  animal.koala:
-    label: Kangurubär
-    summary: Ein beuteltragendes Tier aus Australien mit einer Vorliebe für Eukalyptus.
-    info: Die Koalabären sind keine Bären, sondern Beuteltiere und leben fast ausschließlich von Eukalyptusblättern – diese Blätter sind für die meisten Tiere giftig, aber das Känguru hat einen speziellen Verdauungstrakt dafür. Sie schlafen bis zu 22 Stunden am Tag aufgrund der geringen Nährwertigkeit dieser Pflanzen.
-  animal.leopard:
-    label: Luchs
-    summary: Große katzenähnliche Raubtiere mit geflecktem Fell; hervorragende Klettersportler.
-    info: Der Leopard ist die am weitest verbreitete große Katzenart und ein außergewöhnlicher Kletterer, der seine Beute auf Baumwipfel bringt, um sie vor Hyänen und Löwen zu schützen.
   animal.lion:
     label: Löwe
-    summary: Große Katze, die in afrikanischen Savannen lebt.
-    info: Der Löwe ist eine große Katze, die hauptsächlich in afrikanischen Savannen südlich der Sahara lebt. Er lebt in Rudeln, die als Prides bezeichnet werden; die Weibchen jagen gemeinsam, während das auffällige Mähnenhaar des Männchens dazu dient, Rivalen einzuschüchtern. Der Löwe wird oft als „König der Tiere“ bezeichnet.
-  animal.lynx:
-    label: Luchs
-    summary: Mittlerer Wildkatzenspezies mit Fellbüscheln am Ohransatz.
-    info: Der Luchs ist die größte wilde Katze Europas und wird anhand der typischen Büschel schwarzer Haare auf den Ohrenspitzen sowie einem kurzen Schwanz erkannt. Er jagt hauptsächlich bei Dämmerung oder nachts – seine Hauptbeute sind Hirsche und Hasen. In Tschechien war er ausgestorben, wurde aber im zweiten Halb des zwanzigsten Jahrhunderts erfolgreich wieder eingeführt.
-  animal.mandrill:
-    label: Mandrill
-    summary: Farblich intensiver Primat mit bläulich-rotem Antlitz.
-    info: Der Mandrill ist die größte noch existierende Affenspezies des Alten Welt und zugleich der farbenfürlichste Primat. Männchen haben eine strahlend blaue und rötliche Gesichtsmaske, welche ihr soziales Rangsignal darstellt. Sie leben in Gruppen innerhalb der Regenwälder von Kamerun, Gabun sowie der Republik Kongo.
-  animal.meerkat:
-    label: Suriwale
-    summary: Kleines geselliges Raubtier aus der Wüste des Kalaharis.
-    info: Die Surikate ist ein kleiner Säuger aus der Familie der Mungosten und kommt südlichen Afrika vor. Sie leben in Gruppen mit fester sozialer Struktur – immer einer hält Wache auf erhöhtem Gelände. Sie sind gegen Schlangengift sowie Skorpionsgift immun.
-  animal.moose:
-    label: Elch
-    summary: Größtes Rehgeweihsäuger-Tier mit flügelartigen Stoßen.
-    info: Der Elch ist der größte Hirsch auf der Welt und trägt breite Geweihlappen mit einer Spanne von bis zu 180 Zentimetern.
-  animal.okapi:
-    label: Okapi
-    summary: Waldverwandter des Nashorns mit zebrastreifigen Beinen aus Kongo.
-    info: Das Okapi wurde erst im Jahr 1901 wissenschaftlich beschrieben und ist eines der letzten großen Säugetiere, die von den Wissenschaftlern entdeckt wurden.
-  animal.orangutan:
-    label: Orang-Utan
-    summary: Große rötlich-braune Kletteraffenart auf Borneo und Sumatra.
-    info: Der Orang-Utan ist der einzige große Menschenaffe außerhalb von Afrika. Sein Name kommt aus dem Malayischen und bedeutet Waldmenschen. Er ist am meisten einsilbig unter den großen Affengattungen und verbringt einen Großteil seines Lebens im Geäst der Baumkrone.
-  animal.otter:
-    label: Otter
-    summary: Spielerische halbwasser Säugetier lebt an sauberen Gewässern.
-    info: |-
-      Die Flussotters sind Füchse aus der Familie der Hundeartigen perfekt angepasste Leben im Wasser.
-      Sie haben eine dichte wasserdichten Fell Schwimmblätter und können den Atem über einen Minuten halten.
-      Otters sind ein Indikator für die Reinheit des Wassers; wo sie leben ist das Wasser gesund.
-      In Tschechiens nach einem langfristigem Rückgang sich wieder allmählich verbreiten.
-  animal.polar_bear:
-    label: Eisbär
-    summary: Größter terrestrischer Jäger des arktischen Bereichs.
-    info: Der Eisbär ist die größte landwandelnde Raubkatze und der Spitzenpredator im arktischen Raum. Sein weißes Fell isoliert das Wärmeproduktion hervorragend; jeder Haar ist hohl und transparent. Er kann ausgezeichnet schwimmen und zurücklegen dabei mehrere Hundert Kilometer.
-  animal.porcupine:
-    label: Nagethamster
-    summary: Großes Nagetier bedeckt von spitzen Verteidigungsstacheln.
-    info: Der Dornschweinhase ist ein Nagetier mit tausenden scharfen hohlen Stacheln ausgewachsenen Haaren geschützt. Die Stacheln lösen sich beim Berührung leicht und bohren sich nicht wie Pfeile ab – sie stecken einfach ins Körper des Raubtieres. Es handelt sich um das größte afrikanische Nagetiere, welches nachts Rinde, Wurzeln oder Gemüse sucht.
-  animal.raccoon:
-    label: Waschbär
-    summary: Ein nordisches Tier mit einer schwarzen Maske auf dem Gesicht.
-    info: Der Nordamerikanische Waschbär stammt aus Nordamerika und wurde nach Europa eingeführt, wo er sich heute stark vermehrt hat.
-  animal.reindeer:
-    label: Rentier
-    summary: Ein Tier aus den Tundra-Gewässern des Nordens.
-    info: Der Rentier ist der einzige Hirschgeweihsittliche Art mit Geweihen bei beiden Geschlechtsgruppen.
-  animal.rhinoceros:
-    label: Nashorn
-    summary: Großer Säugetier mit einem oder zwei Hörnern auf seiner Nase.
-    info: Der Nashorn ist nach dem Elefanten das zweitgrößte Landtier der Welt. Sein Horn besteht nicht aus Knochenmaterial wie bei anderen Tieren sondern aus Keratin – dasselbe Material, welches auch menschliche Fingernägel bildet.
-  animal.sloth:
-    label: Faultier
-    summary: Langsam kriechender Baumbewohner aus Zentral- und Südamerika.
-    info: |-
-      Der Faultier ist ein Säugetier perfekt angepasst an das langsame Leben im Blätterdach der Tropenbäume.
-      Es bewegt sich so langsam, dass grüne Algen auf seinem Fell wachsen und als Tarnung dienen.
-      Sein Stoffwechsel verläuft so träge, dass er nur einmal pro Woche Kot absetzt.
-      Er hat außergewöhnlich starke Hakenkrallen mit denen es auch nach dem Tod hängend bleibt.
-  animal.snow_leopard:
-    label: Schneeleopard
-    summary: Eine seltene große Katze aus den hohen Gebieten Mittelasiens.
-    info: Der Schneeleopard lebt im Hochgebirgsraum des Himalaya, Tibets und der Zentralasien-Gebirge auf Höhen zwischen 3 000 bis 5 000 Metern.
-  animal.tapir:
-    label: Tapiros
-    summary: Ein großer Grasfresser mit kurzen Schnauze, der eng mit dem Nashorn und dem Pferd verbunden ist.
-    info: Der Tapir ist ein primitives Wiederkäuer mit Hufen und verwandt zu Nashörnern und Pferden, was jedoch nicht offensichtlich erscheint.
-  animal.tiger:
-    label: Tiger
-    summary: Größtes Raubtier aus der Familie der Katze mit orangefarbigem gestreiftem Muster.
-    info: Der Bengal-Tiger ist die größte freilebende Katzenart der Welt und hat einzigartige Streifenmustern auf seiner Fellzeichnung ähnlich wie Fingerabdrücke beim Menschen. Im Gegensatz zu Löwen bevorzugt er das Alleinleben und schwimmt sehr gut. Er gilt als stark bedroht; weniger als vier Tausend Bengaltigere leben noch im Wilden.
-  animal.warthog:
-    label: Schuppenschwein
-    summary: Afrikas wildestes Schwein mit kräftigen Zahnreihen und Bruchspitzen am Kopf.
-    info: |-
-      Das Schuppenspecht ist ein wilder afrikanischer Säugetier verwandt mit dem Hausschwein und kommt frei im Wild lebend vor.
-      Männchen haben auf ihrem Gesicht fettige Wucherungen namens Brachyspinae sowie gebogene Stoßzähne zur Verteidigung.
-      Beim Fluchtverhalten rennt es senkrechte Antenne gleichenden Schwanz hochgerichtet davon.
-      Bei der Grubenwühlung nutzt das Tier nicht seine eigenen Kräfte sondern belegt Ameisenhöhlen.
-  animal.wild_boar:
-    label: Wildschwein
-    summary: Wilde Sau mit Stoßzähnen – Urahne aller Rassehausschwien.
-    info: Der Wildschwein ist der urtümliche europäische Typ und Vorfahr aller Hausschweine-Rassen. Sie sind intelligente Allesfresser mit hoher Anpassungsfähigkeit; sie graben Wurzeln aus oder suchen nach Eichelhühner-Eiern sowie jagen kleine Tiere. Die Weibchen betreuen die Ferkel im Rudel.
-  animal.wildebeest:
-    label: Gepardin
-    summary: Ein migrierender afrikanischer Antilope an der größten Landmigration teilnehmend.
-    info: Der Gepardin ist bekannt für eine der größten terrestrischen Migrationen weltweit; jährlich überqueren mehr als eine Million Tiere den Bereich zwischen dem Serengeti-Nationalpark und Maasailand-Mara. Er spielt auch die Rolle einer Schlüsselbeute des Löwen sowie Leopardens außerdem Kaimans. Die Weibchen gebären fast alle innerhalb von nur zwei bis drei Wochen.
-  animal.wolf:
-    label: Wolf
-    summary: Wildes Hunderaubtier, Vorfahr des Haushundes.
-    info: Der Wolf ist das größte wilde Hunderaubtier und der Vorfahr des Haushundes. Er lebt und jagt in Rudeln mit fester sozialer Hierarchie und kommuniziert durch Jaulen, um sein Territorium zu markieren und das Rudel zusammenzurufen.
-  animal.wolverine:
-    label: Fischotter
-    summary: Starker und aggressiver Musteliden-Tier aus nördlichen Wäldern.
-    info: Der Fischotter ist der größte landwirtschaftliche Vertreter seiner Familie und bekannt für seine außergewöhnlich starke Körperspannung sowie Aggressivität; er kann sogar Bären von Beute verdrängen.
+    summary: Afrikanische Savanne · Fleischfresser
+    info: |
+      Löwen sind die einzigen Katzen, die in Gruppen leben, den Rudeln.
+      Das Männchen hat eine große Mähne, und sein Brüllen ist etwa 8 Kilometer weit zu hören.
+      Gejagt wird vor allem von den Löwinnen.
+  animal.elephant:
+    label: Elefant
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Der Afrikanische Elefant ist das größte Landtier der Welt.
+      Sein Rüssel ist Nase und Oberlippe zugleich: Damit atmet, riecht und trinkt er und hebt Dinge auf.
+      Seine riesigen Ohren helfen ihm, sich abzukühlen.
+  animal.giraffe:
+    label: Giraffe
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Die Giraffe ist das höchste Tier der Welt und wird bis zu etwa 5,5 Meter groß.
+      Ihr Hals hat sieben Wirbel, genau wie unserer, aber jeder davon ist sehr lang.
+      Mit ihrer langen, dunklen Zunge zupft sie Blätter von dornigen Bäumen.
   animal.zebra:
     label: Zebra
-    summary: Afrikanisches Raubtier mit schwarz-weißen Streifen.
-    info: Das Zebra ist ein afrikanisches Raubtier, das mit dem Pferd verwandt ist, und wird anhand der schwarz-weißen Streifen leicht erkannt. Der Streifenmuster ist bei jedem Individuum einzigartig, ähnlich wie der Fingerabdruck eines Menschen, und hilft, Raubtiere in der Herde zu täuschen.
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Das Zebra ist ein Wildpferd mit schwarzen und weißen Streifen.
+      Keine zwei Zebras haben genau die gleichen Streifen.
+      Zebras leben in Herden und grasen oft zusammen mit Gnus.
+  animal.wolf:
+    label: Wolf
+    summary: Europa, Asien, Nordamerika · Fleischfresser
+    info: |
+      Wölfe leben in Familiengruppen, den Rudeln, und jagen gemeinsam.
+      Sie heulen, um sich über weite Entfernungen zu verständigen.
+      Alle Haushunde stammen von Wölfen ab, die Menschen vor langer Zeit gezähmt haben.
+  animal.bear:
+    label: Bär
+    summary: Europa, Asien, Nordamerika · Allesfresser
+    info: |
+      Der Braunbär ist eines der größten Raubtiere an Land, frisst aber auch viele Beeren, Wurzeln und Honig.
+      Im Herbst frisst er so viel er kann und verschläft dann den Winter in seiner Höhle.
+      Mitten im Winter kommen dort seine Jungen zur Welt.
+  animal.tiger:
+    label: Tiger
+    summary: Wälder Asiens · Fleischfresser
+    info: |
+      Der Tiger ist die größte Wildkatze der Welt.
+      Seine Streifen tarnen ihn im hohen Gras, und keine zwei Tiger haben die gleichen Streifen.
+      Anders als die meisten Katzen mögen Tiger Wasser und schwimmen gut.
+  animal.hippopotamus:
+    label: Nilpferd
+    summary: Flüsse Afrikas · Pflanzenfresser
+    info: |
+      Das Nilpferd verbringt den heißen Tag in Flüssen und Seen und kommt nachts heraus, um Gras zu fressen.
+      Es ist riesig und schwer, deshalb schwimmt es nicht, sondern läuft oder hüpft über den Grund.
+      Seine Haut bildet eine rötliche Flüssigkeit, die es vor der Sonne schützt.
+  animal.rhinoceros:
+    label: Nashorn
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Das Breitmaulnashorn hat zwei Hörner aus demselben Stoff wie unsere Haare und Fingernägel.
+      Obwohl es auch Weißes Nashorn heißt, ist es grau.
+      Es sieht schlecht, kann aber sehr gut riechen und hören.
+  animal.gorilla:
+    label: Gorilla
+    summary: Regenwälder Afrikas · Pflanzenfresser
+    info: |
+      Der Gorilla ist der größte Menschenaffe der Welt.
+      Ein erwachsenes Männchen heißt Silberrücken, wegen des silbergrauen Fells auf seinem Rücken.
+      Gorillas fressen vor allem Blätter, Stängel und Früchte und bauen sich jeden Abend ein neues Schlafnest.
+  animal.chimpanzee:
+    label: Schimpanse
+    summary: Regenwälder Afrikas · Allesfresser
+    info: |
+      Der Schimpanse ist unser nächster lebender Verwandter im Tierreich.
+      Schimpansen benutzen Werkzeuge, zum Beispiel Stöckchen, mit denen sie Termiten aus ihren Bauten angeln.
+      Sie leben in großen Gruppen und verständigen sich mit Rufen, Gesichtsausdrücken und Gesten.
+  animal.kangaroo:
+    label: Känguru
+    summary: Australien · Pflanzenfresser
+    info: |
+      Das Rote Riesenkänguru ist das größte Känguru und hüpft auf seinen kräftigen Hinterbeinen, wobei ihm der lange Schwanz beim Gleichgewicht hilft.
+      Mit einem Sprung kommt es etwa 8 Meter weit.
+      Das Junge wächst im Beutel seiner Mutter auf.
+  animal.koala:
+    label: Koala
+    summary: Australien · Pflanzenfresser
+    info: |
+      Der Koala lebt in Australien auf Eukalyptusbäumen und frisst fast nichts anderes als ihre Blätter.
+      Er schläft den größten Teil des Tages, bis zu etwa 20 Stunden.
+      Er ist kein Bär, sondern ein Beuteltier, und sein Junges wächst in einem Beutel auf.
+  animal.giant_panda:
+    label: Panda
+    summary: Bergwälder Chinas · Pflanzenfresser
+    info: |
+      Der Große Panda lebt in den Bergwäldern Chinas und frisst fast nur Bambus.
+      Etwa den halben Tag verbringt er mit Fressen.
+      Ein neugeborener Panda ist rosa, blind und winzig, viel kleiner als ein Kätzchen.
+  animal.cheetah:
+    label: Gepard
+    summary: Afrikanische Savanne · Fleischfresser
+    info: |
+      Der Gepard ist das schnellste Landtier und kann kurze Zeit mehr als 100 Kilometer pro Stunde laufen.
+      Die schwarzen Streifen, die wie Tränen von seinen Augen herablaufen, halten das Sonnenlicht von den Augen ab.
+      Anders als Löwen und Tiger kann er nicht brüllen, aber er kann schnurren und zwitschern.
+  animal.leopard:
+    label: Leopard
+    summary: Afrika und Asien · Fleischfresser
+    info: |
+      Der Leopard ist ein starker Kletterer und ruht sich oft auf Ästen aus.
+      Seine Beute schleppt er auf einen Baum, damit Löwen und Hyänen sie ihm nicht wegnehmen.
+      Seine Flecken sehen aus wie kleine Rosen und heißen Rosetten.
+  animal.jaguar:
+    label: Jaguar
+    summary: Mittel- und Südamerika · Fleischfresser
+    info: |
+      Der Jaguar ist die größte Katze Amerikas.
+      Sein Biss ist so stark, dass er den Panzer einer Schildkröte knacken kann.
+      Er mag Wasser, jagt oft in Flüssen und fängt dort sogar Kaimane.
+  animal.hyena:
+    label: Hyäne
+    summary: Afrikanische Savanne · Fleischfresser
+    info: |
+      Die Tüpfelhyäne lebt in großen Gruppen, die von Weibchen angeführt werden.
+      Sie ist eine geschickte Jägerin und nicht nur Aasfresserin, und ihre kräftigen Kiefer zermalmen Knochen.
+      Ihre Rufe klingen wie Lachen, deshalb nennt man sie auch Lachende Hyäne.
+  animal.buffalo:
+    label: Büffel
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Der Afrikanische Büffel lebt in großen Herden in der Savanne.
+      Seine gebogenen Hörner treffen sich mitten auf dem Kopf und bilden dort einen harten Schild.
+      Greifen Löwen an, hält die Herde zusammen und verteidigt ihre Mitglieder.
+  animal.bison:
+    label: Bison
+    summary: Prärien Nordamerikas · Pflanzenfresser
+    info: |
+      Der Amerikanische Bison ist das schwerste Landtier Nordamerikas.
+      Er hat eine zottelige Mähne und einen großen Buckel auf den Schultern.
+      Früher zogen Millionen Bisons in riesigen Herden über die Prärie.
+  animal.moose:
+    label: Elch
+    summary: Nördliche Wälder · Pflanzenfresser
+    info: |
+      Der Elch ist der größte Hirsch der Welt.
+      Das Männchen hat ein riesiges, flaches Geweih, das es jeden Winter abwirft und das im Frühling nachwächst.
+      Er schwimmt gut und frisst Wasserpflanzen in Seen.
+  animal.deer:
+    label: Hirsch
+    summary: Wälder Europas · Pflanzenfresser
+    info: |
+      Der Rothirsch ist einer der größten Hirsche Europas.
+      Nur die Männchen tragen ein Geweih, das sie jedes Jahr abwerfen und neu bilden.
+      Im Herbst röhren die Hirsche laut, um zu zeigen, wie stark sie sind.
+  animal.fox:
+    label: Fuchs
+    summary: Wälder, Felder und Städte · Allesfresser
+    info: |
+      Der Rotfuchs hat einen buschigen Schwanz, den er beim Schlafen wie eine Decke um sich legt.
+      Er hört so gut, dass er eine Maus unter dem Schnee hören kann.
+      Er lebt in Wäldern und auf Feldern, sogar in großen Städten.
+  animal.raccoon:
+    label: Waschbär
+    summary: Nordamerika · Allesfresser
+    info: |
+      Der Waschbär hat eine schwarze Maske um die Augen und einen geringelten Schwanz.
+      Mit seinen sehr geschickten Vorderpfoten kann er Kisten und sogar Türen öffnen.
+      Nachts sucht er nach Futter, manchmal auch in Mülltonnen.
+  animal.otter:
+    label: Otter
+    summary: Flüsse und Küsten · Fleischfresser
+    info: |
+      Otter sind hervorragende Schwimmer mit dichtem, wasserdichtem Fell.
+      Sie fressen Fische, Krebse und Muscheln.
+      Seeotter schlafen auf dem Rücken treibend und halten sich manchmal an den Pfoten, damit sie nicht auseinandertreiben.
+  animal.beaver:
+    label: Biber
+    summary: Flüsse und Seen · Pflanzenfresser
+    info: |
+      Der Biber ist ein großes Nagetier mit kräftigen orangefarbenen Vorderzähnen, die nie aufhören zu wachsen.
+      Mit den Zähnen fällt er Bäume und baut aus Ästen und Schlamm Dämme und Wohnhügel, die Biberburgen.
+      Sein flacher, schuppiger Schwanz dient ihm beim Schwimmen als Ruder.
+  animal.meerkat:
+    label: Erdmännchen
+    summary: Südliches Afrika · Insektenfresser
+    info: |
+      Erdmännchen leben in Gruppen in den trockenen Gebieten des südlichen Afrikas.
+      Während die anderen Futter suchen, steht eines auf den Hinterbeinen und hält Wache.
+      Sieht es Gefahr, stößt es einen Warnruf aus, und alle flitzen in den Bau.
+  animal.warthog:
+    label: Warzenschwein
+    summary: Afrikanische Savanne · Allesfresser
+    info: |
+      Das Warzenschwein ist ein afrikanisches Wildschwein mit großen gebogenen Hauern und Warzen im Gesicht.
+      Beim Grasfressen kniet es sich oft auf die Vorderbeine.
+      Wenn es rennt, hält es seinen dünnen Schwanz senkrecht hoch wie eine Fahne.
+  animal.wildebeest:
+    label: Gnu
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Das Gnu ist eine große afrikanische Antilope.
+      Jedes Jahr ziehen mehr als eine Million Gnus durch die Serengeti, auf der Suche nach frischem Gras.
+      Ein Kalb kann schon wenige Minuten nach der Geburt stehen und laufen.
+  animal.baboon:
+    label: Pavian
+    summary: Afrika · Allesfresser
+    info: |
+      Paviane sind große Affen, die meist am Boden in großen Gruppen, den Horden, leben.
+      Sie haben lange, hundeähnliche Gesichter und spitze Zähne.
+      Sie fressen fast alles, von Gras und Früchten bis zu Insekten.
+  animal.orangutan:
+    label: Orang-Utan
+    summary: Borneo und Sumatra · Allesfresser
+    info: |
+      Der Orang-Utan ist ein Menschenaffe mit langem rötlichem Fell aus den Regenwäldern von Borneo und Sumatra.
+      Er verbringt fast sein ganzes Leben auf Bäumen, und seine Arme sind viel länger als seine Beine.
+      Sein Name bedeutet auf Malaiisch „Mensch des Waldes“.
+  animal.camel:
+    label: Kamel
+    summary: Wüsten · Pflanzenfresser
+    info: |
+      Dieses Kamel hat einen Höcker und heißt Dromedar.
+      Der Höcker ist nicht mit Wasser, sondern mit Fett gefüllt und gibt ihm Energie, wenn das Futter knapp ist.
+      Es kann tagelang ohne Trinken auskommen, und lange Wimpern halten den Sand von seinen Augen fern.
+  animal.polar_bear:
+    label: Eisbär
+    summary: Arktis · Fleischfresser
+    info: |
+      Der Eisbär ist das größte Raubtier an Land und lebt auf dem Meereis der Arktis.
+      Unter seinem dicken weißen Fell ist seine Haut schwarz, so nimmt er die Wärme der Sonne besser auf.
+      Er jagt Robben und ist ein hervorragender Schwimmer.
+  animal.reindeer:
+    label: Rentier
+    summary: Arktische Tundra · Pflanzenfresser
+    info: |
+      Rentiere leben im kalten Norden, und Männchen wie Weibchen tragen ein Geweih.
+      Ihre breiten Hufe wirken wie Schneeschuhe und helfen ihnen, im Schnee nach Futter zu scharren.
+      In Nordamerika heißen sie Karibus.
+  animal.gazelle:
+    label: Gazelle
+    summary: Afrikanische Savanne · Pflanzenfresser
+    info: |
+      Die Thomson-Gazelle ist eine kleine, schnelle Antilope mit einem schwarzen Streifen an der Seite.
+      Sie läuft etwa 80 Kilometer pro Stunde und schlägt blitzschnell Haken, um einem Geparden zu entkommen.
+      Bei Gefahr springt sie oft mit steifen Beinen hoch in die Luft.
+  animal.lynx:
+    label: Luchs
+    summary: Wälder Europas und Asiens · Fleischfresser
+    info: |
+      Der Eurasische Luchs ist die größte Wildkatze Europas.
+      Er hat schwarze Pinsel an den Ohren und einen kurzen Schwanz mit schwarzer Spitze.
+      Seine großen, behaarten Pfoten tragen ihn auch über tiefen Schnee.
+  animal.wolverine:
+    label: Vielfraß
+    summary: Nördliche Wälder · Fleischfresser
+    info: |
+      Der Vielfraß sieht aus wie ein kleiner Bär, ist aber das größte an Land lebende Tier aus der Familie der Marder.
+      Er lebt in kalten nördlichen Wäldern und Gebirgen.
+      Für seine Größe ist er sehr stark und kann weite Strecken durch tiefen Schnee zurücklegen.
+  animal.coyote:
+    label: Kojote
+    summary: Nordamerika · Allesfresser
+    info: |
+      Der Kojote ist ein wilder Verwandter des Hundes und lebt in Nordamerika.
+      Er ist kleiner als ein Wolf und hat große, spitze Ohren.
+      Er lebt in Wüsten, Wäldern und sogar in großen Städten und ist berühmt für sein Heulen.
+  animal.snow_leopard:
+    label: Schneeleopard
+    summary: Gebirge Zentralasiens · Fleischfresser
+    info: |
+      Der Schneeleopard lebt hoch in den Bergen Zentralasiens.
+      Sein dichtes, hellgraues Fell mit dunklen Flecken tarnt ihn zwischen Felsen und Schnee.
+      Um sich warm zu halten, wickelt er seinen langen, dicken Schwanz um sich.
+  animal.wild_boar:
+    label: Wildschwein
+    summary: Wälder Europas und Asiens · Allesfresser
+    info: |
+      Das Wildschwein ist der wilde Vorfahre des Hausschweins.
+      Mit seinem Rüssel wühlt es im Boden nach Wurzeln, Würmern und Eicheln.
+      Die Frischlinge haben helle Streifen im Fell, die sie im Wald tarnen.
+  animal.giant_anteater:
+    label: Ameisenbär
+    summary: Mittel- und Südamerika · Insektenfresser
+    info: |
+      Der Große Ameisenbär hat keine Zähne, dafür aber eine sehr lange, klebrige Zunge.
+      Damit kann er an einem Tag Tausende Ameisen und Termiten aufschlecken.
+      Mit seinen kräftigen Krallen bricht er Termitenhügel auf.
+  animal.tapir:
+    label: Tapir
+    summary: Wälder Südostasiens · Pflanzenfresser
+    info: |
+      Der Schabrackentapir ist vorn und hinten schwarz und in der Mitte weiß, so ist er nachts im Wald kaum zu sehen.
+      Seine kurze, bewegliche Nase dient ihm wie ein kleiner Rüssel zum Greifen von Blättern.
+      Tapirbabys haben Flecken und Streifen, ein bisschen wie eine Wassermelone.
+  animal.okapi:
+    label: Okapi
+    summary: Regenwälder des Kongo · Pflanzenfresser
+    info: |
+      Das Okapi lebt in den Regenwäldern des Kongo in Afrika.
+      An den Beinen hat es Streifen wie ein Zebra, sein nächster Verwandter ist aber die Giraffe.
+      Wie die Giraffe hat es eine lange Zunge, mit der es Blätter von den Zweigen zupft.
+  animal.aardvark:
+    label: Erdferkel
+    summary: Afrika · Insektenfresser
+    info: |
+      Das Erdferkel ist ein afrikanisches Tier mit langer Schnauze, großen Ohren und kräftigem Schwanz.
+      Nachts gräbt es sich mit seinen Krallen in Termitenhügel und schleckt die Insekten mit seiner langen, klebrigen Zunge auf.
+      Auf Afrikaans heißt es Aardvark, das bedeutet „Erdschwein“.
+  animal.sloth:
+    label: Faultier
+    summary: Mittel- und Südamerika · Pflanzenfresser
+    info: |
+      Das Faultier verbringt fast sein ganzes Leben kopfüber hängend in den Bäumen des Regenwaldes.
+      Es bewegt sich so langsam, dass in seinem Fell winzige grüne Algen wachsen.
+      Nur etwa einmal pro Woche klettert es von seinem Baum herunter, um aufs Klo zu gehen.
+  animal.capybara:
+    label: Wasserschwein
+    summary: Südamerika · Pflanzenfresser
+    info: |
+      Das Wasserschwein, auch Capybara genannt, ist das größte Nagetier der Welt.
+      Es lebt an Flüssen und Seen in Südamerika und ist ein hervorragender Schwimmer.
+      Es ist so ruhig, dass sich Vögel und andere Tiere oft auf seinen Rücken setzen.
+  animal.armadillo:
+    label: Gürteltier
+    summary: Amerika · Insektenfresser
+    info: |
+      Das Gürteltier ist mit harten Knochenplatten bedeckt, wie mit einer Ritterrüstung.
+      Mit seinen kräftigen Krallen gräbt es nach Insekten.
+      Es kann mehrere Minuten die Luft anhalten und über den Grund eines Baches laufen.
+  animal.fennec_fox:
+    label: Wüstenfuchs
+    summary: Sahara · Allesfresser
+    info: |
+      Der Fennek ist der kleinste Fuchs der Welt und lebt in der Sahara.
+      Mit seinen riesigen Ohren hört er Insekten unter dem Sand, und über sie gibt er Wärme ab.
+      Behaarte Fußsohlen schützen ihn vor dem heißen Sand.
+  animal.mandrill:
+    label: Mandrill
+    summary: Regenwälder Zentralafrikas · Allesfresser
+    info: |
+      Der Mandrill ist der größte Affe der Welt.
+      Das Männchen hat eine leuchtend rote Nase und blaue Wangen, und je kräftiger seine Farben, desto stärker ist es.
+      Mandrills leben in großen Gruppen in den Regenwäldern Zentralafrikas.
+  animal.porcupine:
+    label: Stachelschwein
+    summary: Afrika und Italien · Pflanzenfresser
+    info: |
+      Das Gewöhnliche Stachelschwein ist ein großes Nagetier mit langen, spitzen Stacheln.
+      Bei Gefahr stellt es die Stacheln auf, rasselt damit und rennt rückwärts in den Angreifer hinein.
+      Schießen kann es seine Stacheln nicht, aber sie lösen sich leicht und bleiben im Feind stecken.

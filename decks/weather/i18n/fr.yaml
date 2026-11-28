@@ -1,212 +1,354 @@
 lang: fr
 pivot: false
-title: Météo
+title: La météo
 cards:
-  weather.aurora:
-    label: aurores
-    summary: Phénomène lumineux naturel provoqué par les vents solaires dans la magnétosphère.
-    info: L'aurore boréale ou australe est causée par des particules solaires chargées qui interragissent avec l'atmosphère terrestre et créent des écharpes de lumière vertes, violettes et rouges visibles principalement aux régions polaires comme en Norvège, au Canada ou à l'Irlande du Sud ainsi qu'en Antarctide.
-  weather.avalanche:
-    label: avalanche
-    summary: Massa di neve e ghiaccio che si precipita da una pendice montagnosa.
-    info: Une avalanche est une masse de neige en mouvement rapide sur un versant montagneux. Les avalanches de névé peuvent atteindre des vitesses supérieures à 300 km/h et sont les plus dangereuses. En moyenne, elles tuent environ 150 personnes par an dans les Alpes.
-  weather.blizzard:
-    label: tempête de neige
-    summary: Tempête forte avec chutes intenses de neige et vent rendant la visibilité pratiquement nulle.
-    info: Une tempête de neige est un phénomène météo intense combinant une chute abondante et des vents violents qui réduisent la visibilité à presque néant ('blanchiment'). Elle provoque d'importants accumulations de neige ainsi qu'une très faible ou aucune visibilité au sol.
-  weather.breezy:
-    label: brise
-    summary: Un agréable petit souffle qui apporte fraîcheur sur jours chaudes.
-    info: Une brise est un vent modéré se déplaçant à une vitesse de 6 à 11 km/h selon l'échelle Beaufort (degré 3–4). Elle provoque des mouvements légers dans les feuilles et les cheveux ainsi que chez d'autres objets fragiles ou légères. Physiologiquement elle réduit la sensation thermique en évaporant la sueur.
-  weather.clear:
-    label: ciel clair
-    summary: Un ciel complètement net sans aucun nuage.
-    info: Le ciel dégagé est une situation météo où la couverture nuageuse est inférieure à un huitième du ciel. Cela permet au rayonnement solaire d'être maximal et aux observations astronomiques de se faire dans les meilleures conditions possibles. La nuit sous ce type de ciel favorise l'émission thermique plus intense ; ainsi, les températures baissent rapidement.
-  weather.cloudy:
-    label: nuageux
-    summary: Ciel recouvert de nuages épais sans soleil direct.
-    info: Les nuages sont des amas visibles de minuscules gouttelettes d'eau ou de cristaux de glace. Plus de 60 % du ciel terrestre est toujours couvert par les nuages.
-  weather.cold:
-    label: hiver
-    summary: Froid intense avec des températures bien inférieures au point de congélation.
-    info: 'Un froid extrême (-80°C ou plus bas), comme celui observé à la station de l''Antarctique en Antarctide où une température naturelle record est mesurée : -89,2 °C. Le corps réagit au froid par un état d''épiderme contracté et des frissons pour produire du chaud interne.'
-  weather.dew:
-    label: Rosée
-    summary: Gouttelettes d’eau formées par la condensation nocturne.
-    info: La rosée est l'eau qui condense de l'air sur des surfaces froides pendant les nuits calmes. Elle apparaît lorsque la température du sol tombe en dessous du point de rosée. C'est une importante source d'eau pour les plantes et animaux dans les régions arides ; par exemple, les bergers au désert d’Atacame collectent la brume matinale à travers des filets.
-  weather.drizzle:
-    label: brouillard
-    summary: Pluie très légère sous forme de minuscules gouttes.
-    info: |-
-      Le brouillard est une précipitation composée de gouttelettes extrêmement fines inférieures à 0,5 mm.
-      Il provient non pas des nuages convectifs Cumulonimbus mais d'une couverture stratoforme basse.
-      C'est caractéristique du climat océanique comme en Grande-Bretagne ou dans l'extrême nord-ouest de la France.
-      Bien que subtil au toucher, il peut entraîner un imbibage marqué.
-  weather.drought:
-    label: Sécheresse
-    summary: Manque persistant de pluie causant un manque d'eau.
-    info: La sécheresse est une situation météorologique caractérisée par un déficit prolongé de précipitations. Elle entraîne des pertes agricoles, la pénurie d'eau et les incendies.
-  weather.dust_storm:
-    label: tempête de sable
-    summary: Un mur de poudre transporté par une forte brise en zones très sèches.
-    info: Une tempête de poussière est créée lorsque des vents forts soulèvent des particules terrestres fines dans l'air. En Afrique du Sahara on appelle ce phénomène 'harmattan'. La poussière saharienne traverse régulièrement l’Atlantique et atteint l'Afrique ; selon certaines recherches elle aurait un impact sur la forêt amazonienne.
-  weather.flood:
-    label: inondation
-    summary: Débordement de l'eau hors du lit normal vers une zone habituellement sèche.
-    info: Une inondation se produit en cas de fortes précipitations, fonte excessive de la neige ou rupture d'une digue. Les inondations sont les catastrophes naturelles les plus coûteuses au monde. En Tchéquie, celles survenues en 1997 et 2002 ont causé des dégâts estimés à plusieurs milliards ainsi que dizaines de morts. Des mesures écologiques anti-inondations comme marais et forêts réduisent efficacement ce risque.
-  weather.foggy:
-    label: brouillard
-    summary: Brouillard épais au niveau du sol réduisant la visibilité.
-    info: Le brouillard est composé de gouttelettes d'eau à l'interface entre le sol et l'atmosphère. Il se forme lorsque l'humidité relative est élevée et il diminue la visibilité en dessous de 1 kilomètre.
-  weather.freezing:
-    label: '"gel"'
-    summary: Des températures sous point conglomérant provoque congélations.
-    info: "{\"hint\":\"température en dessous de 0\\xa0°C ; tout gèle\",\"info\":\"Le gel survient à des températures inférieures à 0 \\xb0 C où l'eau devient glace. \nIl menace biologiquement les plantes et la formation du verglas cause des accidents routiers.\nLes plus fortes chutes sont typiques pour janvier tchèque (minimum historique autour de moins 42 \\xb0 dans les environs de Lvov en 1929). La neige est un état solide d’eau dont la production dépend de la température atmosphérique et des noyaux condensants.\"}"
-  weather.frost_flowers:
-    label: fleurs de glace
-    summary: Des cristaux magnifiques s'épanouissant sous forme florale sur des supports gelés.
-    info: Les fleurs de glace sont des formations cristallines formées par la congélation d'humidité sur des surfaces très froides. Elles créent des motifs complexes et détaillés à l'image du pôle Nord marin. Ces structures ont une beauté visuelle extraordinaire qui en fait un sujet populaire pour les photographies naturelles.
-  weather.frosty:
-    label: matinal
-    summary: Gel matinal ; des cristaux de glace recouvrent plantes et terre.
-    info: 'La givre se forme lorsque la température de surface descend en dessous du point de gel et que l''humidité atmosphérique cristallise. Elle crée des motifs magnifiques sur les feuilles, verres et surfaces terrestres. Contrairement au glace blanche : le givre est une formation directe d''eau gazeuse à état solide par dépôt surfacique sans passer par un liquide intermédiaire.'
-  weather.gloomy:
-    label: gris
-    summary: Météo couverte noire avec un climat déprimant.
-    info: Le temps gris caractérise des nuages bas et sombres ainsi qu'une lumière tamisée dans une ambiance froide ou pluvieuse. Il évoque souvent la tristesse et l'automne. Le TPAZ (Trouble Adaptatif Saisonnier en français), provient d'un manque de soleil pendant les mois hivernaux.
-  weather.hailing:
-    label: grêle
-    summary: Précipitations sous forme de grenaille ; elles causent des dommages aux cultures et aux voitures.
-    info: La grêle est une précipitation composée de grains de glace formés dans les nuages d'orage. Les grenades se forment lorsque des gouttes d'eau traversent répétitivement la partie chaude et froide du nuage. Elles peuvent atteindre un diamètre supérieur à 10 cm et causer des dégâts importants sur l’agriculture, les véhicules ainsi que toits.
-  weather.haze:
-    label: brume
-    summary: Réduction de l'atmosphère transparente due à du pollen, fumées ou autres éléments.
-    info: La brume est une réduction de la visibilité causée par des poussières fines ou des pollutions industrielles et urbaines.
-  weather.heat_lightning:
-    label: Éclats lumineux
-    summary: Des lueurs lointaines sans tonnerre perceptible.
-    info: Les éclairs thermiques sont des étincelles d'orages distants dont on n’entend pas le tonnerre à cause de leur grande distance. Le nom est trompeur ; il ne désigne aucun type particulier d’éclair causé par la chaleur.
-  weather.heat_shimmer:
-    label: Mirage
-    summary: Déformation optique de l'air au dessus des surfaces chauffées ; illusion visuelle.
-    info: Le Mirençe est un phénomène visuel causé par la réfraction de la lumière dans des couches d'air chaud ascendant. L’air au-dessus du bitume ou du désert étant moins dense que celui en altitude, les rayons lumineux s’y courbent et créent une illusion comme celle d’une flaque sur une route chaude. Un fata Morgana correspond à ce type plus complexe de mirage provoqué par des inversions thermiques.
-  weather.heatwave:
-    label: vague de chaleur
-    summary: Longue période anormalement chaude ; risque sanitaire.
-    info: Une vague de chaleur est une longue période de températures excessivement élevées dépassant les valeurs saisonnières habituelles. La vague record en Europe en 2003 causa plus de 70 000 décès prématurés et fut particulièrement dangereuse pour personnes âgées, enfants ou malades.
-  weather.hot:
-    label: chaleur
-    summary: Chaleur excessive causant des désagréments et des risques sanitaires.
-    info: Une chaleur extrême est un phénomène météorologique où les températures dépassent nettement la moyenne saisonnière. En combinaison avec l'humidité de l’air elle peut provoquer une insolation pouvant mettre en danger sa vie.
-  weather.humid:
-    label: Humidité
-    summary: 'Air chargé en vapeur d’eau : sensation chaude et étouffante.'
-    info: L'humidité mesure la quantité de vapeur d'eau dans l’air. Une humidité relative à 100% signifie que l’air est saturé ; au-delà, il y aura condensation. Un taux élevé augmente le sentiment de chaleur car la sueur s’évapore moins facilement.
-  weather.hurricane:
-    label: ouragan
-    summary: Ouragan puissant avec des vents dépassant les 120 km/h.
-    info: |-
-      Un ouragan est un cyclone tropical dans l'Atlantique et l'Océan pacifique oriental avec des vents supérieurs à 120 km/h.
-      Appelé aussi typhon (Océan pacifique occidental) ou cyclone (océan Indien)
-      L'énergie d'un我们的飓风相当于每天数十颗原子弹的威力。
-      The most powerful hurricanes reached category 5 with wind speeds over 250 km/h.
-  weather.ice_storm:
-    label: tempête de verglas
-    summary: Pluie gelée formant sur tout objet une mince pellicule de glace.
-    info: Une tempête de verglas se produit lorsque l'air chaud au-dessus d'une couche froide provoque une pluie qui gèle instantanément. En conséquence, les branches, fils électriques et routes sont recouvris par un épais revêtement transparent de glace. Le réseau électrique épuisé sous la charge du poids de cette glace peut entraîner des pannes généralisées.
-  weather.icy:
-    label: glace noire
-    summary: Glace instable recouvrant les surfaces et causant un risque de patinage.
-    info: La glace noire se forme par la congélation des gouttes d'eau ou du dégel de la neige sur les surfaces froides. C'est l'une des situations hivernales les plus dangereuses pour la circulation routière.
-  weather.lightning:
-    label: Éclair
-    summary: Décharge électrostatique entre les nuages et le sol ou entre des nuages.
-    info: Un éclair est une décharge électrique intense qui se produit lorsque la différence de charges dans un nuage d'orage atteint sa valeur critique. La vitesse du foudre représente environ un tiers celle de la lumière. Environ cent coups de foudre frappent chaque seconde sur Terre.
-  weather.misty:
-    label: brumaire
-    summary: Faible visibilité à cause du brouillard léger ou des nuages.
-    info: Le temps brumeux survient par condensation de la vapeur d'eau dans une couche basse d'air. Contrairement au brouillard dense, la visibilité est réduite mais pas en dessous de 1 kilomètre.
-  weather.monsoon:
-    label: mousson
-    summary: Changement saisonnier des vents qui amènerait une période d'intenses pluies.
-    info: Le phénomène climatique du mousson est causé par une inversion saisonnière des vents entre l'océan et la terre ferme. Le mousoon indo-pakistanais apporte entre juin et septembre environ 70 à 90% des précipitations annuelles dans ces régions tropicales. Plusieurs centaines de millions de personnes dépendent du mousson pour leurs activités agricoles.
-  weather.muggy:
-    label: Étouffant
-    summary: Air chaud et humide désagréable provoquant un sentiment d’étouffement.
-    info: L'étouffement est une combinaison de température élevée et d'humidité relative importante. Une forte humidité empêche la transpiration de s'évaporer, donc le corps ne peut pas se refroidir efficacement.
-  weather.overcast:
-    label: couvert
-    summary: Le ciel complet recouvre gris sans rayon direct.
-    info: Un ciel couvert se produit avec une couverture nuageuse de 7 sur 8 ou pleine charge. La lumière est diffuse et n'entretient pas d’ombres. Dans les troubles dépressifs saisonniers liés à la géographie (TDS), le manque du soleil joue un rôle clé ; l’éclairagisme imite alors la lumière solaire pour aider.
-  weather.partly_cloudy:
-    label: demi-sky
-    summary: Ciel partiellement recouvert par quelques nuages ; alternance entre soleil et ombre.
-    info: Le demi-ciel clair est une situation météo avec un couvert nuageux de 3 à 5 octants. C'est l'un des types les plus agréables pour réaliser des activités en extérieur. Il contient principalement des cumuls qui apparaissent généralement dans la partie chaude de la journée.
-  weather.rainbow:
-    label: arc-en-ciel
-    summary: Un arc coloré dans le ciel après la pluie lorsque le soleil brille.
-    info: 'L''arc-en-ciel se forme par la réfraction et la réflexion de la lumière du soleil dans les gouttes de pluie. Il contient sept couleurs : rouge, orange, jaune, vert, bleu, indigo et violet.'
-  weather.rainy:
-    label: pluie
-    summary: Des gouttes d'eau tombent des nuages sous forme de pluie.
-    info: La pluie se forme par la condensation de la vapeur d'eau dans les nuages. Elle est essentielle pour remplir les rivières, les lacs et les réserves d'eau potable ; en moyenne, la pluie tombe à une vitesse de 9 m/s.
-  weather.sandstorm:
-    label: tempête de sable
-    summary: Un mur de sable et de poussières transporté par une forte brise en zones désertiques.
-    info: Une tempête de sable se produit lorsque des vents violents soulèvent d'énormes quantités de poussière et de sable. L'habyb est un type spécifique de tempête de sable dans la région du Sahara et sur le golfe Arabique ; il peut ensevelir les villages et provoquer des difficultés respiratoires.
-  weather.shower:
-    label: aversive
-    summary: Pluie brève et abondante issue d’un nuage cumulo-nimbique.
-    info: '{"hint":"brève mais parfois intense pluie","info":"Une aversive est une courte précipitation intensive provenant d''un nuage convectif (cumuleux ou cumulo-nimbique).\nElle arrive rapidement et disparaît en quelques minutes à heures.\nC''est caractéristique de l''été : la chaleur solaire provoque la convection et forme des cumulo-nibes dans l’après-midi.\nUn arc-en-ciel peut apparaître après un épisode d''aversion.","langue": "français", "traduction": {}}'
-  weather.sleet:
-    label: bruine gelante
-    summary: Mélange de pluie et de neige ; gouttelettes provenant de cristaux de glace partiels.
-    info: La plupart du temps appelée grésive en français, la 'grêle' ou plus précisément ici « bruine gelante » est formée lorsque des flocons de neige traversent une couche d’air chaude et fond partiellement.
-  weather.slush:
-    label: Neige fondue
-    summary: Mélange partiellement fondu entre eau et neige ; couche hivernale glissante.
-    info: La neige fondue ou 'mélange boueux' apparaît lorsque la température monte légèrement au-dessus du point de gel et que la neige commence à fondre. Elle est très glissante et dangereuse pour les piétons comme pour les automobilistes. Sur l’asphalte elle provoque un phénomène d’aquaplanage qui réduit ladhésion des pneus.
-  weather.snowy:
-    label: neige
-    summary: Des flocons de neige blancs tombent des nuages.
-    info: La neige se forme lorsque les gouttelettes d'eau dans les nuages gelent en cristaux de glace - des flocons. Chaque flocon de neige possède une forme unique et symétrique.
-  weather.stormy:
-    label: tempête
-    summary: Météo dramatique avec éclairs, tonnerre et forte pluie.
-    info: Une tempête se forme dans des nuages cumulonimbus élevés. L'éclair est une décharge électrique ; le tonnerre est un son causé par le chauffage rapide de l'air autour de l'éclair.
   weather.sunny:
     label: ensoleillé
-    summary: Ciel clair avec un soleil brillant, sans nuages.
-    info: Le temps ensoleillé apparaît lorsque les nuages n'obstruent pas la lumière du soleil. Le soleil fournit la lumière et la chaleur nécessaires à la vie sur Terre.
-  weather.sunrise:
-    label: aube
-    summary: Instant auquel le Soleil apparaît sur l’horizon pour marquer le début de la journée.
-    info: L'aube est l'instant astrononomique où la surface du soleil franchit l'horizon. Sa couleur orangée ou rose s'explique par une diffusion de lumière appelée effet Rayleigh. Dans les régions polaires, cette période survient durant des saisons spécifiques comme en cas de jour et nuit polaire.
-  weather.sunset:
-    label: Couchant
-    summary: Instant pendant lequel nous voyons se terminer chaque jour avec sa luminosité.
-    info: Le coucher de soleil est un moment quotidien où la lumière du Soleil disparaît sous l'horizon en fin de journée. La palette colorée (orange, rouge et violet) résulte de la diffusion de cette même lumière solaire dans l’atmosphère terrestre ; les couleurs sont particulièrement intenses après des éruptions volcaniques qui ajoutent plus de poussières à notre ciel bleu. Depuis l'époque antique jusqu'à aujourd'hui encore on considère ce phénomène céleste comme une image symbolique signifiant non seulement la fin mais aussi apaisement ainsi que romance.
+    summary: Grand soleil et ciel bleu
+    info: |
+      Par une journée ensoleillée, le soleil brille et il y a peu de nuages, ou pas du tout.
+      La crème solaire et un chapeau protègent ta peau des coups de soleil.
+      Ne regarde jamais le soleil en face, car cela peut abîmer tes yeux.
+  weather.rainy:
+    label: pluvieux
+    summary: Des gouttes d'eau tombent des nuages
+    info: |
+      La pluie tombe quand les minuscules gouttelettes d'un nuage se regroupent et deviennent trop lourdes pour flotter.
+      Les plantes et les animaux ont besoin de la pluie pour vivre.
+      Par temps pluvieux, des bottes et un parapluie te gardent au sec.
+  weather.snowy:
+    label: neigeux
+    summary: Des flocons blancs tombent du ciel
+    info: |
+      Il neige quand il fait si froid dans les nuages que l'eau gèle en cristaux de glace.
+      Chaque flocon de neige a six branches ou six côtés.
+      La neige fraîche est parfaite pour faire un bonhomme de neige.
+  weather.cloudy:
+    label: nuageux
+    summary: Beaucoup de nuages dans le ciel
+    info: |
+      Les nuages sont faits de minuscules gouttes d'eau ou de petits morceaux de glace qui flottent dans l'air.
+      Par temps nuageux, ils couvrent une grande partie du ciel et cachent le soleil de temps en temps.
+      Les nuages blancs et cotonneux annoncent en général du temps sec, alors que les gris foncé peuvent apporter la pluie.
+  weather.windy:
+    label: venteux
+    summary: De l'air qui bouge fort et fait plier les arbres
+    info: |
+      Le vent, c'est de l'air qui bouge.
+      On ne peut pas le voir, mais on le voit plier les arbres et faire voler les feuilles.
+      Un jour de vent, c'est idéal pour faire voler un cerf-volant.
+  weather.foggy:
+    label: brouillard
+    summary: Un nuage épais posé au sol
+    info: |
+      Le brouillard est un nuage posé directement sur le sol.
+      Dans un brouillard épais, on ne voit pas très loin devant soi.
+      Les voitures allument leurs feux de brouillard pour que les autres puissent les voir.
+  weather.stormy:
+    label: orageux
+    summary: Nuages sombres, vent fort et grosse pluie
+    info: |
+      Le temps orageux apporte des nuages sombres, un vent fort et une grosse pluie.
+      Le tonnerre et les éclairs viennent souvent avec.
+      Pendant une tempête, le plus sûr est de rester à l'intérieur.
+  weather.rainbow:
+    label: arc-en-ciel
+    summary: Arc coloré dans le ciel après la pluie
+    info: |
+      Un arc-en-ciel apparaît quand la lumière du soleil traverse des gouttes de pluie.
+      Les gouttes séparent la lumière blanche en couleurs, du rouge à l'extérieur jusqu'au violet à l'intérieur.
+      Pour en voir un, il faut avoir le soleil dans le dos et la pluie devant soi.
+  weather.hailing:
+    label: grêle
+    summary: Des billes de glace tombent d'un nuage d'orage
+    info: |
+      Les grêlons sont des billes de glace qui grossissent dans les grands nuages d'orage.
+      Ils tombent surtout pendant les orages d'été.
+      Les gros grêlons peuvent abîmer les voitures, les toits et les récoltes.
   weather.thunderstorm:
-    label: tempête
-    summary: Phénomène météo intense avec foudre, tonnerre, pluie et vent.
-    info: Une tempête se forme dans les cumulo-nimbus, d'immenses nuages dépassant la hauteur de 10 kilomètres. Un éclair est une décharge électrostatique ; il chauffe instantanément l’air à environ 30 000°C en un fraction de seconde.
+    label: orage
+    summary: Tempête avec tonnerre, éclairs et grosse pluie
+    info: |
+      Un orage naît d'un nuage immense qui monte très haut.
+      Le tonnerre, c'est le bruit que fait l'éclair.
+      Quand tu entends le tonnerre, il est temps de rentrer.
+  weather.lightning:
+    label: éclair
+    summary: Flash d'électricité très lumineux dans le ciel
+    info: |
+      L'éclair est une gigantesque étincelle électrique entre un nuage et le sol, ou entre deux nuages.
+      Pendant un instant, il est plus chaud que la surface du Soleil.
+      Compte les secondes entre l'éclair et le tonnerre : trois secondes correspondent à environ un kilomètre.
+  weather.frosty:
+    label: givre
+    summary: Cristaux de glace blancs sur l'herbe le matin
+    info: |
+      Le givre se forme pendant les nuits froides et claires, quand la température descend sous 0 °C.
+      L'eau contenue dans l'air gèle en minuscules cristaux blancs sur l'herbe, les feuilles et les voitures.
+      En général, il fond dès que le soleil du matin réchauffe tout.
+  weather.icy:
+    label: verglas
+    summary: De la glace sur les routes et les trottoirs, très glissante
+    info: |
+      Quand il y a du verglas, les routes et les trottoirs sont couverts d'une fine couche de glace.
+      La glace est très glissante, alors les gens marchent lentement et les voitures roulent prudemment.
+      On répand du sable ou du sel sur les routes pour qu'elles soient moins dangereuses.
+  weather.humid:
+    label: humide
+    summary: Air chaud plein de vapeur d'eau
+    info: |
+      L'air humide contient beaucoup de vapeur d'eau invisible.
+      Quand il fait humide, la sueur sèche mal, alors on se sent tout collant.
+      Dans la forêt tropicale, il fait humide toute l'année.
+  weather.hot:
+    label: chaud
+    summary: Température très élevée et soleil fort
+    info: |
+      Par une journée chaude, le soleil tape fort et l'air paraît chaud même à l'ombre.
+      Bois beaucoup d'eau et mets un chapeau.
+      Essaie de rester à l'ombre vers midi, quand le soleil est le plus fort.
+  weather.cold:
+    label: froid
+    summary: Basse température qui fait frissonner
+    info: |
+      Quand il fait froid, tu vois ton souffle comme un petit nuage.
+      C'est parce que l'air chaud et humide que tu expires se transforme en minuscules gouttelettes dans l'air froid.
+      Un manteau, un bonnet, une écharpe et des gants te tiennent chaud.
   weather.tornado:
+    label: tornade
+    summary: Colonne d'air tourbillonnante entre le nuage et le sol
+    info: |
+      Une tornade est une colonne d'air qui tourne très vite et descend d'un nuage d'orage jusqu'au sol.
+      Ses vents sont les plus violents de toutes les tempêtes sur Terre.
+      La plupart des tornades ont lieu aux États-Unis.
+  weather.hurricane:
     label: ouragan
-    summary: Colonne destructrice de vents tourbillonnants s'étendant depuis nuage jusqu'à terre.
-    info: Un tornado est un poteau d'air tournant à grande vitesse qui naît dans une tempête et touche la surface terrestre. La vitesse du vent peut dépasser les 804 kilomètres par heure.
+    summary: Énorme tempête tourbillonnante née sur un océan chaud
+    info: |
+      Un ouragan est une énorme tempête qui tourne sur elle-même et se forme au-dessus des mers chaudes.
+      En son centre se trouve une zone calme et dégagée, qu'on appelle l'œil.
+      Ses vents soufflent à 119 km/h ou plus et peuvent renverser des arbres et des maisons.
+  weather.blizzard:
+    label: blizzard
+    summary: Tempête de neige avec un vent glacial
+    info: |
+      Le blizzard est une tempête de neige avec un vent très fort.
+      La neige soufflée par le vent empêche de voir quoi que ce soit.
+      Pendant un blizzard, le plus sûr est de rester à l'intérieur.
+  weather.heatwave:
+    label: canicule
+    summary: Beaucoup de jours très chauds d'affilée
+    info: |
+      Pendant une canicule, il fait beaucoup plus chaud que d'habitude pendant plusieurs jours.
+      C'est épuisant pour les humains, les animaux et les plantes.
+      Bois beaucoup d'eau et évite le soleil de midi.
+  weather.drought:
+    label: sécheresse
+    summary: Longue période sans pluie
+    info: |
+      Il y a sécheresse quand il ne pleut pas pendant très longtemps.
+      La terre se dessèche et se fendille, et les plantes se fanent.
+      Les rivières et les lacs rétrécissent, et l'eau peut manquer dans les fermes.
+  weather.flood:
+    label: inondation
+    summary: De l'eau recouvre une terre d'habitude sèche
+    info: |
+      Il y a inondation quand l'eau recouvre une terre qui est normalement sèche.
+      Cela peut arriver après de très fortes pluies, ou quand beaucoup de neige fond d'un coup.
+      Ne marche jamais et ne joue jamais dans l'eau d'une inondation, car elle peut être profonde et rapide.
+  weather.sandstorm:
+    label: tempête de sable
+    summary: Vent fort du désert chargé de sable
+    info: |
+      Pendant une tempête de sable, un vent fort soulève le sable du désert et l'emporte.
+      Le sable pique la peau et entre dans les yeux.
+      Les chameaux ont de longs cils et peuvent fermer leurs narines pour se protéger du sable.
+  weather.partly_cloudy:
+    label: partiellement nuageux
+    summary: Quelques nuages et un peu de soleil
+    info: |
+      Quand le temps est partiellement nuageux, il y a des nuages dans le ciel, mais aussi des coins de ciel bleu.
+      Le soleil n'arrête pas de se cacher derrière les nuages et de réapparaître.
+      C'est un temps très fréquent.
+  weather.overcast:
+    label: couvert
+    summary: Ciel entièrement couvert de nuages gris
+    info: |
+      Quand le ciel est couvert, des nuages gris le recouvrent entièrement.
+      On ne voit pas du tout le soleil.
+      Il ne pleut peut-être pas encore, mais la journée paraît terne.
+  weather.sleet:
+    label: neige mouillée
+    summary: De la pluie et de la neige qui tombent ensemble
+    info: |
+      La neige mouillée est un mélange de pluie et de neige à moitié fondue.
+      Elle tombe quand l'air est tout juste autour de 0 °C.
+      Elle est froide et humide, et elle transforme tout en bouillie.
+  weather.drizzle:
+    label: bruine
+    summary: Pluie très fine en toutes petites gouttes
+    info: |
+      La bruine est une pluie très fine faite de toutes petites gouttes.
+      Les gouttes sont si petites qu'elles semblent flotter plutôt que tomber.
+      La bruine peut durer des heures et tremper peu à peu tes vêtements.
+  weather.shower:
+    label: averse
+    summary: Pluie courte et soudaine
+    info: |
+      Une averse est une pluie qui commence d'un coup et s'arrête assez vite.
+      Elle tombe d'un seul gros nuage qui passe au-dessus de nous.
+      Après, le soleil revient souvent, et on peut même voir un arc-en-ciel.
+  weather.sunrise:
+    label: lever du soleil
+    summary: Le soleil apparaît le matin
+    info: |
+      Au lever du soleil, le soleil apparaît à l'horizon et la journée commence.
+      Il se lève à l'est.
+      En été, le soleil se lève tôt, et en hiver, il se lève tard.
+  weather.sunset:
+    label: coucher du soleil
+    summary: Le soleil disparaît le soir
+    info: |
+      Au coucher du soleil, le soleil descend sous l'horizon et la journée se termine.
+      Il se couche à l'ouest.
+      Le ciel devient souvent orange, rose et rouge.
+  weather.aurora:
+    label: aurore boréale
+    summary: Lumières colorées qui brillent dans le ciel nocturne
+    info: |
+      Les aurores boréales sont des rideaux de lumière qui brillent dans le ciel la nuit, souvent en vert.
+      Elles apparaissent quand de minuscules particules venues du Soleil heurtent l'air très haut au-dessus de la Terre.
+      On les voit le mieux tout au nord, par exemple en Norvège, en Islande ou au Canada.
+  weather.misty:
+    label: brume
+    summary: Brouillard léger qui adoucit tout
+    info: |
+      La brume ressemble au brouillard, mais en plus léger.
+      Dans la brume, on voit encore des choses à plus d'un kilomètre, alors que dans le brouillard, on ne peut pas.
+      Elle s'installe souvent dans les vallées et au-dessus des rivières tôt le matin.
+  weather.freezing:
+    label: gel
+    summary: Température en dessous de 0 °C
+    info: |
+      Quand il gèle, la température est en dessous de 0 °C.
+      L'eau se transforme en glace, les flaques gèlent et des stalactites de glace pendent des toits.
+      Couvre-toi bien, surtout les doigts, les orteils et les oreilles.
+  weather.muggy:
+    label: temps lourd
+    summary: Air chaud, humide et étouffant
+    info: |
+      Par temps lourd, il fait chaud et humide en même temps.
+      L'air semble pesant, on transpire et on se sent fatigué.
+      Le temps est souvent lourd juste avant un orage d'été.
+  weather.breezy:
+    label: brise
+    summary: Vent doux et agréable
+    info: |
+      La brise est un vent doux.
+      Elle fait bruisser les feuilles et bouge un peu tes cheveux.
+      Par une journée chaude, une brise apporte une délicieuse fraîcheur.
+  weather.gloomy:
+    label: maussade
+    summary: Ciel gris foncé et peu de lumière
+    info: |
+      Par un jour maussade, des nuages gris foncé pendent bas dans le ciel et il y a peu de lumière.
+      Il peut faire sombre même à midi.
+      C'est un bon jour pour un livre et une boisson chaude.
+  weather.clear:
+    label: ciel dégagé
+    summary: Ciel sans le moindre nuage
+    info: |
+      Un ciel dégagé n'a aucun nuage.
+      Le jour, il est d'un bleu éclatant, et la nuit, on voit plein d'étoiles.
+      Les nuits claires sont souvent plus froides, car il n'y a pas de nuages pour garder la chaleur.
+  weather.dew:
+    label: rosée
+    summary: Minuscules gouttes d'eau sur l'herbe le matin
+    info: |
+      La rosée, ce sont de minuscules gouttes d'eau qui apparaissent sur l'herbe et les feuilles pendant la nuit.
+      Ce n'est pas de la pluie : elle vient de la vapeur d'eau de l'air qui touche le sol froid.
+      Si tu marches dans l'herbe tôt le matin, tes chaussures seront mouillées.
+  weather.avalanche:
+    label: avalanche
+    summary: De la neige dévale une montagne
+    info: |
+      Une avalanche se produit quand une énorme quantité de neige glisse soudain le long d'une montagne.
+      Elle descend très vite et elle est très dangereuse.
+      Les skieurs et les alpinistes consultent les alertes avant de partir en montagne.
   weather.typhoon:
     label: typhon
-    summary: Cyclone tropical survenant à l'est du nord-est asiatique avec des vents dépassant 120 kilomètres-heure.
-    info: Un typhon est un nom pour une tempête tropicale dans les Philippines, la Chine et au Japon ainsi que leurs alentours. Les Philippines sont touchées en moyenne par environ 20 typhons chaque année. Le Typhon Nina de l'année 1975 causa des crues importantes en Chine qui coûtèrent plus de 229 000 vies.
+    summary: Énorme tempête tourbillonnante en Asie
+    info: |
+      Un typhon est le même genre de tempête qu'un ouragan, mais il se forme dans le nord-ouest de l'océan Pacifique.
+      Il peut apporter des vents très violents et de fortes pluies au Japon, aux Philippines ou en Chine.
+      Comme l'ouragan, il a un œil calme en son centre.
+  weather.monsoon:
+    label: mousson
+    summary: Saison des grosses pluies en Asie du Sud
+    info: |
+      La mousson est un vent qui change de direction selon les saisons.
+      En été, elle apporte une longue saison des pluies dans des pays comme l'Inde.
+      Les paysans de là-bas ont besoin des pluies de la mousson pour cultiver le riz.
+  weather.dust_storm:
+    label: tempête de poussière
+    summary: Du vent qui transporte un énorme nuage de poussière
+    info: |
+      Pendant une tempête de poussière, un vent fort soulève très haut dans l'air la fine poussière des terres sèches.
+      La poussière peut cacher le ciel et rendre la lumière orange ou brune.
+      Cela arrive dans les régions sèches où aucune plante ne retient le sol.
+  weather.haze:
+    label: brume sèche
+    summary: Air laiteux qui rend flou ce qui est loin
+    info: |
+      La brume sèche est faite de minuscules particules de poussière, de fumée ou de pollution qui flottent dans l'air.
+      Elle donne au ciel un aspect laiteux et rend floues les choses lointaines.
+      On la voit souvent au-dessus des grandes villes, les jours chauds et sans vent.
+  weather.frost_flowers:
+    label: fleurs de givre
+    summary: Motifs de glace sur une fenêtre froide
+    info: |
+      Les fleurs de givre sont des motifs de glace qui ressemblent à des fougères ou à des plumes.
+      Elles poussent sur une fenêtre très froide, quand la vapeur d'eau gèle sur la vitre.
+      Elles fondent dès que la pièce se réchauffe.
+  weather.ice_storm:
+    label: pluie verglaçante
+    summary: Pluie qui gèle et recouvre tout de glace
+    info: |
+      Avec la pluie verglaçante, la pluie gèle dès qu'elle touche le sol froid.
+      Les arbres, les voitures et les lignes électriques se retrouvent couverts d'une épaisse couche de glace transparente.
+      La glace est si lourde que des branches peuvent casser.
+  weather.heat_lightning:
+    label: éclairs de chaleur
+    summary: Éclairs lointains sans aucun tonnerre
+    info: |
+      Les éclairs de chaleur sont les lueurs d'un orage très lointain.
+      L'orage est si loin qu'on n'entend pas le tonnerre.
+      On les voit souvent pendant les chaudes nuits d'été.
   weather.waterspout:
-    label: arc-en-ciel marin
-    summary: Pilier tourbillonnant reliant l’océan à un nuage.
-    info: Un arc-en-ciel marin est un pilier d'air chargé de vapeur au-dessus d'une étendue d'eau. Un arc-en-ciel maritime dangereux peut être formé par une tempête ; les arcs plus faibles apparaissent dans des cumulo-nimbus en temps calme. Ils peuvent aspirer du poisson ou autres créatures et les transporter sur la terre ferme.
+    label: trombe marine
+    summary: Colonne d'air tourbillonnante au-dessus de l'eau
+    info: |
+      Une trombe marine ressemble à une tornade, mais au-dessus de la mer ou d'un lac.
+      C'est une colonne d'air qui tourne et descend d'un nuage jusqu'à l'eau.
+      Les bateaux doivent s'en tenir bien à l'écart.
   weather.whiteout:
-    label: Brouillard blanc
-    summary: Phénomène météo dans une tempête arctique où la perte totale de contraste empêche tout repérage.
-    info: 'Un phénomène de ''white-out'' survient lorsque l''éclairage diffus du ciel et la réflexion sur la couche blanche rendent impossible d’identifier les contours des objets ou leur distance : on perd toute notion visuelle.'
-  weather.windy:
-    label: vent
-    summary: Un mouvement d'air fort qui courbe les arbres et emporte les feuilles.
-    info: Le vent se forme à cause du réchauffement différentiel de la surface terrestre, ce qui entraîne le déplacement de l'air des zones de haute pression vers celles de basse pression.
+    label: jour blanc
+    summary: Tant de neige que tout paraît blanc
+    info: |
+      Par jour blanc, la neige et les nuages rendent tout complètement blanc.
+      On ne sait plus où s'arrête le sol et où commence le ciel.
+      On se perd facilement, alors on attend que ça passe.
+  weather.heat_shimmer:
+    label: mirage
+    summary: L'air qui ondule au-dessus d'une route chaude
+    info: |
+      Par une journée chaude, l'air juste au-dessus du sol devient très chaud.
+      L'air chaud courbe la lumière, alors ce qui se trouve derrière semble onduler.
+      Une route brûlante peut même avoir l'air couverte d'eau.
+  weather.slush:
+    label: neige fondue
+    summary: Neige mouillée à moitié fondue
+    info: |
+      La neige fondue, c'est de la neige qui a commencé à fondre.
+      Elle est mouillée, grise et pâteuse, et elle gicle quand les voitures roulent dedans.
+      Elle trempe les chaussures, alors mieux vaut mettre des bottes.

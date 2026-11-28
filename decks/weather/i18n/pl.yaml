@@ -1,204 +1,354 @@
 lang: pl
 pivot: false
-title: ""
+title: Pogoda
 cards:
-  weather.aurora:
-    label: ""
-    summary: ""
-    info: ""
-  weather.avalanche:
-    label: ""
-    summary: ""
-    info: ""
-  weather.blizzard:
-    label: ""
-    summary: ""
-    info: ""
-  weather.breezy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.clear:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cold:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dew:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drizzle:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drought:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dust_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.flood:
-    label: ""
-    summary: ""
-    info: ""
-  weather.foggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.freezing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frost_flowers:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frosty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.gloomy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hailing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.haze:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_shimmer:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heatwave:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hot:
-    label: ""
-    summary: ""
-    info: ""
-  weather.humid:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hurricane:
-    label: ""
-    summary: ""
-    info: ""
-  weather.ice_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.icy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.misty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.monsoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.muggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.overcast:
-    label: ""
-    summary: ""
-    info: ""
-  weather.partly_cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainbow:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sandstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.shower:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sleet:
-    label: ""
-    summary: ""
-    info: ""
-  weather.slush:
-    label: ""
-    summary: ""
-    info: ""
-  weather.snowy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.stormy:
-    label: ""
-    summary: ""
-    info: ""
   weather.sunny:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunrise:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunset:
-    label: ""
-    summary: ""
-    info: ""
-  weather.thunderstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.tornado:
-    label: ""
-    summary: ""
-    info: ""
-  weather.typhoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.waterspout:
-    label: ""
-    summary: ""
-    info: ""
-  weather.whiteout:
-    label: ""
-    summary: ""
-    info: ""
+    label: słonecznie
+    summary: Jasne słońce i błękitne niebo
+    info: |
+      W słoneczny dzień świeci słońce, a chmur jest mało albo nie ma ich wcale.
+      Krem z filtrem i czapka chronią skórę przed oparzeniem słonecznym.
+      Nigdy nie patrz prosto w słońce, bo może to uszkodzić oczy.
+  weather.rainy:
+    label: deszczowo
+    summary: Krople wody spadające z chmur
+    info: |
+      Deszcz pada, kiedy malutkie kropelki w chmurze łączą się i robią się za ciężkie, żeby unosić się w powietrzu.
+      Rośliny i zwierzęta potrzebują deszczu do życia.
+      W deszczowy dzień kalosze i parasol chronią cię przed zmoknięciem.
+  weather.snowy:
+    label: śnieg
+    summary: Białe płatki śniegu spadające z nieba
+    info: |
+      Śnieg pada, kiedy w chmurach jest tak zimno, że woda zamarza w kryształki lodu.
+      Każdy płatek śniegu ma sześć ramion albo sześć boków.
+      Świeży śnieg świetnie nadaje się do lepienia bałwana.
+  weather.cloudy:
+    label: pochmurno
+    summary: Dużo chmur na niebie
+    info: |
+      Chmury składają się z malutkich kropelek wody albo drobinek lodu unoszących się w powietrzu.
+      W pochmurny dzień zasłaniają dużą część nieba i co jakiś czas chowają słońce.
+      Białe, puszyste chmury zwykle zapowiadają suchą pogodę, a ciemnoszare mogą przynieść deszcz.
   weather.windy:
-    label: ""
-    summary: ""
-    info: ""
+    label: wietrznie
+    summary: Silny ruch powietrza, który ugina drzewa
+    info: |
+      Wiatr to powietrze, które jest w ruchu.
+      Nie możesz go zobaczyć, ale widzisz, jak ugina drzewa i rozwiewa liście.
+      Wietrzny dzień jest dobry na puszczanie latawca.
+  weather.foggy:
+    label: mgła
+    summary: Gęsta chmura tuż przy ziemi
+    info: |
+      Mgła to chmura, która leży tuż przy ziemi.
+      W gęstej mgle widać tylko na niewielką odległość.
+      Samochody włączają światła przeciwmgielne, żeby inni mogli je zobaczyć.
+  weather.stormy:
+    label: burzowa pogoda
+    summary: Ciemne chmury, silny wiatr i ulewa
+    info: |
+      Burzowa pogoda przynosi ciemne chmury, silny wiatr i ulewny deszcz.
+      Często towarzyszą jej grzmoty i błyskawice.
+      Podczas burzy najbezpieczniej jest zostać w domu.
+  weather.rainbow:
+    label: tęcza
+    summary: Kolorowy łuk na niebie po deszczu
+    info: |
+      Tęcza pojawia się, kiedy światło słońca przechodzi przez krople deszczu.
+      Krople rozszczepiają białe światło na kolory, od czerwonego na zewnątrz do fioletowego w środku.
+      Żeby ją zobaczyć, musisz mieć słońce za plecami, a deszcz przed sobą.
+  weather.hailing:
+    label: grad
+    summary: Kulki lodu spadające z burzowej chmury
+    info: |
+      Grad to kulki lodu, które rosną w wielkich chmurach burzowych.
+      Zwykle pada podczas letnich burz.
+      Duże gradziny mogą uszkodzić samochody, dachy i uprawy.
+  weather.thunderstorm:
+    label: burza
+    summary: Grzmoty, błyskawice i ulewny deszcz
+    info: |
+      Burza powstaje z ogromnej, wysokiej chmury.
+      Grzmot to dźwięk, który wydaje błyskawica.
+      Kiedy słyszysz grzmot, czas wejść do domu.
+  weather.lightning:
+    label: błyskawica
+    summary: Jasny błysk elektryczności na niebie
+    info: |
+      Błyskawica to olbrzymia iskra elektryczna między chmurą a ziemią albo między chmurami.
+      Przez chwilę jest gorętsza niż powierzchnia Słońca.
+      Policz sekundy między błyskiem a grzmotem: każde trzy sekundy to około kilometra odległości.
+  weather.frosty:
+    label: szron
+    summary: Białe kryształki lodu na trawie rano
+    info: |
+      Szron tworzy się w zimne, pogodne noce, kiedy temperatura spada poniżej 0 °C.
+      Woda z powietrza zamarza w malutkie białe kryształki na trawie, liściach i samochodach.
+      Zwykle topnieje, gdy poranne słońce wszystko ogrzeje.
+  weather.icy:
+    label: gołoledź
+    summary: Lód na drogach i chodnikach, bardzo ślisko
+    info: |
+      Podczas gołoledzi drogi i chodniki pokrywa cienka warstwa lodu.
+      Lód jest bardzo śliski, więc ludzie chodzą powoli, a samochody jeżdżą ostrożnie.
+      Drogi posypuje się piaskiem albo solą, żeby były bezpieczniejsze.
+  weather.humid:
+    label: wilgotno
+    summary: Ciepłe powietrze pełne pary wodnej
+    info: |
+      Wilgotne powietrze zawiera dużo niewidocznej pary wodnej.
+      Kiedy jest wilgotno, pot nie wysycha łatwo, więc czujesz się lepki.
+      W lasach deszczowych jest wilgotno przez cały rok.
+  weather.hot:
+    label: gorąco
+    summary: Bardzo wysoka temperatura i mocne słońce
+    info: |
+      W gorący dzień słońce mocno grzeje, a powietrze jest ciepłe nawet w cieniu.
+      Pij dużo wody i noś czapkę.
+      Około południa, kiedy słońce grzeje najmocniej, staraj się zostać w cieniu.
+  weather.cold:
+    label: zimno
+    summary: Niska temperatura, od której dostajesz dreszczy
+    info: |
+      Kiedy jest zimno, widzisz swój oddech jako małą chmurkę.
+      To dlatego, że ciepłe, wilgotne powietrze, które wydychasz, zamienia się w zimnym powietrzu w malutkie kropelki.
+      Kurtka, czapka, szalik i rękawiczki chronią cię przed zimnem.
+  weather.tornado:
+    label: tornado
+    summary: Wirująca kolumna powietrza od chmury do ziemi
+    info: |
+      Tornado to szybko wirująca kolumna powietrza, która sięga od chmury burzowej aż do ziemi.
+      Jego wiatry są najsilniejsze ze wszystkich burz na Ziemi.
+      Najwięcej tornad zdarza się w Stanach Zjednoczonych.
+  weather.hurricane:
+    label: huragan
+    summary: Ogromna wirująca burza znad ciepłego oceanu
+    info: |
+      Huragan to ogromna, wirująca burza, która powstaje nad ciepłymi morzami.
+      W środku jest spokojne, bezchmurne miejsce zwane okiem.
+      Jego wiatry wieją z prędkością 119 km/h albo większą i mogą przewracać drzewa i domy.
+  weather.blizzard:
+    label: zamieć
+    summary: Burza śnieżna z silnym, lodowatym wiatrem
+    info: |
+      Zamieć to burza śnieżna z bardzo silnym wiatrem.
+      Przez niesiony wiatrem śnieg prawie nic nie widać.
+      Podczas zamieci najbezpieczniej jest zostać w domu.
+  weather.heatwave:
+    label: fala upałów
+    summary: Wiele bardzo gorących dni z rzędu
+    info: |
+      Fala upałów to czas, kiedy przez kilka dni jest dużo goręcej niż zwykle.
+      Jest męcząca dla ludzi, zwierząt i roślin.
+      Pij dużo wody i unikaj południowego słońca.
+  weather.drought:
+    label: susza
+    summary: Długi czas bez deszczu
+    info: |
+      Susza jest wtedy, gdy bardzo długo nie pada deszcz.
+      Ziemia wysycha i pęka, a rośliny więdną.
+      Rzeki i jeziora się kurczą, a dla gospodarstw może zabraknąć wody.
+  weather.flood:
+    label: powódź
+    summary: Woda zalewająca ląd, który zwykle jest suchy
+    info: |
+      Powódź jest wtedy, gdy woda zalewa ląd, który normalnie jest suchy.
+      Może przyjść po bardzo ulewnych deszczach albo kiedy naraz topi się dużo śniegu.
+      Nigdy nie chodź ani nie baw się w wodzie powodziowej, bo może być głęboka i bystra.
+  weather.sandstorm:
+    label: burza piaskowa
+    summary: Silny pustynny wiatr pełen piasku
+    info: |
+      Podczas burzy piaskowej silny wiatr podnosi piasek z pustyni i niesie go dalej.
+      Piasek kłuje w skórę i wpada do oczu.
+      Wielbłądy mają długie rzęsy i potrafią zamknąć nozdrza, żeby piasek się nie dostał.
+  weather.partly_cloudy:
+    label: częściowe zachmurzenie
+    summary: Trochę chmur i trochę słońca
+    info: |
+      Przy częściowym zachmurzeniu na niebie są chmury, ale też kawałki błękitu.
+      Słońce co chwilę chowa się za chmury i znowu wychodzi.
+      To bardzo częsta pogoda.
+  weather.overcast:
+    label: całkowite zachmurzenie
+    summary: Niebo całe zakryte szarymi chmurami
+    info: |
+      Przy całkowitym zachmurzeniu szare chmury zakrywają całe niebo.
+      Słońca w ogóle nie widać.
+      Może jeszcze nie padać, ale dzień wygląda szaro i smutno.
+  weather.sleet:
+    label: deszcz ze śniegiem
+    summary: Deszcz i śnieg padające razem
+    info: |
+      Deszcz ze śniegiem to mieszanka deszczu i na wpół roztopionego śniegu.
+      Pada, kiedy powietrze ma około 0 °C.
+      Jest mokry i zimny, a wszystko zamienia się w breję.
+  weather.drizzle:
+    label: mżawka
+    summary: Bardzo słaby deszcz z malutkich kropelek
+    info: |
+      Mżawka to bardzo słaby deszcz z malutkich kropelek.
+      Kropelki są tak małe, że jakby unosiły się w powietrzu, a nie spadały.
+      Mżawka może trwać godzinami i powoli przemoczyć ubranie.
+  weather.shower:
+    label: przelotny deszcz
+    summary: Krótki, nagły deszcz
+    info: |
+      Przelotny deszcz zaczyna się nagle i dość szybko przestaje.
+      Pada z jednej dużej chmury, która przepływa nad głową.
+      Potem często znów wychodzi słońce i możesz zobaczyć tęczę.
+  weather.sunrise:
+    label: wschód słońca
+    summary: Słońce wschodzi rano
+    info: |
+      O wschodzie słońca słońce pojawia się nad horyzontem i zaczyna się dzień.
+      Wschodzi na wschodzie.
+      Latem słońce wschodzi wcześnie, a zimą późno.
+  weather.sunset:
+    label: zachód słońca
+    summary: Słońce zachodzi wieczorem
+    info: |
+      O zachodzie słońca słońce chowa się za horyzont i dzień się kończy.
+      Zachodzi na zachodzie.
+      Niebo często robi się pomarańczowe, różowe i czerwone.
+  weather.aurora:
+    label: zorza polarna
+    summary: Świecące kolorowe światła na nocnym niebie
+    info: |
+      Zorza polarna to świecące zasłony światła na nocnym niebie, często zielone.
+      Pojawia się, kiedy malutkie cząstki ze Słońca uderzają w powietrze wysoko nad Ziemią.
+      Najlepiej widać ją na dalekiej północy, na przykład w Norwegii, na Islandii albo w Kanadzie.
+  weather.misty:
+    label: mgiełka
+    summary: Rzadka mgła, przez którą wszystko wygląda miękko
+    info: |
+      Mgiełka jest jak mgła, tylko rzadsza.
+      We mgiełce widać rzeczy oddalone o ponad kilometr, a we mgle już nie.
+      Często wcześnie rano leży w dolinach i nad rzekami.
+  weather.freezing:
+    label: mróz
+    summary: Temperatura poniżej 0 °C
+    info: |
+      Mróz oznacza, że temperatura jest poniżej 0 °C.
+      Woda zamienia się w lód, kałuże zamarzają, a z dachów zwisają sople.
+      Ubierz się ciepło, zwłaszcza zadbaj o palce u rąk i nóg oraz o uszy.
+  weather.muggy:
+    label: parno
+    summary: Gorące, wilgotne i lepkie powietrze
+    info: |
+      Kiedy jest parno, jest jednocześnie gorąco i wilgotno.
+      Powietrze wydaje się ciężkie, a ty się pocisz i męczysz.
+      Często jest parno tuż przed letnią burzą.
+  weather.breezy:
+    label: wietrzyk
+    summary: Przyjemny, łagodny wiatr
+    info: |
+      Wietrzyk to łagodny wiatr.
+      Szeleści liśćmi i lekko rozwiewa ci włosy.
+      W upalny dzień wietrzyk przyjemnie chłodzi.
+  weather.gloomy:
+    label: ponuro
+    summary: Ciemnoszare niebo i słabe światło
+    info: |
+      W ponury dzień nisko wiszą ciemnoszare chmury i jest mało światła.
+      Nawet w południe może być ciemno.
+      To dobry dzień na książkę i ciepłą herbatę.
+  weather.clear:
+    label: bezchmurne niebo
+    summary: Niebo zupełnie bez chmur
+    info: |
+      Na bezchmurnym niebie nie ma ani jednej chmurki.
+      W dzień jest jasnoniebieskie, a w nocy widać mnóstwo gwiazd.
+      Bezchmurne noce są często zimniejsze, bo nie ma chmur, które zatrzymałyby ciepło.
+  weather.dew:
+    label: rosa
+    summary: Malutkie kropelki wody na trawie rano
+    info: |
+      Rosa to malutkie kropelki wody, które w nocy pojawiają się na trawie i liściach.
+      To nie deszcz: rosa powstaje z pary wodnej w powietrzu, która dotyka chłodnej ziemi.
+      Kiedy wcześnie rano przejdziesz przez trawę, przemokną ci buty.
+  weather.avalanche:
+    label: lawina
+    summary: Śnieg pędzący w dół góry
+    info: |
+      Lawina schodzi, kiedy ogromna ilość śniegu nagle zsuwa się w dół góry.
+      Pędzi bardzo szybko i jest bardzo niebezpieczna.
+      Narciarze i wspinacze sprawdzają ostrzeżenia, zanim wyruszą w góry.
+  weather.typhoon:
+    label: tajfun
+    summary: Ogromna wirująca burza w Azji
+    info: |
+      Tajfun to ten sam rodzaj burzy co huragan, ale powstaje na północno-zachodnim Pacyfiku.
+      Może przynieść bardzo silny wiatr i ulewny deszcz do takich krajów jak Japonia, Filipiny i Chiny.
+      Tak jak huragan ma w środku spokojne oko.
+  weather.monsoon:
+    label: monsun
+    summary: Pora ulewnych deszczy w Azji Południowej
+    info: |
+      Monsun to wiatr, który zmienia kierunek wraz z porami roku.
+      Latem przynosi długą porę deszczową do takich krajów jak Indie.
+      Tamtejsi rolnicy potrzebują deszczu monsunowego do uprawy ryżu.
+  weather.dust_storm:
+    label: burza pyłowa
+    summary: Wiatr niosący ogromną chmurę pyłu
+    info: |
+      Podczas burzy pyłowej silny wiatr unosi drobny pył z suchej ziemi wysoko w powietrze.
+      Pył może zakryć niebo i zabarwić światło na pomarańczowo albo brązowo.
+      Zdarza się w suchych miejscach, gdzie nie ma roślin, które utrzymałyby glebę.
+  weather.haze:
+    label: zamglenie
+    summary: Mleczne powietrze, przez które dal wygląda na rozmytą
+    info: |
+      Zamglenie tworzą malutkie drobinki kurzu, dymu albo zanieczyszczeń unoszące się w powietrzu.
+      Przez nie niebo wygląda mlecznie, a odległe rzeczy są rozmyte.
+      Często zdarza się nad dużymi miastami w gorące, bezwietrzne dni.
+  weather.frost_flowers:
+    label: kwiaty lodowe
+    summary: Lodowe wzory na zimnej szybie
+    info: |
+      Kwiaty lodowe to wzory z lodu, które wyglądają jak paprocie albo piórka.
+      Powstają na bardzo zimnej szybie, kiedy para wodna zamarza na szkle.
+      Topnieją, gdy tylko w pokoju zrobi się cieplej.
+  weather.ice_storm:
+    label: marznący deszcz
+    summary: Deszcz, który pokrywa wszystko lodem
+    info: |
+      Marznący deszcz zamarza, gdy tylko dotknie zimnego podłoża.
+      Drzewa, samochody i linie energetyczne pokrywa gruba warstwa przezroczystego lodu.
+      Lód jest tak ciężki, że gałęzie mogą się łamać.
+  weather.heat_lightning:
+    label: łyskawica
+    summary: Dalekie błyski bez grzmotów
+    info: |
+      Łyskawica to błyski światła z burzy, która jest bardzo daleko.
+      Burza jest tak daleko, że nie słychać grzmotów.
+      Często widać ją w ciepłe letnie noce.
+  weather.waterspout:
+    label: trąba wodna
+    summary: Wirująca kolumna powietrza nad wodą
+    info: |
+      Trąba wodna jest jak tornado, tylko nad morzem albo jeziorem.
+      To wirująca kolumna powietrza, która sięga od chmury aż do wody.
+      Łodzie powinny trzymać się od niej z daleka.
+  weather.whiteout:
+    label: biała ciemność
+    summary: Śnieg tak gęsty, że wszystko wygląda na białe
+    info: |
+      Podczas białej ciemności śnieg i chmury sprawiają, że wszystko wygląda zupełnie biało.
+      Nie da się rozpoznać, gdzie kończy się ziemia, a zaczyna niebo.
+      Łatwo wtedy zabłądzić, więc ludzie czekają, aż minie.
+  weather.heat_shimmer:
+    label: drganie powietrza
+    summary: Falujące powietrze nad gorącą drogą
+    info: |
+      W upalny dzień powietrze tuż nad ziemią bardzo się nagrzewa.
+      Gorące powietrze zagina światło, więc rzeczy za nim wydają się falować.
+      Gorąca droga może nawet wyglądać, jakby była pokryta wodą.
+  weather.slush:
+    label: błoto pośniegowe
+    summary: Mokry, na wpół roztopiony śnieg
+    info: |
+      Błoto pośniegowe to śnieg, który zaczął się topić.
+      Jest mokre, szare i papkowate i chlapie, kiedy przejeżdżają przez nie samochody.
+      Przemacza buty, więc najlepiej włożyć kalosze.

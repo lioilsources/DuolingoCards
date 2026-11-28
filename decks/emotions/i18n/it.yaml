@@ -1,0 +1,354 @@
+lang: it
+pivot: false
+title: Emozioni
+cards:
+  emotion.happy:
+    label: felice
+    summary: Stare bene e sorridere
+    info: |
+      Ti senti felice quando succede qualcosa di bello, come giocare con un amico o ricevere un abbraccio.
+      Quando sei felice sorridi, ti brillano gli occhi e magari ti viene voglia di saltellare.
+      La felicità è contagiosa: quando sorridi a qualcuno, spesso ti sorride anche lui.
+  emotion.sad:
+    label: triste
+    summary: Sentirsi giù, con le lacrime agli occhi
+    info: |
+      Puoi sentirti triste quando perdi qualcosa, quando un amico si trasferisce o quando ti manca qualcuno.
+      Quando sei triste, gli angoli della bocca vanno all'ingiù e a volte piangi.
+      Aiuta raccontare a qualcuno come ti senti o farsi coccolare.
+  emotion.angry:
+    label: arrabbiato
+    summary: Sentirsi furioso, con il caldo dentro
+    info: |
+      Puoi arrabbiarti quando una cosa è ingiusta o quando qualcuno ti rompe le tue cose.
+      La faccia può diventare rossa e calda, aggrotti la fronte e stringi i pugni.
+      Fare qualche respiro lento e profondo ti aiuta a calmarti prima di parlare.
+  emotion.surprised:
+    label: sorpreso
+    summary: Colpito da qualcosa di inaspettato
+    info: |
+      Ti senti sorpreso quando succede qualcosa che non ti aspettavi, come una festa a sorpresa.
+      Spalanchi gli occhi, alzi le sopracciglia e la bocca fa una «O».
+      Una sorpresa può essere bella o non tanto bella.
+  emotion.scared:
+    label: spaventato
+    summary: Avere paura e volersi nascondere
+    info: |
+      Puoi avere paura al buio, durante un temporale o quando abbaia un cane grosso.
+      Il cuore batte forte, e magari vuoi scappare, nasconderti o tenere la mano a qualcuno.
+      La paura ti aiuta a stare al sicuro, e se la racconti a un adulto diventa più piccola.
+  emotion.tired:
+    label: stanco
+    summary: Avere sonno ed essere lenti
+    info: |
+      Ti senti stanco dopo una lunga giornata, dopo aver corso tanto o quando vai a letto tardi.
+      Gli occhi diventano pesanti, sbadigli e il corpo vuole riposare.
+      Una bella dormita ti dà nuova energia per il giorno dopo.
+  emotion.excited:
+    label: emozionato
+    summary: Pieno di energia allegra
+    info: |
+      Ti senti emozionato quando sta per succedere qualcosa di fantastico, come un compleanno o una gita.
+      Magari salti su e giù, parli in fretta e non riesci a stare fermo.
+      A volte l'emozione è così forte che la sera prima è difficile addormentarsi.
+  emotion.calm:
+    label: calmo
+    summary: Sentirsi tranquillo e rilassato
+    info: |
+      Ti senti calmo quando niente ti preoccupa, per esempio quando leggi un libro o sei sdraiato sull'erba.
+      Il corpo è rilassato e il respiro è lento e tranquillo.
+      Respiri lenti e profondi possono aiutarti a ritrovare la calma quando sei agitato.
+  emotion.bored:
+    label: annoiato
+    summary: Sentire che non c'è niente da fare
+    info: |
+      Ti annoi quando niente sembra interessante, come durante una lunga attesa o un pomeriggio di pioggia.
+      Magari sbadigli, ti accasci e ti guardi intorno in cerca di qualcosa da fare.
+      La noia è il momento giusto per inventare un gioco nuovo.
+  emotion.confused:
+    label: confuso
+    summary: Non capire cosa sta succedendo
+    info: |
+      Ti senti confuso quando non capisci qualcosa, come un rompicapo difficile o regole nuove.
+      Magari pieghi la testa di lato, aggrotti la fronte o ti gratti la testa.
+      Fare una domanda è il modo migliore per smettere di essere confuso.
+  emotion.disgusted:
+    label: disgustato
+    summary: Pensare «che schifo!»
+    info: |
+      Ti senti disgustato quando qualcosa ha un aspetto, un odore o un sapore proprio cattivo, come il cibo andato a male.
+      Arricci il naso, tiri fuori la lingua e ti giri dall'altra parte.
+      Il disgusto ti protegge dal mangiare cose che potrebbero farti star male.
+  emotion.embarrassed:
+    label: imbarazzato
+    summary: Sentirsi ridicolo davanti agli altri
+    info: |
+      Puoi sentirti imbarazzato quando inciampi davanti agli altri o dici una cosa per sbaglio.
+      La faccia diventa rossa, e magari vuoi nasconderla tra le mani.
+      Succede a tutti ogni tanto, e passa presto.
+  emotion.proud:
+    label: orgoglioso
+    summary: Essere contento di ciò che hai fatto
+    info: |
+      Ti senti orgoglioso quando hai fatto bene qualcosa, come imparare ad andare in bici.
+      Stai dritto, sorridi e vuoi farlo vedere a tutti.
+      Puoi essere orgoglioso anche di qualcun altro, come un fratello o un amico.
+  emotion.jealous:
+    label: geloso
+    summary: Volere quello che ha un altro
+    info: |
+      Puoi sentirti geloso quando qualcun altro riceve qualcosa che vorresti tu, come un gioco nuovo o più attenzioni.
+      Magari aggrotti la fronte, incroci le braccia e lo guardi con la coda dell'occhio.
+      Parlare di questa emozione aiuta, e aiuta anche essere contento per l'altro.
+  emotion.lonely:
+    label: solo
+    summary: Essere triste perché si è da soli
+    info: |
+      Puoi sentirti solo quando non hai nessuno con cui giocare o quando sei lontano da casa.
+      Magari te ne stai seduto in disparte e ti senti un po' triste.
+      Aiuta chiedere a qualcuno di giocare o telefonare a un amico o ai nonni.
+  emotion.grateful:
+    label: grato
+    summary: Sentirsi riconoscente
+    info: |
+      Ti senti grato quando qualcuno ti aiuta o ti regala qualcosa.
+      Sorridi e dici «grazie», e dentro senti un bel calore.
+      Pensare alle cose belle della tua giornata ti fa sentire grato.
+  emotion.hopeful:
+    label: speranzoso
+    summary: Aspettarsi che succeda qualcosa di bello
+    info: |
+      Ti senti pieno di speranza quando pensi che possa succedere qualcosa di bello, come il sole per una gita.
+      Magari sorridi un po' e non vedi l'ora.
+      La speranza ti aiuta a continuare a provarci quando le cose sono difficili.
+  emotion.worried:
+    label: preoccupato
+    summary: Pensare che possa succedere qualcosa di brutto
+    info: |
+      Puoi sentirti preoccupato prima di una verifica, quando qualcuno sta male o quando hai perso qualcosa.
+      La fronte si corruga, magari ti mordi il labbro, e il pensiero continua a tornare.
+      Raccontare a un adulto la tua preoccupazione spesso la fa sembrare più piccola.
+  emotion.frustrated:
+    label: frustrato
+    summary: Sentirsi bloccato quando qualcosa non funziona
+    info: |
+      Ti senti frustrato quando ti impegni tanto e una cosa ancora non funziona, come una cerniera difficile o un puzzle.
+      Magari digrigni i denti, stringi i pugni e vuoi lasciar perdere.
+      Fare una breve pausa e poi riprovare spesso aiuta.
+  emotion.relieved:
+    label: sollevato
+    summary: Stare meglio quando una preoccupazione è finita
+    info: |
+      Ti senti sollevato quando una cosa che ti preoccupava finisce bene, come quando ritrovi un giocattolo perso.
+      Fai un gran respiro, e il corpo si rilassa.
+      Quando si sentono sollevate, le persone dicono spesso «uff, meno male!».
+  emotion.amused:
+    label: divertito
+    summary: Trovare qualcosa buffo
+    info: |
+      Ti senti divertito quando qualcosa è buffo, come una barzelletta o una smorfia.
+      Sorridi, ridacchi o ridi forte.
+      Ridere insieme agli altri è una delle sensazioni più belle.
+  emotion.nostalgic:
+    label: nostalgico
+    summary: Ricordare con affetto il passato
+    info: |
+      Ti senti nostalgico quando ricordi momenti belli del passato, per esempio guardando vecchie foto.
+      È un'emozione felice con un pizzico di tristezza, perché quei momenti sono finiti.
+      Vecchi giocattoli, canzoni e profumi possono riportare questi ricordi.
+  emotion.curious:
+    label: curioso
+    summary: Voler scoprire di più
+    info: |
+      Ti senti curioso quando vuoi sapere come funziona qualcosa o cosa c'è dentro una scatola.
+      Ti avvicini, guardi con attenzione e fai un sacco di domande.
+      È grazie alla curiosità che scienziati ed esploratori fanno nuove scoperte.
+  emotion.confident:
+    label: sicuro di sé
+    summary: Essere sicuro di potercela fare
+    info: |
+      Ti senti sicuro di te quando credi di saper fare una cosa, come nuotare o parlare in classe.
+      Stai dritto, guardi le persone negli occhi e parli chiaro.
+      Più ti eserciti in una cosa, più ti senti sicuro.
+  emotion.anxious:
+    label: ansioso
+    summary: Sentirsi molto inquieto e teso
+    info: |
+      Puoi sentirti ansioso quando non sai cosa succederà, per esempio il primo giorno in una scuola nuova.
+      Il cuore batte forte, le mani possono sudare, e fai fatica a stare fermo.
+      Respirare piano e parlare con qualcuno di cui ti fidi aiuta molto.
+  emotion.cheerful:
+    label: allegro
+    summary: Essere di buon umore
+    info: |
+      Una persona allegra è di buon umore e sorride tanto.
+      Le giornate di sole, la musica e i buoni amici possono metterti allegria.
+      Una persona allegra spesso mette di buon umore anche tutti quelli che ha intorno.
+  emotion.melancholy:
+    label: malinconico
+    summary: Essere triste in modo quieto e pensieroso
+    info: |
+      La malinconia è una tristezza quieta e dolce, un po' come una giornata grigia di pioggia.
+      Magari stai seduto vicino alla finestra, pensi alle cose e non hai voglia di giocare.
+      Di solito passa, soprattutto quando fai qualcosa che ti piace.
+  emotion.disappointed:
+    label: deluso
+    summary: Essere triste quando le cose vanno male
+    info: |
+      Ti senti deluso quando qualcosa che aspettavi con gioia non succede, come una gita annullata.
+      Le spalle si abbassano e guardi in giù.
+      Aiuta parlarne e organizzare un'altra cosa bella.
+  emotion.content:
+    label: soddisfatto
+    summary: Essere tranquillamente felice di come vanno le cose
+    info: |
+      Ti senti soddisfatto quando sei contento di quello che hai e non ti serve nient'altro.
+      Magari lo senti dopo un buon pranzo o quando ti accoccoli con un libro.
+      È un tipo di felicità calma e dolce.
+  emotion.nervous:
+    label: agitato
+    summary: Sentirsi in agitazione prima di qualcosa di importante
+    info: |
+      Puoi sentirti agitato prima di una cosa importante, come una recita a scuola o una gara.
+      Magari hai le farfalle nello stomaco e non riesci a tenere ferme le mani o i piedi.
+      Quasi tutti sono agitati prima dei grandi momenti, e spesso passa appena cominci.
+  emotion.loving:
+    label: innamorato
+    summary: Provare amore per una persona speciale
+    info: |
+      Essere innamorati vuol dire provare un amore fortissimo per una persona speciale.
+      Nei cartoni animati chi è innamorato ha i cuoricini negli occhi e le guance rosa.
+      Proviamo amore anche per la famiglia, gli amici e i nostri animali.
+  emotion.shocked:
+    label: scioccato
+    summary: Provare una sorpresa grande e improvvisa
+    info: |
+      Ti senti scioccato quando succede qualcosa di grosso e inaspettato, come un forte schianto.
+      Resti a bocca aperta, spalanchi gli occhi e magari ti blocchi per un attimo.
+      Lo shock è più forte della sorpresa, e spesso non è una bella sensazione.
+  emotion.determined:
+    label: determinato
+    summary: Voler raggiungere un obiettivo a ogni costo
+    info: |
+      Ti senti determinato quando vuoi davvero fare una cosa e non ti arrendi.
+      Hai un'espressione seria, ti concentri e continui a provarci.
+      Essere determinati aiuta a imparare cose difficili, come allacciarsi le scarpe o nuotare.
+  emotion.shy:
+    label: timido
+    summary: Sentirsi insicuro con le persone nuove
+    info: |
+      Puoi sentirti timido quando conosci persone nuove o devi parlare davanti agli altri.
+      Magari guardi in basso, diventi un po' rosso o ti nascondi dietro un adulto.
+      La timidezza spesso diminuisce quando conosci meglio le persone.
+  emotion.guilty:
+    label: in colpa
+    summary: Stare male per aver fatto qualcosa di sbagliato
+    info: |
+      Ti senti in colpa quando sai di aver fatto qualcosa di sbagliato, come rompere una cosa e nasconderla.
+      Magari guardi in basso e non vuoi guardare nessuno.
+      Chiedere scusa e rimediare fa passare questa sensazione.
+  emotion.overwhelmed:
+    label: sopraffatto
+    summary: Sentire che è tutto troppo
+    info: |
+      Ti senti sopraffatto quando succedono troppe cose insieme, come tanto rumore, tanti compiti o tante novità.
+      Magari vuoi tenerti la testa, coprirti le orecchie o piangere.
+      Aiuta trovare un posto tranquillo e fare una cosa alla volta.
+  emotion.peaceful:
+    label: sereno
+    summary: Sentirsi quieto e tranquillo dentro
+    info: |
+      Ti senti sereno quando tutto intorno a te e dentro di te è tranquillo.
+      Magari chiudi gli occhi, ascolti gli uccelli o guardi le nuvole.
+      Stare nella natura è un buon modo per sentirsi sereni.
+  emotion.playful:
+    label: giocherellone
+    summary: Aver voglia di divertirsi e giocare
+    info: |
+      Ti senti giocherellone quando hai voglia di divertirti, fare scherzi e giocare.
+      Magari sorridi furbetto, fai l'occhiolino o fai il solletico a qualcuno.
+      Anche i cuccioli e i gattini sono molto giocherelloni.
+  emotion.serious:
+    label: serio
+    summary: Non scherzare, pensare intensamente
+    info: |
+      Hai l'aria seria quando pensi intensamente o quando sta succedendo qualcosa di importante.
+      Non sorridi e non scherzi, e la tua faccia resta ferma.
+      Gli adulti hanno spesso l'aria seria quando spiegano qualcosa di importante.
+  emotion.upset:
+    label: turbato
+    summary: Sentirsi infelice e scosso
+    info: |
+      Ti senti turbato quando è successo qualcosa di brutto o ingiusto, come un litigio con un amico.
+      Magari ti senti triste e arrabbiato insieme e hai voglia di piangere.
+      Un abbraccio e due chiacchiere con una persona gentile ti aiutano a stare meglio.
+  emotion.amazed:
+    label: stupito
+    summary: Pieno di meraviglia
+    info: |
+      Ti senti stupito quando vedi qualcosa di meraviglioso, come i fuochi d'artificio, un arcobaleno o un trucco di magia.
+      Spalanchi gli occhi, apri la bocca e magari dici «wow!».
+      Lo stupore è un tipo di sorpresa felice.
+  emotion.annoyed:
+    label: infastidito
+    summary: Sentirsi un po' arrabbiato
+    info: |
+      Ti senti infastidito quando ti dà noia una piccola cosa, come qualcuno che prende a calci la tua sedia di continuo.
+      Magari alzi gli occhi al cielo, incroci le braccia e sbuffi.
+      Dire con calma che cosa ti dà fastidio spesso risolve il problema.
+  emotion.delighted:
+    label: felicissimo
+    summary: Essere contentissimo
+    info: |
+      Ti senti felicissimo quando qualcosa ti rende davvero contento, come un regalo bellissimo.
+      Magari salti di gioia, batti le mani e sorridi da un orecchio all'altro.
+      Essere felicissimi è ancora meglio che essere contenti.
+  emotion.hopeless:
+    label: disperato
+    summary: Sentire che niente può migliorare
+    info: |
+      Puoi sentirti disperato quando pensi che niente di quello che fai servirà.
+      Magari ti accasci, ti prendi la testa tra le mani e vuoi arrenderti.
+      È importante dire a qualcuno come ti senti, perché con un aiuto le cose possono migliorare.
+  emotion.inspired:
+    label: ispirato
+    summary: Pieno di idee nuove
+    info: |
+      Ti senti ispirato quando ti viene all'improvviso un'idea fantastica e vuoi cominciare subito.
+      Nei cartoni animati, sopra la testa compare una lampadina.
+      Libri, musica, natura e altre persone possono ispirarti.
+  emotion.irritated:
+    label: irritato
+    summary: Sentirsi di cattivo umore e nervoso
+    info: |
+      Ti senti irritato quando qualcosa continua a darti fastidio, come una mosca che ronza o un maglione che pizzica.
+      Magari stringi i denti e rispondi male alle persone più facilmente.
+      Quando sei stanco o hai fame, ti irriti più in fretta.
+  emotion.joyful:
+    label: gioioso
+    summary: Pieno di grande felicità
+    info: |
+      Ti senti gioioso quando sei felice, felicissimo, per esempio a una festa o in vacanza.
+      Magari ridi, balli e vuoi abbracciare tutti.
+      La gioia è ancora più forte della felicità.
+  emotion.miserable:
+    label: abbattuto
+    summary: Sentirsi molto infelice
+    info: |
+      Ti senti abbattuto quando sei molto infelice, per esempio quando stai male o va tutto storto.
+      Ti sembra di avere una nuvola grigia di pioggia proprio sopra la testa.
+      Le cure e le parole gentili degli altri aiutano, e la sensazione passa.
+  emotion.optimistic:
+    label: ottimista
+    summary: Aspettarsi che le cose vadano bene
+    info: |
+      Una persona ottimista si aspetta che le cose vadano bene.
+      Anche quando qualcosa va storto, cerca il lato positivo e alza il pollice.
+      Essere ottimisti aiuta a provare cose nuove.
+  emotion.pessimistic:
+    label: pessimista
+    summary: Aspettarsi che le cose vadano male
+    info: |
+      Una persona pessimista si aspetta che le cose vadano male.
+      Magari dice «tanto non funzionerà mai» prima ancora di provare.
+      Ricordare le volte in cui è andata bene può aiutarti a sentirti più fiducioso.

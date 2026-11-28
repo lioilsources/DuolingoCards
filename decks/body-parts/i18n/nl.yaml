@@ -1,204 +1,353 @@
 lang: nl
 pivot: false
-title: ""
+title: Lichaamsdelen
 cards:
-  body.ankle:
-    label: ""
-    summary: ""
-    info: ""
-  body.arm:
-    label: ""
-    summary: ""
-    info: ""
-  body.back:
-    label: ""
-    summary: ""
-    info: ""
-  body.belly_button:
-    label: ""
-    summary: ""
-    info: ""
-  body.bone:
-    label: ""
-    summary: ""
-    info: ""
-  body.brain:
-    label: ""
-    summary: ""
-    info: ""
-  body.calf:
-    label: ""
-    summary: ""
-    info: ""
-  body.cheek:
-    label: ""
-    summary: ""
-    info: ""
-  body.chest:
-    label: ""
-    summary: ""
-    info: ""
-  body.chin:
-    label: ""
-    summary: ""
-    info: ""
-  body.ear:
-    label: ""
-    summary: ""
-    info: ""
-  body.elbow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eye:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyebrow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyelash:
-    label: ""
-    summary: ""
-    info: ""
-  body.finger:
-    label: ""
-    summary: ""
-    info: ""
-  body.foot:
-    label: ""
-    summary: ""
-    info: ""
-  body.forehead:
-    label: ""
-    summary: ""
-    info: ""
-  body.hair:
-    label: ""
-    summary: ""
-    info: ""
-  body.hand:
-    label: ""
-    summary: ""
-    info: ""
   body.head:
-    label: ""
-    summary: ""
-    info: ""
-  body.heart:
-    label: ""
-    summary: ""
-    info: ""
-  body.heel:
-    label: ""
-    summary: ""
-    info: ""
-  body.hip:
-    label: ""
-    summary: ""
-    info: ""
-  body.jaw:
-    label: ""
-    summary: ""
-    info: ""
-  body.kidney:
-    label: ""
-    summary: ""
-    info: ""
-  body.knee:
-    label: ""
-    summary: ""
-    info: ""
-  body.leg:
-    label: ""
-    summary: ""
-    info: ""
-  body.lip:
-    label: ""
-    summary: ""
-    info: ""
-  body.liver:
-    label: ""
-    summary: ""
-    info: ""
-  body.lung:
-    label: ""
-    summary: ""
-    info: ""
-  body.mouth:
-    label: ""
-    summary: ""
-    info: ""
-  body.muscle:
-    label: ""
-    summary: ""
-    info: ""
-  body.nail:
-    label: ""
-    summary: ""
-    info: ""
-  body.neck:
-    label: ""
-    summary: ""
-    info: ""
+    label: hoofd
+    summary: In ons hoofd zitten onze hersenen.
+    info: |
+      In je hoofd zitten je hersenen, en aan de voorkant zit je gezicht.
+      Je knikt met je hoofd om ja te zeggen en je schudt het om nee te zeggen.
+      Als je fietst of stept, beschermt een helm je hoofd.
+  body.hand:
+    label: hand
+    summary: Met onze handen houden we dingen vast.
+    info: |
+      Aan elke hand zitten vier vingers en een duim.
+      Met je handen kun je vasthouden, tekenen, bouwen en zwaaien.
+      Was je handen met zeep voor het eten en nadat je naar de wc bent geweest.
+  body.foot:
+    label: voet
+    summary: We staan op onze voeten.
+    info: |
+      Je voeten dragen je hele lichaam als je staat, loopt en springt.
+      Aan elke voet zitten vijf tenen aan de voorkant en een hiel aan de achterkant.
+      Kindervoeten groeien snel, daarom hebben kinderen vaak grotere schoenen nodig.
+  body.eye:
+    label: oog
+    summary: We kijken met onze ogen.
+    info: |
+      Met je ogen zie je kleuren, vormen en beweging.
+      Het zwarte rondje in het midden heet de pupil; in het donker wordt het groter en in fel licht kleiner.
+      Kijk nooit recht in de zon, want dat kan je ogen beschadigen.
+  body.ear:
+    label: oor
+    summary: We horen met onze oren.
+    info: |
+      Je oren vangen geluiden op en sturen ze naar je hersenen.
+      Diep in elk oor zit een klein onderdeel dat je helpt je evenwicht te bewaren.
+      Heel hard lawaai kan je gehoor beschadigen, dus hou je oren dicht als het te hard is.
   body.nose:
-    label: ""
-    summary: ""
-    info: ""
-  body.palm:
-    label: ""
-    summary: ""
-    info: ""
+    label: neus
+    summary: We ruiken met onze neus.
+    info: |
+      Door je neus adem je en ruik je.
+      Piepkleine haartjes en kleverig snot vangen er stof en bacteriën op.
+      Je reuk helpt je ook om eten te proeven; daarom smaakt eten minder als je verkouden bent.
+  body.mouth:
+    label: mond
+    summary: Met onze mond eten en praten we.
+    info: |
+      Met je mond eet, drink, praat, zing en lach je.
+      In je mond zitten je tanden en je tong.
+      Speeksel maakt je eten zacht, zodat je het makkelijk kunt doorslikken.
+  body.heart:
+    label: hart
+    summary: Het hart pompt bloed door het lichaam.
+    info: |
+      Je hart is een sterke spier, ongeveer zo groot als je vuist, en het zit in je borst.
+      Het klopt altijd, dag en nacht, en pompt bloed door je hele lichaam.
+      Als je rent of springt, klopt het sneller.
+  body.arm:
+    label: arm
+    summary: Met onze armen tillen en dragen we dingen.
+    info: |
+      Elke arm loopt van je schouder tot je hand, met je elleboog in het midden.
+      Met je armen til je, draag je, gooi je en knuffel je.
+      Klimmen en spelen maken je armspieren sterker.
+  body.leg:
+    label: been
+    summary: We lopen en rennen op onze benen.
+    info: |
+      Je benen dragen je als je loopt, rent, springt en de trap op gaat.
+      Elk been heeft een dij, een knie, een kuit en een voet.
+      Je buigt je benen bij je knieën en bij je heupen.
+  body.knee:
+    label: knie
+    summary: Met de knie kan het been buigen.
+    info: |
+      De knie is het gewricht midden in je been.
+      Daardoor kun je je been buigen om te zitten, te knielen, te springen en te fietsen.
+      Kniebeschermers beschermen hem als je skatet of stept.
+  body.elbow:
+    label: elleboog
+    summary: Met de elleboog kan de arm buigen.
+    info: |
+      De elleboog is het gewricht midden in je arm.
+      Daardoor kun je je arm buigen om te eten, je tanden te poetsen en een bal te gooien.
+      Als je je telefoonbotje aan de achterkant van je elleboog stoot, gaat je arm tintelen.
   body.shoulder:
-    label: ""
-    summary: ""
-    info: ""
-  body.skin:
-    label: ""
-    summary: ""
-    info: ""
-  body.spine:
-    label: ""
-    summary: ""
-    info: ""
+    label: schouder
+    summary: Bij de schouder zit de arm aan het lichaam vast.
+    info: |
+      Je schouder is de plek waar je arm aan je lichaam vastzit.
+      Daarmee kun je je arm in een grote cirkel rondzwaaien, verder dan met elk ander gewricht.
+      Een rugzak draag je op je schouders.
+  body.neck:
+    label: nek
+    summary: De nek houdt het hoofd omhoog.
+    info: |
+      Je nek houdt je hoofd omhoog en zorgt dat je het kunt draaien, knikken en omhoogkijken.
+      Door je hals gaat lucht naar je longen en eten naar je maag.
+      Een giraffe heeft net zoveel nekwervels als jij: zeven.
+  body.chest:
+    label: borst
+    summary: In de borst zitten het hart en de longen.
+    info: |
+      Je borst is de voorkant van je lichaam tussen je hals en je buik.
+      Daarbinnen beschermen je ribben je hart en longen.
+      Als je diep inademt, wordt je borst groter.
+  body.back:
+    label: rug
+    summary: We dragen een schooltas op onze rug.
+    info: |
+      Je rug is de hele achterkant van je lichaam, van je nek tot je billen.
+      Door het midden loopt je ruggengraat.
+      Je tas op allebei je schouders dragen en rechtop zitten is goed voor je rug.
   body.stomach:
-    label: ""
-    summary: ""
-    info: ""
-  body.temple:
-    label: ""
-    summary: ""
-    info: ""
-  body.thigh:
-    label: ""
-    summary: ""
-    info: ""
-  body.throat:
-    label: ""
-    summary: ""
-    info: ""
+    label: buik
+    summary: Als we honger hebben, rommelt onze buik.
+    info: |
+      Je buik is het zachte voorste deel van je lichaam onder je borst.
+      Daarbinnen, in je maag, wordt eten afgebroken zodat je lichaam het kan gebruiken.
+      Als je honger hebt, kan je buik rommelen.
+  body.hip:
+    label: heup
+    summary: Onze heupen zitten net onder onze taille.
+    info: |
+      Je heupen zitten aan de zijkanten van je lichaam, waar je benen eraan vastzitten.
+      Met je heupgewrichten kun je lopen, rennen, schoppen en gaan zitten.
+      Als je je handen in je zij zet, liggen ze net onder je taille.
+  body.finger:
+    label: vinger
+    summary: We wijzen met een vinger.
+    info: |
+      Aan elke hand zitten een duim en vier vingers: de wijsvinger, de middelvinger, de ringvinger en de pink.
+      Met je vingers wijs, schrijf en tel je, en pak je kleine dingen op.
+      Met je vingertoppen kun je heel goed voelen.
   body.thumb:
-    label: ""
-    summary: ""
-    info: ""
+    label: duim
+    summary: Duim omhoog betekent goed gedaan!
+    info: |
+      De duim is de korte, dikke vinger aan de zijkant van je hand.
+      Hij kan al je andere vingers aanraken, en daardoor kun je een potlood of een lepel vasthouden.
+      Een duim omhoog betekent "goed gedaan" of "oké".
   body.toe:
-    label: ""
-    summary: ""
-    info: ""
-  body.tongue:
-    label: ""
-    summary: ""
-    info: ""
-  body.tooth:
-    label: ""
-    summary: ""
-    info: ""
-  body.vein:
-    label: ""
-    summary: ""
-    info: ""
+    label: teen
+    summary: Aan elke voet hebben we vijf tenen.
+    info: |
+      Aan elke voet zitten vijf tenen, en de grote teen is de grootste.
+      Je tenen helpen je om je evenwicht te bewaren als je staat en loopt.
+      Je kunt ermee wiebelen, maar grijpen gaat lang niet zo goed als met je vingers.
   body.wrist:
-    label: ""
-    summary: ""
-    info: ""
+    label: pols
+    summary: We dragen een horloge om onze pols.
+    info: |
+      De pols verbindt je hand met je arm.
+      Daardoor kan je hand buigen, draaien en zwaaien.
+      Veel mensen dragen een horloge om hun pols.
+  body.ankle:
+    label: enkel
+    summary: De enkel verbindt de voet met het been.
+    info: |
+      De enkel verbindt je voet met je been.
+      Daardoor kan je voet strekken, buigen en draaien, zodat je over hobbelige grond kunt lopen.
+      Als je je enkel verzwikt, kan hij opzwellen en pijn doen.
+  body.heel:
+    label: hiel
+    summary: De hiel zit achter aan de voet.
+    info: |
+      De hiel is het ronde achterste deel van je voet.
+      Als je loopt, raakt je hiel meestal als eerste de grond.
+      Net daarboven zit een sterke pees, de achillespees.
+  body.palm:
+    label: handpalm
+    summary: We klappen met onze handpalmen.
+    info: |
+      De handpalm is de binnenkant van je hand.
+      De lijnen en plooien erin helpen je hand om te buigen en te grijpen.
+      Met je handpalmen klap je, geef je een high five en zwaai je.
+  body.forehead:
+    label: voorhoofd
+    summary: Ons voorhoofd zit boven onze wenkbrauwen.
+    info: |
+      Je voorhoofd is het deel van je gezicht boven je wenkbrauwen en onder je haar.
+      Als je diep nadenkt of je zorgen maakt, krijg je er rimpels in.
+      Een volwassene voelt soms aan je voorhoofd of je koorts hebt.
+  body.chin:
+    label: kin
+    summary: Onze kin zit onder onze mond.
+    info: |
+      Je kin is de onderkant van je gezicht, onder je onderlip.
+      Het is de voorkant van je onderkaak.
+      Als je nadenkt, leun je misschien met je kin op je hand.
+  body.cheek:
+    label: wang
+    summary: Als we het koud hebben, worden onze wangen roze.
+    info: |
+      Je wangen zijn de zachte zijkanten van je gezicht onder je ogen.
+      Als je lacht worden ze bol, en als je het koud hebt of verlegen bent, kunnen ze roze worden.
+      Je kunt ze opblazen met lucht, net een ballon.
+  body.tongue:
+    label: tong
+    summary: We proeven eten met onze tong.
+    info: |
+      Je tong is een sterke spier in je mond.
+      Hij proeft zoet, zout, zuur en bitter, en hij helpt je praten en slikken.
+      Hij zit vol piepkleine bultjes met je smaakpapillen erin.
+  body.tooth:
+    label: tand
+    summary: We bijten en kauwen met onze tanden.
+    info: |
+      Met je tanden bijt en kauw je je eten.
+      Kinderen hebben 20 melktanden, die uitvallen en plaatsmaken voor blijvende tanden.
+      Poets je tanden twee keer per dag, dan blijven ze gezond.
+  body.lip:
+    label: lippen
+    summary: We lachen met onze lippen.
+    info: |
+      Je lippen zijn de zachte, roze randen van je mond.
+      Ze helpen je praten, eten, fluiten en lachen, en je geeft er kusjes mee.
+      Bij koud, winderig weer kunnen ze droog worden en springen.
+  body.eyebrow:
+    label: wenkbrauw
+    summary: Onze wenkbrauwen zitten boven onze ogen.
+    info: |
+      Je wenkbrauwen zijn de streepjes haar boven je ogen.
+      Ze helpen te voorkomen dat zweet en regen in je ogen lopen.
+      Ze laten ook gevoelens zien: ze gaan omhoog als je verbaasd bent en omlaag als je boos bent.
+  body.hair:
+    label: haar
+    summary: Op ons hoofd groeit haar.
+    info: |
+      Er groeit haar op je hoofd en op bijna je hele lichaam, maar niet op je handpalmen of je voetzolen.
+      Het houdt je hoofd warm en beschermt het tegen de zon.
+      Haar blijft altijd groeien, daarom gaan we naar de kapper.
+  body.nail:
+    label: nagel
+    summary: Aan onze vingers en tenen groeien nagels.
+    info: |
+      Nagels zijn harde plaatjes aan de uiteinden van je vingers en tenen.
+      Ze beschermen je vingertoppen en helpen je krabben en dingen oppakken.
+      Ze blijven groeien, dus moeten ze geknipt worden, en vingernagels groeien sneller dan teennagels.
+  body.brain:
+    label: hersenen
+    summary: We denken met onze hersenen.
+    info: |
+      Je hersenen zitten in je hoofd, beschermd door je schedel.
+      Ze sturen alles wat je doet: denken, bewegen, voelen en onthouden.
+      Zelfs als je slaapt, werken ze gewoon door.
+  body.lung:
+    label: longen
+    summary: We ademen met onze longen.
+    info: |
+      Je hebt twee longen in je borst, aan elke kant van je hart één.
+      Als je inademt, vullen ze zich met lucht en nemen ze zuurstof op, die je lichaam nodig heeft.
+      Als je uitademt, duwen ze de gebruikte lucht naar buiten.
+  body.liver:
+    label: lever
+    summary: De lever helpt ons eten te verteren.
+    info: |
+      De lever is een groot, roodbruin orgaan aan de rechterkant van je buik, onder je ribben.
+      Hij helpt je eten te verteren en haalt schadelijke stoffen uit je bloed.
+      Het is het grootste orgaan binnen in je lichaam.
+  body.kidney:
+    label: nier
+    summary: De nieren maken ons bloed schoon.
+    info: |
+      Je hebt twee nieren in de vorm van een boon, aan de kant van je rug, net onder je ribben.
+      Ze maken je bloed schoon en maken van afval en extra water plas.
+      Genoeg water drinken helpt ze goed te werken.
+  body.spine:
+    label: ruggengraat
+    summary: De ruggengraat houdt onze rug recht.
+    info: |
+      Je ruggengraat is een lange rij kleine botjes, wervels genoemd, die door het midden van je rug loopt.
+      Hij houdt je rechtop en zorgt dat je kunt buigen en draaien.
+      Hij beschermt ook het ruggenmerg, dat berichten tussen je hersenen en je lichaam doorgeeft.
+  body.bone:
+    label: bot
+    summary: Botten houden ons lichaam overeind.
+    info: |
+      Botten zijn hard en sterk, en samen vormen ze je skelet.
+      Een volwassene heeft 206 botten.
+      Melk, kaas en veel rondrennen helpen je botten sterk te houden.
+  body.muscle:
+    label: spier
+    summary: Spieren helpen ons bewegen.
+    info: |
+      Spieren trekken aan je botten, zodat je beweegt.
+      Je hebt meer dan 600 spieren in je lichaam.
+      Sporten en spelen maken je spieren sterker.
+  body.skin:
+    label: huid
+    summary: Huid bedekt ons hele lichaam.
+    info: |
+      Je huid bedekt je hele lichaam en is je grootste orgaan.
+      Hij houdt bacteriën en water buiten en laat je aanraking, warmte en kou voelen.
+      Zonnebrandcrème beschermt hem tegen verbranden.
+  body.throat:
+    label: keel
+    summary: We slikken eten door onze keel.
+    info: |
+      Je keel is de doorgang in je hals, achter je mond.
+      Eten en drinken gaan erdoor naar je maag, en lucht gaat erdoor naar je longen.
+      Als je verkouden bent, kan je keel pijn doen.
+  body.calf:
+    label: kuit
+    summary: De kuit is de achterkant van het onderbeen.
+    info: |
+      De kuit is het zachte, gespierde achterste deel van je been, onder je knie.
+      De kuitspieren tillen je hiel op, zodat je kunt lopen, springen en op je tenen staan.
+  body.thigh:
+    label: dij
+    summary: De dij is het bovenste deel van het been.
+    info: |
+      De dij is het bovenste deel van je been, tussen je heup en je knie.
+      Daarbinnen zit het dijbeen, het langste bot van je lichaam.
+      Met de sterke spieren van je dij kun je een bal trappen, klimmen en fietsen.
+  body.belly_button:
+    label: navel
+    summary: De navel zit midden op de buik.
+    info: |
+      De navel is het kuiltje of bultje midden op je buik.
+      Voordat je geboren werd, zat daar een navelstreng die je met je mama verbond en je voeding bracht.
+      Na je geboorte is de navelstreng doorgeknipt, en de navel is wat er over is.
+  body.temple:
+    label: slaap
+    summary: De slapen zitten aan de zijkanten van het hoofd.
+    info: |
+      Je slapen zijn de platte stukjes aan beide kanten van je hoofd, tussen je ogen en je oren.
+      Als je kauwt, voel je onder je slaap een spier bewegen.
+      Het bot is daar dun, nog een reden om een helm te dragen.
+  body.jaw:
+    label: kaak
+    summary: De kaak beweegt als we kauwen.
+    info: |
+      Je kaken zijn de botten waarin je tanden zitten.
+      De onderkaak is het enige bot in je hoofd dat kan bewegen.
+      Hij beweegt op, neer en heen en weer als je kauwt en praat.
+  body.eyelash:
+    label: wimper
+    summary: Wimpers beschermen onze ogen.
+    info: |
+      Wimpers zijn de korte, gekrulde haartjes aan de randen van je oogleden.
+      Ze helpen stof, zand en kleine insecten uit je ogen te houden.
+      Als er iets dicht bij je oog komt, knipperen je oogleden dicht om het te beschermen.
+  body.vein:
+    label: ader
+    summary: Aders brengen bloed terug naar het hart.
+    info: |
+      Aders zijn buisjes die bloed terug naar je hart brengen.
+      Op je pols of aan de binnenkant van je elleboog zie je ze vaak als dunne blauwe lijntjes onder je huid.
+      Het bloed erin is eigenlijk donkerrood; het lijkt alleen blauw door de huid heen.
