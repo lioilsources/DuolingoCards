@@ -557,25 +557,25 @@ class AppLocalizationsEl extends AppLocalizations {
   String get langZhCN => 'Κινεζικά';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Όλες οι τράπουλες';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Κάθε τράπουλα, και όσες προστεθούν αργότερα';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Έχεις ήδη $count τράπουλες, τις αφαιρέσαμε από την τιμή',
+      one: 'Έχεις ήδη 1 τράπουλα, την αφαιρέσαμε από την τιμή',
     );
     return '$_temp0';
   }
 
   @override
   String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+      'Η αγορά ξεκλειδώνει όλες τις τράπουλες, και όσες προστεθούν αργότερα, σε κάθε γλώσσα και κάθε στυλ. Αυτός ο συνδυασμός θα προστεθεί στην αρχική σου οθόνη.';
 
   @override
   String get langBg => 'Βουλγαρικά';

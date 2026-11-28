@@ -539,25 +539,24 @@ class AppLocalizationsKo extends AppLocalizations {
   String get langZhCN => '중국어';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => '모든 덱';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => '나중에 추가되는 덱까지 모두';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: '이미 덱 $count개를 갖고 있어 그만큼 빼 드렸어요',
     );
     return '$_temp0';
   }
 
   @override
   String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+      '구매하면 나중에 추가되는 덱까지 모든 덱이 모든 언어와 스타일로 열려요. 이 조합은 홈 화면에 추가돼요.';
 
   @override
   String get langBg => '불가리아어';

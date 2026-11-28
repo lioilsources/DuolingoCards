@@ -555,25 +555,26 @@ class AppLocalizationsPt extends AppLocalizations {
   String get langZhCN => 'Chinês';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Todos os baralhos';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle =>
+      'Cada baralho, inclusive os que forem adicionados depois';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Você já tem $count baralhos, descontamos o valor',
+      one: 'Você já tem 1 baralho, descontamos o valor',
     );
     return '$_temp0';
   }
 
   @override
   String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+      'A compra libera todos os baralhos, inclusive os adicionados depois, em todos os idiomas e estilos. Esta combinação será adicionada à sua tela inicial.';
 
   @override
   String get langBg => 'Búlgaro';
@@ -1166,25 +1167,26 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   String get langZhCN => 'Chinês';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Todos os baralhos';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle =>
+      'Todos os baralhos, incluindo os que forem adicionados mais tarde';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Já tens $count baralhos, descontámos o valor',
+      one: 'Já tens 1 baralho, descontámos o valor',
     );
     return '$_temp0';
   }
 
   @override
   String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+      'A compra desbloqueia todos os baralhos, incluindo os adicionados mais tarde, em todas as línguas e estilos. Esta combinação será adicionada ao teu ecrã inicial.';
 
   @override
   String get langBg => 'Búlgaro';

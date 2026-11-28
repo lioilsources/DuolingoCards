@@ -551,25 +551,25 @@ class AppLocalizationsTr extends AppLocalizations {
   String get langZhCN => 'Çince';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Tüm desteler';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Sonradan eklenenler dahil her deste';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Zaten $count desten var, fiyattan düştük',
+      one: 'Zaten 1 desten var, fiyattan düştük',
     );
     return '$_temp0';
   }
 
   @override
   String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+      'Satın alma, sonradan eklenenler dahil tüm destelerin kilidini her dilde ve her stilde açar. Bu kombinasyon ana ekranına eklenecek.';
 
   @override
   String get langBg => 'Bulgarca';

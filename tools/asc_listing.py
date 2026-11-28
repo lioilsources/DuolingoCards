@@ -4,7 +4,8 @@ App Store Connect.
 
     python3 tools/asc_listing.py promo                 # promotional text, live version
     python3 tools/asc_listing.py version 2.3.4 --build 37   # create the next version
-    python3 tools/asc_listing.py text                  # subtitle + keywords, version in prep
+    python3 tools/asc_listing.py text                  # subtitle, keywords, description,
+                                                       # what's new — version in prep
     python3 tools/asc_listing.py screenshots [ja ko]   # replace screenshot sets, version in prep
 
 Every command prints what it would change and changes nothing until it is
@@ -17,8 +18,15 @@ every metadata write). The key is read from its file, never printed:
 
 (defaults are that key's id, issuer and location).
 
-Only locales the listing already has are touched; adding one means writing its
-description too, which this does not do.
+`text` reads, per locale, fastlane/metadata/<locale>/:
+    subtitle.txt       → appInfoLocalizations.subtitle
+    keywords.txt       → appStoreVersionLocalizations.keywords
+    description.txt    → appStoreVersionLocalizations.description
+    release_notes.txt  → appStoreVersionLocalizations.whatsNew
+A missing file leaves that field alone.
+
+Only locales the listing already has are touched; this never creates a
+localization.
 """
 import base64
 import hashlib
@@ -43,7 +51,7 @@ KEY_ID = os.environ.get("ASC_KEY_ID", "YBT496SW43")
 ISSUER = os.environ.get("ASC_ISSUER", "edeaacd0-9ce8-4fae-91b7-e451efabc799")
 KEY_PATH = pathlib.Path(os.environ.get(
     "ASC_KEY_PATH",
-    pathlib.Path.home() / "Dev/Distribution/Apple/_Keys" / f"AuthKey_{KEY_ID}.p8"))
+    pathlib.Path.home() / "Dev/GitHub/Distribution/Apple/_Keys" / f"AuthKey_{KEY_ID}.p8"))
 
 # Screenshot folder (the app's UI language) → the listing locales it serves.
 LOCALES = {
@@ -181,8 +189,11 @@ def cmd_text(apply, _args):
     v = version_in_prep(aid)
     n = 0
     for loc, obj in sorted(version_locs(v["id"]).items()):
-        n += patch_field("appStoreVersionLocalizations", obj, "keywords",
-                         read_meta(loc, "keywords.txt"), apply)
+        for field, name in (("keywords", "keywords.txt"),
+                            ("description", "description.txt"),
+                            ("whatsNew", "release_notes.txt")):
+            n += patch_field("appStoreVersionLocalizations", obj, field,
+                             read_meta(loc, name), apply)
     # The subtitle lives on the app info, which is editable only while a
     # version is in preparation (the live one is READY_FOR_SALE).
     infos = [i for i in call("GET", f"apps/{aid}/appInfos")["data"]

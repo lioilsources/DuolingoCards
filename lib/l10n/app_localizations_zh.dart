@@ -538,25 +538,24 @@ class AppLocalizationsZh extends AppLocalizations {
   String get langZhCN => '中文';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => '全部卡组';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => '所有卡组，包括以后新增的';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: '你已拥有 $count 套卡组，已为你抵扣',
     );
     return '$_temp0';
   }
 
   @override
   String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+      '购买后即可解锁所有卡组（包括以后新增的），支持所有语言和风格。此组合将添加到你的主屏幕。';
 
   @override
   String get langBg => '保加利亚语';
@@ -1132,25 +1131,23 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get langZhCN => '中文';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => '全部卡組';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => '所有卡組，包括日後新增的';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: '你已擁有 $count 套卡組，已為你折抵',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote =>
-      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote => '購買後即可解鎖所有卡組（包括日後新增的），支援所有語言和風格。此組合將加入你的主畫面。';
 
   @override
   String get langBg => '保加利亞文';

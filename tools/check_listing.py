@@ -31,7 +31,7 @@ def words(text):
 
 def main():
     problems = []
-    locales = sorted(d for d in META.iterdir() if d.is_dir())
+    locales = sorted(d for d in META.iterdir() if d.is_dir() and d.name != "android")
     for loc in locales:
         fields = {}
         for name, limit in LIMITS.items():
