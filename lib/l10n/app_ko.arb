@@ -1,27 +1,21 @@
 {
   "@@locale": "ko",
-
   "appTitle": "Lexify",
-
   "homeStoreTooltip": "덱 스토어",
   "homeEmptyTitle": "아직 덱이 없어요",
   "homeReorderHint": "덱을 길게 누른 채 끌어서 순서를 바꾸세요",
   "homeBrowseStore": "덱 스토어 둘러보기",
   "homeDownloadingDecks": "덱을 준비하는 중…",
-
   "badgeFree": "무료",
   "badgeUnlocked": "잠금 해제됨",
   "badgePurchased": "구입함",
   "badgeNew": "신규",
   "badgePaidDeck": "유료 덱",
-
   "tileCardsAndPair": "카드 {count, plural, other{{count}장}} · {l1} → {l2}",
   "tileCardsAndLanguages": "카드 {cards, plural, other{{cards}장}} · {langs, plural, other{{langs}개 언어}}",
-
   "legendKnown": "알아요 {count}",
   "legendLearning": "학습 중 {count}",
   "legendUnknown": "몰라요 {count}",
-
   "storeTitle": "덱 스토어",
   "storeRestorePurchases": "구입 항목 복원",
   "storeSearchHint": "덱 검색…",
@@ -29,7 +23,6 @@
   "storeNoDecks": "이용할 수 있는 덱이 없어요.",
   "storeNothingFound": "검색 결과가 없어요.",
   "retry": "다시 시도",
-
   "buy": "구입",
   "buyFor": "{price}에 구입",
   "add": "추가",
@@ -39,22 +32,18 @@
   "next": "다음",
   "study": "학습하기",
   "download": "다운로드",
-
   "confirmLanguagesLabel": "언어",
   "styleSectionTitle": "이미지 스타일",
   "confirmBuyNote": "구입하면 덱 전체가 잠금 해제돼요. 모든 언어와 모든 스타일을 쓸 수 있어요. 이 조합은 홈 화면에 추가돼요.",
   "confirmAddNote": "이 조합은 홈 화면에 추가돼요. 다른 언어나 스타일은 언제든지 추가할 수 있어요.",
-
   "purchaseFailedToStart": "구입을 시작할 수 없어요.",
   "addedToHome": "홈 화면에 추가했어요.",
   "downloadFailed": "다운로드에 실패했어요. 다시 시도해 주세요.",
   "deckNotPurchased": "아직 구입하지 않은 덱이에요.",
   "downloading": "다운로드 중… {percent}%",
   "activeCount": "{count, plural, other{{count}개 사용 중}}",
-
   "pickerIKnow": "알아요",
   "pickerLearning": "학습 중",
-
   "reportIssue": "문제 신고",
   "issueTranslation": "번역",
   "issueImage": "이미지",
@@ -72,12 +61,10 @@
   "feedbackBodyStyle": "스타일: {style}",
   "feedbackBodyIssue": "문제 유형: {issue}",
   "feedbackClipboardTo": "받는 사람: {email}",
-
   "pronounce": "발음 듣기",
   "installVoice": "음성 설치",
   "noVoiceInstalled": "'{lang}' 음성이 설치되어 있지 않아요. 설정 → 손쉬운 사용 → 말하기 콘텐츠 → 음성에서 추가한 다음 다시 시도해 주세요.",
   "playPronunciation": "발음 재생",
-
   "swipeNext": "다음",
   "swipeBack": "뒤로",
   "showTranslation": "번역 보기",
@@ -85,7 +72,6 @@
   "noCards": "카드 없음",
   "deckHasNoCards": "이 덱에는 카드가 없어요.",
   "flashcards": "플래시카드",
-
   "stylePhoto": "사진",
   "stylePhotoDesc": "선명한 사진, 실제와 가장 비슷해요",
   "styleInk": "붓과 먹",
@@ -116,7 +102,6 @@
   "styleMuchaDesc": "금빛 장식이 있는 아르누보",
   "styleVanGogh": "반 고흐",
   "styleVanGoghDesc": "소용돌이치는 후기 인상주의 붓 터치",
-
   "langAr": "아랍어",
   "langCs": "체코어",
   "langDe": "독일어",
@@ -134,9 +119,11 @@
   "langTr": "튀르키예어",
   "langVi": "베트남어",
   "langZhCN": "중국어",
-
   "allDecksTitle": "All decks",
   "allDecksSubtitle": "Every deck, including ones added later",
   "allDecksCredited": "{count, plural, =1{You already own 1 deck, we've credited it} other{You already own {count} decks, we've credited them}}",
-  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen."
+  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.",
+  "settingsTitle": "설정",
+  "statsToggle": "익명 사용 통계",
+  "statsToggleSubtitle": "앱 개선에 도움이 됩니다. 계정, 식별자, 입력한 내용은 포함되지 않습니다. 끄면 아직 보내지 않은 데이터도 삭제됩니다."
 }

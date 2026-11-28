@@ -140,7 +140,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get styleSectionTitle => '画像スタイル';
 
   @override
-  String get confirmBuyNote => '購入するとデッキ全体が解放されます。すべての言語とすべてのスタイルが使えます。この組み合わせはホーム画面に追加されます。';
+  String get confirmBuyNote =>
+      '購入するとデッキ全体が解放されます。すべての言語とすべてのスタイルが使えます。この組み合わせはホーム画面に追加されます。';
 
   @override
   String get confirmAddNote => 'この組み合わせはホーム画面に追加されます。ほかの言語やスタイルはいつでも追加できます。';
@@ -441,5 +442,16 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get settingsTitle => '設定';
+
+  @override
+  String get statsToggle => '匿名の利用統計';
+
+  @override
+  String get statsToggleSubtitle =>
+      'アプリの改善に役立ちます。アカウントも識別子も、入力した内容も含みません。オフにすると未送信の分も削除されます。';
 }

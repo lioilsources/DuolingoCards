@@ -143,10 +143,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get styleSectionTitle => 'Image style';
 
   @override
-  String get confirmBuyNote => 'Buying unlocks the whole deck — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyNote =>
+      'Buying unlocks the whole deck — every language and every style. This combination will be added to your home screen.';
 
   @override
-  String get confirmAddNote => 'This combination will be added to your home screen. You can add another language or style at any time.';
+  String get confirmAddNote =>
+      'This combination will be added to your home screen. You can add another language or style at any time.';
 
   @override
   String get purchaseFailedToStart => 'The purchase could not be started.';
@@ -445,5 +447,16 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get statsToggle => 'Anonymous usage statistics';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Helps improve the app. No account, no identifier, nothing you type. Switching off deletes what has not been sent yet.';
 }

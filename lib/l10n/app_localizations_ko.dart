@@ -140,7 +140,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get styleSectionTitle => '이미지 스타일';
 
   @override
-  String get confirmBuyNote => '구입하면 덱 전체가 잠금 해제돼요. 모든 언어와 모든 스타일을 쓸 수 있어요. 이 조합은 홈 화면에 추가돼요.';
+  String get confirmBuyNote =>
+      '구입하면 덱 전체가 잠금 해제돼요. 모든 언어와 모든 스타일을 쓸 수 있어요. 이 조합은 홈 화면에 추가돼요.';
 
   @override
   String get confirmAddNote => '이 조합은 홈 화면에 추가돼요. 다른 언어나 스타일은 언제든지 추가할 수 있어요.';
@@ -441,5 +442,16 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get settingsTitle => '설정';
+
+  @override
+  String get statsToggle => '익명 사용 통계';
+
+  @override
+  String get statsToggleSubtitle =>
+      '앱 개선에 도움이 됩니다. 계정, 식별자, 입력한 내용은 포함되지 않습니다. 끄면 아직 보내지 않은 데이터도 삭제됩니다.';
 }

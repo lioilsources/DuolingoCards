@@ -146,10 +146,12 @@ class AppLocalizationsCs extends AppLocalizations {
   String get styleSectionTitle => 'Styl obrázků';
 
   @override
-  String get confirmBuyNote => 'Nákup odemkne celý balíček — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
+  String get confirmBuyNote =>
+      'Nákup odemkne celý balíček — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
 
   @override
-  String get confirmAddNote => 'Tahle kombinace se přidá na domovskou obrazovku. Kdykoli později můžeš přidat další jazyk nebo styl.';
+  String get confirmAddNote =>
+      'Tahle kombinace se přidá na domovskou obrazovku. Kdykoli později můžeš přidat další jazyk nebo styl.';
 
   @override
   String get purchaseFailedToStart => 'Nákup se nepodařilo zahájit.';
@@ -450,5 +452,16 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Nákup odemkne všechny balíčky, i ty přidané později — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
+  String get confirmBuyAllNote =>
+      'Nákup odemkne všechny balíčky, i ty přidané později — všechny jazyky i styly. Tahle kombinace se přidá na domovskou obrazovku.';
+
+  @override
+  String get settingsTitle => 'Nastavení';
+
+  @override
+  String get statsToggle => 'Anonymní statistiky používání';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Pomáhají appku zlepšovat. Žádný účet, žádný identifikátor, nic z toho, co napíšete. Vypnutím se smaže i to, co ještě nebylo odesláno.';
 }

@@ -146,10 +146,12 @@ class AppLocalizationsHe extends AppLocalizations {
   String get styleSectionTitle => 'סגנון תמונות';
 
   @override
-  String get confirmBuyNote => 'הקנייה פותחת את כל החפיסה — כל השפות וכל הסגנונות. השילוב הזה יתווסף למסך הבית שלך.';
+  String get confirmBuyNote =>
+      'הקנייה פותחת את כל החפיסה — כל השפות וכל הסגנונות. השילוב הזה יתווסף למסך הבית שלך.';
 
   @override
-  String get confirmAddNote => 'השילוב הזה יתווסף למסך הבית שלך. אפשר להוסיף שפה או סגנון נוספים בכל עת.';
+  String get confirmAddNote =>
+      'השילוב הזה יתווסף למסך הבית שלך. אפשר להוסיף שפה או סגנון נוספים בכל עת.';
 
   @override
   String get purchaseFailedToStart => 'לא ניתן להתחיל את הרכישה.';
@@ -449,5 +451,16 @@ class AppLocalizationsHe extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get settingsTitle => 'הגדרות';
+
+  @override
+  String get statsToggle => 'סטטיסטיקות שימוש אנונימיות';
+
+  @override
+  String get statsToggleSubtitle =>
+      'עוזרות לשפר את האפליקציה. בלי חשבון, בלי מזהה, בלי שום דבר שאתם מקלידים. כיבוי מוחק גם את מה שעוד לא נשלח.';
 }

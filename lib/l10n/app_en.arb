@@ -1,14 +1,11 @@
 {
   "@@locale": "en",
-
   "appTitle": "Lexify",
-
   "homeStoreTooltip": "Deck Store",
   "homeEmptyTitle": "No decks yet",
   "homeReorderHint": "Long-press a deck and drag it to reorder",
   "homeBrowseStore": "Browse the Deck Store",
   "homeDownloadingDecks": "Getting your decks ready…",
-
   "badgeFree": "Free",
   "badgeUnlocked": "Unlocked",
   "badgePurchased": "Purchased",
@@ -17,44 +14,80 @@
     "description": "Store tile badge on a deck published in the last 14 days."
   },
   "badgePaidDeck": "Paid deck",
-
   "tileCardsAndPair": "{count, plural, =1{1 card} other{{count} cards}} · {l1} → {l2}",
   "@tileCardsAndPair": {
     "description": "Home tile subtitle: card count and the language pair as upper-case codes.",
     "placeholders": {
-      "count": {"type": "int"},
-      "l1": {"type": "String"},
-      "l2": {"type": "String"}
+      "count": {
+        "type": "int"
+      },
+      "l1": {
+        "type": "String"
+      },
+      "l2": {
+        "type": "String"
+      }
     }
   },
   "tileCardsAndLanguages": "{cards, plural, =1{1 card} other{{cards} cards}} · {langs, plural, =1{1 language} other{{langs} languages}}",
   "@tileCardsAndLanguages": {
     "description": "Store list subtitle.",
     "placeholders": {
-      "cards": {"type": "int"},
-      "langs": {"type": "int"}
+      "cards": {
+        "type": "int"
+      },
+      "langs": {
+        "type": "int"
+      }
     }
   },
-
   "legendKnown": "{count} known",
-  "@legendKnown": {"placeholders": {"count": {"type": "int"}}},
+  "@legendKnown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "legendLearning": "{count} learning",
-  "@legendLearning": {"placeholders": {"count": {"type": "int"}}},
+  "@legendLearning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "legendUnknown": "{count} unknown",
-  "@legendUnknown": {"placeholders": {"count": {"type": "int"}}},
-
+  "@legendUnknown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "storeTitle": "Deck Store",
   "storeRestorePurchases": "Restore Purchases",
   "storeSearchHint": "Search decks…",
   "storeLoadError": "Could not load decks: {error}",
-  "@storeLoadError": {"placeholders": {"error": {"type": "String"}}},
+  "@storeLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "storeNoDecks": "No decks available.",
   "storeNothingFound": "Nothing found.",
   "retry": "Retry",
-
   "buy": "Buy",
   "buyFor": "Buy for {price}",
-  "@buyFor": {"placeholders": {"price": {"type": "String"}}},
+  "@buyFor": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
   "add": "Add",
   "addFree": "Add for free",
   "back": "Back",
@@ -62,27 +95,33 @@
   "next": "Next",
   "study": "Study",
   "download": "Download",
-
   "confirmLanguagesLabel": "Languages",
   "styleSectionTitle": "Image style",
   "confirmBuyNote": "Buying unlocks the whole deck — every language and every style. This combination will be added to your home screen.",
   "confirmAddNote": "This combination will be added to your home screen. You can add another language or style at any time.",
-
   "purchaseFailedToStart": "The purchase could not be started.",
   "addedToHome": "Added to your home screen.",
   "downloadFailed": "Download failed. Please try again.",
   "deckNotPurchased": "This deck has not been purchased.",
   "downloading": "Downloading… {percent}%",
-  "@downloading": {"placeholders": {"percent": {"type": "int"}}},
+  "@downloading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "activeCount": "{count, plural, =1{1 active} other{{count} active}}",
   "@activeCount": {
     "description": "Badge: how many language/style combinations of this deck are on the home screen.",
-    "placeholders": {"count": {"type": "int"}}
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
-
   "pickerIKnow": "I know",
   "pickerLearning": "Learning",
-
   "reportIssue": "Report a problem",
   "issueTranslation": "Translation",
   "issueImage": "Image",
@@ -92,30 +131,103 @@
   "feedbackCommentHint": "What is wrong? (optional)",
   "feedbackSend": "Send by e-mail",
   "feedbackNoMailApp": "No e-mail app is available. The report was copied to the clipboard — please send it to {email}.",
-  "@feedbackNoMailApp": {"placeholders": {"email": {"type": "String"}}},
+  "@feedbackNoMailApp": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackSubject": "[Lexify] Card problem {key} ({slug})",
-  "@feedbackSubject": {"placeholders": {"key": {"type": "String"}, "slug": {"type": "String"}}},
+  "@feedbackSubject": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "slug": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackBodyDeck": "Deck: {slug} v{version} ({title})",
-  "@feedbackBodyDeck": {"placeholders": {"slug": {"type": "String"}, "version": {"type": "String"}, "title": {"type": "String"}}},
+  "@feedbackBodyDeck": {
+    "placeholders": {
+      "slug": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackBodyCard": "Card: {key}",
-  "@feedbackBodyCard": {"placeholders": {"key": {"type": "String"}}},
+  "@feedbackBodyCard": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackBodyLanguages": "Languages: {l1} → {l2}",
-  "@feedbackBodyLanguages": {"placeholders": {"l1": {"type": "String"}, "l2": {"type": "String"}}},
+  "@feedbackBodyLanguages": {
+    "placeholders": {
+      "l1": {
+        "type": "String"
+      },
+      "l2": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackBodyShown": "Shown: {foreign} / {native}",
-  "@feedbackBodyShown": {"placeholders": {"foreign": {"type": "String"}, "native": {"type": "String"}}},
+  "@feedbackBodyShown": {
+    "placeholders": {
+      "foreign": {
+        "type": "String"
+      },
+      "native": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackBodyStyle": "Style: {style}",
-  "@feedbackBodyStyle": {"placeholders": {"style": {"type": "String"}}},
+  "@feedbackBodyStyle": {
+    "placeholders": {
+      "style": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackBodyIssue": "Issue type: {issue}",
-  "@feedbackBodyIssue": {"placeholders": {"issue": {"type": "String"}}},
+  "@feedbackBodyIssue": {
+    "placeholders": {
+      "issue": {
+        "type": "String"
+      }
+    }
+  },
   "feedbackClipboardTo": "To: {email}",
-  "@feedbackClipboardTo": {"placeholders": {"email": {"type": "String"}}},
-
+  "@feedbackClipboardTo": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
   "pronounce": "Pronounce",
   "installVoice": "Install voice",
   "noVoiceInstalled": "No voice for \"{lang}\" is installed. Add one in Settings → Accessibility → Spoken Content → Voices, then try again.",
-  "@noVoiceInstalled": {"placeholders": {"lang": {"type": "String"}}},
+  "@noVoiceInstalled": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
   "playPronunciation": "Play pronunciation",
-
   "swipeNext": "NEXT",
   "swipeBack": "BACK",
   "showTranslation": "Show translation",
@@ -123,7 +235,6 @@
   "noCards": "No cards",
   "deckHasNoCards": "This deck has no cards.",
   "flashcards": "Flashcards",
-
   "stylePhoto": "Photo",
   "stylePhotoDesc": "Sharp photograph, closest to real life",
   "styleInk": "Brush and ink",
@@ -154,7 +265,6 @@
   "styleMuchaDesc": "Ornamental art nouveau with gold accents",
   "styleVanGogh": "Van Gogh",
   "styleVanGoghDesc": "Post-impressionist swirling strokes",
-
   "langAr": "Arabic",
   "langCs": "Czech",
   "langDe": "German",
@@ -172,14 +282,25 @@
   "langTr": "Turkish",
   "langVi": "Vietnamese",
   "langZhCN": "Chinese",
-
   "allDecksTitle": "All decks",
-  "@allDecksTitle": {"description": "Bundle offer on a paid deck's page: one purchase unlocks every paid deck."},
+  "@allDecksTitle": {
+    "description": "Bundle offer on a paid deck's page: one purchase unlocks every paid deck."
+  },
   "allDecksSubtitle": "Every deck, including ones added later",
   "allDecksCredited": "{count, plural, =1{You already own 1 deck, we've credited it} other{You already own {count} decks, we've credited them}}",
   "@allDecksCredited": {
     "description": "Under the All decks price when earlier single-deck purchases lowered it.",
-    "placeholders": {"count": {"type": "int"}}
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
-  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen."
+  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.",
+  "settingsTitle": "Settings",
+  "statsToggle": "Anonymous usage statistics",
+  "statsToggleSubtitle": "Helps improve the app. No account, no identifier, nothing you type. Switching off deletes what has not been sent yet.",
+  "@statsToggleSubtitle": {
+    "description": "Under the anonymous statistics switch in settings. Shown only on iOS, macOS and desktop builds that measure."
+  }
 }

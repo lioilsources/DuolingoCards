@@ -1,27 +1,21 @@
 {
   "@@locale": "ja",
-
   "appTitle": "Lexify",
-
   "homeStoreTooltip": "デッキストア",
   "homeEmptyTitle": "まだデッキがありません",
   "homeReorderHint": "デッキを長押ししてドラッグすると並べ替えられます",
   "homeBrowseStore": "デッキストアを見る",
   "homeDownloadingDecks": "デッキを準備しています…",
-
   "badgeFree": "無料",
   "badgeUnlocked": "解放済み",
   "badgePurchased": "購入済み",
   "badgeNew": "新着",
   "badgePaidDeck": "有料デッキ",
-
   "tileCardsAndPair": "{count, plural, other{{count}枚}} · {l1} → {l2}",
   "tileCardsAndLanguages": "{cards, plural, other{{cards}枚}} · {langs, plural, other{{langs}言語}}",
-
   "legendKnown": "覚えた {count}",
   "legendLearning": "学習中 {count}",
   "legendUnknown": "未学習 {count}",
-
   "storeTitle": "デッキストア",
   "storeRestorePurchases": "購入を復元",
   "storeSearchHint": "デッキを検索…",
@@ -29,7 +23,6 @@
   "storeNoDecks": "利用できるデッキがありません。",
   "storeNothingFound": "見つかりませんでした。",
   "retry": "再試行",
-
   "buy": "購入",
   "buyFor": "{price}で購入",
   "add": "追加",
@@ -39,22 +32,18 @@
   "next": "次へ",
   "study": "学習する",
   "download": "ダウンロード",
-
   "confirmLanguagesLabel": "言語",
   "styleSectionTitle": "画像スタイル",
   "confirmBuyNote": "購入するとデッキ全体が解放されます。すべての言語とすべてのスタイルが使えます。この組み合わせはホーム画面に追加されます。",
   "confirmAddNote": "この組み合わせはホーム画面に追加されます。ほかの言語やスタイルはいつでも追加できます。",
-
   "purchaseFailedToStart": "購入を開始できませんでした。",
   "addedToHome": "ホーム画面に追加しました。",
   "downloadFailed": "ダウンロードに失敗しました。もう一度お試しください。",
   "deckNotPurchased": "このデッキはまだ購入されていません。",
   "downloading": "ダウンロード中… {percent}%",
   "activeCount": "{count, plural, other{{count}件使用中}}",
-
   "pickerIKnow": "知ってる",
   "pickerLearning": "学習中",
-
   "reportIssue": "問題を報告",
   "issueTranslation": "翻訳",
   "issueImage": "画像",
@@ -72,12 +61,10 @@
   "feedbackBodyStyle": "スタイル: {style}",
   "feedbackBodyIssue": "問題の種類: {issue}",
   "feedbackClipboardTo": "宛先: {email}",
-
   "pronounce": "発音する",
   "installVoice": "音声をインストール",
   "noVoiceInstalled": "「{lang}」の音声がインストールされていません。「設定」→「アクセシビリティ」→「読み上げコンテンツ」→「声」で追加してから、もう一度お試しください。",
   "playPronunciation": "発音を再生",
-
   "swipeNext": "次へ",
   "swipeBack": "戻る",
   "showTranslation": "訳を表示",
@@ -85,7 +72,6 @@
   "noCards": "カードがありません",
   "deckHasNoCards": "このデッキにはカードがありません。",
   "flashcards": "フラッシュカード",
-
   "stylePhoto": "写真",
   "stylePhotoDesc": "くっきりした写真。いちばん本物に近い",
   "styleInk": "墨と筆",
@@ -116,7 +102,6 @@
   "styleMuchaDesc": "金色をあしらった装飾的なアール・ヌーヴォー",
   "styleVanGogh": "ゴッホ",
   "styleVanGoghDesc": "うねるような後期印象派の筆づかい",
-
   "langAr": "アラビア語",
   "langCs": "チェコ語",
   "langDe": "ドイツ語",
@@ -134,9 +119,11 @@
   "langTr": "トルコ語",
   "langVi": "ベトナム語",
   "langZhCN": "中国語",
-
   "allDecksTitle": "All decks",
   "allDecksSubtitle": "Every deck, including ones added later",
   "allDecksCredited": "{count, plural, =1{You already own 1 deck, we've credited it} other{You already own {count} decks, we've credited them}}",
-  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen."
+  "confirmBuyAllNote": "Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.",
+  "settingsTitle": "設定",
+  "statsToggle": "匿名の利用統計",
+  "statsToggleSubtitle": "アプリの改善に役立ちます。アカウントも識別子も、入力した内容も含みません。オフにすると未送信の分も削除されます。"
 }

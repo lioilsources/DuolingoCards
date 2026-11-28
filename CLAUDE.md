@@ -49,6 +49,7 @@ SPARK adresy: `SPARK_LLM` / `SPARK_IMG` v Makefile, přepsatelné z prostředí 
 - `app_en.arb` je šablona; každá další ARB musí mít stejné klíče (`test/l10n_test.dart`).
   Titulky balíčků v chrome jsou v UI jazyce, obsah karet v páru L1/L2.
 - Uživatelské názvy stylů jsou v `lib/models/card_style.dart`, ne id z pipeline.
+- Anonymní statistiky (`ol1n_telemetry`): nikdy na Androidu ani webu; nová událost = změna privacy policy (`docs/telemetry.md`, `test/telemetry_test.dart`).
 
 ## Kam dál
 - `docs/content-pipeline.md` — pipeline, styly, restyle knoby, shipping, remote catalog, `geo-flags`.

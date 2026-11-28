@@ -155,10 +155,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get styleSectionTitle => 'نمط الصور';
 
   @override
-  String get confirmBuyNote => 'الشراء يفتح المجموعة كاملة — كل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
+  String get confirmBuyNote =>
+      'الشراء يفتح المجموعة كاملة — كل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
 
   @override
-  String get confirmAddNote => 'ستُضاف هذه التركيبة إلى شاشتك الرئيسية. يمكنك إضافة لغة أو نمط آخر في أي وقت.';
+  String get confirmAddNote =>
+      'ستُضاف هذه التركيبة إلى شاشتك الرئيسية. يمكنك إضافة لغة أو نمط آخر في أي وقت.';
 
   @override
   String get purchaseFailedToStart => 'تعذّر بدء عملية الشراء.';
@@ -461,5 +463,16 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get settingsTitle => 'الإعدادات';
+
+  @override
+  String get statsToggle => 'إحصاءات استخدام مجهولة';
+
+  @override
+  String get statsToggleSubtitle =>
+      'تساعد على تحسين التطبيق. بلا حساب ولا معرّف ولا أي شيء تكتبه. الإيقاف يحذف ما لم يُرسل بعد.';
 }

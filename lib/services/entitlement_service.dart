@@ -2,10 +2,12 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/deck_entitlement.dart';
 import '../models/store_catalog.dart';
+import '../telemetry/telemetry_dictionary.dart';
 import 'iap_service.dart';
 import 'remote_catalog_service.dart';
 import 'set_ladder.dart';
@@ -194,7 +196,25 @@ class EntitlementService extends ChangeNotifier {
   Future<bool> purchaseDeck(String slug) async {
     final sku = _catalog?.productForDeck(slug)?.skuForCurrentPlatform();
     if (sku == null) return false;
-    return _iap.buy(sku);
+    _endPurchaseFlow('cancel');
+    _purchaseSku = sku;
+    _purchaseFlow =
+        Telemetry.flow('purchase', {'deck': telemetryDeck(slug)});
+    final started = await _iap.buy(sku);
+    if (!started) _endPurchaseFlow('error');
+    return started;
+  }
+
+  /// Anonymous statistics only: the purchase in progress, ended by the
+  /// store's answer. Nothing in the app reads it.
+  TelemetryFlow? _purchaseFlow;
+  String? _purchaseSku;
+
+  void _endPurchaseFlow(String result, {String? sku}) {
+    if (sku != null && sku != _purchaseSku) return;
+    _purchaseFlow?.end(result);
+    _purchaseFlow = null;
+    _purchaseSku = null;
   }
 
   /// Ask the store to replay owned non-consumables (App Store "Restore").
@@ -405,7 +425,11 @@ class EntitlementService extends ChangeNotifier {
     await _migrateFromCredits();
 
     _iap.onProductOwned = _handleOwned;
-    _iap.onPurchaseError = (e) => debugPrint('IAP error: $e');
+    _iap.onPurchaseError = (e) {
+      debugPrint('IAP error: $e');
+      _endPurchaseFlow('error');
+    };
+    _iap.onPurchaseCanceled = (sku) => _endPurchaseFlow('cancel', sku: sku);
 
     await _iap.initialize();
     if (_iap.isAvailable) {
@@ -523,6 +547,7 @@ class EntitlementService extends ChangeNotifier {
   /// one code, so which tier was paid for never matters afterwards — and a
   /// restore that replays any tier unlocks everything.
   void _handleOwned(String sku, {required bool restored}) {
+    if (!restored) _endPurchaseFlow('ok', sku: sku);
     final cat = _catalog;
     if (cat == null) return;
     final String? code = cat.productForSku(sku)?.code ??

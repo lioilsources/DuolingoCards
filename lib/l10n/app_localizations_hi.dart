@@ -18,7 +18,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeEmptyTitle => 'अभी कोई डेक नहीं';
 
   @override
-  String get homeReorderHint => 'क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें';
+  String get homeReorderHint =>
+      'क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें';
 
   @override
   String get homeBrowseStore => 'डेक स्टोर देखें';
@@ -143,10 +144,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get styleSectionTitle => 'चित्र शैली';
 
   @override
-  String get confirmBuyNote => 'खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।';
+  String get confirmBuyNote =>
+      'खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।';
 
   @override
-  String get confirmAddNote => 'यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।';
+  String get confirmAddNote =>
+      'यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।';
 
   @override
   String get purchaseFailedToStart => 'खरीदारी शुरू नहीं हो सकी।';
@@ -445,5 +448,16 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+
+  @override
+  String get settingsTitle => 'सेटिंग्स';
+
+  @override
+  String get statsToggle => 'गुमनाम उपयोग आँकड़े';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ऐप को बेहतर बनाने में मदद करते हैं। कोई खाता नहीं, कोई पहचानकर्ता नहीं, आपका लिखा कुछ भी नहीं। बंद करने पर जो अभी भेजा नहीं गया, वह भी मिट जाता है।';
 }

@@ -12,6 +12,9 @@ abstract interface class PurchaseBackend {
 
   abstract void Function(String error)? onPurchaseError;
 
+  /// Fires when the user backs out of the store sheet.
+  abstract void Function(String sku)? onPurchaseCanceled;
+
   bool get isAvailable;
   Future<void> initialize();
 
@@ -49,6 +52,10 @@ class IAPService implements PurchaseBackend {
 
   @override
   void Function(String error)? onPurchaseError;
+
+  /// Fires when the user closes the store sheet without buying.
+  @override
+  void Function(String sku)? onPurchaseCanceled;
 
   bool _isAvailable = false;
   Map<String, ProductDetails> _products = {};
@@ -150,6 +157,7 @@ class IAPService implements PurchaseBackend {
         break;
       case PurchaseStatus.canceled:
         debugPrint('Purchase canceled: ${purchase.productID}');
+        onPurchaseCanceled?.call(purchase.productID);
         break;
     }
 
