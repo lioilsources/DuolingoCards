@@ -12,6 +12,7 @@ import 'package:duolingo_cards/l10n/app_localizations.dart';
 import 'package:duolingo_cards/main.dart';
 import 'package:duolingo_cards/services/deck_download_service.dart';
 import 'package:duolingo_cards/services/entitlement_service.dart';
+import 'package:duolingo_cards/services/iap_service.dart';
 import 'package:duolingo_cards/services/language_deck_service.dart';
 import 'package:duolingo_cards/theme/app_theme.dart';
 import 'package:duolingo_cards/utils/language_names.dart';
@@ -100,6 +101,8 @@ Future<String> _handle(String? message) async {
         'pets': pets.title(ui),
         'flags': await title('geo-flags'),
         'weather': await title('weather'),
+        'dinos': await title('dinosaurs'),
+        'machines': await title('construction-machines'),
         'l2': langDisplayName(l2, l10n),
         'l2pick': langDisplayName(ui == 'ja' ? 'ko' : 'ja', l10n),
       });
@@ -194,8 +197,59 @@ Future<ThemeData?> _themeWithLentEmoji() async {
   );
 }
 
+/// `--dart-define=FAKE_STORE=<n>`: prices come from [_DriverStore] instead of
+/// StoreKit, with the first n paid decks already bought. For the App Review
+/// screenshots of the All decks tiers, which the sandbox cannot load while
+/// they lack a review screenshot.
+const _fakeStore = String.fromEnvironment('FAKE_STORE');
+
+class _DriverStore implements PurchaseBackend {
+  _DriverStore(this.ownedDecks);
+  final int ownedDecks;
+  final Set<String> _owned = {};
+  Set<String> _loaded = {};
+
+  static const _tiers = {'': r'$4.99', '_s1': r'$3.99', '_s2': r'$2.99', '_s3': r'$1.99', '_s4': r'$0.99'};
+
+  @override
+  void Function(String sku, {required bool restored})? onProductOwned;
+  @override
+  void Function(String error)? onPurchaseError;
+  @override
+  bool get isAvailable => true;
+  @override
+  Future<void> initialize() async {}
+  @override
+  Set<String> get ownedSkus => Set.unmodifiable(_owned);
+
+  @override
+  Future<void> loadProducts(Set<String> skus) async {
+    _loaded = skus;
+    final decks = skus.where((s) => s.contains('.deck.')).toList()..sort();
+    for (final sku in decks.take(ownedDecks)) {
+      if (_owned.add(sku)) onProductOwned?.call(sku, restored: true);
+    }
+  }
+
+  @override
+  String? localizedPrice(String sku) {
+    if (!_loaded.contains(sku)) return null;
+    final i = sku.indexOf('decks_all');
+    return i < 0 ? r'$0.99' : _tiers[sku.substring(i + 'decks_all'.length)];
+  }
+
+  @override
+  Future<bool> buy(String sku) async => false;
+  @override
+  Future<void> restorePurchases() async {}
+}
+
 Future<void> main() async {
   enableFlutterDriverExtension(handler: _handle);
+  if (_fakeStore.isNotEmpty) {
+    EntitlementService.debugInstance =
+        EntitlementService.withBackend(_DriverStore(int.parse(_fakeStore)));
+  }
   // The driver refuses commands until a root widget exists, and the setup
   // below downloads three decks first.
   runApp(const SizedBox.shrink());

@@ -58,8 +58,14 @@ class AllDecksOffer {
 /// server. SharedPreferences is a cache, and [restore] re-asks the store, which
 /// is the source of truth after a reinstall.
 class EntitlementService extends ChangeNotifier {
-  static final EntitlementService _instance = EntitlementService._internal();
+  static EntitlementService _instance = EntitlementService._internal();
   factory EntitlementService() => _instance;
+
+  /// Swaps the app-wide instance, before the first screen asks for it. Only the
+  /// screenshot drivers use it: App Review screenshots of products the store
+  /// cannot load yet (MISSING_METADATA) need prices from a fake store.
+  @visibleForTesting
+  static set debugInstance(EntitlementService service) => _instance = service;
   EntitlementService._internal()
     : _iap = IAPService(),
       _remoteService = RemoteCatalogService();
