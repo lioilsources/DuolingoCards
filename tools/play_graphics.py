@@ -10,9 +10,9 @@ Play rejects an icon with an alpha channel, and the listing cannot be
 submitted at all without a feature graphic. Both are derived from
 assets/icon/icon_master.png so they cannot drift from the app's own icon.
 
-The banner deliberately carries no screenshot: Play crops it hard on small
-screens and overlays a play button on it in some placements, so anything fine
-enough to read is the first thing lost.
+The banner carries no screenshot, which Play crops hard on small screens.
+Instead it is a wall of cards from the newest decks behind the name, so even a
+cropped corner still shows what the app is made of.
 """
 import pathlib
 
@@ -55,31 +55,81 @@ def store_icon():
     return path, icon.size
 
 
+# The new decks, both looks each: the banner is a wall of them behind the name.
+FEATURE_WALL = [
+    ("dinosaurs", "photo", "dino.t_rex", "en"),
+    ("construction-machines", "claymation", "machine.excavator", "de"),
+    ("dinosaurs", "linocut", "dino.triceratops", "fr"),
+    ("construction-machines", "photo", "machine.bulldozer", "es-419"),
+    ("dinosaurs", "photo", "dino.stegosaurus", "cs"),
+    ("construction-machines", "claymation", "machine.dump_truck", "pt-BR"),
+    ("dinosaurs", "linocut", "dino.brachiosaurus", "id"),
+    ("construction-machines", "photo", "machine.tower_crane", "tr"),
+    ("dinosaurs", "photo", "dino.pteranodon", "fr"),
+    ("construction-machines", "claymation", "machine.wheel_loader", "en"),
+    ("dinosaurs", "linocut", "dino.spinosaurus", "de"),
+    ("construction-machines", "photo", "machine.excavator", "cs"),
+    ("dinosaurs", "photo", "dino.triceratops", "es-419"),
+    ("construction-machines", "claymation", "machine.road_roller", "fr"),
+    ("dinosaurs", "linocut", "dino.t_rex", "pt-BR"),
+    ("construction-machines", "photo", "machine.mobile_crane", "de"),
+]
+
+
 def feature_graphic():
+    import random
+
+    import store_header as sh
+
     w, h = 1024, 500
-    canvas = Image.new("RGB", (w, h), BG_LEFT)
+    canvas = Image.new("RGBA", (w, h))
     draw = ImageDraw.Draw(canvas)
     for x in range(w):
         t = x / w
         draw.line([(x, 0), (x, h)],
                   fill=tuple(int(a + (b - a) * t)
-                             for a, b in zip(BG_LEFT, BG_RIGHT)))
+                             for a, b in zip(BG_LEFT, BG_RIGHT)) + (255,))
 
-    icon = flatten(Image.open(ICON), BG_LEFT).resize((260, 260), Image.LANCZOS)
+    # Brick-laid wall of cards over the whole banner, slightly tilted.
+    rng = random.Random(11)
+    card_w = 150
+    step_x, step_y = 158, 196
+    for r in range(-1, 4):
+        shift = step_x / 2 if r % 2 else 0
+        for c in range(-1, 7):
+            centre = (c * step_x + shift + rng.uniform(-6, 6),
+                      r * step_y + 40 + rng.uniform(-6, 6))
+            spec = FEATURE_WALL[(r * 5 + c) % len(FEATURE_WALL)]
+            sh.place(canvas, sh.card(spec, card_w), centre,
+                     rng.uniform(-7, 7))
+
+    # The name on a frosted panel, left of centre, clear of Play's crop.
+    panel = (60, 122, 628, 378)
+    veil = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(veil).rounded_rectangle(panel, radius=44,
+                                           fill=(255, 255, 255, 250))
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle(
+        (panel[0], panel[1] + 10, panel[2], panel[3] + 10), radius=44,
+        fill=(40, 30, 60, 70))
+    from PIL import ImageFilter
+    canvas.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(14)))
+    canvas.alpha_composite(veil)
+
+    icon = Image.open(ICON).convert("RGBA").resize((192, 192), Image.LANCZOS)
     mask = Image.new("L", icon.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle(
-        [0, 0, icon.width - 1, icon.height - 1], radius=58, fill=255)
-    canvas.paste(icon, (92, (h - icon.height) // 2), mask)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, 191, 191], radius=44, fill=255)
+    canvas.paste(icon, (panel[0] + 32, panel[1] + 32), mask)
 
-    x = 92 + 260 + 68
-    draw.text((x, 176), "Lexify", font=font(96, 700), fill=INK)
-    draw.text((x, 292), "Vocabulary flashcards", font=font(38, 400), fill=MUTED)
-    draw.text((x, 344), "30 languages · 18 decks · offline",
-              font=font(30, 400), fill=MUTED)
+    draw = ImageDraw.Draw(canvas)
+    x = panel[0] + 32 + 192 + 34
+    draw.text((x, 158), "Lexify", font=sh.font(80), fill=INK)
+    draw.text((x, 262), "Picture flashcards", font=font(28, 500), fill=MUTED)
+    draw.text((x, 298), "30 languages", font=font(28, 500), fill=MUTED)
 
     path = OUT / "feature-1024x500.png"
-    canvas.save(path, "PNG")
-    return path, canvas.size
+    canvas.convert("RGB").save(path, "PNG")
+    return path, (w, h)
 
 
 def main():
