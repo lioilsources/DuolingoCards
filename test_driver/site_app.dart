@@ -79,6 +79,29 @@ Future<String> _handle(String? message) async {
   if (message != null && message.startsWith('tap:')) {
     return _tapText(message.substring(4));
   }
+  // Scroll the list holding [text] so it sits [alignment] down the viewport.
+  if (message != null && message.startsWith('show:')) {
+    final text = message.substring(5);
+    BuildContext? at;
+    void visit(Element e) {
+      final w = e.widget;
+      if (w is Text &&
+          w.data == text &&
+          (ModalRoute.of(e)?.isCurrent ?? false)) {
+        at = e;
+      }
+      e.visitChildren(visit);
+    }
+
+    WidgetsBinding.instance.rootElement?.visitChildren(visit);
+    if (at == null) return 'missing';
+    await Scrollable.ensureVisible(
+      at!,
+      alignment: 0.8,
+      duration: const Duration(milliseconds: 400),
+    );
+    return 'ok';
+  }
   switch (message) {
     // Everything the host needs to find widgets by their visible text.
     case 'strings':
