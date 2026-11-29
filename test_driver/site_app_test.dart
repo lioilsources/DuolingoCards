@@ -89,6 +89,13 @@ Future<void> main() async {
     }
 
     Future<void> openFromStore(String title) async {
+      // From the top: the deck may sit above where the last one left the list.
+      await driver.scroll(
+        find.byType('ListView'),
+        0,
+        30000,
+        const Duration(milliseconds: 300),
+      );
       await driver.scrollUntilVisible(
         find.byType('ListView'),
         find.text(title),

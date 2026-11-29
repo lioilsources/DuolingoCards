@@ -62,7 +62,10 @@ for entry in "${LOCALES[@]}"; do
   xcrun simctl uninstall "$SIM" "$BUNDLE" 2>/dev/null
   xcrun simctl spawn "$SIM" defaults write -g AppleLanguages -array "$lang"
   xcrun simctl spawn "$SIM" defaults write -g AppleLocale "$locale"
+  # Home and study use the paid dinosaurs deck: the fake store owns it and
+  # prices every other deck.
   if SHOTS_DIR="$raw" SHOTS_DEVICE="$SIM" flutter drive \
+      --dart-define=FAKE_STORE=dinosaurs \
       --driver=test_driver/site_app_test.dart \
       --target=test_driver/site_app.dart \
       -d "$SIM" \

@@ -99,6 +99,7 @@ Future<String> _handle(String? message) async {
       return jsonEncode({
         'store': l10n.homeStoreTooltip,
         'clay': l10n.styleClaymation,
+        'lino': l10n.styleLinocut,
         'pets': pets.title(ui),
         'flags': await title('geo-flags'),
         'weather': await title('weather'),
@@ -142,6 +143,26 @@ Future<String> _handle(String? message) async {
           ),
         );
       }
+      return 'ok';
+    // A whole swipe, for the videos: right = know, left = don't know.
+    case 'swipe:right':
+    case 'swipe:left':
+      final size = view.physicalSize / view.devicePixelRatio;
+      final step = Offset(message == 'swipe:right' ? 14 : -14, 0);
+      var at = size.center(Offset.zero);
+      GestureBinding.instance.handlePointerEvent(
+        PointerDownEvent(pointer: _pointer + 2, position: at),
+      );
+      for (var i = 0; i < 18; i++) {
+        await Future<void>.delayed(const Duration(milliseconds: 16));
+        at += step;
+        GestureBinding.instance.handlePointerEvent(
+          PointerMoveEvent(pointer: _pointer + 2, position: at, delta: step),
+        );
+      }
+      GestureBinding.instance.handlePointerEvent(
+        PointerUpEvent(pointer: _pointer + 2, position: at),
+      );
       return 'ok';
     // Pop the top route the way a system back gesture would. The host used to
     // tap the BackButton, but in Hindi that tap never returned on the store's
@@ -205,12 +226,22 @@ Future<ThemeData?> _themeWithLentEmoji() async {
 const _fakeStore = String.fromEnvironment('FAKE_STORE');
 
 class _DriverStore implements PurchaseBackend {
-  _DriverStore(this.ownedDecks);
+  _DriverStore(this.ownedDecks, [this.ownedSlugs = const []]);
   final int ownedDecks;
+
+  /// Decks owned by name (`FAKE_STORE=dinosaurs`), so a paid deck can sit on
+  /// home while every other deck still shows its price.
+  final List<String> ownedSlugs;
   final Set<String> _owned = {};
   Set<String> _loaded = {};
 
-  static const _tiers = {'': r'$4.99', '_s1': r'$3.99', '_s2': r'$2.99', '_s3': r'$1.99', '_s4': r'$0.99'};
+  static const _tiers = {
+    '': r'$4.99',
+    '_s1': r'$3.99',
+    '_s2': r'$2.99',
+    '_s3': r'$1.99',
+    '_s4': r'$0.99',
+  };
 
   @override
   void Function(String sku, {required bool restored})? onProductOwned;
@@ -227,7 +258,10 @@ class _DriverStore implements PurchaseBackend {
   Future<void> loadProducts(Set<String> skus) async {
     _loaded = skus;
     final decks = skus.where((s) => s.contains('.deck.')).toList()..sort();
-    for (final sku in decks.take(ownedDecks)) {
+    for (final sku in [
+      ...decks.take(ownedDecks),
+      ...decks.where((d) => ownedSlugs.any((slug) => d.endsWith('.$slug'))),
+    ]) {
       if (_owned.add(sku)) onProductOwned?.call(sku, restored: true);
     }
   }
@@ -248,8 +282,10 @@ class _DriverStore implements PurchaseBackend {
 Future<void> main() async {
   enableFlutterDriverExtension(handler: _handle);
   if (_fakeStore.isNotEmpty) {
-    EntitlementService.debugInstance =
-        EntitlementService.withBackend(_DriverStore(int.parse(_fakeStore)));
+    final n = int.tryParse(_fakeStore);
+    EntitlementService.debugInstance = EntitlementService.withBackend(
+      n != null ? _DriverStore(n) : _DriverStore(0, _fakeStore.split(',')),
+    );
   }
   // The driver refuses commands until a root widget exists, and the setup
   // below downloads three decks first.

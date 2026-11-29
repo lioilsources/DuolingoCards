@@ -29,8 +29,13 @@ Future<void> main() async {
       final r = await driver.requestData('tap:${s['dinos']}');
       if (r != 'ok') throw StateError('tap: $r');
       await Future<void>.delayed(const Duration(seconds: 3));
-      final shot = await Process.run('xcrun',
-          ['simctl', 'io', device, 'screenshot', '$dir/$name.png']);
+      final shot = await Process.run('xcrun', [
+        'simctl',
+        'io',
+        device,
+        'screenshot',
+        '$dir/$name.png',
+      ]);
       if (shot.exitCode != 0) throw StateError('capture: ${shot.stderr}');
       stdout.writeln('shot $name');
     });
