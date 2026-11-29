@@ -1,204 +1,354 @@
 lang: pl
 pivot: false
-title: ""
+title: Zwierzęta z gospodarstwa
 cards:
-  farm.alpaca:
-    label: ""
-    summary: ""
-    info: ""
-  farm.barn_cat:
-    label: ""
-    summary: ""
-    info: ""
-  farm.beehive:
-    label: ""
-    summary: ""
-    info: ""
-  farm.boar:
-    label: ""
-    summary: ""
-    info: ""
-  farm.calf:
-    label: ""
-    summary: ""
-    info: ""
-  farm.carp:
-    label: ""
-    summary: ""
-    info: ""
-  farm.chicken:
-    label: ""
-    summary: ""
-    info: ""
   farm.cow:
-    label: ""
-    summary: ""
-    info: ""
-  farm.deer:
-    label: ""
-    summary: ""
-    info: ""
-  farm.donkey:
-    label: ""
-    summary: ""
-    info: ""
-  farm.duck:
-    label: ""
-    summary: ""
-    info: ""
-  farm.emu:
-    label: ""
-    summary: ""
-    info: ""
-  farm.farm_shrimp:
-    label: ""
-    summary: ""
-    info: ""
-  farm.foal:
-    label: ""
-    summary: ""
-    info: ""
-  farm.freshwater_crayfish:
-    label: ""
-    summary: ""
-    info: ""
-  farm.garden_snail:
-    label: ""
-    summary: ""
-    info: ""
-  farm.goat:
-    label: ""
-    summary: ""
-    info: ""
-  farm.goat_dairy:
-    label: ""
-    summary: ""
-    info: ""
-  farm.goose:
-    label: ""
-    summary: ""
-    info: ""
-  farm.guinea_fowl:
-    label: ""
-    summary: ""
-    info: ""
-  farm.guinea_pig_farm:
-    label: ""
-    summary: ""
-    info: ""
-  farm.highland_cattle:
-    label: ""
-    summary: ""
-    info: ""
-  farm.horse:
-    label: ""
-    summary: ""
-    info: ""
-  farm.lamb:
-    label: ""
-    summary: ""
-    info: ""
-  farm.llama:
-    label: ""
-    summary: ""
-    info: ""
-  farm.mule:
-    label: ""
-    summary: ""
-    info: ""
-  farm.mussel:
-    label: ""
-    summary: ""
-    info: ""
-  farm.ostrich:
-    label: ""
-    summary: ""
-    info: ""
-  farm.ox:
-    label: ""
-    summary: ""
-    info: ""
-  farm.oyster:
-    label: ""
-    summary: ""
-    info: ""
-  farm.peacock:
-    label: ""
-    summary: ""
-    info: ""
-  farm.pheasant:
-    label: ""
-    summary: ""
-    info: ""
+    label: krowa
+    summary: Duże zwierzę z gospodarstwa, które daje mleko
+    info: |
+      Czarno-biała krowa holsztyńska to najpopularniejsza krowa mleczna na świecie.
+      Krowa zjada trawę, potem cofa ją do pyska i przeżuwa jeszcze raz, czyli przeżuwa pokarm.
+      Z jej mleka robi się masło, ser i jogurt.
   farm.pig:
-    label: ""
-    summary: ""
-    info: ""
-  farm.pigeon_farm:
-    label: ""
-    summary: ""
-    info: ""
-  farm.piglet:
-    label: ""
-    summary: ""
-    info: ""
-  farm.pony:
-    label: ""
-    summary: ""
-    info: ""
-  farm.quail:
-    label: ""
-    summary: ""
-    info: ""
-  farm.rabbit:
-    label: ""
-    summary: ""
-    info: ""
-  farm.ram:
-    label: ""
-    summary: ""
-    info: ""
-  farm.rooster:
-    label: ""
-    summary: ""
-    info: ""
-  farm.salmon:
-    label: ""
-    summary: ""
-    info: ""
+    label: świnia
+    summary: Różowe zwierzę z gospodarstwa z zakręconym ogonkiem
+    info: |
+      Świnie prawie się nie pocą, więc tarzają się w błocie, żeby się ochłodzić.
+      Mają świetny węch i ryją w ziemi płaskim ryjkiem.
+      Świnie są mądre i potrafią nauczyć się własnego imienia.
   farm.sheep:
-    label: ""
-    summary: ""
-    info: ""
-  farm.sheepdog:
-    label: ""
-    summary: ""
-    info: ""
-  farm.silkworm:
-    label: ""
-    summary: ""
-    info: ""
-  farm.sow:
-    label: ""
-    summary: ""
-    info: ""
-  farm.tilapia:
-    label: ""
-    summary: ""
-    info: ""
-  farm.trout:
-    label: ""
-    summary: ""
-    info: ""
+    label: owca
+    summary: Wełniste zwierzę z gospodarstwa
+    info: |
+      Owce hoduje się dla wełny, mleka i mięsa.
+      Ich wełna ciągle rośnie, więc raz w roku, zwykle wiosną, się je strzyże.
+      Owce czują się najbezpieczniej razem, więc trzymają się blisko siebie w stadzie.
+  farm.chicken:
+    label: kura
+    summary: Ptak z gospodarstwa, który znosi jajka
+    info: |
+      Kura to samica kury domowej, a dobra nioska znosi prawie jedno jajko dziennie.
+      Kury pochodzą od kura bankiwa, dzikiego ptaka z Azji Południowo-Wschodniej.
+      Kury grzebią w ziemi i wydziobują nasiona, robaki i owady.
+  farm.goat:
+    label: koza
+    summary: Zwierzę z gospodarstwa z rogami i bródką
+    info: |
+      Kozy świetnie się wspinają i potrafią stać na stromych, wąskich skałach.
+      Są ciekawskie i skubią prawie wszystko, nawet korę i liście.
+      Czarne źrenice w ich oczach nie są okrągłe, tylko prostokątne.
+  farm.horse:
+    label: koń
+    summary: Duże, silne zwierzę do jazdy wierzchem
+    info: |
+      Ludzie jeżdżą na koniach i używają ich do pracy od tysięcy lat.
+      Konie jedzą trawę i siano, a drzemać potrafią na stojąco.
+      Koń ma oczy po bokach głowy, więc widzi prawie wszystko dookoła.
+  farm.donkey:
+    label: osioł
+    summary: Pracowite zwierzę z długimi uszami
+    info: |
+      Osły są silne i stąpają pewnie, więc noszą ładunki po stromych, kamienistych ścieżkach.
+      Długie uszy pomagają im dobrze słyszeć i chronią je przed przegrzaniem.
+      Głośny głos osła to ryk: „i-ha”.
+  farm.duck:
+    label: kaczka
+    summary: Ptak z gospodarstwa, który kołysze się w chodzie i pływa
+    info: |
+      Białe kaczki domowe, takie jak kaczka pekińska, pochodzą od dzikiej krzyżówki.
+      Ich pióra nie przemakają, a stopy z błoną pławną są stworzone do wiosłowania.
+      Kaczki chodzą kołyszącym krokiem, bo nogi mają osadzone daleko z tyłu ciała.
   farm.turkey:
-    label: ""
-    summary: ""
-    info: ""
-  farm.water_buffalo:
-    label: ""
-    summary: ""
-    info: ""
+    label: indyk
+    summary: Duży ptak z gospodarstwa, który gulgocze
+    info: |
+      Indyk rozkłada ogon w wachlarz i gulgocze, żeby zaimponować samicom.
+      Indyki pochodzą z Ameryki Północnej.
+      W USA wiele rodzin je indyka w Święto Dziękczynienia.
+  farm.rabbit:
+    label: królik
+    summary: Puszyste zwierzę z długimi uszami
+    info: |
+      Króliki hodowlane i domowe pochodzą od dzikiego królika europejskiego.
+      Ich przednie zęby rosną przez całe życie, więc muszą dużo gryźć siana.
+      Króliki z uszami zwisającymi w dół to baranki.
+  farm.rooster:
+    label: kogut
+    summary: Samiec kury, który pieje
+    info: |
+      Kogut to samiec kury domowej.
+      Głośno pieje, często o świcie, żeby obwieścić innym, że to jego teren.
+      Na głowie ma duży czerwony grzebień, a w ogonie długie, lśniące pióra.
+  farm.goose:
+    label: gęś
+    summary: Duży biały ptak z gospodarstwa, który głośno gęga
+    info: |
+      Gęsi domowe pochodzą od dzikiej gęgawy.
+      Są dobrymi stróżami, bo kiedy zbliża się ktoś obcy, głośno gęgają i syczą.
+      Ich miękkim puchem wypycha się kołdry i poduszki.
+  farm.guinea_fowl:
+    label: perliczka
+    summary: Nakrapiany ptak z gospodarstwa, który pochodzi z Afryki
+    info: |
+      Perliczki pochodzą z Afryki i mają szare pióra w białe kropki.
+      Są hałaśliwe i głośno wołają, kiedy dostrzegą niebezpieczeństwo.
+      Rolnicy je lubią, bo zjadają kleszcze, owady i inne szkodniki.
+  farm.quail:
+    label: przepiórka
+    summary: Mały ptak z gospodarstwa o malutkich jajkach
+    info: |
+      Przepiórki japońskie to małe ptaki hodowane dla jaj i mięsa.
+      Ich jajka są malutkie i pokryte brązowymi plamkami.
+      Młoda przepiórka zaczyna znosić jajka, gdy ma zaledwie około dwóch miesięcy.
+  farm.llama:
+    label: lama
+    summary: Wełniste zwierzę z Ameryki Południowej z długą szyją
+    info: |
+      Lamy pochodzą z Andów w Ameryce Południowej.
+      Ludzie hodują je dla wełny i do noszenia ładunków po górskich ścieżkach.
+      Kiedy lama się zdenerwuje, potrafi pluć.
+  farm.alpaca:
+    label: alpaka
+    summary: Puszysta kuzynka lamy
+    info: |
+      Alpaka jest mniejsza od lamy i hoduje się ją głównie dla miękkiej, ciepłej wełny.
+      Pochodzi z wysokich Andów w Ameryce Południowej.
+      Alpaki żyją w stadach i cicho do siebie mruczą.
   farm.yak:
-    label: ""
-    summary: ""
-    info: ""
+    label: jak
+    summary: Kudłaty wół z wysokich gór
+    info: |
+      Jak żyje w wysokich, zimnych górach Tybetu i Himalajów.
+      Długa, gęsta sierść chroni go przed mrozem.
+      Ludzie używają jaków do noszenia ładunków i hodują je dla mleka, mięsa i wełny.
+  farm.ox:
+    label: wół
+    summary: Silne zwierzę, które ciągnie pług i wóz
+    info: |
+      Wół to dorosły samiec bydła wyuczony do pracy.
+      Woły często pracują w parach, połączone drewnianym jarzmem.
+      Zanim pojawiły się traktory, woły wykonywały w gospodarstwach dużą część ciężkiej pracy.
+  farm.mule:
+    label: muł
+    summary: Mieszaniec konia i osła
+    info: |
+      Muł ma ojca osła i matkę klacz.
+      Jest duży i silny jak koń, a stąpa pewnie jak osioł.
+      Muły prawie nigdy nie mają własnych młodych.
+  farm.pony:
+    label: kucyk
+    summary: Mały, krępy koń
+    info: |
+      Kucyk to mała odmiana konia.
+      Kucyk szetlandzki pochodzi z wysp na północ od Szkocji i ma gęstą sierść, która chroni go przed wiatrem i zimnem.
+      Jak na swój wzrost kucyki są bardzo silne.
+  farm.lamb:
+    label: jagnię
+    summary: Młoda owca
+    info: |
+      Jagnię to młoda owieczka.
+      Wkrótce po urodzeniu umie już wstać i chodzić.
+      Jagnięta piją mleko matki i uwielbiają razem biegać i skakać.
+  farm.piglet:
+    label: prosiątko
+    summary: Młoda świnka
+    info: |
+      Prosiątko to mała świnka.
+      Świnia może urodzić naraz ponad dziesięć prosiąt.
+      Każde prosiątko szybko się uczy, który sutek mamy jest jego.
+  farm.calf:
+    label: cielę
+    summary: Młoda krowa
+    info: |
+      Cielę to młode krowy.
+      Mniej więcej godzinę po urodzeniu potrafi już stanąć na nogi.
+      Na początku pije tylko mleko, a po kilku tygodniach zaczyna skubać trawę.
+  farm.foal:
+    label: źrebię
+    summary: Młody konik
+    info: |
+      Źrebię to młode konia.
+      W ciągu kilku godzin po urodzeniu potrafi już stać i chodzić.
+      Ma tak długie nogi, że musi je szeroko rozstawić, żeby sięgnąć do trawy.
+  farm.peacock:
+    label: paw
+    summary: Ptak z ogromnym wachlarzem piór w ogonie
+    info: |
+      Pawie często trzyma się w parkach i dużych wiejskich posiadłościach.
+      Długie pióra ogona pawia wypadają po lecie i co roku odrastają.
+      W nocy pawie śpią wysoko na drzewach.
+  farm.pheasant:
+    label: bażant
+    summary: Miedziany ptak z długim ogonem
+    info: |
+      Wiele bażantów hoduje się na fermach, a potem wypuszcza na wolność.
+      Samiec jest miedzianozłoty z czerwoną twarzą, a samica zwyczajnie brązowa.
+      Bażanty spędzają większość czasu na ziemi, ale gdy się przestraszą, nagle zrywają się do lotu.
+  farm.emu:
+    label: emu
+    summary: Wysoki ptak hodowany w Australii
+    info: |
+      Emu hoduje się w Australii i innych krajach dla mięsa, skóry i oleju.
+      Jaja emu są duże i ciemnozielone.
+      Emu nie latają, ale szybko biegają na długich nogach.
+  farm.ostrich:
+    label: struś
+    summary: Ogromny ptak hodowany na fermach
+    info: |
+      Strusie hoduje się dla mięsa, skóry i piór, na przykład w Republice Południowej Afryki.
+      Jedno strusie jajo waży mniej więcej tyle co 20 kurzych jaj.
+      Strusie mają na każdej stopie tylko dwa palce.
+  farm.deer:
+    label: daniel
+    summary: Nakrapiany jeleniowaty hodowany na fermach
+    info: |
+      Daniel ma rudobrązową sierść w białe plamki.
+      Poroże wyrasta tylko samcowi, jest szerokie i płaskie, a co wiosnę je zrzuca.
+      Daniele hoduje się na fermach i w parkach.
+  farm.boar:
+    label: knur
+    summary: Samiec świni z kłami
+    info: |
+      Knur to samiec świni.
+      Dorosły knur ma ostre kły, które ciągle rosną.
+      Rolnicy trzymają knura, żeby był ojcem prosiąt.
+  farm.barn_cat:
+    label: kot
+    summary: Kot, który łapie myszy w gospodarstwie
+    info: |
+      W wielu gospodarstwach trzyma się koty, żeby łapały myszy i szczury w stodołach i stajniach.
+      Koty z gospodarstwa spędzają większość życia na dworze.
+      Koty dobrze widzą w półmroku, więc lubią polować o zmierzchu i w nocy.
+  farm.sheepdog:
+    label: owczarek
+    summary: Pies, który zagania owce
+    info: |
+      Border collie to jeden z najlepszych psów pasterskich na świecie.
+      Zbiera owce w stado i prowadzi je tam, gdzie chce pasterz, słuchając jego gwizdów i komend.
+      Border collie są bardzo mądre i pełne energii.
+  farm.beehive:
+    label: ul
+    summary: Drewniany domek dla pszczół miodnych
+    info: |
+      Ul to domek dla pszczół miodnych, który robi pszczelarz.
+      W jednym ulu mieszczą się dziesiątki tysięcy pszczół i tylko jedna królowa.
+      Pszczoły przechowują miód w woskowych plastrach w drewnianych ramkach.
+  farm.silkworm:
+    label: jedwabnik
+    summary: Gąsienica, która przędzie jedwab
+    info: |
+      Jedwabnik to gąsienica motyla jedwabnika morwowego, która je liście morwy.
+      Przędzie kokon z jednej bardzo długiej jedwabnej nici, którą ludzie rozwijają, żeby zrobić jedwab.
+      Jedwab po raz pierwszy wytworzono w Chinach tysiące lat temu.
+  farm.garden_snail:
+    label: ślimak
+    summary: Powolne zwierzę, które nosi swoją muszlę
+    info: |
+      Ślimak winniczek jest jednym z największych ślimaków lądowych w Europie.
+      Nosi muszlę na plecach i chowa się w niej, kiedy jest sucho albo grozi mu niebezpieczeństwo.
+      We Francji ślimaki gotuje się i je jako danie zwane escargots.
+  farm.freshwater_crayfish:
+    label: rak
+    summary: Małe zwierzę z rzek podobne do homara
+    info: |
+      Rak wygląda jak mały homar i żyje w słodkiej wodzie.
+      W dzień chowa się pod kamieniami, a w nocy wychodzi szukać jedzenia.
+      Jednym szybkim machnięciem ogona potrafi wystrzelić w wodzie do tyłu.
+  farm.trout:
+    label: pstrąg
+    summary: Cętkowana ryba z chłodnej, czystej wody
+    info: |
+      Pstrąg tęczowy ma wzdłuż boku różowy pasek i mnóstwo małych czarnych kropek.
+      Żyje w chłodnej, czystej wodzie.
+      To jedna z ryb najczęściej hodowanych w stawach i na fermach rybnych.
+  farm.salmon:
+    label: łosoś
+    summary: Srebrna ryba, która wędruje z rzek do morza
+    info: |
+      Łososie atlantyckie wykluwają się w rzekach, rosną w morzu, a potem wracają do swojej rzeki złożyć ikrę.
+      Płynąc w górę rzeki, łososie potrafią przeskakiwać wodospady.
+      Dziś większość łososi, które jemy, pochodzi z hodowli w morzu.
+  farm.tilapia:
+    label: tilapia
+    summary: Słodkowodna ryba hodowana w ciepłych krajach
+    info: |
+      Tilapie pochodzą z Afryki i żyją w ciepłej słodkiej wodzie.
+      Szybko rosną i jedzą głównie rośliny i glony, więc łatwo je hodować.
+      Matka chroni ikrę i młode w swoim pysku.
+  farm.carp:
+    label: karp
+    summary: Duża ryba hodowana w stawach
+    info: |
+      Karp to duża ryba, która żyje w stawach i wolno płynących rzekach.
+      Szuka jedzenia w mulistym dnie za pomocą małych wąsików przy pysku.
+      W Europie Środkowej karpie hoduje się w stawach od setek lat.
+  farm.farm_shrimp:
+    label: krewetka
+    summary: Małe zwierzę morskie hodowane na jedzenie
+    info: |
+      Krewetki białe hoduje się w stawach nad morzem, głównie w Azji i Ameryce Łacińskiej.
+      Krewetka ma dziesięć nóg i bardzo długie czułki.
+      Żywe krewetki są prawie przezroczyste, a po ugotowaniu robią się różowe.
+  farm.oyster:
+    label: ostryga
+    summary: Zwierzę morskie z chropowatą muszlą
+    info: |
+      Ostryga żyje w chropowatej muszli i jest przyczepiona do skał, lin albo innych muszli.
+      Żywi się, odcedzając z morskiej wody drobne cząstki jedzenia.
+      Hodowle ostryg pomagają utrzymać morze w czystości, bo ostrygi codziennie filtrują mnóstwo wody.
+  farm.mussel:
+    label: omułek
+    summary: Zwierzę morskie z granatowoczarną muszlą
+    info: |
+      Omułek jadalny żyje w dużych skupiskach na skałach i linach w morzu.
+      Trzyma się ich mocnymi nitkami, które sam wytwarza.
+      Hodowcy omułków hodują je na długich linach zawieszonych w wodzie.
+  farm.pigeon_farm:
+    label: gołąb
+    summary: Ptak trzymany w gołębniku
+    info: |
+      Ludzie hodują gołębie od tysięcy lat, dla mięsa, dla sportu i do przenoszenia wiadomości.
+      Gołębie mieszkają w gołębniku i zawsze do niego wracają.
+      Gołębie pocztowe potrafią trafić do domu nawet z odległości setek kilometrów.
+  farm.guinea_pig_farm:
+    label: świnka morska
+    summary: Mały gryzoń z Andów
+    info: |
+      Świnki morskie pochodzą z Andów w Ameryce Południowej.
+      Tamtejsi ludzie hodują je od tysięcy lat, głównie na jedzenie.
+      Mimo nazwy nie są świniami, tylko gryzoniami.
+  farm.water_buffalo:
+    label: bawół
+    summary: Duże azjatyckie zwierzę hodowlane, które kocha wodę
+    info: |
+      Bawół domowy to duże, silne zwierzę z Azji, które uwielbia leżeć w wodzie i błocie.
+      Rolnicy orzą nim pola ryżowe i hodują go dla mleka.
+      Część mozzarelli robi się z mleka bawolic.
+  farm.goat_dairy:
+    label: koza mleczna
+    summary: Koza hodowana dla mleka
+    info: |
+      Kozy mleczne hoduje się dla mleka, które się pije i z którego robi się sery i jogurty.
+      Kozę mleczną zwykle doi się dwa razy dziennie.
+      Młode kozy to koźlęta.
+  farm.highland_cattle:
+    label: krowa szkocka
+    summary: Kudłata krowa ze Szkocji
+    info: |
+      Bydło szkockie wyżynne pochodzi z zimnych, wietrznych wzgórz Szkocji.
+      Długa, kudłata sierść chroni je przed zimnem, a na oczy opada mu grzywka.
+      Długie rogi mają zarówno samce, jak i samice.
+  farm.ram:
+    label: baran
+    summary: Samiec owcy z zakręconymi rogami
+    info: |
+      Baran to samiec owcy, a wiele baranów ma duże, zakręcone rogi.
+      Jesienią barany szarżują na siebie i zderzają się głowami, żeby sprawdzić, który jest najsilniejszy.
+      Przed uderzeniami chronią je grube czaszki.
+  farm.sow:
+    label: maciora
+    summary: Mama świnka
+    info: |
+      Maciora to świnia, która jest mamą.
+      Często rodzi naraz ponad dziesięć prosiąt.
+      Kładzie się na boku i chrząka, żeby zawołać prosięta do picia mleka.

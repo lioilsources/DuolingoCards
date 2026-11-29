@@ -1,456 +1,354 @@
-# Czech — PIVOT language. Author info+summary here, fact-check, then translate
-# into the remaining 19 languages.
 lang: cs
 pivot: false
 title: Ptáci
-
 cards:
   animal.eagle:
     label: orel
-    summary: Velký dravý pták se zahnutým zobákem a ostrým zrakem.
+    summary: Velký dravec se zahnutým zobákem
     info: |
-      Orel bělohlavý je národní symbol USA a patří mezi největší dravce
-      Severní Ameriky. Loví hlavně ryby, které chytá přímo z vody svými
-      ostrými drápy. Dosahuje rozpětí křídel přes dva metry a dožívá se
-      v přírodě přibližně 20 let.
-
+      Orel bělohlavý žije v Severní Americe a je národním ptákem USA.
+      Jeho křídla měří od špičky ke špičce asi 2 metry.
+      Ryby chytá ostrými drápy přímo z vody.
   animal.owl:
     label: sova
-    summary: Noční dravý pták s kulatými oči, tichým letem a výborným sluchem.
+    summary: Dravý pták, který loví v noci
     info: |
-      Výr velký je největší sova Severní Ameriky. Oči sov jsou nepohyblivé,
-      takže místo nich otáčejí hlavou až o 270 stupňů. Jejich let je
-      téměř tichý díky speciální struktuře per. Loví za tmy pomocí
-      výjimečně citlivého sluchu.
-
+      Sovy loví v noci a létají skoro neslyšně.
+      Sova nemůže hýbat očima, a tak otáčí celou hlavou, skoro dokola.
+      „Rohy“ výra virginského jsou jen chomáčky peří.
   animal.penguin:
     label: tučňák
-    summary: Nelétavý pták z jižní polokoule, skvělý plavec.
+    summary: Pták, který plave, ale nelétá
     info: |
-      Tučňák císařský je největší ze všech tučňáků; dosahuje výšky
-      přes 1,1 metru. Žije v Antarktidě a snáší vajíčka v největších
-      mrazech – samci zahřívají vejce na nohách celé antarktické zimy.
-      Pod vodou dosahuje rychlosti přes 30 km/h.
-
+      Tučňák císařský je největší tučňák, měří přes metr a žije v Antarktidě.
+      Létat neumí, ale skvěle plave a potápí se.
+      V mrazivé zimě zahřívá táta vejce na svých nohou asi dva měsíce.
   animal.parrot:
     label: papoušek
-    summary: Barevný tropický pták schopný napodobovat zvuky a lidskou řeč.
+    summary: Barevný pták, který umí napodobovat zvuky
     info: |
-      Ara šarlatový je jeden z největších papoušků světa s rozpětím
-      křídel přes metr. Žije v tropických pralesích Latinské Ameriky.
-      Papoušci mají mimořádnou inteligenci – ara dokáže rozpoznat barvy,
-      tvary a počítat. Dožívají se až 75 let.
-
+      Papoušci mají silný zahnutý zobák, kterým louskají ořechy a semena.
+      Na každé noze mají dva prsty vpředu a dva vzadu, takže potravu drží skoro jako v ruce.
+      Mnoho papoušků umí napodobit zvuky, a dokonce i lidská slova.
   animal.flamingo:
     label: plameňák
-    summary: Růžový brodivý pták stojící na jedné noze v mělkých vodách.
+    summary: Růžový brodivý pták s dlouhýma nohama
     info: |
-      Plameňák růžový dostává svoji charakteristickou barvu z karotenoidů
-      obsažených v řasách a krevní, jimiž se živí. Mláďata se rodí
-      šedobílá a barví se až postupem času. Zahnutý zobák slouží jako
-      filtr – plameňák filtruje potravu z vody postavením hlavy dolů.
-
+      Plameňáci jsou růžoví díky drobným korýšům a řasám, které jedí.
+      Potravu cedí zobákem z vody a hlavu při tom drží vzhůru nohama.
+      Často odpočívají na jedné noze.
   animal.toucan:
     label: tukan
-    summary: Tropický pták s obrovským pestrobarevným zobákem.
+    summary: Pták z pralesa s obrovským barevným zobákem
     info: |
-      Tukan obrovský žije v deštných pralesích Střední a Jižní Ameriky.
-      Jeho nápadný zobák je přes 20 cm dlouhý, ale velmi lehký –
-      je tvořen vzdušnými komorami. Slouží k regulaci tělesné teploty,
-      trhání ovoce a jako vizuální signál pro ostatní tukany.
-
+      Tukan žije v deštných pralesích Střední a Jižní Ameriky.
+      Jeho obří zobák vypadá těžce, ale je lehký, protože je uvnitř plný drobných vzduchových dutinek.
+      Dlouhým zobákem dosáhne na ovoce na konci tenkých větví.
   animal.peacock:
     label: páv
-    summary: Samec páva s nádherným vějířovitým ocasem plným barevných ok.
+    summary: Samec s vějířem třpytivých per
     info: |
-      Páv korunkatý pochází z indického subkontinentu. Samec (páv)
-      roztahuje svůj ocas – ve skutečnosti jde o prodloužená krycí péra –
-      do vějíře při namlouvání samic. Iridiscentní barvy nevznikají
-      pigmenty, ale ohybem světla na mikrostrukturách per.
-
+      Páv je samec, samička se jmenuje pávice a je převážně hnědá.
+      Aby ji okouzlil, roztáhne dlouhá pera do vějíře plného „očí“.
+      Pávi pocházejí z Indie a Srí Lanky.
   animal.hummingbird:
     label: kolibřík
-    summary: Nejmenší pták světa schopný vznášet se na místě a letět pozpátku.
+    summary: Drobný ptáček, který se vznáší a pije nektar
     info: |
-      Kolibřík rubínohrdlý je jediný druh kolibříka pravidelně hnízdící
-      ve východní části Severní Ameriky. Mávne křídly až 53krát za sekundu,
-      čímž vytváří typické bzučení. Živí se nektarem a drobným hmyzem;
-      srdce mu bije až 1 200 krát za minutu.
-
+      Kolibříci žijí jen v Severní a Jižní Americe.
+      Křídly mávají tak rychle, že se dokážou vznášet na místě, a dokonce létat pozpátku.
+      Nejmenší z nich, kolibřík kubánský, měří jen asi 5 centimetrů.
   animal.crow:
     label: vrána
-    summary: Inteligentní černý pták z čeledi krkavcovitých schopný řešení problémů.
+    summary: Chytrý černý pták
     info: |
-      Vrána je pták z čeledi krkavcovitých proslulý výjimečnou inteligencí.
-      Dokáže rozpoznat lidské tváře, používat nástroje a řešit složité úkoly.
-      Žijí v párech nebo malých skupinách a jsou všežravci.
-      V české mytologii bývají vráně přisuzovány mystické vlastnosti.
-
+      Vrána černá je celá černá, od zobáku až po nohy.
+      Vrány jsou velmi chytré: umějí vyřešit úkol a pamatují si lidské tváře.
+      Sežerou skoro všechno, od semínek a žížal až po zbytky jídla.
   animal.pigeon:
     label: holub
-    summary: Běžný šedý pták měst a venkova, původem skalní holub.
+    summary: Šedý pták, který žije ve městech
     info: |
-      Holub skalní je předkem všech domácích a zdivočelých holubů ve městech.
-      Byl prvním domestikovaným ptákem; sloužil lidem jako poštovní holub tisíce let.
-      Má výjimečný navigační smysl a dokáže najít cestu domů z vzdálenosti stovek kilometrů.
-      V kulturách celého světa je symbolem míru.
-
+      Městští holubi pocházejí z divokých holubů skalních, kteří hnízdí na mořských útesech.
+      Vysoké domy jim útesy připomínají, a proto se ve městech cítí jako doma.
+      Holubi dokážou najít cestu domů i ze vzdálenosti stovek kilometrů.
   animal.sparrow:
     label: vrabec
-    summary: Malý hnědý zpěvný ptáček žijící v blízkosti lidských sídel.
+    summary: Malý hnědý pták, který žije u lidí
     info: |
-      Vrabec domácí je jeden z nejrozšířenějších ptáků světa a věrný průvodce člověka.
-      Drží se v blízkosti lidských sídel, kde hnízdí ve spárách zdí a střech.
-      V posledních dekádách jeho populace ve městech výrazně klesla.
-      Pro Čechy je vrabec symbolem obyčejnosti a přizpůsobivosti.
-
+      Vrabec domácí žije skoro všude, kde žijí lidé.
+      Jí semínka, drobky a hmyz a rád se koupe v prachu.
+      Sameček má šedou čepičku a černou bradu, samička je celá hnědá.
   animal.robin:
     label: červenka
-    summary: Malý ptáček s červenou hrudí, symbol Vánoc ve Velké Británii.
+    summary: Malý pták s oranžovočervenou hrudí
     info: |
-      Červenka obecná je malý zpěvný ptáček s typicky oranžovo-červenou hrudí.
-      Je nenápadně odvážná; sleduje kopající zahradníky a sbírá odhalené žížaly.
-      Je národním ptákem Velké Británie a tradičním symbolem Vánoc.
-      Zůstává na svém teritoriu celoročně a zpívá i v zimě.
-
+      Červenka je malý pták, kterého často uvidíte na zahradě.
+      Zpívá po celý rok, dokonce i uprostřed zimy.
+      Ráda chodí za zahradníkem a v čerstvě zryté půdě chytá žížaly.
   animal.duck:
     label: kachna
-    summary: Vodní pták s plochým zobákem; samec (kačer) má zelené hlavy.
+    summary: Vodní pták s plochým zobákem
     info: |
-      Kachna divoká je nejrozšířenější druh kachny světa a předek většiny domácích plemen.
-      Samec (kačer) má charakteristicky lesklou zelenou hlavu, samice je nenápadně hnědá.
-      Jsou to dabující kachny, které se živí potrahou u hladiny, nikoli potápěním.
-      Kachna je v Čechách nedílnou součástí rybníků a říčních toků.
-
+      Kachna divoká je u nás nejběžnější kachna a pochází z ní většina kachen na statcích.
+      Kačer má lesklou zelenou hlavu, hnědá kachna je na hnízdě dobře ukrytá.
+      Hlasité „kvák“ vydává kachna, ne kačer.
   animal.swan:
     label: labuť
-    summary: Velký elegantní bílý vodní pták, symbol krásy a romantiky.
+    summary: Velký bílý vodní pták s dlouhým krkem
     info: |
-      Labuť velká je největší létající pták Evropy s rozpětím křídel přes 2,4 metru.
-      Symbolizuje krásu, lásku a oddanost; páry si jsou věrné na celý život.
-      Bezděčně nadzvedává zobák a nafukuje peří jako varování útočníkům.
-      V pohádce H. Ch. Andersena je labouť symbolem proměny ošklivého kachnete.
-
+      Labuť velká patří mezi nejtěžší ptáky, kteří umějí létat.
+      Má oranžový zobák s černým hrbolkem a dlouhý krk nese v elegantním oblouku.
+      Mláďata jsou šedá a chlupatá.
   animal.goose:
     label: husa
-    summary: Velký vodní pták stěhující se v klínu; hnízdí na zemi.
+    summary: Velký šedý vodní pták, který kejhá
     info: |
-      Husa velká je divoký předek domácích hus.
-      Stěhuje se v charakteristickém klínovém formátu, v němž ptáci střídají vedoucí pozici.
-      Jsou velmi teritoriální při hnízdění a nebojácně brání mláďata.
-      V historii střežily husy Kapitol v Římě, kde svým křikem přivolaly poplach před Galy.
-
+      Husa velká je divoký předek většiny domácích hus.
+      Spásá trávu a s ostatními husami se dorozumívá hlasitým kejháním.
+      Husy létají v klínu ve tvaru písmene V, a ušetří tak síly na dlouhé cestě.
   animal.stork:
     label: čáp
-    summary: Velký bílý pták s červeným zobákem; přináší prý děti.
+    summary: Velký bílý pták s dlouhýma červenýma nohama
     info: |
-      Čáp bílý je tažný pták hnízdící na střechách a tyčích v celé Evropě.
-      Zimuje v tropické Africe a každoročně se vrací na stejné hnízdo, které rok od roku zvětšuje.
-      Je symbolem jara a fertility; v lidové tradici přináší děti.
-      Česko je jednou z nejvýznamnějších zemí Evropy pro hnízdění čápů.
-
+      Čáp bílý si často staví obrovské hnízdo na střechách, komínech a sloupech.
+      Na podzim odlétá do Afriky a na jaře se vrací.
+      Skoro nemá hlas, a tak partnera vítá klapáním zobáku.
   animal.heron:
     label: volavka
-    summary: Vysoký brodicí pták číhající nehybně na ryby u vody.
+    summary: Vysoký šedý pták, který rybaří v mělké vodě
     info: |
-      Volavka popelavá je největší středoevropský brodivý pták.
-      Stojí nehybně jako socha a čeká, až ryba připluje do dosahu, pak bleskem udeří zobákem.
-      Dokáže spolknout ryby a žáby celé.
-      Létá s krkem zahnutým do tvaru S, čímž se liší od jeřábů, kteří letí s nataženým krkem.
-
+      Volavka popelavá stojí bez hnutí v mělké vodě a čeká na rybu.
+      Pak bleskově udeří dlouhým ostrým zobákem.
+      V letu má krk složený do tvaru písmene S.
   animal.crane:
     label: jeřáb
-    summary: Velký tažný pták proslulý tanečními rituály a mohutným křikem.
+    summary: Vysoký šedý pták, který tančí
     info: |
-      Jeřáb popelavý je velký tažný pták migrující každoročně tisíce kilometrů.
-      Proslavily ho taneční rituály, při nichž páry skáčou a rozkřídlují se.
-      Tahnou v obrovských hejnech přes Česko na podzim a na jaře.
-      Jeřáb dal jméno stavebnímu stroji.
-
+      Jeřáb popelavý je vysoký šedý pták s červenou skvrnou na hlavě.
+      Na jaře spolu páry tančí, vyskakují a klanějí se.
+      Jeho hlasité troubení je slyšet daleko.
   animal.ostrich:
     label: pštros
-    summary: Největší pták světa, nelétavý; běhá rychlostí až 70 km/h.
+    summary: Největší pták na světě
     info: |
-      Pštros dvouprstý je největší a nejtěžší pták na světě; samci dosahují výšky až 2,7 metru a hmotnosti přes 150 kg.
-      Nemůže létat, ale je nejrychlejší dvoukopytník na světě, dosahující rychlosti přes 70 km/h.
-      Jeho vejce jsou největší vejce ze všech ptáků.
-      Protistojný palec nohy chybí; má pouze dva prsty.
-
+      Pštros žije v Africe a je největším ptákem na světě.
+      Létat neumí, ale běží rychlostí asi 70 kilometrů za hodinu.
+      Snáší největší vejce ze všech žijících ptáků.
   animal.emu:
     label: emu
-    summary: Druhý největší pták světa, nelétavý australský obrovec.
+    summary: Vysoký australský pták, který nelétá
     info: |
-      Emu hnědý je druhý největší pták světa a endemit Austrálie.
-      Nemůže létat, ale je zdatný plavec a rychlý běžec.
-      Samec sedí na vejcích a pečuje o mláďata, samice odchází.
-      V roce 1932 prohrála australská armáda tzv. Válku emu proti hejnům ptáků ohrožujících úrodu.
-
+      Emu žije v Austrálii a je po pštrosovi druhým nejvyšším ptákem.
+      Létat neumí, ale rychle běhá a umí i plavat.
+      Na vejcích sedí táta a stará se pak i o mláďata.
   animal.pelican:
     label: pelikán
-    summary: Velký vodní pták s obrovským vakovitým zobákem na rybaření.
+    summary: Vodní pták s velkým vakem pod zobákem
     info: |
-      Pelikán je velký vodní pták s charakteristickým vačkovitým zobákem sloužícím jako síť na ryby.
-      Do vaku pojme až 13 litrů vody; vodu vytlačí a ryby spolkne.
-      Letí v aerodynamických formacích a využívají vlny vzduchu vzájemných stoupavých proudů.
-      V křesťanské symbolice je pelikán symbolem obětavé lásky.
-
+      Pelikán má pod zobákem obrovský pružný vak.
+      Nabere do něj ryby i s vodou, vodu vypustí a ryby spolkne.
+      Pelikáni často loví ve skupině a nahánějí ryby do mělčiny.
   animal.puffin:
     label: papuchalk
-    summary: Malý námořní pták s barevným papouščím zobákem.
+    summary: Malý mořský pták s barevným zobákem
     info: |
-      Papuchalk severní je malý tučňákovitý pták s barevně pruhovaným zobákem.
-      Loví tím, že se potopí a plaváním pronásleduje ryby; dokáže přenést přes desítku ryb najednou v zobáku.
-      Hnízdí v koloniích na skalnatých útesech a v norách.
-      Je stálou ikonou Islandu a Faerských ostrovů.
-
+      Papuchalk severní žije na skalnatých pobřežích severního Atlantiku, třeba na Islandu.
+      Pod vodou „létá“ pomocí křídel a do zobáku unese najednou spoustu malých rybek.
+      Hnízdí v noře na vrcholu mořského útesu.
   animal.albatross:
     label: albatros
-    summary: Mořský pták s největším rozpětím křídel ze všech ptáků.
+    summary: Mořský pták s nejdelšími křídly
     info: |
-      Albatros stěhovavý má největší rozpětí křídel ze všech ptáků, dosahující přes 3,5 metru.
-      Většinu života stráví na otevřeném oceánu a dokáže letět tisíce kilometrů bez přistání.
-      Piji mořskou vodu a vylučuje sůl nosními žlázami.
-      V námořnické tradici je zabitý albatros příslib neštěstí.
-
+      Albatros stěhovavý má nejdelší křídla ze všech žijících ptáků, přes 3 metry.
+      Nad oceánem dokáže plachtit celé hodiny, aniž by mávl křídly.
+      Na pevninu přilétá jen proto, aby snesl vejce a vychoval mládě.
   animal.seagull:
     label: racek
-    summary: Pobřežní pták lačně hledající potravu u lidí i na moři.
+    summary: Bílý a šedý pták od moře
     info: |
-      Racek stříbřitý je jeden z nejrozšířenějších mořských ptáků Evropy.
-      Je přizpůsobivý a všežravý; žije nejen na mořském pobřeží, ale i ve vnitrozemí u jezer a řek.
-      Je inteligentní a někdy si zapamatuje místa, kde ho lidé krmí.
-      Jeho útočný zájem o lidské jídlo je zdrojem mnohých historek turistů u moře.
-
+      Racek stříbřitý žije na mořském pobřeží, ale také v mnoha městech.
+      Sežere skoro všechno, od ryb až po hranolky.
+      Na žlutém zobáku má červenou skvrnu a mláďata do ní klovou, když chtějí jíst.
   animal.hawk:
-    label: jestřáb
-    summary: Rychlý dravec lovící ptáky a savce v lesích a polích.
+    label: káně
+    summary: Dravý pták s ostrými drápy
     info: |
-      Jestřáb je rod dravců z čeledi jestřábovitých schopný lovu v husté vegetaci díky krátkým zakulaceným křídlům a dlouhému ocasu.
-      Je velmi rychlý a obratný; loví ptáky za letu nebo z číhání.
-      Samice bývají výrazně větší než samci.
-      V sokolnictví byl jestřáb ceněným loveckým ptákem.
-
+      Káně rudochvostá je jedním z nejběžnějších dravců Severní Ameriky.
+      Sedí vysoko na stromě nebo na sloupu a vyhlíží na zemi myši a jiná malá zvířata.
+      Ocas má svrchu rezavě červený.
   animal.falcon:
     label: sokol
-    summary: Nejrychlejší zvíře světa v střemhlavém letu (přes 320 km/h).
+    summary: Velmi rychlý dravec se špičatými křídly
     info: |
-      Sokol stěhovavý je nejrychlejší zvíře na Zemi; v střemhlavém letu dosahuje rychlosti přes 320 km/h.
-      Má charakteristické tmavé kotlíčky pod očima, které potlačují odraz slunečního světla.
-      Lovil s ním člověk přes 2 000 let; sokolnictví je zapsáno na listině UNESCO.
-      V Česku hnízdí na vysokých budovách a skalách.
-
+      Sokol stěhovavý je nejrychlejší zvíře na světě.
+      Když se střemhlav vrhá na jiného ptáka, dosáhne rychlosti přes 300 kilometrů za hodinu.
+      Hnízdí na skalách, ale také na kostelních věžích a mrakodrapech.
   animal.woodpecker:
-    label: datel
-    summary: Pták klepající do kůry stromů, aby našel hmyz nebo vytesal dutinu.
+    label: strakapoud
+    summary: Pták, který zobákem buší do stromů
     info: |
-      Datel je pták ze skupiny Picidae přizpůsobený ťukání do dřeva pevným zobákem a tuhým ocasem jako oporou.
-      Jazyk je až třikrát delší než zobák a slouží k vytahování larev z vrtaných otvorů.
-      Klováním komunikuje a označuje teritorium.
-      Kovářský (Dryocopus martius) je největší datel Evropy.
-
+      Strakapoud velký je černobílý a pod ocasem má červené peří; lidé mu často říkají datel.
+      Buší do stromů, aby našel hmyz a vytesal si dutinu na hnízdo.
+      Dlouhým lepkavým jazykem vytahuje hmyz ze dřeva.
   animal.cuckoo:
     label: kukačka
-    summary: Hnízdní parazit skrývající vajíčka do cizích hnízd.
+    summary: Pták, který volá „kuku“
     info: |
-      Kukačka obecná je proslulá hnízdním parazitismem; klade vejce do cizích hnízd, kde je pěstounský rodič vylíhne a odkrmí.
-      Mladé kukaččí mládě záhy vyhodí ostatní vejce a mláďata z hnízda.
-      Její dvouslabičný hlas kuku je symbolem příchodu jara.
-      Samc kukají, samice vydávají bublající tón.
-
+      Kukačka dostala jméno podle volání samečka: „ku-ku“.
+      Samička klade vejce do hnízd jiných ptáků a ti pak vychovají kukaččí mládě.
+      Na podzim odlétá až do Afriky.
   animal.kingfisher:
     label: ledňáček
-    summary: Klenotem zbarvený ptáček střemhlavě lovící ryby u potoků.
+    summary: Malý modrooranžový pták, který se potápí pro ryby
     info: |
-      Ledňáček říční je jeden z nejkrásnějších ptáků Evropy s elektrickým modrým hřbetem a oranžovým hrudníkem.
-      Sedí na větvi nad vodou a sleduje ryby; pak se střemhlavě ponoří.
-      Je indikátorem čistoty vodních toků; kde žije, je voda zdravá.
-      V Japonsku je podobný ledňáček (hisui) symbolem krásy.
-
+      Ledňáček říční sedí bez hnutí na větvi nad potokem.
+      Když zahlédne rybku, vrhne se střemhlav do vody a chytí ji.
+      Hnízdí na konci chodbičky, kterou si vyhrabe v říčním břehu.
   animal.canary:
     label: kanárek
-    summary: Malý žlutý zpěvný pták oblíbený jako domácí mazlíček.
+    summary: Malý žlutý pták, který zpívá
     info: |
-      Kanárek domácí pochází z Kanárských ostrovů a byl domestikován v 17. století.
-      Šlechtěním vznikla žlutá barva; divoký kanárek je zeleno-hnědý.
-      Samci zpívají složité melodie; soutěže v kanářím zpěvu jsou celosvětovým fenoménem.
-      Kanárci byli historicky využíváni v dolech jako detektor oxidu uhelnatého.
-
+      Kanárci pocházejí z Kanárských ostrovů, kde jsou divocí ptáci zelenožlutí.
+      Lidé je chovají už stovky let, protože samečci krásně zpívají.
+      Jasně žluté kanárky vyšlechtili lidé.
   animal.nightingale:
     label: slavík
-    summary: Malý hnědý pták zpívající jeden z nejkrásnějších ptačích zpěvů.
+    summary: Malý hnědý pták s krásným zpěvem
     info: |
-      Slavík obecný je malý hnědý ptáček jehož samec zpívá jeden z nejkomplexnějších a nejkrásnějších ptačích zpěvů.
-      Zpívá především v noci a za úsvitu, odkud pochází jeho jméno.
-      Je vzdálený příbuzný červenky.
-      Básníci celého světa od Danteho po Keatsea oslavují slavíkův zpěv jako symbol romance a melancholie.
-
+      Slavík je malý hnědý pták, který se skrývá v hustých keřích.
+      Proslavil se hlasitým a krásným zpěvem, který zní i v noci.
+      Na zimu odlétá na jih do Afriky.
   animal.dove:
     label: holubice
-    summary: Symbol míru; čistě bílý holub s jemným peřím.
+    summary: Bílý pták, symbol míru
     info: |
-      Bílá holubice je mezinárodním symbolem míru od starověku; v Bibli přinesla Noemovi olivovou ratolest.
-      V křesťanství symbolizuje Ducha Svatého.
-      Domácí holub je ve skutečnosti domestikovaný skalní holub; bílé zbarvení vzniklo šlechtěním.
-      Vypouštění bílých holubic je součástí ceremonií a oslav po celém světě.
-
+      Bílá holubice je bíle zbarvený holub.
+      Na celém světě je symbolem míru.
+      Na svatbách a slavnostech se někdy bílé holubice vypouštějí do vzduchu.
   animal.raven:
     label: krkavec
-    summary: Velký chytrý černý pták s charakteristickým hrdelním krákáním.
+    summary: Velký černý pták s hlubokým krákáním
     info: |
-      Krkavec velký je největší pták z čeledi krkavcovitých s délkou přes 60 cm.
-      Je mimořádně inteligentní a má schopnost plánovat do budoucnosti, hrát si a navazovat sociální vazby.
-      V mytologiích Seveřanů (Ódinovi havrani Huginn a Muninn) i Keltů měl mystický status.
-      Tower of London je chráněn legendou, že říše padne, pokud krkavci opustí věž.
-
+      Krkavec velký je větší než vrána a má silný, mohutný zobák.
+      Je to největší pěvec na světě, i když místo zpěvu kráká.
+      Je velmi chytrý a umí napodobit jiné zvuky, dokonce i lidská slova.
   animal.magpie:
     label: straka
-    summary: Černo-bílý pták s dlou hým duhově zeleným ocasem.
+    summary: Černobílý pták s dlouhým ocasem
     info: |
-      Straka obecná je pták z čeledi krkavcovitých s výrazným černobílým zbarvením a dlouhým zelenavě lesklým ocasem.
-      Má pověst zloděje lesklých předmětů, ale výzkumy tuto legendu nep otvrzují.
-      Je jedním z mála savčích ptáků, který rozezná svůj odraz v zrcadle.
-      V Číně je symbolem štěstí a radosti.
-
+      Dlouhý ocas straky se na slunci leskne zeleně a modře.
+      Patří do příbuzenstva vran a staví si z větviček hnízdo se stříškou.
+      Straky se poznají v zrcadle, a to dokáže jen málo zvířat.
   animal.swallow:
     label: vlaštovka
-    summary: Rychlý vzdušný hmyzožravec s typicky rozvětveným ocasem.
+    summary: Rychlý pták s vidlicovitým ocasem
     info: |
-      Vlaštovka obecná je tažný pták přezimující v subsaharské Africe a hnízdící v Evropě.
-      Je mistr letu; hmyz loví výhradně za letu a dokáže se napít z hladiny bez přistání.
-      Hnízdí v stodolách a pod střechami; ve folklóru přináší přítomnost vlaštovky štěstí domu.
-      Symbolizuje jar, návrat a věrnost domovu.
-
+      Vlaštovka obecná má červené hrdlo a dlouhý rozeklaný ocas.
+      Z bláta si staví hnízdo ve tvaru misky ve stodolách a chlévech.
+      Hmyz chytá v letu a na zimu odlétá do Afriky.
   animal.condor:
     label: kondor
-    summary: Největší létající pták Ameriky s obnaženou hlavou.
+    summary: Obrovský sup z And
     info: |
-      Kondor andský je největší létající pták na světě co do hmotnosti a rozpětí křídel.
-      Je to sup; živí se mršinami velkých savců a hraje důležitou roli v ekosystému.
-      Plachtí na obrovských termálních proudech nad Andami bez mávání křídly.
-      Pro indiánská národy And je kondor posvátným symbolem nebe a svobody.
-
+      Kondor andský patří mezi největší létající ptáky, jeho křídla měří přes 3 metry.
+      Žije vysoko v Andách v Jižní Americe.
+      Je to sup, takže se živí mrtvými zvířaty, a celé hodiny plachtí na teplém stoupajícím vzduchu.
   animal.macaw:
     label: ara
-    summary: Velký neotrop ický papoušek s jasně zbarveným peřím a silným zobákem.
+    summary: Velký, pestře zbarvený papoušek
     info: |
-      Ara je velký papoušek tropických lesů Ameriky s nejnápadnějším zbarvením ze všech ptáků.
-      Má silný zahnutý zobák schopný rozlousknout tvrdá ořechová jádra.
-      Žijí v párech, které zůstávají pohromadě na celý život.
-      Jsou ohroženy vykácením lesů a ilegálním obchodem s exotickými zvířaty.
-
+      Ara arakanga je velký papoušek z deštných pralesů Střední a Jižní Ameriky.
+      Silným zobákem rozlouskne i velmi tvrdé ořechy.
+      Arové žijí v párech nebo v hejnech a jsou pořádně hluční.
   animal.cockatoo:
     label: kakadu
-    summary: Chocholkatý bílý australský papoušch s výraznou žlutou chocholkou.
+    summary: Bílý papoušek se žlutou chocholkou
     info: |
-      Kakadu žlutočelý je jeden z nejznámějších papoušků z čeledi kakaduovitých.
-      Jeho výrazná žlutá chocholka se vztyčuje při vzrušení nebo poplach u.
-      Je inteligentní a dokáže napodobovat lidský hlas.
-      Žije až 80 let v zajetí a v Austrálii je považován za škůdce úrody.
-
+      Kakadu žlutočečelatý pochází z Austrálie a Nové Guineje.
+      Když je rozrušený nebo vyděšený, zvedne žlutou chocholku.
+      Kakaduové jsou hluční a chytří a mohou se dožít mnoha desítek let.
   animal.budgerigar:
     label: andulka
-    summary: Malý barevný papoušek z Austrálie, oblíbený domácí mazlíček.
+    summary: Malý papoušek, oblíbený domácí mazlíček
     info: |
-      Andulka vlnkovaná pochází z australského vnitrozemí, kde žije ve velkých hejnech.
-      Je nejrozšířenějším chovným ptákem na světě po kanárkovi.
-      Samci dokáží napodobovat lidský hlas a naučit se stovky slov.
-      Divoké andulky jsou zeleno-žlutě zbarveny; barevné mutace vznikly šlechtěním.
-
+      Divoké andulky jsou zelenožluté a žijí ve velkých hejnech ve vyprahlém vnitrozemí Austrálie.
+      Patří k nejoblíbenějším domácím ptákům na světě.
+      Některé andulky se naučí spoustu slov.
   animal.hornbill:
     label: zoborožec
-    summary: Tropický pták s obrovitým zobákem a zrohovělým výrůstkem.
+    summary: Pták s přilbou na obrovském zobáku
     info: |
-      Zoborožec je pták z čeledi Bucerotidae charakteristický obrovitým zobákem s kostěným nástavcem (casque).
-      Žije v tropických lesích Afriky a Asie.
-      Nehnízdí v norách, ale v dutinách stromů; samice se nechá zazdit samcem a zůstane uvnitř po celou dobu hnízdění.
-      Jeho přítomnost je indikátorem zdravého tropického lesa.
-
+      Zoborožec dvourohý žije v lesích Indie a jihovýchodní Asie.
+      Na velkém žlutém zobáku nosí dutou přilbu.
+      Když samička sedí na vejcích v dutině stromu, sameček ji krmí úzkou škvírou.
   animal.roadrunner:
-    label: kukačka zemní
-    summary: Rychlý běžec pouští Severní Ameriky; symbol kreslených seriálů.
+    label: kukačka kohoutí
+    summary: Pouštní pták, který raději běhá, než létá
     info: |
-      Kukačka zemní velká (roadrunner) je pták z čeledi kukačkovitých preferující chůzi a běh před létáním.
-      Dosahuje rychlosti přes 30 km/h a živí se hady, ještěrkami, hmyzem i malými savci.
-      Je schopna ulovit a zabít chřestýše.
-      Zproslynula jako hrdina amerických kreslených seriálů Road Runnera a Koyota.
-
+      Kukačka kohoutí žije v pouštích USA a Mexika a je příbuzná naší kukačky.
+      Létat umí, ale raději běhá, a to rychlostí asi 30 kilometrů za hodinu.
+      Chytá hmyz, ještěrky, a dokonce i malé hady.
   animal.kookaburra:
-    label: ledňáček smějící se
-    summary: Australský ledňáček s hlasitým smíchem připomínajícím lidský řehot.
+    label: ledňák obrovský
+    summary: Australský pták, jehož volání zní jako smích
     info: |
-      Ledňáček smějící se (kookaburra) je velký australský ledňáček proslulý hlasitým voláním připomínajícím lidský smích.
-      Je symbolem australského bushe a jeho volání tradičně ohlašuje úsvit a západ slunce.
-      Loví ještěrky, hady, hlodavce a hmyz.
-      Žije v rodinných skupinách a mladší členové pomáhají rodičům vychovat mláďata.
-
+      Ledňák obrovský je velký australský příbuzný našeho ledňáčka.
+      Jeho volání zní jako hlasitý lidský smích.
+      Ryby loví jen zřídka, živí se hlavně hmyzem, ještěrkami, a dokonce i hady.
   animal.lorikeet:
     label: lori
-    summary: Malý pestrobarevný papoušek živící se nektarem a pylem.
+    summary: Malý papoušek ve všech barvách duhy
     info: |
-      Lori duhový je malý papoušek z Australasie s nejpestřejším zbarvením ze všech papoušků.
-      Se specializovaným kartáčovitým jazykem sbírá nektar a pyl z tropických květů.
-      Je důležitým opylovačem tropických lesů.
-      Žije v hejnech a je hlučný a hravý; v zajetí rychle navazuje kontakt s lidmi.
-
+      Lori mnohobarvý je malý australský papoušek s peřím skoro všech barev.
+      Špička jeho jazyka připomíná kartáček, kterým slízává z květů nektar a pyl.
+      Lori létají v hlučných hejnech.
   animal.ibis:
     label: ibis
-    summary: Brodivý pták s zahnutým zobákem, posvátný v starém Egyptě.
+    summary: Brodivý pták s dlouhým zahnutým zobákem
     info: |
-      Ibis je brodivý pták z čeledi Threskiornithidae s charakteristickým dlouhým zahnutým zobákem.
-      Ibis posvátný byl uctíván ve starém Egyptě jako ztělesnění boha Thovta.
-      Žije v koloniích v mokřadech a říčních deltách.
-      Ibis hnědý byl nechtěně introdukován do Evropy a dnes se agresivně šíří jako invazní druh.
-
+      Ibis posvátný má bílé tělo, černou hlavu a dlouhý zahnutý zobák.
+      Zobákem se probírá bahnem a hledá červy, hmyz a jiné drobné živočichy.
+      Ve starověkém Egyptě patřil Thovtovi, bohu moudrosti.
   animal.spoonbill:
     label: kolpík
-    summary: Bílý brodivý pták s charakteristickým lžičkovitým zobákem.
+    summary: Bílý brodivý pták se zobákem jako lžíce
     info: |
-      Kolpík bílý je příbuzný ibisi, ale snadno ho odlišíme podle plochého lžičkovitého konce zobáku.
-      Při hledání potravy pohybuje zobákem ze strany na stranu v mělké vodě.
-      Hnízdí v koloniích v rákosinách a vrbinách.
-      V Čechách je kolpík vzácný, ale pravidelný host na jižní Moravě.
-
+      Kolpík bílý má dlouhý plochý zobák, který se na konci rozšiřuje jako lžíce.
+      Brodí se mělkou vodou, máchá zobákem ze strany na stranu a chytá rybky a korýše.
+      Hnízdí v rákosí a na stromech u vody.
   animal.secretary_bird:
-    label: ptáček sekretář
-    summary: Dlouhonohý africký dravec zabíjející hady dupnutím.
+    label: hadilov písař
+    summary: Africký dravec na dlouhých nohách, který loví hady
     info: |
-      Ptáček sekretář je velký africký dravec chodící převážně pěšky po otevřené savaně.
-      Zabíjí hady a hlodavce silnými dupnutími nohami s hmotností třínásobku tělesné váhy.
-      Svůj název dostal od dlouhých per na hlavě připomínajících brky za uchem pisaře.
-      Je státním symbolem Jihoafrické republiky a Súdánu.
-
+      Hadilov písař žije v afrických savanách.
+      Loví pěšky a hady i ještěrky zabíjí dupáním svých dlouhých nohou.
+      Černá pera na hlavě mu trčí jako husí brka, která si dřív písaři zastrkávali za ucho.
   animal.cassowary:
     label: kasuár
-    summary: Nebezpečný nelétavý pták Nové Guineje s ostrými drápy.
+    summary: Velký nelétavý pták s přilbou
     info: |
-      Kasuár je velký nelétavý pták ze Nové Guineje a severní Austrálie.
-      Je považován za nejnebezpečnějšího ptáka světa; dlouhé drápy na vnitřním prstu jsou schopny způsobit vážné zranění.
-      Vysoká kostěná přilba (casque) slouží pravděpodobně jako navigace v hustém lese.
-      Je klíčovým roznašečem semen tropického lesa.
-
+      Kasuár žije v deštných pralesích Nové Guineje a severní Austrálie.
+      Na hlavě má vysokou přilbu a na každé noze dlouhý ostrý dráp, takže umí být nebezpečný.
+      Žere spadané ovoce a roznáší semena po celém pralese.
   animal.lyrebird:
     label: lyrochvost
-    summary: Australský pták imitující libovolné zvuky okolí s dokonalou přesností.
+    summary: Australský pták, který napodobí každý zvuk
     info: |
-      Lyrochvost nádherný je australský pták proslulý schopností napodobit téměř jakýkoli zvuk z okolí: motorové pily, zvuky fotografického aparátu, alarm auta nebo volání jiných ptáků.
-      Samci lákají samice vystavováním propracovaného lyrovitého ocasu a dokonalých imitací.
-      Je symbolem australského státu Victoria.
-
+      Lyrochvost nádherný žije v lesích na jihovýchodě Austrálie.
+      Ocas samečka má tvar lyry, starobylého hudebního nástroje.
+      Napodobí skoro jakýkoli zvuk: jiné ptáky, autoalarm, a dokonce i motorovou pilu.
   animal.quail:
     label: křepelka
-    summary: Malý skrytý stepní ptáček hnízdící na zemi v trávě.
+    summary: Malý kulatý pták, který se schovává v polích
     info: |
-      Křepelka polní je nejmenší zástupce čeledi fasánovitých v Evropě.
-      Je skrytá; snadněji ji uslyšíme (pití-pít) než uvidíme.
-      Na rozdíl od ostatních bažantů je tažná a zimuje v Africe.
-      Její vejce jsou oblíbenou delikatesou.
-
+      Křepelka polní je malý kulatý pták, který se skrývá v trávě a v obilí.
+      Uvidíte ji jen těžko, ale snadno ji uslyšíte: volá „pět peněz“.
+      I když je tak malá, odlétá na zimu až do Afriky.
   animal.pheasant:
     label: bažant
-    summary: Velký barevný ptáček; samec má výrazné barvení a dlouhý ocas.
+    summary: Pestrý pták s velmi dlouhým ocasem
     info: |
-      Bažant obecný byl dovezen do Evropy z Asie, ale dnes je přirozenou součástí evropské fauny.
-      Samec (kohout) má nápadné barvení, zeleno-bronzové tělo a charakteristický červený váček kolem oka.
-      Je nejrozšířenější pernatou zvěří v Česku a je základem myslivecké tradice.
-      Hnízdí na zemi v hustých porostech.
-
+      Kohout bažanta má červenou tvář, lesklou zelenou hlavu a velmi dlouhý ocas.
+      Slepice je hnědá, a tak je na hnízdě na zemi dobře ukrytá.
+      Bažanti se do Evropy dostali z Asie už velmi dávno.

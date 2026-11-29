@@ -18,7 +18,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get homeEmptyTitle => 'Henüz deste yok';
 
   @override
-  String get homeReorderHint => 'Sırayı değiştirmek için desteye uzun basıp sürükleyin';
+  String get homeReorderHint =>
+      'Sırayı değiştirmek için desteye uzun basıp sürükleyin';
 
   @override
   String get homeBrowseStore => 'Deste Mağazasına göz at';
@@ -143,10 +144,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get styleSectionTitle => 'Görsel stili';
 
   @override
-  String get confirmBuyNote => 'Satın alma tüm desteyi açar — her dili ve her stili. Bu kombinasyon ana ekranınıza eklenecek.';
+  String get confirmBuyNote =>
+      'Satın alma tüm desteyi açar — her dili ve her stili. Bu kombinasyon ana ekranınıza eklenecek.';
 
   @override
-  String get confirmAddNote => 'Bu kombinasyon ana ekranınıza eklenecek. İstediğiniz zaman başka bir dil veya stil ekleyebilirsiniz.';
+  String get confirmAddNote =>
+      'Bu kombinasyon ana ekranınıza eklenecek. İstediğiniz zaman başka bir dil veya stil ekleyebilirsiniz.';
 
   @override
   String get purchaseFailedToStart => 'Satın alma başlatılamadı.';
@@ -377,6 +380,126 @@ class AppLocalizationsTr extends AppLocalizations {
   String get styleVanGoghDesc => 'Post-empresyonist girdaplı fırça darbeleri';
 
   @override
+  String get styleVectorFlat => 'Geometrik şekiller';
+
+  @override
+  String get styleVectorFlatDesc => 'Temiz hatlı, net düz şekiller';
+
+  @override
+  String get styleGouache => 'Guaj';
+
+  @override
+  String get styleGouacheDesc => 'Canlı renklerde örtücü, mat boya';
+
+  @override
+  String get styleWatercolorWet => 'Islak suluboya';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Islak kâğıtta yumuşakça yayılan renkler';
+
+  @override
+  String get styleWatercolorInkLine => 'Mürekkep ve suluboya';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'İnce mürekkep çizgileri ve hafif renk lekeleri';
+
+  @override
+  String get styleEtching => 'Gravür';
+
+  @override
+  String get styleEtchingDesc => 'Eski bir baskı gibi ince kazınmış çizgiler';
+
+  @override
+  String get styleLinocut => 'Linol baskı';
+
+  @override
+  String get styleLinocutDesc => 'Az renkle basılmış güçlü oyma şekiller';
+
+  @override
+  String get styleCrayon => 'Mum boya';
+
+  @override
+  String get styleCrayonDesc => 'Çocuk çizimi gibi mum boya darbeleri';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Düz gölgeli üçgenlerden oluşur';
+
+  @override
+  String get styleClaymation => 'Oyun hamuru';
+
+  @override
+  String get styleClaymationDesc => 'Yumuşak oyun hamurundan şekillendirilmiş';
+
+  @override
+  String get styleStickerCollage => 'Çıkartma kolajı';
+
+  @override
+  String get styleStickerCollageDesc => 'Beyaz kenarlı kesilmiş çıkartmalar';
+
+  @override
+  String get stylePressedFlowers => 'Preslenmiş çiçekler';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Kurutulmuş taç yaprakları ve yapraklardan';
+
+  @override
+  String get stylePaperSculptureLayered => 'Kâğıt kesme';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Yumuşak gölgeli kesilmiş kâğıt katmanları';
+
+  @override
+  String get stylePolishPoster => 'Retro afiş';
+
+  @override
+  String get stylePolishPosterDesc => 'Yüzyıl ortasının cesur afiş sanatı';
+
+  @override
+  String get styleChalkboard => 'Kara tahta';
+
+  @override
+  String get styleChalkboardDesc => 'Koyu tahtada tebeşir çizimi';
+
+  @override
+  String get styleBlueprint => 'Teknik çizim';
+
+  @override
+  String get styleBlueprintDesc => 'Mavi üzerine beyaz teknik çizgiler';
+
+  @override
+  String get styleIllumination => 'Tezhipli el yazması';
+
+  @override
+  String get styleIlluminationDesc => 'Altın varaklı Orta Çağ kitap sanatı';
+
+  @override
+  String get styleRackham => 'Masalsı mürekkep';
+
+  @override
+  String get styleRackhamDesc =>
+      'Eski masal kitaplarındaki gibi narin mürekkep çizgileri ve soluk renkler';
+
+  @override
+  String get styleMoebius => 'Çizgi roman';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Temiz çizgi roman hatları ve parlak düz renkler';
+
+  @override
+  String get styleHiroshige => 'Ahşap baskı';
+
+  @override
+  String get styleHiroshigeDesc => 'Yumuşak geçişli Japon manzara baskısı';
+
+  @override
   String get langAr => 'Arapça';
 
   @override
@@ -428,22 +551,62 @@ class AppLocalizationsTr extends AppLocalizations {
   String get langZhCN => 'Çince';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Tüm desteler';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Sonradan eklenenler dahil her deste';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Zaten $count desten var, fiyattan düştük',
+      one: 'Zaten 1 desten var, fiyattan düştük',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Satın alma, sonradan eklenenler dahil tüm destelerin kilidini her dilde ve her stilde açar. Bu kombinasyon ana ekranına eklenecek.';
+
+  @override
+  String get langBg => 'Bulgarca';
+
+  @override
+  String get langDa => 'Danca';
+
+  @override
+  String get langHr => 'Hırvatça';
+
+  @override
+  String get langIt => 'İtalyanca';
+
+  @override
+  String get langNb => 'Norveççe';
+
+  @override
+  String get langNl => 'Felemenkçe';
+
+  @override
+  String get langPl => 'Lehçe';
+
+  @override
+  String get langRo => 'Rumence';
+
+  @override
+  String get langSk => 'Slovakça';
+
+  @override
+  String get langSl => 'Slovence';
+
+  @override
+  String get langSr => 'Sırpça';
+
+  @override
+  String get langSv => 'İsveççe';
+
+  @override
+  String get langUk => 'Ukraynaca';
 }

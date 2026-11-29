@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 2.3.4
+version: 2.4.0
 
 environment:
   sdk: ^3.10.7
@@ -94,8 +94,8 @@ flutter_launcher_icons:
   ios: true
   image_path: "assets/icon/icon_master.png"
   remove_alpha_ios: true
-  background_color_ios: "#1F90EE"
-  adaptive_icon_background: "#1F90EE"
+  background_color_ios: "#4BD5F7"
+  adaptive_icon_background: "#4BD5F7"
   adaptive_icon_foreground: "assets/icon/icon_foreground.png"
   min_sdk_android: 21
   macos:
@@ -133,54 +133,56 @@ flutter:
     - assets/catalog.json
     # Free decks
     - assets/decks/animals-pets.json
-    - assets/previews/animals-pets/photo/
-    - assets/previews/animals-pets/ink/
+    - assets/previews/animals-pets/pony-cartoon/
+    - assets/previews/animals-pets/pastel/
     - assets/decks/colors-basic.json
     - assets/previews/colors-basic/photo/
-    - assets/previews/colors-basic/watercolor/
+    - assets/previews/colors-basic/low-poly/
     - assets/decks/numbers-1-10.json
-    - assets/previews/numbers-1-10/photo/
+    - assets/previews/numbers-1-10/chalkboard/
     - assets/previews/numbers-1-10/ink/
     - assets/decks/geo-flags.json
     - assets/previews/geo-flags/flag/
     # Paid decks (one non-consumable IAP each)
     - assets/decks/animals-birds.json
-    - assets/previews/animals-birds/photo/
-    - assets/previews/animals-birds/pastel/
+    - assets/previews/animals-birds/vector-flat/
+    - assets/previews/animals-birds/gouache/
     - assets/decks/animals-farm.json
-    - assets/previews/animals-farm/photo/
     - assets/previews/animals-farm/ink/
+    - assets/previews/animals-farm/watercolor/
     - assets/decks/animals-insects.json
     - assets/previews/animals-insects/photo/
-    - assets/previews/animals-insects/pastel/
+    - assets/previews/animals-insects/illustrious-flat/
     - assets/decks/animals-reptiles.json
-    - assets/previews/animals-reptiles/photo/
+    - assets/previews/animals-reptiles/watercolor/
     - assets/previews/animals-reptiles/pastel/
     - assets/decks/animals-sea.json
-    - assets/previews/animals-sea/photo/
-    - assets/previews/animals-sea/pastel/
+    - assets/previews/animals-sea/ink/
+    - assets/previews/animals-sea/gouache/
     - assets/decks/animals-wild.json
     - assets/previews/animals-wild/photo/
-    - assets/previews/animals-wild/pastel/
+    - assets/previews/animals-wild/watercolor/
     - assets/decks/body-parts.json
     - assets/previews/body-parts/photo/
-    - assets/previews/body-parts/watercolor/
+    - assets/previews/body-parts/illustrious-flat/
     - assets/decks/construction-machines.json
     - assets/previews/construction-machines/photo/
+    - assets/previews/construction-machines/claymation/
     - assets/decks/emotions.json
-    - assets/previews/emotions/photo/
-    - assets/previews/emotions/watercolor/
+    - assets/previews/emotions/ink/
+    - assets/previews/emotions/claymation/
     - assets/decks/dinosaurs.json
     - assets/previews/dinosaurs/photo/
+    - assets/previews/dinosaurs/linocut/
     - assets/decks/food-fruits.json
-    - assets/previews/food-fruits/photo/
-    - assets/previews/food-fruits/pastel/
+    - assets/previews/food-fruits/ink/
+    - assets/previews/food-fruits/sticker-collage/
     - assets/decks/food-vegetables.json
-    - assets/previews/food-vegetables/photo/
-    - assets/previews/food-vegetables/pastel/
+    - assets/previews/food-vegetables/ink/
+    - assets/previews/food-vegetables/vector-flat/
     - assets/decks/weather.json
-    - assets/previews/weather/photo/
-    - assets/previews/weather/watercolor/
+    - assets/previews/weather/ink/
+    - assets/previews/weather/hiroshige/
     - assets/decks/cars-iconic.json
     - assets/previews/cars-iconic/photo/
   # An image asset can refer to one or more resolution-specific "variants", see

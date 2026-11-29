@@ -143,10 +143,12 @@ class AppLocalizationsVi extends AppLocalizations {
   String get styleSectionTitle => 'Phong cách hình ảnh';
 
   @override
-  String get confirmBuyNote => 'Mua sẽ mở khóa toàn bộ bộ thẻ — mọi ngôn ngữ và mọi phong cách. Tổ hợp này sẽ được thêm vào màn hình chính.';
+  String get confirmBuyNote =>
+      'Mua sẽ mở khóa toàn bộ bộ thẻ — mọi ngôn ngữ và mọi phong cách. Tổ hợp này sẽ được thêm vào màn hình chính.';
 
   @override
-  String get confirmAddNote => 'Tổ hợp này sẽ được thêm vào màn hình chính. Bạn có thể thêm ngôn ngữ hoặc phong cách khác bất cứ lúc nào.';
+  String get confirmAddNote =>
+      'Tổ hợp này sẽ được thêm vào màn hình chính. Bạn có thể thêm ngôn ngữ hoặc phong cách khác bất cứ lúc nào.';
 
   @override
   String get purchaseFailedToStart => 'Không thể bắt đầu giao dịch mua.';
@@ -344,7 +346,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get styleIllustriousOil => 'Sơn dầu – impasto';
 
   @override
-  String get styleIllustriousOilDesc => 'Lớp sơn impasto dày, tương phản sáng tối';
+  String get styleIllustriousOilDesc =>
+      'Lớp sơn impasto dày, tương phản sáng tối';
 
   @override
   String get styleAnime => 'Anime';
@@ -375,6 +378,124 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get styleVanGoghDesc => 'Nét cọ xoáy hậu ấn tượng';
+
+  @override
+  String get styleVectorFlat => 'Hình học phẳng';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Hình phẳng sắc nét với đường viền gọn gàng';
+
+  @override
+  String get styleGouache => 'Màu bột';
+
+  @override
+  String get styleGouacheDesc => 'Màu đục, lì, sắc độ đậm';
+
+  @override
+  String get styleWatercolorWet => 'Màu nước loang';
+
+  @override
+  String get styleWatercolorWetDesc => 'Màu loang nhẹ trên giấy ướt';
+
+  @override
+  String get styleWatercolorInkLine => 'Mực và màu nước';
+
+  @override
+  String get styleWatercolorInkLineDesc => 'Nét mực mảnh cùng lớp màu nước nhẹ';
+
+  @override
+  String get styleEtching => 'Khắc axit';
+
+  @override
+  String get styleEtchingDesc => 'Nét khắc mảnh như bản in cổ';
+
+  @override
+  String get styleLinocut => 'Khắc lino';
+
+  @override
+  String get styleLinocutDesc => 'Hình khắc đậm in bằng ít màu';
+
+  @override
+  String get styleCrayon => 'Bút sáp';
+
+  @override
+  String get styleCrayonDesc => 'Nét bút sáp như tranh của trẻ em';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Ghép từ các tam giác tô phẳng';
+
+  @override
+  String get styleClaymation => 'Đất nặn';
+
+  @override
+  String get styleClaymationDesc => 'Nặn từ đất sét mềm';
+
+  @override
+  String get styleStickerCollage => 'Cắt dán sticker';
+
+  @override
+  String get styleStickerCollageDesc => 'Sticker cắt rời có viền trắng';
+
+  @override
+  String get stylePressedFlowers => 'Hoa ép';
+
+  @override
+  String get stylePressedFlowersDesc => 'Làm từ cánh hoa và lá khô';
+
+  @override
+  String get stylePaperSculptureLayered => 'Giấy cắt lớp';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Nhiều lớp giấy cắt với bóng đổ dịu';
+
+  @override
+  String get stylePolishPoster => 'Áp phích cổ điển';
+
+  @override
+  String get stylePolishPosterDesc => 'Nghệ thuật áp phích táo bạo giữa thế kỷ';
+
+  @override
+  String get styleChalkboard => 'Bảng đen';
+
+  @override
+  String get styleChalkboardDesc => 'Tranh vẽ phấn trên bảng tối';
+
+  @override
+  String get styleBlueprint => 'Bản vẽ kỹ thuật';
+
+  @override
+  String get styleBlueprintDesc => 'Nét kỹ thuật trắng trên nền xanh';
+
+  @override
+  String get styleIllumination => 'Sách chép tay minh họa';
+
+  @override
+  String get styleIlluminationDesc => 'Nghệ thuật sách trung cổ dát vàng';
+
+  @override
+  String get styleRackham => 'Mực truyện cổ tích';
+
+  @override
+  String get styleRackhamDesc =>
+      'Nét mực tinh tế và màu dịu như sách cổ tích xưa';
+
+  @override
+  String get styleMoebius => 'Nét truyện tranh';
+
+  @override
+  String get styleMoebiusDesc => 'Nét truyện tranh gọn và màu phẳng tươi sáng';
+
+  @override
+  String get styleHiroshige => 'Tranh khắc gỗ';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Phong cảnh Nhật Bản khắc gỗ với chuyển màu dịu';
 
   @override
   String get langAr => 'Tiếng Ả Rập';
@@ -428,22 +549,61 @@ class AppLocalizationsVi extends AppLocalizations {
   String get langZhCN => 'Tiếng Trung';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Tất cả bộ thẻ';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Mọi bộ thẻ, kể cả các bộ thêm sau này';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Bạn đã có $count bộ thẻ, chúng tôi đã trừ vào giá',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Mua một lần mở khóa mọi bộ thẻ, kể cả các bộ thêm sau này, với mọi ngôn ngữ và mọi phong cách. Cặp ngôn ngữ này sẽ được thêm vào màn hình chính.';
+
+  @override
+  String get langBg => 'Tiếng Bulgaria';
+
+  @override
+  String get langDa => 'Tiếng Đan Mạch';
+
+  @override
+  String get langHr => 'Tiếng Croatia';
+
+  @override
+  String get langIt => 'Tiếng Ý';
+
+  @override
+  String get langNb => 'Tiếng Na Uy';
+
+  @override
+  String get langNl => 'Tiếng Hà Lan';
+
+  @override
+  String get langPl => 'Tiếng Ba Lan';
+
+  @override
+  String get langRo => 'Tiếng Romania';
+
+  @override
+  String get langSk => 'Tiếng Slovakia';
+
+  @override
+  String get langSl => 'Tiếng Slovenia';
+
+  @override
+  String get langSr => 'Tiếng Serbia';
+
+  @override
+  String get langSv => 'Tiếng Thụy Điển';
+
+  @override
+  String get langUk => 'Tiếng Ukraina';
 }

@@ -1,204 +1,354 @@
 lang: sv
 pivot: false
-title: ""
+title: Vilda djur
 cards:
-  animal.aardvark:
-    label: ""
-    summary: ""
-    info: ""
-  animal.armadillo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.baboon:
-    label: ""
-    summary: ""
-    info: ""
-  animal.bear:
-    label: ""
-    summary: ""
-    info: ""
-  animal.beaver:
-    label: ""
-    summary: ""
-    info: ""
-  animal.bison:
-    label: ""
-    summary: ""
-    info: ""
-  animal.buffalo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.camel:
-    label: ""
-    summary: ""
-    info: ""
-  animal.capybara:
-    label: ""
-    summary: ""
-    info: ""
-  animal.cheetah:
-    label: ""
-    summary: ""
-    info: ""
-  animal.chimpanzee:
-    label: ""
-    summary: ""
-    info: ""
-  animal.coyote:
-    label: ""
-    summary: ""
-    info: ""
-  animal.deer:
-    label: ""
-    summary: ""
-    info: ""
-  animal.elephant:
-    label: ""
-    summary: ""
-    info: ""
-  animal.fennec_fox:
-    label: ""
-    summary: ""
-    info: ""
-  animal.fox:
-    label: ""
-    summary: ""
-    info: ""
-  animal.gazelle:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giant_anteater:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giant_panda:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giraffe:
-    label: ""
-    summary: ""
-    info: ""
-  animal.gorilla:
-    label: ""
-    summary: ""
-    info: ""
-  animal.hippopotamus:
-    label: ""
-    summary: ""
-    info: ""
-  animal.hyena:
-    label: ""
-    summary: ""
-    info: ""
-  animal.jaguar:
-    label: ""
-    summary: ""
-    info: ""
-  animal.kangaroo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.koala:
-    label: ""
-    summary: ""
-    info: ""
-  animal.leopard:
-    label: ""
-    summary: ""
-    info: ""
   animal.lion:
-    label: ""
-    summary: ""
-    info: ""
-  animal.lynx:
-    label: ""
-    summary: ""
-    info: ""
-  animal.mandrill:
-    label: ""
-    summary: ""
-    info: ""
-  animal.meerkat:
-    label: ""
-    summary: ""
-    info: ""
-  animal.moose:
-    label: ""
-    summary: ""
-    info: ""
-  animal.okapi:
-    label: ""
-    summary: ""
-    info: ""
-  animal.orangutan:
-    label: ""
-    summary: ""
-    info: ""
-  animal.otter:
-    label: ""
-    summary: ""
-    info: ""
-  animal.polar_bear:
-    label: ""
-    summary: ""
-    info: ""
-  animal.porcupine:
-    label: ""
-    summary: ""
-    info: ""
-  animal.raccoon:
-    label: ""
-    summary: ""
-    info: ""
-  animal.reindeer:
-    label: ""
-    summary: ""
-    info: ""
-  animal.rhinoceros:
-    label: ""
-    summary: ""
-    info: ""
-  animal.sloth:
-    label: ""
-    summary: ""
-    info: ""
-  animal.snow_leopard:
-    label: ""
-    summary: ""
-    info: ""
-  animal.tapir:
-    label: ""
-    summary: ""
-    info: ""
-  animal.tiger:
-    label: ""
-    summary: ""
-    info: ""
-  animal.warthog:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wild_boar:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wildebeest:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wolf:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wolverine:
-    label: ""
-    summary: ""
-    info: ""
+    label: lejon
+    summary: Afrikas savann · rovdjur
+    info: |
+      Lejon är de enda kattdjur som lever i grupper, så kallade flockar.
+      Hanen har en stor man, och hans rytande hörs ungefär 8 kilometer bort.
+      Det är lejoninnorna som sköter det mesta av jakten.
+  animal.elephant:
+    label: elefant
+    summary: Afrikas savann · växtätare
+    info: |
+      Den afrikanska elefanten är det största djuret som lever på land.
+      Snabeln är näsan och överläppen på en gång, och med den andas, luktar och dricker elefanten och plockar upp saker.
+      De enorma öronen hjälper den att hålla sig sval.
+  animal.giraffe:
+    label: giraff
+    summary: Afrikas savann · växtätare
+    info: |
+      Giraffen är världens högsta djur, upp till ungefär 5,5 meter.
+      Halsen har sju kotor, precis som vår, men var och en är väldigt lång.
+      Med sin långa mörka tunga drar den av löv från taggiga träd.
   animal.zebra:
-    label: ""
-    summary: ""
-    info: ""
+    label: zebra
+    summary: Afrikas savann · växtätare
+    info: |
+      Zebran är en vild häst med svarta och vita ränder.
+      Ingen zebra har exakt samma ränder som en annan.
+      Zebror lever i hjordar och betar ofta tillsammans med gnuer.
+  animal.wolf:
+    label: varg
+    summary: Europa, Asien, Nordamerika · rovdjur
+    info: |
+      Vargar lever i familjegrupper som kallas flockar och jagar tillsammans.
+      De ylar för att prata med varandra över långa avstånd.
+      Alla tama hundar härstammar från vargar som människor tämjde för länge sedan.
+  animal.bear:
+    label: björn
+    summary: Europa, Asien, Nordamerika · allätare
+    info: |
+      Brunbjörnen är ett av de största köttätande djuren på land, men den äter också massor av bär, rötter och honung.
+      På hösten äter den så mycket den kan och sover sedan hela vintern i ett ide.
+      Ungarna föds i idet mitt i vintern.
+  animal.tiger:
+    label: tiger
+    summary: Asiens skogar · rovdjur
+    info: |
+      Tigern är världens största vilda kattdjur.
+      Ränderna hjälper den att gömma sig i högt gräs, och inga två tigrar har samma ränder.
+      Till skillnad från de flesta kattdjur tycker tigrar om vatten och simmar bra.
+  animal.hippopotamus:
+    label: flodhäst
+    summary: Afrikas floder · växtätare
+    info: |
+      Flodhästen tillbringar de heta dagarna i floder och sjöar och kommer upp på natten för att äta gräs.
+      Den är enorm och tung, så i stället för att simma går eller studsar den fram längs botten.
+      Huden gör en rödaktig vätska som skyddar den mot solen.
+  animal.rhinoceros:
+    label: noshörning
+    summary: Afrikas savann · växtätare
+    info: |
+      Den vita noshörningen har två horn av samma ämne som vårt hår och våra naglar.
+      Fast den kallas vit är den grå.
+      Den ser dåligt, men den har mycket bra lukt och hörsel.
+  animal.gorilla:
+    label: gorilla
+    summary: Afrikas regnskogar · växtätare
+    info: |
+      Gorillan är världens största människoapa.
+      En vuxen hane kallas silverrygg på grund av det silvergrå håret på ryggen.
+      Gorillor äter mest blad, stjälkar och frukt, och varje kväll bygger de ett nytt bo att sova i.
+  animal.chimpanzee:
+    label: schimpans
+    summary: Afrikas regnskogar · allätare
+    info: |
+      Schimpansen är vår närmaste nu levande släkting i djurvärlden.
+      Schimpanser använder verktyg, till exempel pinnar för att fiska upp termiter ur stackarna.
+      De lever i stora grupper och pratar med varandra med läten, miner och gester.
+  animal.kangaroo:
+    label: känguru
+    summary: Australien · växtätare
+    info: |
+      Den röda kängurun är den största kängurun och hoppar på sina starka bakben, med den långa svansen som balans.
+      På ett enda hopp kan den ta sig ungefär 8 meter.
+      Känguruungen växer upp i mammans pung.
+  animal.koala:
+    label: koala
+    summary: Australien · växtätare
+    info: |
+      Koalan lever i eukalyptusträd i Australien och äter nästan ingenting annat än deras blad.
+      Den sover större delen av dygnet, upp till ungefär 20 timmar.
+      Den är ingen björn: den är ett pungdjur, och ungen växer upp i en pung.
+  animal.giant_panda:
+    label: panda
+    summary: Kinas bergsskogar · växtätare
+    info: |
+      Jättepandan lever i bergsskogarna i Kina och äter nästan bara bambu.
+      Ungefär halva dygnet går åt till att äta.
+      En nyfödd panda är rosa, blind och pytteliten, mycket mindre än en kattunge.
+  animal.cheetah:
+    label: gepard
+    summary: Afrikas savann · rovdjur
+    info: |
+      Geparden är det snabbaste djuret på land och kan springa i mer än 100 kilometer i timmen en kort stund.
+      De svarta strecken som rinner ner från ögonen som tårar hjälper till att hålla solen borta från ögonen.
+      Till skillnad från lejon och tigrar kan den inte ryta, men den kan spinna och kvittra.
+  animal.leopard:
+    label: leopard
+    summary: Afrika och Asien · rovdjur
+    info: |
+      Leoparden klättrar starkt och vilar ofta på trädgrenar.
+      Den bär upp sitt byte i ett träd så att lejon och hyenor inte kan ta det.
+      Fläckarna liknar små rosor och kallas rosetter.
+  animal.jaguar:
+    label: jaguar
+    summary: Central- och Sydamerika · rovdjur
+    info: |
+      Jaguaren är det största kattdjuret i Amerika.
+      Bettet är så starkt att den kan knäcka skalet på en sköldpadda.
+      Den tycker om vatten och jagar ofta i floder, där den till och med fångar kajmaner.
+  animal.hyena:
+    label: hyena
+    summary: Afrikas savann · rovdjur
+    info: |
+      Den fläckiga hyenan lever i stora grupper som leds av honor.
+      Den är en skicklig jägare, inte bara en asätare, och dess starka käkar kan krossa ben.
+      Lätena låter som skratt, så den kallas också skrattande hyena.
+  animal.buffalo:
+    label: buffel
+    summary: Afrikas savann · växtätare
+    info: |
+      Den afrikanska buffeln lever i stora hjordar på savannen.
+      De böjda hornen möts mitt på huvudet och bildar en hård sköld.
+      När lejon anfaller håller hjorden ihop och försvarar sina medlemmar.
+  animal.bison:
+    label: bison
+    summary: Nordamerikas prärier · växtätare
+    info: |
+      Den amerikanska bisonoxen är Nordamerikas tyngsta landdjur.
+      Den har en lurvig man och en stor puckel på axlarna.
+      För länge sedan strövade miljontals bisonoxar omkring på prärien i enorma hjordar.
+  animal.moose:
+    label: älg
+    summary: Nordliga skogar · växtätare
+    info: |
+      Älgen är världens största hjortdjur.
+      Tjuren har enorma, platta horn som faller av varje vinter och växer ut igen på våren.
+      Den simmar bra och äter vattenväxter i sjöar.
+  animal.deer:
+    label: hjort
+    summary: Europas skogar · växtätare
+    info: |
+      Kronhjorten är en av de största hjortarna i Europa.
+      Bara hanarna har horn, och dem fäller de och får nya varje år.
+      På hösten bölar hanarna högt för att visa hur starka de är.
+  animal.fox:
+    label: räv
+    summary: Skogar, fält och städer · allätare
+    info: |
+      Rödräven har en yvig svans, som den lindar om sig som en filt när den sover.
+      Hörseln är så bra att den kan höra en mus som rör sig under snön.
+      Den lever i skogar och på fält, och till och med i storstäder.
+  animal.raccoon:
+    label: tvättbjörn
+    summary: Nordamerika · allätare
+    info: |
+      Tvättbjörnen har en svart mask runt ögonen och en randig svans.
+      Framtassarna är väldigt fingerfärdiga, och den kan öppna lådor och till och med dörrar.
+      Den letar mat på natten, ibland i soptunnor.
+  animal.otter:
+    label: utter
+    summary: Floder och kuster · rovdjur
+    info: |
+      Uttrar är utmärkta simmare med tjock, vattentät päls.
+      De äter fisk, krabbor och skaldjur.
+      Havsuttrar sover flytande på rygg och håller ibland varandra i tassarna så att de inte driver isär.
+  animal.beaver:
+    label: bäver
+    summary: Floder och sjöar · växtätare
+    info: |
+      Bävern är en stor gnagare med starka orange framtänder som aldrig slutar växa.
+      Den fäller träd med tänderna och bygger dammar och hyddor av grenar och lera.
+      Den platta, fjälliga svansen fungerar som en paddel när den simmar.
+  animal.meerkat:
+    label: surikat
+    summary: Södra Afrika · insektsätare
+    info: |
+      Surikater lever i grupper i de torra markerna i södra Afrika.
+      Medan de andra letar mat står en surikat på bakbenen och håller vakt.
+      Om den ser fara ger den ett varningsläte och alla springer ner i hålan.
+  animal.warthog:
+    label: vårtsvin
+    summary: Afrikas savann · allätare
+    info: |
+      Vårtsvinet är ett afrikanskt vildsvin med stora böjda betar och knölar i ansiktet.
+      När det äter gräs står det ofta på knä på frambenen.
+      När det springer håller det sin tunna svans rakt upp som en flagga.
+  animal.wildebeest:
+    label: gnu
+    summary: Afrikas savann · växtätare
+    info: |
+      Gnun är en stor afrikansk antilop.
+      Varje år vandrar mer än en miljon gnuer över Serengeti för att hitta färskt gräs.
+      En kalv kan stå och springa bara några minuter efter att den har fötts.
+  animal.baboon:
+    label: babian
+    summary: Afrika · allätare
+    info: |
+      Babianer är stora apor som mest lever på marken i stora grupper som kallas trupper.
+      De har långa ansikten som liknar en hunds och vassa tänder.
+      De äter nästan allt, från gräs och frukt till insekter.
+  animal.orangutan:
+    label: orangutang
+    summary: Borneo och Sumatra · allätare
+    info: |
+      Orangutangen är en människoapa med långt rödaktigt hår från regnskogarna på Borneo och Sumatra.
+      Den tillbringar nästan hela livet i träden, och armarna är mycket längre än benen.
+      Namnet betyder ”skogens människa” på malajiska.
+  animal.camel:
+    label: kamel
+    summary: Öknar · växtätare
+    info: |
+      Den här kamelen har en puckel och kallas dromedar.
+      Puckeln är full av fett, inte vatten, och ger den energi när det är ont om mat.
+      Den klarar sig i flera dagar utan att dricka, och långa ögonfransar håller sanden borta från ögonen.
+  animal.polar_bear:
+    label: isbjörn
+    summary: Arktis · rovdjur
+    info: |
+      Isbjörnen är det största köttätande djuret på land och lever på havsisen i Arktis.
+      Under den tjocka vita pälsen är huden svart, och det hjälper den att suga upp solens värme.
+      Den jagar sälar och simmar utmärkt.
+  animal.reindeer:
+    label: ren
+    summary: Arktisk tundra · växtätare
+    info: |
+      Renar lever i den kalla norden, och både hanar och honor har horn.
+      De breda klövarna fungerar som snöskor och hjälper dem att gräva genom snön efter mat.
+      I Nordamerika kallas de karibu.
+  animal.gazelle:
+    label: gasell
+    summary: Afrikas savann · växtätare
+    info: |
+      Thomsongasellen är en liten, snabb antilop med en svart rand längs sidan.
+      Den kan springa i ungefär 80 kilometer i timmen och vända tvärt för att komma undan en gepard.
+      När den är i fara skuttar den ofta högt upp i luften på stela ben.
+  animal.lynx:
+    label: lodjur
+    summary: Europas och Asiens skogar · rovdjur
+    info: |
+      Lodjuret är Europas största vilda kattdjur.
+      Det har svarta tofsar på öronen och en kort svans med svart spets.
+      De stora, pälsklädda tassarna hjälper det att gå på djup snö.
+  animal.wolverine:
+    label: järv
+    summary: Nordliga skogar · rovdjur
+    info: |
+      Järven ser ut som en liten björn, men den är det största landlevande djuret i mårdfamiljen.
+      Den lever i kalla nordliga skogar och fjäll.
+      Den är väldigt stark för sin storlek och kan vandra långa sträckor genom djup snö.
+  animal.coyote:
+    label: prärievarg
+    summary: Nordamerika · allätare
+    info: |
+      Prärievargen, eller coyoten, är en vild släkting till hunden som lever i Nordamerika.
+      Den är mindre än en varg och har stora, spetsiga öron.
+      Den kan leva i öknar, skogar och till och med storstäder, och den är känd för sitt ylande.
+  animal.snow_leopard:
+    label: snöleopard
+    summary: Centralasiens berg · rovdjur
+    info: |
+      Snöleoparden lever högt uppe i bergen i Centralasien.
+      Den tjocka, ljusgrå pälsen med mörka fläckar hjälper den att gömma sig bland stenar och snö.
+      Den lindar sin långa, tjocka svans om sig för att hålla värmen.
+  animal.wild_boar:
+    label: vildsvin
+    summary: Europas och Asiens skogar · allätare
+    info: |
+      Vildsvinet är tamgrisens vilda förfader.
+      Det bökar i marken med trynet för att hitta rötter, maskar och ekollon.
+      Kultingarna har ljusa ränder i pälsen som hjälper dem att gömma sig i skogen.
+  animal.giant_anteater:
+    label: myrslok
+    summary: Central- och Sydamerika · insektsätare
+    info: |
+      Den stora myrsloken har inga tänder, men den har en väldigt lång, klibbig tunga.
+      Den kan slicka i sig tusentals myror och termiter på en dag.
+      Med sina starka klor bryter den upp termitstackar.
+  animal.tapir:
+    label: tapir
+    summary: Sydostasiens skogar · växtätare
+    info: |
+      Schabrakstapiren är svart fram och bak och vit på mitten, så den är svår att se i skogen på natten.
+      Den korta, böjliga nosen fungerar som en liten snabel som den griper löv med.
+      Tapirungar har prickar och ränder, lite som en vattenmelon.
+  animal.okapi:
+    label: okapi
+    summary: Kongos regnskogar · växtätare
+    info: |
+      Okapin lever i regnskogarna i Kongo i Afrika.
+      Den har ränder på benen som en zebra, men dess närmaste släkting är giraffen.
+      Precis som giraffen har den en lång tunga som den drar av löv från grenarna med.
+  animal.aardvark:
+    label: jordsvin
+    summary: Afrika · insektsätare
+    info: |
+      Jordsvinet är ett afrikanskt djur med lång nos, stora öron och kraftig svans.
+      På natten gräver det sig in i termitstackar med klorna och slickar i sig insekterna med sin långa, klibbiga tunga.
+      På afrikaans heter det aardvark, som betyder ”jordsvin”.
+  animal.sloth:
+    label: sengångare
+    summary: Central- och Sydamerika · växtätare
+    info: |
+      Sengångaren tillbringar nästan hela livet hängande upp och ner i regnskogens träd.
+      Den rör sig så långsamt att små gröna alger växer i pälsen.
+      Den klättrar ner från sitt träd bara ungefär en gång i veckan, för att gå på toaletten.
+  animal.capybara:
+    label: kapybara
+    summary: Sydamerika · växtätare
+    info: |
+      Kapybaran är världens största gnagare.
+      Den lever nära floder och sjöar i Sydamerika och simmar utmärkt.
+      Den är så lugn att fåglar och andra djur ofta sitter på dess rygg.
+  animal.armadillo:
+    label: bälta
+    summary: Amerika · insektsätare
+    info: |
+      Bältan är täckt av hårda benplattor, som en rustning.
+      Den gräver efter insekter med sina starka klor.
+      Den kan hålla andan i flera minuter och gå över botten av en bäck.
+  animal.fennec_fox:
+    label: fennek
+    summary: Saharaöknen · allätare
+    info: |
+      Fenneken är världens minsta räv och lever i Saharaöknen.
+      De enorma öronen hjälper den att höra insekter under sanden och släpper ut värme ur kroppen.
+      Pälsklädda fotsulor skyddar den mot den heta sanden.
+  animal.mandrill:
+    label: mandrill
+    summary: Centralafrikas regnskogar · allätare
+    info: |
+      Mandrillen är världens största markattartade apa.
+      Hanen har klarröd näsa och blå kinder, och ju klarare färger, desto starkare är han.
+      Mandriller lever i stora grupper i regnskogarna i Centralafrika.
+  animal.porcupine:
+    label: piggsvin
+    summary: Afrika och Italien · växtätare
+    info: |
+      Det tofsförsedda piggsvinet är en stor gnagare täckt av långa, vassa taggar.
+      När det är i fara reser det taggarna, skramlar med dem och backar in i angriparen.
+      Det kan inte skjuta iväg taggarna, men de lossnar lätt och fastnar i fienden.

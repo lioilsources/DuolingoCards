@@ -18,7 +18,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeEmptyTitle => 'अभी कोई डेक नहीं';
 
   @override
-  String get homeReorderHint => 'क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें';
+  String get homeReorderHint =>
+      'क्रम बदलने के लिए डेक को देर तक दबाएँ और खींचें';
 
   @override
   String get homeBrowseStore => 'डेक स्टोर देखें';
@@ -143,10 +144,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get styleSectionTitle => 'चित्र शैली';
 
   @override
-  String get confirmBuyNote => 'खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।';
+  String get confirmBuyNote =>
+      'खरीदने पर पूरा डेक अनलॉक हो जाता है — हर भाषा और हर शैली। यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा।';
 
   @override
-  String get confirmAddNote => 'यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।';
+  String get confirmAddNote =>
+      'यह संयोजन आपकी होम स्क्रीन पर जोड़ दिया जाएगा। आप कभी भी कोई और भाषा या शैली जोड़ सकते हैं।';
 
   @override
   String get purchaseFailedToStart => 'खरीदारी शुरू नहीं हो सकी।';
@@ -377,6 +380,122 @@ class AppLocalizationsHi extends AppLocalizations {
   String get styleVanGoghDesc => 'पोस्ट-इम्प्रेशनिस्ट घुमावदार स्ट्रोक';
 
   @override
+  String get styleVectorFlat => 'ज्यामितीय आकृतियाँ';
+
+  @override
+  String get styleVectorFlatDesc => 'साफ़ रूपरेखा वाली स्पष्ट सपाट आकृतियाँ';
+
+  @override
+  String get styleGouache => 'गुआश';
+
+  @override
+  String get styleGouacheDesc => 'गाढ़े रंगों में अपारदर्शी, मैट पेंट';
+
+  @override
+  String get styleWatercolorWet => 'गीला जलरंग';
+
+  @override
+  String get styleWatercolorWetDesc => 'गीले कागज़ पर धीरे-धीरे फैलते रंग';
+
+  @override
+  String get styleWatercolorInkLine => 'स्याही और जलरंग';
+
+  @override
+  String get styleWatercolorInkLineDesc => 'बारीक स्याही रेखाएँ और हल्के जलरंग';
+
+  @override
+  String get styleEtching => 'एचिंग';
+
+  @override
+  String get styleEtchingDesc => 'पुराने प्रिंट जैसी बारीक उकेरी रेखाएँ';
+
+  @override
+  String get styleLinocut => 'लिनोकट';
+
+  @override
+  String get styleLinocutDesc => 'कम रंगों में छपी गहरी कटी आकृतियाँ';
+
+  @override
+  String get styleCrayon => 'क्रेयॉन';
+
+  @override
+  String get styleCrayonDesc => 'बच्चे की ड्राइंग जैसे क्रेयॉन स्ट्रोक';
+
+  @override
+  String get styleLowPoly => 'लो पॉली';
+
+  @override
+  String get styleLowPolyDesc => 'सपाट त्रिकोणों से बना';
+
+  @override
+  String get styleClaymation => 'क्ले';
+
+  @override
+  String get styleClaymationDesc => 'मुलायम क्ले से गढ़ा हुआ';
+
+  @override
+  String get styleStickerCollage => 'स्टिकर कोलाज';
+
+  @override
+  String get styleStickerCollageDesc => 'सफ़ेद किनारों वाले कटे हुए स्टिकर';
+
+  @override
+  String get stylePressedFlowers => 'दबाए हुए फूल';
+
+  @override
+  String get stylePressedFlowersDesc => 'सूखी पंखुड़ियों और पत्तियों से बना';
+
+  @override
+  String get stylePaperSculptureLayered => 'कटे कागज़ की कला';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'नरम छायाओं वाली कटे कागज़ की परतें';
+
+  @override
+  String get stylePolishPoster => 'रेट्रो पोस्टर';
+
+  @override
+  String get stylePolishPosterDesc => 'बीसवीं सदी के मध्य की बोल्ड पोस्टर कला';
+
+  @override
+  String get styleChalkboard => 'चॉकबोर्ड';
+
+  @override
+  String get styleChalkboardDesc => 'गहरे बोर्ड पर चॉक से बना चित्र';
+
+  @override
+  String get styleBlueprint => 'ब्लूप्रिंट';
+
+  @override
+  String get styleBlueprintDesc => 'नीले पर सफ़ेद तकनीकी रेखाएँ';
+
+  @override
+  String get styleIllumination => 'सचित्र पांडुलिपि';
+
+  @override
+  String get styleIlluminationDesc => 'सोने की पत्ती वाली मध्ययुगीन पुस्तक कला';
+
+  @override
+  String get styleRackham => 'परीकथा स्याही चित्र';
+
+  @override
+  String get styleRackhamDesc =>
+      'पुरानी परीकथा पुस्तकों जैसी नाज़ुक स्याही रेखाएँ और हल्के रंग';
+
+  @override
+  String get styleMoebius => 'कॉमिक रेखाचित्र';
+
+  @override
+  String get styleMoebiusDesc => 'साफ़ कॉमिक रेखाएँ और चमकीले सपाट रंग';
+
+  @override
+  String get styleHiroshige => 'काष्ठ छापा';
+
+  @override
+  String get styleHiroshigeDesc => 'हल्के रंग-ढाल वाला जापानी परिदृश्य प्रिंट';
+
+  @override
   String get langAr => 'अरबी';
 
   @override
@@ -428,22 +547,62 @@ class AppLocalizationsHi extends AppLocalizations {
   String get langZhCN => 'चीनी';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'सभी डेक';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'हर डेक, बाद में जुड़ने वाले भी';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'आपके पास पहले से $count डेक हैं, हमने उनकी कीमत घटा दी है',
+      one: 'आपके पास पहले से 1 डेक है, हमने उसकी कीमत घटा दी है',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'खरीदने पर सभी डेक खुल जाते हैं, बाद में जुड़ने वाले भी — हर भाषा और हर शैली में। यह जोड़ी आपकी होम स्क्रीन पर जुड़ जाएगी।';
+
+  @override
+  String get langBg => 'बल्गेरियाई';
+
+  @override
+  String get langDa => 'डेनिश';
+
+  @override
+  String get langHr => 'क्रोएशियाई';
+
+  @override
+  String get langIt => 'इतालवी';
+
+  @override
+  String get langNb => 'नॉर्वेजियाई';
+
+  @override
+  String get langNl => 'डच';
+
+  @override
+  String get langPl => 'पोलिश';
+
+  @override
+  String get langRo => 'रोमानियाई';
+
+  @override
+  String get langSk => 'स्लोवाक';
+
+  @override
+  String get langSl => 'स्लोवेनियाई';
+
+  @override
+  String get langSr => 'सर्बियाई';
+
+  @override
+  String get langSv => 'स्वीडिश';
+
+  @override
+  String get langUk => 'यूक्रेनियाई';
 }

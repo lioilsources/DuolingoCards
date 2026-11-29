@@ -74,7 +74,7 @@ def feature_graphic():
     x = 92 + 260 + 68
     draw.text((x, 176), "Lexify", font=font(96, 700), fill=INK)
     draw.text((x, 292), "Vocabulary flashcards", font=font(38, 400), fill=MUTED)
-    draw.text((x, 344), "17 languages · 14 decks · offline",
+    draw.text((x, 344), "30 languages · 18 decks · offline",
               font=font(30, 400), fill=MUTED)
 
     path = OUT / "feature-1024x500.png"

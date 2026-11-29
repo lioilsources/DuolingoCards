@@ -25,7 +25,7 @@ void main() {
         final cover = storeCover(deck, Random(seed));
         expect(cover, hasLength(3));
         expect(cover[0].card, cover[1].card);
-        expect({cover[0].style, cover[1].style}, {'ink', 'photo'});
+        expect({cover[0].style, cover[1].style}, {'ink', 'watercolor'});
         expect(cover[2].card, isNot(cover[0].card));
         expect(deck.previewStyles, contains(cover[2].style));
         expect(preview, containsAll(cover.map((t) => t.card).toSet()));
@@ -95,7 +95,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(Image), findsNWidgets(3));
     expect(find.byIcon(Icons.photo_camera_outlined), findsWidgets);
-    expect(find.byIcon(Icons.local_florist_outlined), findsWidgets);
+    expect(find.byIcon(Icons.category_outlined), findsWidgets);
     expect(tester.takeException(), isNull);
   });
 }

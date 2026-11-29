@@ -1,0 +1,354 @@
+lang: it
+pivot: false
+title: Il tempo
+cards:
+  weather.sunny:
+    label: soleggiato
+    summary: Sole splendente e cielo azzurro
+    info: |
+      In una giornata di sole il sole splende e ci sono poche nuvole o nessuna.
+      La crema solare e il cappello proteggono la pelle dalle scottature.
+      Non guardare mai il sole dritto, perché può farti male agli occhi.
+  weather.rainy:
+    label: piovoso
+    summary: Gocce d'acqua che cadono dalle nuvole
+    info: |
+      La pioggia cade quando le minuscole goccioline di una nuvola si uniscono e diventano troppo pesanti per restare sospese.
+      Piante e animali hanno bisogno della pioggia per vivere.
+      Nelle giornate di pioggia, stivali di gomma e ombrello ti tengono all'asciutto.
+  weather.snowy:
+    label: nevoso
+    summary: Fiocchi di neve bianchi che cadono dal cielo
+    info: |
+      La neve cade quando nelle nuvole fa così freddo che l'acqua gela in cristalli di ghiaccio.
+      Ogni fiocco di neve ha sei braccia o sei lati.
+      La neve fresca è perfetta per fare un pupazzo di neve.
+  weather.cloudy:
+    label: nuvoloso
+    summary: Tante nuvole in cielo
+    info: |
+      Le nuvole sono fatte di minuscole gocce d'acqua o pezzetti di ghiaccio sospesi nell'aria.
+      In una giornata nuvolosa coprono gran parte del cielo e ogni tanto nascondono il sole.
+      Le nuvole bianche e soffici di solito vogliono dire tempo asciutto, mentre quelle grigio scuro possono portare pioggia.
+  weather.windy:
+    label: ventoso
+    summary: Aria che si muove forte e piega gli alberi
+    info: |
+      Il vento è aria che si muove.
+      Non lo puoi vedere, ma vedi gli alberi che si piegano e le foglie che volano.
+      Una giornata ventosa è perfetta per far volare l'aquilone.
+  weather.foggy:
+    label: nebbioso
+    summary: Una nuvola fitta giù fino a terra
+    info: |
+      La nebbia è una nuvola che sta proprio appoggiata a terra.
+      Con la nebbia fitta si vede solo per un breve tratto davanti a sé.
+      Le auto accendono i fendinebbia, così gli altri le vedono.
+  weather.stormy:
+    label: tempestoso
+    summary: Nuvole scure, vento forte e pioggia intensa
+    info: |
+      Il tempo tempestoso porta nuvole scure, vento forte e pioggia intensa.
+      Spesso arrivano anche tuoni e fulmini.
+      Durante una tempesta il posto più sicuro è al chiuso.
+  weather.rainbow:
+    label: arcobaleno
+    summary: Arco colorato in cielo dopo la pioggia
+    info: |
+      L'arcobaleno compare quando la luce del sole attraversa le gocce di pioggia.
+      Le gocce dividono la luce bianca in colori, dal rosso all'esterno al violetto all'interno.
+      Per vederlo, devi avere il sole alle spalle e la pioggia davanti.
+  weather.hailing:
+    label: grandine
+    summary: Palline di ghiaccio che cadono da una nuvola temporalesca
+    info: |
+      I chicchi di grandine sono palline di ghiaccio che crescono dentro le grandi nuvole dei temporali.
+      Di solito cadono durante i temporali estivi.
+      I chicchi grossi possono rovinare auto, tetti e raccolti.
+  weather.thunderstorm:
+    label: temporale
+    summary: Tempesta con tuoni, fulmini e pioggia intensa
+    info: |
+      Il temporale nasce da una nuvola enorme e altissima.
+      Il tuono è il rumore che fa il fulmine.
+      Quando senti tuonare, è ora di andare al chiuso.
+  weather.lightning:
+    label: fulmine
+    summary: Lampo luminoso di elettricità nel cielo
+    info: |
+      Il fulmine è una scintilla gigante di elettricità tra una nuvola e il terreno, o tra due nuvole.
+      Per un istante è più caldo della superficie del Sole.
+      Conta i secondi tra il lampo e il tuono: ogni tre secondi vuol dire circa un chilometro di distanza.
+  weather.frosty:
+    label: brina
+    summary: Cristalli di ghiaccio bianchi sull'erba al mattino
+    info: |
+      La brina si forma nelle notti fredde e serene, quando la temperatura scende sotto 0 °C.
+      L'acqua nell'aria gela in minuscoli cristalli bianchi sull'erba, sulle foglie e sulle auto.
+      Di solito si scioglie appena il sole del mattino scalda le cose.
+  weather.icy:
+    label: ghiacciato
+    summary: Ghiaccio su strade e sentieri, scivolosissimo
+    info: |
+      Quando c'è ghiaccio, strade e marciapiedi sono coperti da un sottile strato di ghiaccio.
+      Il ghiaccio è scivolosissimo, perciò le persone camminano piano e le auto vanno con prudenza.
+      Sulle strade si sparge sale o ghiaino per renderle più sicure.
+  weather.humid:
+    label: umido
+    summary: Aria calda piena di vapore acqueo
+    info: |
+      L'aria umida contiene tanto vapore acqueo invisibile.
+      Quando c'è umidità, il sudore non si asciuga facilmente e ti senti appiccicoso.
+      Le foreste pluviali sono umide tutto l'anno.
+  weather.hot:
+    label: caldo
+    summary: Temperatura molto alta e sole forte
+    info: |
+      In una giornata calda il sole è forte e l'aria è calda anche all'ombra.
+      Bevi tanta acqua e metti il cappello.
+      Verso mezzogiorno, quando il sole è più forte, cerca di stare all'ombra.
+  weather.cold:
+    label: freddo
+    summary: Temperatura bassa che fa tremare
+    info: |
+      Quando fa freddo, vedi il tuo fiato come una piccola nuvola.
+      Succede perché l'aria calda e umida che butti fuori si trasforma in goccioline minuscole nell'aria fredda.
+      Cappotto, cappello, sciarpa e guanti ti tengono al caldo.
+  weather.tornado:
+    label: tornado
+    summary: Colonna d'aria che gira dalla nuvola fino a terra
+    info: |
+      Il tornado è una colonna d'aria che gira velocissima e scende da una nuvola temporalesca fino a terra.
+      I suoi venti sono i più forti di tutte le tempeste della Terra.
+      La maggior parte dei tornado avviene negli Stati Uniti.
+  weather.hurricane:
+    label: uragano
+    summary: Enorme tempesta che gira e nasce su un oceano caldo
+    info: |
+      L'uragano è un'enorme tempesta che gira su se stessa e si forma sopra i mari caldi.
+      Al centro c'è un punto calmo e sereno chiamato occhio.
+      I suoi venti soffiano a 119 km/h o più e possono abbattere alberi e case.
+  weather.blizzard:
+    label: bufera di neve
+    summary: Tempesta di neve con un vento forte e gelido
+    info: |
+      La bufera di neve è una tempesta di neve con un vento fortissimo.
+      La neve che vola rende difficile vedere qualsiasi cosa.
+      Durante una bufera il posto più sicuro è al chiuso.
+  weather.heatwave:
+    label: ondata di calore
+    summary: Tanti giorni caldissimi uno dopo l'altro
+    info: |
+      L'ondata di calore è un periodo in cui per diversi giorni fa molto più caldo del solito.
+      È faticosa per le persone, gli animali e le piante.
+      Bevi tanta acqua e stai lontano dal sole di mezzogiorno.
+  weather.drought:
+    label: siccità
+    summary: Un lungo periodo senza pioggia
+    info: |
+      La siccità arriva quando non piove per moltissimo tempo.
+      La terra si secca e si spacca, e le piante appassiscono.
+      Fiumi e laghi si abbassano, e potrebbe non esserci abbastanza acqua per i campi.
+  weather.flood:
+    label: alluvione
+    summary: Acqua che copre terre di solito asciutte
+    info: |
+      L'alluvione avviene quando l'acqua copre terre che di solito sono asciutte.
+      Può arrivare dopo piogge fortissime o quando si scioglie tanta neve tutta insieme.
+      Non camminare né giocare mai nell'acqua di un'alluvione, perché può essere profonda e veloce.
+  weather.sandstorm:
+    label: tempesta di sabbia
+    summary: Vento forte del deserto pieno di sabbia
+    info: |
+      Durante una tempesta di sabbia, il vento forte solleva la sabbia del deserto e la trascina via.
+      La sabbia punge la pelle e ti entra negli occhi.
+      I cammelli hanno lunghe ciglia e possono chiudere le narici per tenere fuori la sabbia.
+  weather.partly_cloudy:
+    label: parzialmente nuvoloso
+    summary: Un po' di nuvole e un po' di sole
+    info: |
+      Quando è parzialmente nuvoloso, in cielo ci sono nuvole ma anche pezzi di azzurro.
+      Il sole continua a nascondersi dietro le nuvole e a ricomparire.
+      È un tipo di tempo molto comune.
+  weather.overcast:
+    label: coperto
+    summary: Cielo tutto coperto di nuvole grigie
+    info: |
+      Quando il cielo è coperto, le nuvole grigie lo nascondono tutto.
+      Il sole non si vede per niente.
+      Magari non piove ancora, ma la giornata sembra spenta.
+  weather.sleet:
+    label: pioggia mista a neve
+    summary: Pioggia e neve che cadono insieme
+    info: |
+      La pioggia mista a neve è un miscuglio di pioggia e neve mezza sciolta.
+      Cade quando l'aria è proprio intorno a 0 °C.
+      È bagnata e fredda, e riempie tutto di poltiglia.
+  weather.drizzle:
+    label: pioggerella
+    summary: Pioggia leggerissima a gocce minuscole
+    info: |
+      La pioggerella è una pioggia leggerissima fatta di gocce minuscole.
+      Le gocce sono così piccole che sembrano galleggiare invece di cadere.
+      La pioggerella può durare per ore e inzupparti piano piano i vestiti.
+  weather.shower:
+    label: acquazzone
+    summary: Breve scroscio di pioggia
+    info: |
+      L'acquazzone è una pioggia che comincia all'improvviso e smette abbastanza presto.
+      Cade da un'unica grande nuvola che passa sopra di te.
+      Dopo spesso torna il sole, e magari vedi un arcobaleno.
+  weather.sunrise:
+    label: alba
+    summary: Il sole che sorge al mattino
+    info: |
+      All'alba il sole compare all'orizzonte e comincia il giorno.
+      Il sole sorge a est.
+      D'estate sorge presto, d'inverno tardi.
+  weather.sunset:
+    label: tramonto
+    summary: Il sole che cala la sera
+    info: |
+      Al tramonto il sole scende sotto l'orizzonte e il giorno finisce.
+      Il sole tramonta a ovest.
+      Spesso il cielo si colora di arancione, rosa e rosso.
+  weather.aurora:
+    label: aurora boreale
+    summary: Luci colorate che brillano nel cielo di notte
+    info: |
+      L'aurora boreale è fatta di tende di luce che brillano nel cielo notturno, spesso verdi.
+      Compare quando minuscole particelle che arrivano dal Sole colpiscono l'aria in alto sopra la Terra.
+      Si vede meglio nel profondo nord, per esempio in Norvegia, in Islanda o in Canada.
+  weather.misty:
+    label: foschia
+    summary: Nebbia leggera che rende tutto sfumato
+    info: |
+      La foschia è come la nebbia, ma più leggera.
+      Con la foschia vedi ancora le cose a più di un chilometro di distanza, con la nebbia no.
+      Spesso al mattino presto si posa nelle valli e sopra i fiumi.
+  weather.freezing:
+    label: gelo
+    summary: Temperatura sotto 0 °C
+    info: |
+      Quando c'è il gelo, la temperatura è sotto 0 °C.
+      L'acqua diventa ghiaccio, le pozzanghere gelano e dai tetti pendono i ghiaccioli.
+      Copriti bene, soprattutto le dita delle mani e dei piedi e le orecchie.
+  weather.muggy:
+    label: afoso
+    summary: Aria calda, umida e appiccicosa
+    info: |
+      Il tempo afoso è caldo e umido nello stesso momento.
+      L'aria sembra pesante, e ti senti sudato e stanco.
+      Spesso c'è afa proprio prima di un temporale estivo.
+  weather.breezy:
+    label: brezza
+    summary: Un vento leggero e piacevole
+    info: |
+      La brezza è un vento leggero.
+      Fa frusciare le foglie e ti muove un po' i capelli.
+      In una giornata calda, la brezza è fresca e piacevolissima.
+  weather.gloomy:
+    label: cupo
+    summary: Cielo grigio scuro e poca luce
+    info: |
+      In una giornata cupa le nuvole grigio scuro stanno basse e c'è poca luce.
+      Può sembrare buio anche a mezzogiorno.
+      È una giornata perfetta per un libro e una bevanda calda.
+  weather.clear:
+    label: cielo sereno
+    summary: Cielo senza nemmeno una nuvola
+    info: |
+      Il cielo sereno non ha nemmeno una nuvola.
+      Di giorno è azzurro brillante, e di notte si vedono tantissime stelle.
+      Le notti serene sono spesso più fredde, perché non ci sono nuvole a trattenere il calore.
+  weather.dew:
+    label: rugiada
+    summary: Goccioline d'acqua sull'erba al mattino
+    info: |
+      La rugiada è fatta di goccioline d'acqua che compaiono di notte sull'erba e sulle foglie.
+      Non è pioggia: viene dal vapore acqueo dell'aria che tocca il terreno fresco.
+      Se cammini sull'erba di mattina presto, ti si bagnano le scarpe.
+  weather.avalanche:
+    label: valanga
+    summary: Neve che precipita giù da una montagna
+    info: |
+      La valanga avviene quando un'enorme massa di neve scivola all'improvviso giù da una montagna.
+      Si muove velocissima ed è molto pericolosa.
+      Sciatori e alpinisti controllano gli avvisi prima di andare in montagna.
+  weather.typhoon:
+    label: tifone
+    summary: Enorme tempesta che gira, in Asia
+    info: |
+      Il tifone è lo stesso tipo di tempesta dell'uragano, ma si forma nell'oceano Pacifico nord-occidentale.
+      Può portare vento fortissimo e piogge intense in paesi come il Giappone, le Filippine e la Cina.
+      Come l'uragano, ha al centro un occhio calmo.
+  weather.monsoon:
+    label: monsone
+    summary: Stagione delle grandi piogge nell'Asia meridionale
+    info: |
+      Il monsone è un vento che cambia direzione con le stagioni.
+      D'estate porta una lunga stagione delle piogge in paesi come l'India.
+      Lì i contadini hanno bisogno delle piogge del monsone per coltivare il riso.
+  weather.dust_storm:
+    label: tempesta di polvere
+    summary: Vento che trasporta un'enorme nuvola di polvere
+    info: |
+      Durante una tempesta di polvere, il vento forte solleva in alto nell'aria la polvere fine delle terre aride.
+      La polvere può coprire il cielo e far diventare la luce arancione o marrone.
+      Succede nei luoghi aridi dove non ci sono piante a tenere ferma la terra.
+  weather.haze:
+    label: caligine
+    summary: Aria lattiginosa che rende sfocate le cose lontane
+    info: |
+      La caligine è fatta di minuscole particelle di polvere, fumo o inquinamento sospese nell'aria.
+      Fa sembrare il cielo lattiginoso e le cose lontane sfocate.
+      È frequente sulle grandi città nelle giornate calde e senza vento.
+  weather.frost_flowers:
+    label: fiori di ghiaccio
+    summary: Disegni di ghiaccio su una finestra fredda
+    info: |
+      I fiori di ghiaccio sono disegni di ghiaccio che sembrano felci o piume.
+      Crescono su una finestra freddissima quando il vapore acqueo gela sul vetro.
+      Si sciolgono appena la stanza si scalda.
+  weather.ice_storm:
+    label: gelicidio
+    summary: Pioggia gelata che ricopre tutto di ghiaccio
+    info: |
+      Con il gelicidio, la pioggia gela appena tocca il terreno freddo.
+      Alberi, auto e fili della corrente finiscono coperti da uno spesso strato di ghiaccio trasparente.
+      Il ghiaccio è così pesante che i rami possono spezzarsi.
+  weather.heat_lightning:
+    label: lampi di calore
+    summary: Lampi lontani senza nessun tuono
+    info: |
+      I lampi di calore sono la luce dei lampi di un temporale lontanissimo.
+      Il temporale è così lontano che non si sente il tuono.
+      Si vedono spesso nelle calde notti d'estate.
+  weather.waterspout:
+    label: tromba marina
+    summary: Colonna d'aria che gira sopra l'acqua
+    info: |
+      La tromba marina è come un tornado, ma sopra il mare o un lago.
+      È una colonna d'aria che gira e scende da una nuvola fino all'acqua.
+      Le barche devono starne ben lontane.
+  weather.whiteout:
+    label: whiteout
+    summary: Neve così fitta che tutto sembra bianco
+    info: |
+      Durante un whiteout, neve e nuvole fanno sembrare tutto completamente bianco.
+      Non si capisce dove finisce il terreno e dove comincia il cielo.
+      È facile perdersi, perciò si aspetta che passi.
+  weather.heat_shimmer:
+    label: tremolio del caldo
+    summary: Aria che tremola sopra una strada rovente
+    info: |
+      Nelle giornate calde, l'aria appena sopra il terreno diventa caldissima.
+      L'aria calda piega la luce, così le cose dietro sembrano tremolare.
+      Una strada rovente può perfino sembrare coperta d'acqua.
+  weather.slush:
+    label: poltiglia di neve
+    summary: Neve bagnata e mezza sciolta
+    info: |
+      La poltiglia di neve è neve che ha cominciato a sciogliersi.
+      È bagnata, grigia e molliccia, e schizza quando le auto ci passano sopra.
+      Ti inzuppa le scarpe, quindi gli stivali di gomma sono la scelta migliore.

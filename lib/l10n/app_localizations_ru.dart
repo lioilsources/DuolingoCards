@@ -18,7 +18,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get homeEmptyTitle => 'Колод пока нет';
 
   @override
-  String get homeReorderHint => 'Удерживайте колоду и перетащите, чтобы изменить порядок';
+  String get homeReorderHint =>
+      'Удерживайте колоду и перетащите, чтобы изменить порядок';
 
   @override
   String get homeBrowseStore => 'Открыть магазин колод';
@@ -149,10 +150,12 @@ class AppLocalizationsRu extends AppLocalizations {
   String get styleSectionTitle => 'Стиль картинок';
 
   @override
-  String get confirmBuyNote => 'Покупка открывает всю колоду — все языки и все стили. Эта комбинация появится на главном экране.';
+  String get confirmBuyNote =>
+      'Покупка открывает всю колоду — все языки и все стили. Эта комбинация появится на главном экране.';
 
   @override
-  String get confirmAddNote => 'Эта комбинация появится на главном экране. Другой язык или стиль можно добавить в любое время.';
+  String get confirmAddNote =>
+      'Эта комбинация появится на главном экране. Другой язык или стиль можно добавить в любое время.';
 
   @override
   String get purchaseFailedToStart => 'Не удалось начать покупку.';
@@ -316,7 +319,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get styleWatercolor => 'Акварель';
 
   @override
-  String get styleWatercolorDesc => 'Растекающиеся заливки, сквозь них видна бумага';
+  String get styleWatercolorDesc =>
+      'Растекающиеся заливки, сквозь них видна бумага';
 
   @override
   String get styleFlag => 'Флаги';
@@ -385,6 +389,128 @@ class AppLocalizationsRu extends AppLocalizations {
   String get styleVanGoghDesc => 'Постимпрессионистские вихревые мазки';
 
   @override
+  String get styleVectorFlat => 'Геометрические фигуры';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Чёткие плоские формы с аккуратным контуром';
+
+  @override
+  String get styleGouache => 'Гуашь';
+
+  @override
+  String get styleGouacheDesc => 'Плотная матовая краска сочных цветов';
+
+  @override
+  String get styleWatercolorWet => 'Акварель по-мокрому';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Краски мягко растекаются по влажной бумаге';
+
+  @override
+  String get styleWatercolorInkLine => 'Тушь и акварель';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Тонкие линии тушью с лёгкой акварельной заливкой';
+
+  @override
+  String get styleEtching => 'Офорт';
+
+  @override
+  String get styleEtchingDesc =>
+      'Тонкие гравированные линии, как на старинной гравюре';
+
+  @override
+  String get styleLinocut => 'Линогравюра';
+
+  @override
+  String get styleLinocutDesc => 'Крупные вырезанные формы в несколько цветов';
+
+  @override
+  String get styleCrayon => 'Восковые мелки';
+
+  @override
+  String get styleCrayonDesc =>
+      'Штрихи восковыми мелками, как на детском рисунке';
+
+  @override
+  String get styleLowPoly => 'Лоу-поли';
+
+  @override
+  String get styleLowPolyDesc => 'Собрано из плоских треугольников';
+
+  @override
+  String get styleClaymation => 'Пластилин';
+
+  @override
+  String get styleClaymationDesc => 'Вылеплено из мягкого пластилина';
+
+  @override
+  String get styleStickerCollage => 'Коллаж из наклеек';
+
+  @override
+  String get styleStickerCollageDesc => 'Вырезанные наклейки с белой каймой';
+
+  @override
+  String get stylePressedFlowers => 'Засушенные цветы';
+
+  @override
+  String get stylePressedFlowersDesc => 'Из засушенных лепестков и листьев';
+
+  @override
+  String get stylePaperSculptureLayered => 'Вырезки из бумаги';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Слои вырезанной бумаги с мягкими тенями';
+
+  @override
+  String get stylePolishPoster => 'Ретро-плакат';
+
+  @override
+  String get stylePolishPosterDesc => 'Яркое плакатное искусство середины века';
+
+  @override
+  String get styleChalkboard => 'Школьная доска';
+
+  @override
+  String get styleChalkboardDesc => 'Рисунок мелом на тёмной доске';
+
+  @override
+  String get styleBlueprint => 'Чертёж';
+
+  @override
+  String get styleBlueprintDesc => 'Белые технические линии на синем';
+
+  @override
+  String get styleIllumination => 'Книжная миниатюра';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Средневековое книжное искусство с сусальным золотом';
+
+  @override
+  String get styleRackham => 'Сказочная тушь';
+
+  @override
+  String get styleRackhamDesc =>
+      'Тонкие линии тушью и приглушённые размывки, как в старых книгах сказок';
+
+  @override
+  String get styleMoebius => 'Комиксная графика';
+
+  @override
+  String get styleMoebiusDesc => 'Чёткие линии комикса и яркие плоские цвета';
+
+  @override
+  String get styleHiroshige => 'Гравюра на дереве';
+
+  @override
+  String get styleHiroshigeDesc => 'Японский пейзаж с мягкими переходами цвета';
+
+  @override
   String get langAr => 'Арабский';
 
   @override
@@ -436,22 +562,63 @@ class AppLocalizationsRu extends AppLocalizations {
   String get langZhCN => 'Китайский';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Все колоды';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Каждая колода, включая будущие';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'У тебя уже есть $count колод, мы их зачли',
+      few: 'У тебя уже есть $count колоды, мы их зачли',
+      one: 'У тебя уже есть $count колода, мы её зачли',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Покупка открывает все колоды, включая те, что появятся позже, — на всех языках и во всех стилях. Эта пара языков будет добавлена на главный экран.';
+
+  @override
+  String get langBg => 'Болгарский';
+
+  @override
+  String get langDa => 'Датский';
+
+  @override
+  String get langHr => 'Хорватский';
+
+  @override
+  String get langIt => 'Итальянский';
+
+  @override
+  String get langNb => 'Норвежский';
+
+  @override
+  String get langNl => 'Нидерландский';
+
+  @override
+  String get langPl => 'Польский';
+
+  @override
+  String get langRo => 'Румынский';
+
+  @override
+  String get langSk => 'Словацкий';
+
+  @override
+  String get langSl => 'Словенский';
+
+  @override
+  String get langSr => 'Сербский';
+
+  @override
+  String get langSv => 'Шведский';
+
+  @override
+  String get langUk => 'Украинский';
 }

@@ -4,9 +4,9 @@ version: 1
 tier: 1
 brief_attrs: ["(still life:1.2)", "(vibrant colors:1.3)", "(highly detailed:1.2)", "(photorealistic texture:1.1)", "clean white background", "soft studio lighting"]
 styles:
-  - photo
-  - pastel
-default_style: photo
+  - ink
+  - vector-flat
+default_style: ink
 
 cards:
   - key: veg.carrot
@@ -310,8 +310,8 @@ cards:
     hint: small hot red or green chilli pepper (Capsicum annuum)
     image: veg.chili.png
     brief:
-      subject: red chilli peppers
-      attrs: [bright red, thin, pointed, cluster]
+      subject: three fresh red chili peppers lying side by side
+      attrs: [bright red, long thin curved pods, pointed tips, green stems]
       setting: [clean white surface, soft shadow, studio light]
       avoid: [text, sliced, cooked, other vegetables]
 
@@ -346,8 +346,8 @@ cards:
     hint: pale leafy vegetable with bitter taste; chicory family (Cichorium)
     image: veg.endive.png
     brief:
-      subject: pale endive
-      attrs: [pale yellow-green, tight elongated head, pointed]
+      subject: two heads of Belgian endive (witloof chicory)
+      attrs: [tightly packed creamy white leaves, pale yellow leaf tips, torpedo-shaped heads, leafy vegetable]
       setting: [clean white surface, soft shadow, studio light]
       avoid: [text, sliced, cooked, other vegetables]
 

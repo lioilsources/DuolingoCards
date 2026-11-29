@@ -2,203 +2,353 @@ lang: de
 pivot: false
 title: Gemüse
 cards:
-  veg.artichoke:
-    label: artichoke
-    summary: Große grün-dorneige Pflanzennahrung mit essbaren Blütendoldern.
-    info: Artischock ist eigentlich ein Knospenansatz einer großen Dornengewächs-Pflanze namens Cardoon und wird aus der Gattung 'Carduus' gezüchtet. Man isst das Herz am untersten Teil sowie die faserigen Basiselemente ihrer Blätter. Er gibt Getränken Geschmack – daher enthalten beispielweise Cinzano oder Cynar-Aperitifweine Artischockenextrakte.
-  veg.arugula:
-    label: rocket
-    summary: Scharfe dunkle grüne Salatblattsorte; beliebt im Italien.
-    info: Rocket (Eruca vesicaria subspecie sativa), stammt aus dem Mittelmeerraum und hat aufgrund von Glucosinen einen typisch scharfen bis leicht bitteren Geschmack mit einer pikanten Note. Es ist ein Grundbestandteil der italienischen Küche – roh wird es nach dem Backprozess oft als Topping für Pizza hinzugefügt.
-  veg.asparagus:
-    label: Schälerbe
-    summary: Feines Javarsprünglinge; Delikates Saisongemüse.
-    info: Schälerbsen (Asparagus officinalis), auch Spargel genannt, ist eine der wertvollsten Frühjahrsfrüchte im Anbau. Weiße Schälerbsen werden ohne direkten Sonnenkontakt angebaut und sind feiner als grün geerntete Exemplare. Bei etwa 20–40 Prozent der Menschen verursacht die Aufnahme von Asparaginsäure einen typischen Uringeruch.
-  veg.bamboo_shoot:
-    label: bamboo sprouts
-    summary: Young shoots harvested early for use across East Asia.
-    info: Bamboosprosse sind junge Sämlinge der Bambussorte, die kurz nach dem Austreiben geerntet werden. Sie dienen als Grundlage für chinesisches, japanisches und thaiköchisches Essen.
-  veg.beet:
-    label: rote Bete
-    summary: Dunkel rote runde Wurzelgemüseart mit natürlicher Färbung und Nährwert.
-    info: '{"betanin": "rot", "durchblutungsfördernd": true}'
-  veg.bok_choy:
-    label: Chinesischer Kohlspross
-    summary: Blühendes Gemüsesortiment aus Asien.
-    info: Bai Chois oder Pak Choi ist eine asiatische grüne Blattgemüseart mit weißen Stängeln und dunklen Blättern aus der Gattung Brassicaceae unter dem botanischen Namen 'Brassica napus var. parachinens'. Es wird oft als Grundzutat für Gerichte im vietnamesischen sowie südostasiatischen Raum verwendet.
-  veg.broccoli:
-    label: Brokkoli
-    summary: Grünes Gemüse mit dichter Blütenkopf auf fettigem Stiel.
-    info: Brokkoli ist ein grünes Gemüse aus der Familie der Kreuzblütengewächse. Es ist außergewöhnlich reich an Vitamin C, K und Antioxidantien; es kommt aus Italien.
-  veg.cabbage:
-    label: Weisskohli
-    summary: Runde grünliche Pflanzensortierung mit festgelegten Blättern; Basis für saueres Kraut.
-    info: Weißkohl (Brassica oleracea) ist eine alte Gemüsesorte aus Europa mit tausendjähriger Anbautradition und enthält Vitamin B6 sowie Glucosinate mit抗癌 properties. Durch Gärung entsteht Sauerkraut reich an Probiotika. In der deutschen Küche wird Kohl als Grundbeilage serviert.
   veg.carrot:
     label: Karotte
-    summary: Orange Wurzelgemüse mit süßem Geschmack.
-    info: Die Karotte ist eine zweijährige Pflanze, die für ihre saftigen orangefarbenen Wurzeln angebaut wird. Sie enthält viel Beta-Carotin (Vorläufer von Vitamin A) und Ballaststoffe.
-  veg.cauliflower:
-    label: Blumenkohl
-    summary: Weißer dicht zusammengestauter Köpf aus vielen kleinen Röschen; ein typisches Beispiel für weißes Gemüse.
-    info: Blumenkohl (Brassica oleracea var. botritis) ist eine Verwandte der Brokkoliartigkeiten. Die weiße Farbe entsteht dadurch, dass die Blätter den Kopf vor direktem Sonnenlicht schützen und so Chlorophyllbildung verhindern. Es gibt auch lila-, orange- sowie grüne Sorten von Kohl dieser Art.
-  veg.celeriac:
-    label: Kohlensellerie
-    summary: Große knotige weiße Wurzel des KohlenSellerie; Basis vieler Suppen.
-    info: Knollen-Sellerie (Apium graveolens var. rapaceum) ist eine Selleriesorte angebaut für ihre Wurzel. Sie hat einen intensiven Sellerieschmack und Geruch. Sie dient als Grundlage von Suppen, Salaten wie Remouladen sowie gebratener oder gegarteter Speisen.
-  veg.celery:
-    label: knollenpetersilie
-    summary: Cruncy grüns Gewächs mit intensiver Aromatik; Null-Kalorien-Effekt fragwürdig.
-    info: '{"hint":"krautig grünes Gemüse mit Stängeln (Apium graveolens)","info":"Knollengrüne Petersilie aus dem Mittelmeerraum\nEs wird angenommen, dass der Verbrauch von Kalorien beim Verdauen mehr ist als das Angebot des Celers; dies wurde jedoch nicht nachweislich bestätigt\.\nSie bildet die Grundlage für ein Trio französischer Küche: Mirepoix (Zwiebel, Karotte und Celler).\nPetersiliensaft ist eine beliebte Detox-Lösung","label":"knollenpetersilie","summary":"Krachendes grün-gewürziges Krautgemüse; null Kalorien?"}'
-  veg.chard:
-    label: rote Bete
-    summary: Farbiges Gemüse aus dem Grünkohl-Familienteil.
-    info: Rote Bete (Beta vulgaris subsp. cicla) ist eine Verwandte der roten Rübe und kommt mit grünem Blattgemüse sowie Stielen von rot bis Regenbogenfarben vor. Sie enthält reichlich Vitamin K, A und C sowie Mineralien wie Kalium oder Magnesium. In Tschechien wurde sie traditionell angebaut – heute kehrt sie zurück ins moderne Gastronomieszenario.
-  veg.chickpeas:
-    label: Linsen
-    summary: Runde braune Hülsenfrüchte; Basis von Hummus.
-    info: Chickpeas (Cicer arietinum) sind eine beliebte Hülsenfrucht im Nahen Osten und Indien. Sie bilden die Grundlage für Hummus (eine Paste aus Chickpeas) sowie Falafeln (gebratenes Hackfleisch). Sie enthalten viel pflanzlichen Proteinen und werden oft veganer oder vegetarianischer Ernährung bevorzugt verwendet.
-  veg.chili:
-    label: Chili
-    summary: Scharfes rotes oder grünes Gemüse; Grundlage vieler feuriger Speisen.
-    info: Die Chilischote ist eine sehr scharfe Paprikasorte aus der Gattung Capsicumpflanzen wie Capsicum annum und Co.). Die Schärze wird durch Capcaisin verursacht – sie lässt sich anhand der Skala von Scoville messen mit Werten zwischen beispielsweise Jalapeno-Pepper bei etwa 2 500–8 000 SHUs bis hin zu über einer Million für den Carolina Reaper). Der biologische Zweck des Capsacins besteht darin Säuger abzuschrecken ohne Vögel beeinträchtigt werden da diese Samen verbreiten. Asiatische sowie mexikanische oder auch indische Gerichte sind ohne Chili kaum vorstellbar.
-  veg.corn:
-    label: Mais
-    summary: Gelbe Pflanze mit reihenweise saftigen Körnern im Kolben.
-    info: Der Mais stammt aus Mittelamerika und ist heute eine der am meisten angebauten Nutzpflanzen. Die Körner enthalten Kohlenhydrate, Proteine und Vitamine der Gruppe B.
-  veg.cucumber:
-    label: Gurke
-    summary: Lange grünes Gemüse mit erfrischender saftiger Masse.
-    info: Die Stangengurke ist eine tropische Pflanze aus der Gattung der Kürbisse. Sie besteht zu 95 % aus Wasser und wird oft als Beilage oder Snack genossen.
-  veg.eggplant:
-    label: Aubergine
-    summary: Dunkelpurpurfarbenes oval geformtes Gemüse; Grundlage für Gerichte wie Moussaka und Ratatouille.
-    info: Die Aubergine ist ein dunkelvioles verlängertes Gemüse aus der Familie Solanaceae mit wissenschaftlichem Namen 'Eggplant' oder auch 'Aubergine'. Sie wird seit tausenden von Jahren angebaut und kommt ursprünglich aus Indien.
-  veg.endive:
-    label: endive
-    summary: Helle grünliche Pflanzennahrung mit bittersüßem Aroma
-    info: Endivie (Cichorium intybus oder C. endivia) ist ein Gemüse mit typisch bitterem Geschmack. Die weiße Farbe entsteht durch Anbau im Dunkeln (Chicoree) oder vom Sonnenlicht abgeschirmt (Witloof). Der Bitterstoff wird hauptsächlich von Intybinsäuren verursacht und kann durch Blanchieren reduziert werden.
-  veg.fennel:
-    label: Sellerie
-    summary: Weißer Kopf aus dem Selleriegewächs mit einer aromatischen Note.
-    info: Dill (Foeniculum vulgare) hat einen süßlichen Anisgeschmack aufgrund des Inhaltsstoffes Anethol. Man isst die Knolle sowie Stängel und gefiederartige Blätter. Es ist eine Grundlage der italienischen Mittelmeerküche wie beispielsweise Pesto-Saucen oder Salate mit gebratenem Fisch.
-  veg.garlic:
-    label: Knoblauch
-    summary: Scharf riechende weiße Knolle mit intensivem Aroma, Grundlage der Geschmacksgabe vieler Gerichte.
-    info: Angebauter Knoblauch wird seit tausenden von Jahren in der Küche sowohl als Gewürz als auch als Medizin verwendet. Er enthält Allicin, das antibakterielle und entzündungshemmende Eigenschaften besitzt.
-  veg.ginger:
-    label: Ingwertrocken
-    summary: Knollige braune Wurzel mit würzigem Aroma.
-    info: Immergrün ist eine Pflanze aus der Tropenasienregion mit einer knollenförmigen Wurzel als Gewürzmittel namens Ingwerwurzel oder Kurkuma. Sie enthält Gingerole, die für ihre brennende und entzündungshemmende Eigenschaft verantwortlich sind.
-  veg.green_beans:
-    label: Bohnen
-    summary: Lange grüne Erbstabilschote von Phaseolus vulgaris.
-    info: Erbsenbohnenschoten werden noch unreif geerntet und heißen auch French Beans oder String Beans. Sie enthalten Vitamin B9 sowie Vitamine A und C.
-  veg.kale:
-    label: rauke
-    summary: Dunkle, welleförmige Superfood-Gemüseart.
-    info: Rauke (Brassica oleracea var. sabellika), auch krause Rauke genannt, ist eine sehr nahrhafte dunkelgrüne Gemüsesorte mit wellenförmigen Blättern und einer tiefblauen bis grünlichen Färbung. Sie enthält reichlich Vitamin B-Komplex sowie Antioxidantien wie Beta-Carotine aus der Gruppe der Caroteine.
-  veg.kohlrabi:
-    label: rhababer
-    summary: Gemüsepflanzensorte mit runden Knollen an Stielen; verwandt mit Kohlpflanzen.
-    info: Rabarber (Brassica oleracea gongylodes) ist eine Gemüsepflanze aus der Familie des Spargels und Blattgemüses im Verwandtschaftskreis von Weißkohlarten wie Brokkoli oder Rosenkohlrabi. Der essbare Teil besteht aus dem aufgeblähten Stiel sowie den Laubblättern mit einer mild-süßlichen Note – er kann roh genossen werden aber auch gekocht serviert werden. Sein Name kommt vom Deutschen 'Kohl' für Grünkohl und 'Rabe', was Tuernier bedeutet.
-  veg.leek:
-    label: porre
-    summary: Großes milde Gemüse aus der Zwiebelfamilie
-    info: Porre (Allium ampeloprasum) ist verwandt mit Zwiebel und Knoblauchsowie. Es ist ein nationales Symbol von Walenien; die Einwohner tragen es am Tag des heiligen David. Porre enthält Allicin sowie Vitamine K und C.
-  veg.lentils:
-    label: Linse
-    summary: Kleine flache Hülsenfruchtensamen; wichtige Proteinquelle bei vegetarischer Ernährung.
-    info: Linsen (Lens culinariae) sind eine der ältesten Hülsenfrüchte und werden seit etwa 10 000 Jahren angebaut. Sie gibt es in roter, grünlicher, brauner sowie schwarzer Variante wie die Belugalinse. Ohne Einweichen können sie innerhalb von 20 bis 30 Minuten gekocht werden – schneller als Bohnen.
-  veg.lettuce:
-    label: romischer Kopfsalat
-    summary: Ein krispiger Blattgemüse-Typ aus dem Grundstock grünlicher Salatsorten.
-    info: Römische Salate werden seit der Antike im alten Ägypten angebaut und enthalten über 95 Prozent Wasser sowie sind kalorienarm. Es gibt viele Sorten wie Iceberg-, Romain-, Lollo-, Butterhead oder Eichblattsalat.
-  veg.lotus_root:
-    label: Lotuswurzeln
-    summary: Querschnitt durch den Wurzelstock des Lotuspflanzen mit attraktiven Öffnungen; ein beliebter Leckerbissen aus Asia.
-    info: Die Lotlinienwurzel ist die unterirdische Ausläufersprossung der heiligen Lotusblume und enthält auf dem Querprofil symmetrische Löcher im Muster. Sie bildet eine Grundlage für Asiens Küche – insbesondere Chinas-, Japans- sowie Indiens -, da sie Vitamine wie Vitamin C, B6 enthalten und kaliumreich sind mit einer knorpelig-krosseren Konsistenz.
-  veg.mushroom:
-    label: Pilz
-    summary: Ein fahlbrauner Schirmpilz für die Küche.
-    info: Der Zweisporen-Porling ist der weltweit am meisten angebauter Pilz. Er enthält viel Eiweiß, Vitamin B und Mineralien sowie wird er in unzähligen Gerichten verwendet.
-  veg.okra:
-    label: Oktopod
-    summary: Grünes rippiges Samenbeutel mit schleimiger Textur und Grundlage für Gumbo-Suppe.
-    info: Bockshornkleesamenpod (Abelmoschus esculetus), auch als Ladyfingers bezeichnet
-  veg.onion:
-    label: Zwiebel
-    summary: Scharfe geschichtete Knoblauchsartige Gemüse zur Würzung von Speisen.
-    info: Die gewöhnliche Zwiebel ist eines der am meisten angebauten Gemüsesorten weltweit. Sie wird verwendet, um Gerichte auf der ganzen Welt zu würzen und enthält Flavonoide mit antibakteriellen Eigenschaften.
-  veg.parsley:
-    label: kerbeldill
-    summary: Heller grüner Krautgewächs mit flachen oder gewellten Blättern.
-    info: Kerbel (Petroselinum crispum) wird häufig als Gewürz und Garnitur verwendet. Er enthält mehr Vitamin C als Orangen im Verhältnis zum Gewicht. Es gibt eine glatte beziehungsweise flache Sorte sowie krause Varietäten – Köche bevorzugen die flachblättrige für ihren intensiveren Geschmack.
-  veg.parsnip:
-    label: Wurzelpetersilie
-    summary: Eine cremefarbene weiße Knolle aus dem Mittelalter.
-    info: Petersilienwurzel ist eine Wurzelform der Petersilie und verwandt mit Karotten.
-  veg.peas:
-    label: erbsen
-    summary: Kleine runde grüne Körner im Schote.
-    info: Erbsen (Pisum sativum) sind Hülsenfrüchte und werden seit der Antike angebaut. Gregor Mendel untersuchte Erbsen bei seinen Versuchen zur Vererbung von Merkmalen zwischen den Jahren 1856 bis 1863.
-  veg.pepper:
-    label: Pfeffer
-    summary: Glänzendes farbiges Gemüse mit süßem oder scharfem Geschmack.
-    info: Der jährliche Pfeffer gibt es in süßen und scharfen Sorten. Der rote Pfeffer hat den höchsten Vitamin-C-Gehalt aller Gemüsesorten.
+    summary: Lange orangefarbene Wurzel mit süßem Geschmack
+    info: |
+      Die Karotte ist die Wurzel der Pflanze und wächst unter der Erde.
+      Nur das grüne Kraut schaut aus dem Boden heraus.
+      Man kann Karotten roh und knackig oder gekocht und weich essen.
   veg.potato:
     label: Kartoffel
-    summary: Der braune Stamm der Grundlage vieler Gerichte weltweit.
-    info: Die Kartoffel stammt aus den Anden im Südamerika und gehört zu den wichtigsten Kulturpflanzen der Welt. Sie ist eine Quelle für Kohlenhydrate, Vitamin C und Kalium.
-  veg.pumpkin:
-    label: Kürbis
-    summary: Großer orangefarbener runder Gemüsetypus; Symbol der Herbstküche und von Halloween.
-    info: Die Kürbisart (Cucurbita maxima oder pepo) stammt aus Amerika und ist reich an Beta-Carotin sowie Vitaminen A und C. Die irische Tradition des Halloween-Kunstschnitzens mit Jack-O’Lantern entstand später dort. Ihre Samen sind eine hervorragende Quelle für Zink, Magnesium und pflanzliches Protein.
-  veg.radish:
-    label: rote Bete
-    summary: Kleine knackige orange oder weisse Wurzelpflanze.
-    info: Die Rote Bete ist eine schnell wachsende Wurzelgemüseart mit einer kleinen orangefarbenen Form und großen weißen Winterform wie Daikon aus Japan. Sie enthält Glucosinate mit antimikrobiellen Eigenschaften.
-  veg.spinach:
-    label: Blattgemüse
-    summary: Eisenhaltiges grünliches Blättergemüse.
-    info: Spargel kommt aus dem mittelalterlichen Iran und ist reich an Vitaminen der Gruppe B sowie Eisen.
-  veg.spring_onion:
-    label: frühlingszwiebel
-    summary: Feine Zwiebel mit weißer Basis und grünlichen Stängeln; gern zum Würzen verwendet.
-    info: Frühlingsschnittlauchs (entweder Allium fistulosum oder Allium cepa) wird noch unreif geerntet und ist daher feiner sowie weniger pikant als normale Zwiebeln. Es dient häufig der Veredelung von Gerichten im Asienküche wie Salate, Suppen und Soßen. Er eignet sich hervorragend roh genossen aber auch gekocht.
-  veg.squash:
-    label: Kürbus
-    summary: Verschiedene Formen an Winterkürbsen; Grundgemüsesorte für Herbstküche.
-    info: '{"hint":"vielfältig geformte Winterkürbisse (Gattung Cucurbita)","info":"Winterkäsebohnen (Cucurbiteae), wie Butternuss-, Eichel-, Delikate und Kürbis-Kabocha-Sorten gehören dazu.\nSie bilden eine harte Schale aus, die sie Monate schützt; man kann sie den ganzen Winter über lagern.\nDie Früchte enthalten reichlich Vitamine der Gruppen A, C sowie des Vitamin-B-Komplexes.\nIm Ernährungsraum der Indianer im Dreigestirnsystem von Mais-Erbsete-kürbishaltigen Speisen spielten diese Pflanzen eine bedeutende Rolle."}'
-  veg.swede:
-    label: Rote Bete
-    summary: Kreisförmiges purpurrot-gelbes Gemüse aus der Familie Brassicaceae.
-    info: Die Rote Bete (Beta vulgaris), auch als Rotkohl bezeichnet, ist eine Wurzelgemüseart mit einer charakteristischen roten bis violettblauen Farbe und einem süßlichen Geschmack nach dem Kochen.
-  veg.sweet_potato:
-    label: Süßkartoffeln
-    summary: Orange süße Wurzelgemüseart; keine Verwandte der normalen Erdbeere.
-    info: Die Süßkartoffel (Ipomoea batatas) kommt aus Südamerika und ist nicht pflanzengenetisch mit der Kartoffel verwandt.
-  veg.taro:
-    label: Kolokasi
-    summary: Große Kartoffelartige Wurzelflechte aus den Tropen.
-    info: Tarawurzel (Colocasia esculenta) ist eine Tropenwurzelpflanze mit einer Kultivierungsgeschichte von über 10 000 Jahren und wird als Grundnahrungsmittel auf Hawaii genutzt – beispielsweise im Form des fermentierten Poi-Gerichtes. Sie hat einen leicht nussigen Geschmack sowie typische lila Flecken an der Schale.
+    summary: Braune Knolle, die unter der Erde wächst
+    info: |
+      Kartoffeln wachsen unter der Erde, versteckt unter der grünen Kartoffelpflanze.
+      Man macht Pommes, Kartoffelbrei und viele andere Gerichte daraus.
+      Ursprünglich stammen sie aus Südamerika.
+  veg.broccoli:
+    label: Brokkoli
+    summary: Grünes Gemüse, das wie ein kleiner Baum aussieht
+    info: |
+      Brokkoli sieht aus wie ein kleiner grüner Baum.
+      Was wir essen, sind viele winzige Blütenknospen, die noch nicht aufgeblüht sind.
+      Er ist eng mit Kohl und Blumenkohl verwandt.
   veg.tomato:
     label: Tomate
-    summary: Rotrundes Fruchtgemüse.
-    info: Der Tomatenapfel ist botanisch gesehen eine Beere und gehört zur Gattung Solanum lycopersicum. Er stammt aus Südamerika und enthält Lycopin sowie Vitamin C.
-  veg.turnip:
-    label: rote Bete
-    summary: Kugelförmiges weiß-lila Wurzelpulver; ein altes Mittelalterliches Nahrungsprodukt.
-    info: Rote Bete (Beta vulgaris subsp. amara), auch als Wurzelgemüse bekannt und verwandt mit der normalen Rettichpflanze Brassica napus var., war vor dem Eintreffen von Kartoffeln aus Westamerika eine Grundnahrungsmittelart Europas. Sie enthält Vitamin C sowie Calciumgehalt und Ballaststoffe.
-  veg.watercress:
-    label: Kresse
-    summary: Eine kleine dunkelgrüne schmerzhafte Pflanze aus Wasserläufen.
-    info: Wasserkresse (Nasturtium officinale) wächst an kühlen Bächen und Quellen. Sie hat eine scharfe, pikante Geschmack durch den Glucosid-Sinigrininhalt. Wasserkresse ist reich an Vitamin C, K sowie Beta-Carotin.
-  veg.yam:
-    label: yam
-    summary: Große starre tropische Knolle
-    info: Yam ist eine große starke Wurzel aus den Tropenregionen von Afrika, Asia und der Karibik. Es unterscheidet sich vom Süßkartoffel durch seine trockenere Konsistenz sowie höherem Stärkekgehalt mit geringerer süße. Yam kann bis zu sieben Kilogramm schwer sein.
+    summary: Rote, saftige Frucht, die wir als Gemüse essen
+    info: |
+      Tomaten wachsen an Pflanzen, die viel Sonne brauchen.
+      Sie sind voller Samen, deshalb zählen Pflanzenkundler sie zu den Früchten, aber wir kochen und essen sie als Gemüse.
+      Ketchup wird aus Tomaten gemacht.
+  veg.onion:
+    label: Zwiebel
+    summary: Runde Knolle aus vielen Schichten
+    info: |
+      Eine Zwiebel besteht aus vielen dünnen Schichten, eine in der anderen.
+      Wenn man sie schneidet, tränen die Augen.
+      Sie gibt Suppen, Soßen und vielen anderen Gerichten Geschmack.
+  veg.cucumber:
+    label: Gurke
+    summary: Langes grünes Gemüse, kühl und saftig
+    info: |
+      Gurken wachsen an einer Pflanze, die klettert oder über den Boden kriecht.
+      Sie bestehen größtenteils aus Wasser und schmecken deshalb kühl und frisch.
+      Kleine Gurken werden oft in Gläsern eingelegt.
+  veg.corn:
+    label: Mais
+    summary: Gelbe Körner in Reihen am Kolben
+    info: |
+      Mais wächst an hohen Pflanzen, und seine Körner sitzen in ordentlichen Reihen am Kolben.
+      Der Kolben ist in grüne Hüllblätter eingewickelt.
+      Popcorn macht man aus einer Maissorte, deren Körner beim Erhitzen aufplatzen.
+  veg.pepper:
+    label: Paprika
+    summary: Glänzendes, knackiges Gemüse in leuchtenden Farben
+    info: |
+      Paprika kann rot, gelb, orange oder grün sein.
+      Innen ist sie hohl und hat kleine weiße Kerne.
+      Sie schmeckt süß und knackig und ist nicht scharf wie Chili.
+  veg.mushroom:
+    label: Champignon
+    summary: Kleiner weißer Pilz mit rundem Hut
+    info: |
+      Ein Pilz ist keine Pflanze, sondern gehört zu einer eigenen Gruppe von Lebewesen.
+      Er wächst nicht aus Samen, sondern aus winzigen Sporen, und braucht kein Sonnenlicht.
+      Iss nie einen Pilz, den du draußen findest, wenn nicht ein Erwachsener, der sich mit Pilzen auskennt, sagt, dass er essbar ist.
+  veg.garlic:
+    label: Knoblauch
+    summary: Weiße Knolle aus kleinen Zehen
+    info: |
+      Eine Knoblauchknolle besteht aus vielen kleinen Teilen, den Zehen.
+      Sie riecht und schmeckt sehr kräftig.
+      Ein bisschen Knoblauch reicht schon, um ein ganzes Gericht zu würzen.
+  veg.spinach:
+    label: Spinat
+    summary: Dunkelgrüne Blätter, gekocht ganz weich
+    info: |
+      Spinat ist eine Pflanze, deren dunkelgrüne Blätter wir essen.
+      Die Blätter kann man in den Salat geben oder weich kochen.
+      Beim Kochen schrumpft ein großer Berg Spinat zu einem kleinen Häufchen.
+  veg.lettuce:
+    label: Kopfsalat
+    summary: Knackige grüne Blätter für den Salat
+    info: |
+      Kopfsalat wächst als runder Kopf aus weichen grünen Blättern.
+      Meist isst man ihn roh im Salat und auf belegten Broten.
+      Er wächst schnell und lässt sich leicht im Garten anbauen.
+  veg.cabbage:
+    label: Kohl
+    summary: Runder Kopf aus dicht gepackten Blättern
+    info: |
+      Ein Kohlkopf ist eine große, schwere Kugel aus Blättern, die fest umeinander gewickelt sind.
+      Er kann grün, weiß oder rot sein.
+      Sauerkraut wird aus Kohl gemacht.
+  veg.cauliflower:
+    label: Blumenkohl
+    summary: Weißer Kopf aus winzigen Blütenknospen
+    info: |
+      Der weiße Kopf des Blumenkohls besteht aus vielen winzigen Blütenknospen.
+      Grüne Blätter umhüllen ihn und halten ihn weiß.
+      Er ist eng mit dem Brokkoli verwandt.
+  veg.eggplant:
+    label: Aubergine
+    summary: Glänzendes dunkellila Gemüse
+    info: |
+      Auberginen haben eine glänzende dunkellila Schale und weiches, helles Fruchtfleisch.
+      Meist werden sie gekocht, zum Beispiel in Moussaka.
+      In Amerika heißen sie „eggplant“, also Eierpflanze, weil manche Sorten klein, weiß und eiförmig sind.
   veg.zucchini:
     label: Zucchini
-    summary: Grünes Gemüse der Gattung Cucurbitaceae.
-    info: Die Zucchini ist eine grüne Sommerkürbis mit einer Länge von etwa 7–25 cm und wird noch unreif geerntet. Sie stammt aus Mexico und wurde durch Italien europaweit bekannt gemacht. Der Geschmack erinnert an Gurken oder Melonen.
+    summary: Langer grüner Sommerkürbis
+    info: |
+      Die Zucchini ist ein Kürbis, den man erntet, solange er noch klein ist.
+      Sie wächst im Sommer schnell an einer großen Pflanze mit gelben Blüten.
+      In Amerika heißt sie wie bei uns Zucchini, in Großbritannien dagegen „courgette“.
+  veg.pumpkin:
+    label: Kürbis
+    summary: Großer runder orangefarbener Kürbis
+    info: |
+      Kürbisse wachsen an langen, kriechenden Pflanzen und reifen im Herbst.
+      Manche werden so groß, dass man sie nicht hochheben kann.
+      An Halloween schnitzt man Gesichter hinein.
+  veg.squash:
+    label: Butternusskürbis
+    summary: Birnenförmiger Kürbis mit orangefarbenem Fruchtfleisch
+    info: |
+      Der Butternusskürbis hat die Form einer großen Birne und eine helle, glatte Schale.
+      Innen ist sein Fruchtfleisch orange und süß, und im runden Ende sitzen die Kerne.
+      Aus ihm kocht man eine dicke, cremige Suppe.
+  veg.beet:
+    label: Rote Bete
+    summary: Dunkelrotes Wurzelgemüse
+    info: |
+      Die Rote Bete ist eine runde Wurzel, die unter der Erde wächst.
+      Sie ist so tiefrot, dass ihr Saft die Finger färbt.
+      Oft wird sie gekocht oder eingelegt und kommt in Salate.
+  veg.radish:
+    label: Radieschen
+    summary: Kleine rote Wurzel mit pfeffrigem Geschmack
+    info: |
+      Radieschen sind klein und rund, außen rot und innen weiß.
+      Sie schmecken knackig und ein bisschen scharf.
+      Sie wachsen sehr schnell, deshalb sind sie oft das erste Gemüse, das Kinder selbst anbauen.
+  veg.turnip:
+    label: Weiße Rübe
+    summary: Runde weiße Wurzel mit lila Oberteil
+    info: |
+      Die Weiße Rübe ist eine runde Wurzel, unten weiß und oben oft lila.
+      Bei kühlem Wetter wächst sie schnell.
+      Man kocht sie in Suppen und Eintöpfen.
+  veg.celery:
+    label: Staudensellerie
+    summary: Lange, knackige grüne Stangen
+    info: |
+      Vom Staudensellerie essen wir die langen, knackigen Stangen.
+      Er steckt voller Wasser und schmeckt frisch und kräftig.
+      Man isst ihn roh als Snack oder gekocht in Suppen.
+  veg.leek:
+    label: Lauch
+    summary: Langer Verwandter der Zwiebel, weiß und grün
+    info: |
+      Lauch ist mit der Zwiebel verwandt, aber lang und gerade.
+      Sein unterer Teil ist weiß, seine Blätter sind grün.
+      Er schmeckt mild und kommt oft in Suppen.
+  veg.asparagus:
+    label: Spargel
+    summary: Junge grüne Triebe, die man im Frühling isst
+    info: |
+      Spargelstangen sind junge Triebe, die kerzengerade aus der Erde wachsen.
+      Man sticht sie im Frühling, bevor sie zu hohen, fedrigen Pflanzen werden.
+      Es gibt grünen Spargel und auch weißen, der ohne Licht unter der Erde wächst.
+  veg.artichoke:
+    label: Artischocke
+    summary: Grüne Blütenknospe mit dicken Schuppen
+    info: |
+      Eine Artischocke ist eine große Blütenknospe, die man erntet, bevor sie aufgeht.
+      Wir essen den weichen unteren Teil ihrer Schuppen und das zarte Herz.
+      Ließe man sie blühen, würde sie sich zu einer lila Blüte öffnen, ähnlich wie eine Distel.
+  veg.peas:
+    label: Erbsen
+    summary: Kleine grüne Kugeln in einer Schote
+    info: |
+      Erbsen wachsen in grünen Schoten an einer Kletterpflanze.
+      In jeder Schote liegt eine Reihe runder grüner Samen.
+      Frische Erbsen direkt aus der Schote schmecken süß.
+  veg.green_beans:
+    label: Grüne Bohnen
+    summary: Lange, dünne grüne Hülsen
+    info: |
+      Grüne Bohnen sind Bohnenhülsen, die man erntet, solange sie jung und zart sind.
+      Wir essen die ganze Hülse samt den kleinen Bohnen darin.
+      Sie wachsen an buschigen oder kletternden Pflanzen.
+  veg.lentils:
+    label: Linsen
+    summary: Kleine, flache, runde Samen
+    info: |
+      Linsen sind kleine, flache Samen, die in Hülsen wachsen.
+      Sie können grün, braun, rot oder gelb sein.
+      Man kocht Suppen und Eintöpfe daraus.
+  veg.chickpeas:
+    label: Kichererbsen
+    summary: Runde beige Samen mit höckeriger Form
+    info: |
+      Kichererbsen sind runde, beige Samen, die in Hülsen wachsen.
+      Hummus wird aus zerdrückten Kichererbsen gemacht.
+      Falafel macht man auch daraus.
+  veg.sweet_potato:
+    label: Süßkartoffel
+    summary: Orangefarbene Knolle mit süßem Geschmack
+    info: |
+      Süßkartoffeln wachsen unter der Erde, genau wie normale Kartoffeln.
+      Innen sind sie meist orange und schmecken süß.
+      Trotz ihres Namens sind sie mit Kartoffeln nicht eng verwandt.
+  veg.yam:
+    label: Yamswurzel
+    summary: Große stärkereiche Knolle mit rauer brauner Schale
+    info: |
+      Yamswurzeln sind große Knollen mit rauer brauner Schale, die in heißen Ländern wachsen.
+      In Westafrika sind sie ein sehr wichtiges Nahrungsmittel.
+      Man muss sie vor dem Essen kochen.
+  veg.ginger:
+    label: Ingwer
+    summary: Knubbelige Wurzel mit scharfem, würzigem Geschmack
+    info: |
+      Der knubbelige Teil des Ingwers wächst unter der Erde.
+      Er schmeckt scharf und würzig.
+      Man verwendet ihn zum Kochen, im Tee und in Lebkuchen.
+  veg.parsley:
+    label: Petersilie
+    summary: Frisches grünes Kraut mit krausen Blättern
+    info: |
+      Petersilie ist ein Kraut mit leuchtend grünen Blättern, die glatt oder kraus sein können.
+      Man hackt sie und streut sie über das Essen.
+      Sie wächst gut im Garten oder im Topf auf der Fensterbank.
+  veg.chili:
+    label: Chili
+    summary: Kleine scharfe rote oder grüne Schote
+    info: |
+      Chilis sind kleine Paprikaschoten, die scharf schmecken.
+      Die Schärfe steckt vor allem in den hellen Scheidewänden und den Kernen.
+      Reib dir nie die Augen, nachdem du eine Chili angefasst hast.
+  veg.spring_onion:
+    label: Frühlingszwiebel
+    summary: Dünne Zwiebel mit weißem Ende und grünen Blättern
+    info: |
+      Frühlingszwiebeln sind junge Zwiebeln mit einem kleinen weißen Ende und langen grünen Blättern.
+      Man kann beide Teile essen.
+      Sie schmecken mild und werden oft roh oder im Salat gegessen.
+  veg.kale:
+    label: Grünkohl
+    summary: Dunkelgrüne Blätter mit krausen Rändern
+    info: |
+      Grünkohl hat derbe, dunkelgrüne Blätter mit stark gekräuselten Rändern.
+      Er ist mit dem Kohl verwandt.
+      Er kann den ganzen Winter im Garten bleiben und schmeckt nach dem ersten Frost süßer.
+  veg.chard:
+    label: Mangold
+    summary: Große Blätter an leuchtend bunten Stielen
+    info: |
+      Mangold hat große grüne Blätter an dicken Stielen.
+      Die Stiele können weiß, gelb, rosa oder rot sein.
+      Er ist eng mit der Roten Bete verwandt.
+  veg.endive:
+    label: Chicorée
+    summary: Heller, fest geschlossener Kopf aus bitteren Blättern
+    info: |
+      Chicorée wächst als fester, heller Kopf in der Form eines Torpedos.
+      Man zieht ihn im Dunkeln, so bleiben seine Blätter hell.
+      Er schmeckt ein wenig bitter und wird im Salat gegessen.
+  veg.watercress:
+    label: Brunnenkresse
+    summary: Kleine grüne Blätter mit pfeffrigem Geschmack
+    info: |
+      Brunnenkresse wächst in sauberem, fließendem Wasser, zum Beispiel in Bächen.
+      Ihre kleinen runden Blätter schmecken scharf und pfeffrig.
+      Man isst sie roh im Salat und auf belegten Broten.
+  veg.arugula:
+    label: Rucola
+    summary: Pfeffrige Salatblätter
+    info: |
+      Rucola hat lange, gezackte Blätter mit pfeffrigem Geschmack.
+      Man isst ihn roh im Salat und legt ihn oft auf Pizza.
+      Auf Englisch heißt er in Amerika „arugula“ und in Großbritannien „rocket“.
+  veg.bok_choy:
+    label: Pak Choi
+    summary: Chinesisches Blattgemüse mit weißen Stielen
+    info: |
+      Pak Choi hat dicke weiße Stiele und dunkelgrüne Blätter.
+      Er stammt aus China und ist mit dem Kohl verwandt.
+      Man gart ihn kurz, zum Beispiel unter Rühren im Wok.
+  veg.kohlrabi:
+    label: Kohlrabi
+    summary: Runde grüne Kugel mit Blättern obendrauf
+    info: |
+      Die runde Kugel des Kohlrabis ist ein verdickter Stängel, der knapp über der Erde wächst.
+      Er ist mit dem Kohl verwandt.
+      Er ist knackig und saftig und kann roh gegessen werden.
+  veg.celeriac:
+    label: Knollensellerie
+    summary: Knubbelige runde Wurzel der Selleriepflanze
+    info: |
+      Knollensellerie ist die große, knubbelige Wurzel einer Selleriesorte.
+      Außen sieht er rau aus, innen ist er aber cremeweiß.
+      Man verwendet ihn in Suppen und Salaten.
+  veg.parsnip:
+    label: Pastinake
+    summary: Cremeweiße Wurzel in Karottenform
+    info: |
+      Eine Pastinake sieht aus wie eine blasse Karotte.
+      Sie schmeckt süß, besonders nach den ersten Frösten.
+      Meist wird sie im Ofen geröstet oder in Suppen gekocht.
+  veg.swede:
+    label: Steckrübe
+    summary: Große runde Wurzel, lila und gelb
+    info: |
+      Die Steckrübe ist eine große runde Wurzel mit lila-gelber Schale und gelbem Fleisch.
+      Sie gedeiht gut in kalten Gegenden.
+      Meist wird sie gekocht und zu Brei zerstampft.
+  veg.fennel:
+    label: Fenchel
+    summary: Weiße Knolle mit fedrigem grünem Laub
+    info: |
+      Fenchel hat eine weiße Knolle und weiches, fedriges grünes Laub.
+      Er schmeckt ein bisschen nach Lakritz.
+      Man kann ihn roh im Salat essen oder kochen.
+  veg.okra:
+    label: Okra
+    summary: Lange grüne Schote mit Rippen
+    info: |
+      Okra ist eine lange grüne Schote mit Rippen an den Seiten.
+      Schneidet man sie auf, ist sie innen ein bisschen schleimig.
+      Man verwendet sie in Eintöpfen, zum Beispiel im Gumbo.
+  veg.lotus_root:
+    label: Lotuswurzel
+    summary: Unterwasserstängel mit Löchern im Inneren
+    info: |
+      Die Lotuswurzel ist der dicke Stängel der Lotospflanze, die im Schlamm von Teichen wächst.
+      Schneidet man sie in Scheiben, sieht man ein hübsches Muster aus Löchern.
+      Sie ist knackig und wird in der asiatischen Küche gegessen.
+  veg.bamboo_shoot:
+    label: Bambussprossen
+    summary: Junge Triebe der Bambuspflanze
+    info: |
+      Bambussprossen sind junge Bambustriebe, die man ausgräbt, sobald sie aus der Erde kommen.
+      Man muss sie vor dem Essen kochen.
+      In der chinesischen und japanischen Küche sind sie sehr beliebt.
+  veg.taro:
+    label: Taro
+    summary: Braune, stärkereiche Knolle mit haariger Schale
+    info: |
+      Taro ist eine stärkereiche, runde Knolle mit brauner, haariger Schale.
+      Er wächst an warmen, feuchten Orten, und sein Fleisch kann weiß oder lila gesprenkelt sein.
+      Man muss ihn immer kochen, denn roher Taro reizt den Mund.

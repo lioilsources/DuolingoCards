@@ -18,7 +18,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get homeEmptyTitle => 'Aucun deck pour l’instant';
 
   @override
-  String get homeReorderHint => 'Appuie longuement sur un deck et fais-le glisser pour le déplacer';
+  String get homeReorderHint =>
+      'Appuie longuement sur un deck et fais-le glisser pour le déplacer';
 
   @override
   String get homeBrowseStore => 'Voir la boutique';
@@ -143,10 +144,12 @@ class AppLocalizationsFr extends AppLocalizations {
   String get styleSectionTitle => 'Style d’image';
 
   @override
-  String get confirmBuyNote => 'L’achat débloque tout le deck : toutes les langues et tous les styles. Cette combinaison sera ajoutée à ton écran d’accueil.';
+  String get confirmBuyNote =>
+      'L’achat débloque tout le deck : toutes les langues et tous les styles. Cette combinaison sera ajoutée à ton écran d’accueil.';
 
   @override
-  String get confirmAddNote => 'Cette combinaison sera ajoutée à ton écran d’accueil. Tu peux ajouter une autre langue ou un autre style à tout moment.';
+  String get confirmAddNote =>
+      'Cette combinaison sera ajoutée à ton écran d’accueil. Tu peux ajouter une autre langue ou un autre style à tout moment.';
 
   @override
   String get purchaseFailedToStart => 'Impossible de lancer l’achat.';
@@ -296,7 +299,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get styleInk => 'Pinceau et encre';
 
   @override
-  String get styleInkDesc => 'Coups de pinceau, papier nu, une touche de couleur';
+  String get styleInkDesc =>
+      'Coups de pinceau, papier nu, une touche de couleur';
 
   @override
   String get stylePastel => 'Pastel';
@@ -332,7 +336,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get stylePonyWatercolor => 'Aquarelle douce';
 
   @override
-  String get stylePonyWatercolorDesc => 'Peinture à l’aquarelle tout en douceur';
+  String get stylePonyWatercolorDesc =>
+      'Peinture à l’aquarelle tout en douceur';
 
   @override
   String get stylePonyOil => 'Peinture à l’huile';
@@ -374,7 +379,132 @@ class AppLocalizationsFr extends AppLocalizations {
   String get styleVanGogh => 'Van Gogh';
 
   @override
-  String get styleVanGoghDesc => 'Touches tourbillonnantes post-impressionnistes';
+  String get styleVanGoghDesc =>
+      'Touches tourbillonnantes post-impressionnistes';
+
+  @override
+  String get styleVectorFlat => 'Formes géométriques';
+
+  @override
+  String get styleVectorFlatDesc => 'Formes plates nettes aux contours propres';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc =>
+      'Peinture mate et couvrante aux couleurs vives';
+
+  @override
+  String get styleWatercolorWet => 'Aquarelle mouillée';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Couleurs qui se diffusent dans le papier humide';
+
+  @override
+  String get styleWatercolorInkLine => 'Encre et aquarelle';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Fins traits d\'encre et lavis légers';
+
+  @override
+  String get styleEtching => 'Gravure à l\'eau-forte';
+
+  @override
+  String get styleEtchingDesc =>
+      'Fines lignes gravées, comme une estampe ancienne';
+
+  @override
+  String get styleLinocut => 'Linogravure';
+
+  @override
+  String get styleLinocutDesc => 'Formes taillées imprimées en peu de couleurs';
+
+  @override
+  String get styleCrayon => 'Craies grasses';
+
+  @override
+  String get styleCrayonDesc =>
+      'Traits de craie grasse, comme un dessin d\'enfant';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Construit de triangles aux facettes plates';
+
+  @override
+  String get styleClaymation => 'Pâte à modeler';
+
+  @override
+  String get styleClaymationDesc => 'Modelé dans une pâte à modeler souple';
+
+  @override
+  String get styleStickerCollage => 'Collage d\'autocollants';
+
+  @override
+  String get styleStickerCollageDesc => 'Autocollants découpés au bord blanc';
+
+  @override
+  String get stylePressedFlowers => 'Fleurs séchées';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Composé de pétales et de feuilles séchés';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papier découpé';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Couches de papier découpé aux ombres douces';
+
+  @override
+  String get stylePolishPoster => 'Affiche rétro';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Art de l\'affiche audacieux du milieu du siècle';
+
+  @override
+  String get styleChalkboard => 'Tableau noir';
+
+  @override
+  String get styleChalkboardDesc => 'Dessin à la craie sur un tableau sombre';
+
+  @override
+  String get styleBlueprint => 'Plan d\'architecte';
+
+  @override
+  String get styleBlueprintDesc => 'Traits techniques blancs sur fond bleu';
+
+  @override
+  String get styleIllumination => 'Enluminure';
+
+  @override
+  String get styleIlluminationDesc => 'Art du livre médiéval rehaussé d\'or';
+
+  @override
+  String get styleRackham => 'Encre et lavis de conte';
+
+  @override
+  String get styleRackhamDesc =>
+      'Traits d\'encre délicats et lavis doux des vieux livres de contes';
+
+  @override
+  String get styleMoebius => 'Dessin de BD';
+
+  @override
+  String get styleMoebiusDesc => 'Traits nets de BD et couleurs vives en aplat';
+
+  @override
+  String get styleHiroshige => 'Estampe japonaise';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Paysage japonais gravé sur bois aux dégradés doux';
 
   @override
   String get langAr => 'Arabe';
@@ -428,22 +558,62 @@ class AppLocalizationsFr extends AppLocalizations {
   String get langZhCN => 'Chinois';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Tous les decks';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Chaque deck, même ceux ajoutés plus tard';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Tu as déjà $count decks, nous les avons déduits',
+      one: 'Tu as déjà 1 deck, nous l\'avons déduit',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'L\'achat débloque tous les decks, même ceux ajoutés plus tard, dans toutes les langues et tous les styles. Cette combinaison sera ajoutée à ton écran d\'accueil.';
+
+  @override
+  String get langBg => 'Bulgare';
+
+  @override
+  String get langDa => 'Danois';
+
+  @override
+  String get langHr => 'Croate';
+
+  @override
+  String get langIt => 'Italien';
+
+  @override
+  String get langNb => 'Norvégien';
+
+  @override
+  String get langNl => 'Néerlandais';
+
+  @override
+  String get langPl => 'Polonais';
+
+  @override
+  String get langRo => 'Roumain';
+
+  @override
+  String get langSk => 'Slovaque';
+
+  @override
+  String get langSl => 'Slovène';
+
+  @override
+  String get langSr => 'Serbe';
+
+  @override
+  String get langSv => 'Suédois';
+
+  @override
+  String get langUk => 'Ukrainien';
 }

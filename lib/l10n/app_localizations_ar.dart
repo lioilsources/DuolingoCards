@@ -155,10 +155,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get styleSectionTitle => 'نمط الصور';
 
   @override
-  String get confirmBuyNote => 'الشراء يفتح المجموعة كاملة — كل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
+  String get confirmBuyNote =>
+      'الشراء يفتح المجموعة كاملة — كل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
 
   @override
-  String get confirmAddNote => 'ستُضاف هذه التركيبة إلى شاشتك الرئيسية. يمكنك إضافة لغة أو نمط آخر في أي وقت.';
+  String get confirmAddNote =>
+      'ستُضاف هذه التركيبة إلى شاشتك الرئيسية. يمكنك إضافة لغة أو نمط آخر في أي وقت.';
 
   @override
   String get purchaseFailedToStart => 'تعذّر بدء عملية الشراء.';
@@ -393,6 +395,123 @@ class AppLocalizationsAr extends AppLocalizations {
   String get styleVanGoghDesc => 'ضربات دوّامية على طريقة ما بعد الانطباعية';
 
   @override
+  String get styleVectorFlat => 'رسوم متجهة مسطحة';
+
+  @override
+  String get styleVectorFlatDesc => 'أشكال مسطحة واضحة بحدود نظيفة';
+
+  @override
+  String get styleGouache => 'غواش';
+
+  @override
+  String get styleGouacheDesc => 'طلاء معتم وغير لامع بألوان جريئة';
+
+  @override
+  String get styleWatercolorWet => 'ألوان مائية مبللة';
+
+  @override
+  String get styleWatercolorWetDesc => 'ألوان تنتشر بنعومة على الورق المبلل';
+
+  @override
+  String get styleWatercolorInkLine => 'حبر وألوان مائية';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'خطوط حبر رفيعة مع لمسات لونية خفيفة';
+
+  @override
+  String get styleEtching => 'حفر حمضي';
+
+  @override
+  String get styleEtchingDesc => 'خطوط محفورة دقيقة كمطبوعة قديمة';
+
+  @override
+  String get styleLinocut => 'طباعة لينوليوم';
+
+  @override
+  String get styleLinocutDesc => 'أشكال محفورة جريئة مطبوعة بألوان قليلة';
+
+  @override
+  String get styleCrayon => 'أقلام شمعية';
+
+  @override
+  String get styleCrayonDesc => 'ضربات أقلام شمعية كرسم طفل';
+
+  @override
+  String get styleLowPoly => 'مضلعات منخفضة';
+
+  @override
+  String get styleLowPolyDesc => 'مبني من مثلثات مسطحة الظل';
+
+  @override
+  String get styleClaymation => 'صلصال';
+
+  @override
+  String get styleClaymationDesc => 'مشكّل من صلصال طري';
+
+  @override
+  String get styleStickerCollage => 'كولاج ملصقات';
+
+  @override
+  String get styleStickerCollageDesc => 'ملصقات مقصوصة بحواف بيضاء';
+
+  @override
+  String get stylePressedFlowers => 'زهور مضغوطة';
+
+  @override
+  String get stylePressedFlowersDesc => 'مصنوع من بتلات وأوراق مجففة';
+
+  @override
+  String get stylePaperSculptureLayered => 'ورق مقصوص';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'طبقات من الورق المقصوص بظلال ناعمة';
+
+  @override
+  String get stylePolishPoster => 'ملصق ريترو';
+
+  @override
+  String get stylePolishPosterDesc => 'فن ملصقات جريء من منتصف القرن';
+
+  @override
+  String get styleChalkboard => 'سبورة';
+
+  @override
+  String get styleChalkboardDesc => 'رسم بالطباشير على سبورة داكنة';
+
+  @override
+  String get styleBlueprint => 'مخطط أزرق';
+
+  @override
+  String get styleBlueprintDesc => 'خطوط هندسية بيضاء على الأزرق';
+
+  @override
+  String get styleIllumination => 'مخطوطة مزخرفة';
+
+  @override
+  String get styleIlluminationDesc => 'فن كتب من العصور الوسطى بورق الذهب';
+
+  @override
+  String get styleRackham => 'حبر الحكايات الخيالية';
+
+  @override
+  String get styleRackhamDesc =>
+      'خطوط حبر رقيقة وألوان هادئة كما في كتب الحكايات القديمة';
+
+  @override
+  String get styleMoebius => 'رسم كوميكس';
+
+  @override
+  String get styleMoebiusDesc => 'خطوط كوميكس نظيفة وألوان مسطحة زاهية';
+
+  @override
+  String get styleHiroshige => 'طباعة خشبية';
+
+  @override
+  String get styleHiroshigeDesc => 'منظر ياباني بالطباعة الخشبية بتدرجات ناعمة';
+
+  @override
   String get langAr => 'العربية';
 
   @override
@@ -444,22 +563,64 @@ class AppLocalizationsAr extends AppLocalizations {
   String get langZhCN => 'الصينية';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'كل المجموعات';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'كل مجموعة، بما فيها ما يُضاف لاحقًا';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'لديك $count مجموعة بالفعل، خصمناها من السعر',
+      few: 'لديك $count مجموعات بالفعل، خصمناها من السعر',
+      two: 'لديك مجموعتان بالفعل، خصمناهما من السعر',
+      one: 'لديك مجموعة واحدة بالفعل، خصمناها من السعر',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'يفتح الشراء كل المجموعات، بما فيها ما يُضاف لاحقًا، بكل اللغات وكل الأنماط. ستُضاف هذه التركيبة إلى شاشتك الرئيسية.';
+
+  @override
+  String get langBg => 'البلغارية';
+
+  @override
+  String get langDa => 'الدنماركية';
+
+  @override
+  String get langHr => 'الكرواتية';
+
+  @override
+  String get langIt => 'الإيطالية';
+
+  @override
+  String get langNb => 'النرويجية';
+
+  @override
+  String get langNl => 'الهولندية';
+
+  @override
+  String get langPl => 'البولندية';
+
+  @override
+  String get langRo => 'الرومانية';
+
+  @override
+  String get langSk => 'السلوفاكية';
+
+  @override
+  String get langSl => 'السلوفينية';
+
+  @override
+  String get langSr => 'الصربية';
+
+  @override
+  String get langSv => 'السويدية';
+
+  @override
+  String get langUk => 'الأوكرانية';
 }

@@ -23,7 +23,7 @@ Future<void> main() async {
   Future<String> window(String script) async {
     final r = await Process.run('osascript', [
       '-e',
-      'tell application "System Events" to tell process "$process" to $script'
+      'tell application "System Events" to tell process "$process" to $script',
     ]);
     if (r.exitCode != 0) throw StateError('osascript: ${r.stderr}');
     return (r.stdout as String).trim();
@@ -32,8 +32,10 @@ Future<void> main() async {
   String? id;
   Future<String> windowId() async {
     if (id != null) return id!;
-    final r = await Process.run(
-        'swift', ['test_driver/window_id.swift', process]);
+    final r = await Process.run('swift', [
+      'test_driver/window_id.swift',
+      process,
+    ]);
     if (r.exitCode != 0) throw StateError('no $process window on screen');
     return id = (r.stdout as String).trim();
   }
@@ -46,19 +48,30 @@ Future<void> main() async {
       await Future<void>.delayed(const Duration(milliseconds: 400));
       // By window id, not by rectangle: no shadow, and nothing of whatever
       // sits behind the rounded corners.
-      r = await Process.run(
-          'screencapture', ['-x', '-o', '-l${await windowId()}', '$dir/$name.png']);
+      r = await Process.run('screencapture', [
+        '-x',
+        '-o',
+        '-l${await windowId()}',
+        '$dir/$name.png',
+      ]);
     } else {
-      r = await Process.run(
-          'xcrun', ['simctl', 'io', device, 'screenshot', '$dir/$name.png']);
+      r = await Process.run('xcrun', [
+        'simctl',
+        'io',
+        device,
+        'screenshot',
+        '$dir/$name.png',
+      ]);
     }
     if (r.exitCode != 0) throw StateError('capture: ${r.stderr}');
     stdout.writeln('shot $name');
   }
 
   try {
-    await driver.waitFor(find.byType('DeckCoverTile'),
-        timeout: const Duration(minutes: 3));
+    await driver.waitFor(
+      find.byType('DeckCoverTile'),
+      timeout: const Duration(minutes: 3),
+    );
     if (desktop) {
       await window('set position of window 1 to {40, 40}');
       await window('set size of window 1 to {$size}');
@@ -66,58 +79,99 @@ Future<void> main() async {
     final s = jsonDecode(await driver.requestData('strings')) as Map;
     String t(String k) => s[k] as String;
 
-    Future<void> openFromStore(String title) async {
-      await driver.scrollUntilVisible(find.byType('ListView'), find.text(title),
-          dyScroll: -250);
-      await driver.tap(find.text(title));
+    // Taps on text go through the app, which dispatches the pointer events
+    // itself (see 'tap:' in site_app.dart), once the widget is on screen.
+    Future<void> tap(String text) async {
+      await driver.waitFor(find.text(text));
+      final r = await driver.requestData('tap:$text');
+      if (r != 'ok') throw StateError('tap "$text": $r');
+      await Future<void>.delayed(const Duration(seconds: 1));
     }
 
-    // Not find.pageBack(): that looks for the English tooltip.
-    final back = find.byType('BackButton');
+    Future<void> openFromStore(String title) async {
+      // From the top: the deck may sit above where the last one left the list.
+      await driver.scroll(
+        find.byType('ListView'),
+        0,
+        30000,
+        const Duration(milliseconds: 300),
+      );
+      await driver.scrollUntilVisible(
+        find.byType('ListView'),
+        find.text(title),
+        dyScroll: -250,
+      );
+      await tap(title);
+    }
 
     await shot('home');
 
-    await driver.tap(find.byTooltip(t('store')));
-    await driver.waitFor(find.byType('DeckCoverStrip'));
-    await shot('shop');
+    // Unsynchronized: in some UI languages (ja, hi, ko) a store screen never
+    // stops scheduling frames, and a synchronized tap waits for that forever.
+    // Finders still wait for their widget. goBack() pops on the app side (see
+    // 'back' in site_app.dart) and lets the animation finish; shot() pauses.
+    Future<void> goBack() async {
+      await driver.requestData('back');
+      await Future<void>.delayed(const Duration(seconds: 1));
+    }
 
-    // Language pair: the "learning" menu open over a free deck's detail.
-    await openFromStore(t('pets'));
-    await driver.tap(find.text(t('l2')));
-    await shot('shop_languages');
-    await driver.tap(find.text(t('l2pick')));
-    await driver.tap(back);
+    await driver.runUnsynchronized(() async {
+      await driver.tap(find.byTooltip(t('store')));
+      await driver.waitFor(find.byType('DeckCoverStrip'));
+      // The caption announces the new decks: bring them into view.
+      await driver.scrollUntilVisible(
+        find.byType('ListView'),
+        find.text(t('dinos')),
+        dyScroll: -250,
+      );
+      await driver.scroll(
+        find.byType('ListView'),
+        0,
+        -320,
+        const Duration(milliseconds: 300),
+      );
+      await shot('shop');
 
-    // The free flags deck as the store offers it.
-    await openFromStore(t('flags'));
-    await shot('flags_deck');
-    await driver.tap(back);
+      // Language pair: the "learning" menu open over a free deck's detail.
+      await openFromStore(t('pets'));
+      await tap(t('l2'));
+      await shot('shop_languages');
+      await tap(t('l2pick'));
+      await goBack();
 
-    // Style picker: a paid deck in its illustrated look.
-    await openFromStore(t('weather'));
-    await driver.tap(find.text(t('watercolor')));
-    await shot('akvarel_style');
-    await driver.tap(back);
-    await driver.tap(back);
+      // The free flags deck as the store offers it.
+      await openFromStore(t('flags'));
+      await shot('flags_deck');
+      await goBack();
 
-    // Study: a card at rest, then mid-swipe with the heart showing.
-    await driver.scrollUntilVisible(
-        find.byType('ReorderableListView'), find.text(t('pets')),
-        dyScroll: -250);
-    await driver.requestData('pin');
-    await driver.tap(find.text(t('pets')));
-    await driver.waitFor(find.byType('LanguageDeckStudyScreen'));
-    await shot('card');
-    await driver.requestData('drag');
-    await shot('card_like');
-    await driver.requestData('release');
+      // Style picker: a paid deck in its illustrated look.
+      await openFromStore(t('machines'));
+      await tap(t('clay'));
+      await shot('akvarel_style');
+      await goBack();
+      await goBack();
 
-    // And a flag card in study.
-    await driver.tap(back);
-    await driver.requestData('unpin');
-    await driver.tap(find.text(t('flags')));
-    await driver.waitFor(find.byType('LanguageDeckStudyScreen'));
-    await shot('flags_card');
+      // Study: a card at rest, then mid-swipe with the heart showing.
+      await driver.scrollUntilVisible(
+        find.byType('ReorderableListView'),
+        find.text(t('dinos')),
+        dyScroll: -250,
+      );
+      await driver.requestData('pin');
+      await tap(t('dinos'));
+      await driver.waitFor(find.byType('LanguageDeckStudyScreen'));
+      await shot('card');
+      await driver.requestData('drag');
+      await shot('card_like');
+      await driver.requestData('release');
+
+      // And a flag card in study.
+      await goBack();
+      await driver.requestData('unpin');
+      await tap(t('flags'));
+      await driver.waitFor(find.byType('LanguageDeckStudyScreen'));
+      await shot('flags_card');
+    });
   } finally {
     await driver.close();
   }

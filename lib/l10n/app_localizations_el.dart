@@ -18,7 +18,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get homeEmptyTitle => 'Δεν υπάρχουν τράπουλες ακόμα';
 
   @override
-  String get homeReorderHint => 'Πατήστε παρατεταμένα μια τράπουλα και σύρετέ τη για αλλαγή σειράς';
+  String get homeReorderHint =>
+      'Πατήστε παρατεταμένα μια τράπουλα και σύρετέ τη για αλλαγή σειράς';
 
   @override
   String get homeBrowseStore => 'Δείτε το κατάστημα τράπουλων';
@@ -143,10 +144,12 @@ class AppLocalizationsEl extends AppLocalizations {
   String get styleSectionTitle => 'Στυλ εικόνων';
 
   @override
-  String get confirmBuyNote => 'Η αγορά ξεκλειδώνει όλη την τράπουλα — κάθε γλώσσα και κάθε στυλ. Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη.';
+  String get confirmBuyNote =>
+      'Η αγορά ξεκλειδώνει όλη την τράπουλα — κάθε γλώσσα και κάθε στυλ. Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη.';
 
   @override
-  String get confirmAddNote => 'Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη. Μπορείτε να προσθέσετε άλλη γλώσσα ή στυλ οποιαδήποτε στιγμή.';
+  String get confirmAddNote =>
+      'Αυτός ο συνδυασμός θα προστεθεί στην αρχική οθόνη. Μπορείτε να προσθέσετε άλλη γλώσσα ή στυλ οποιαδήποτε στιγμή.';
 
   @override
   String get purchaseFailedToStart => 'Δεν ήταν δυνατή η έναρξη της αγοράς.';
@@ -290,7 +293,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get stylePhoto => 'Φωτογραφία';
 
   @override
-  String get stylePhotoDesc => 'Καθαρή φωτογραφία, πιο κοντά στην πραγματικότητα';
+  String get stylePhotoDesc =>
+      'Καθαρή φωτογραφία, πιο κοντά στην πραγματικότητα';
 
   @override
   String get styleInk => 'Πινέλο και μελάνι';
@@ -308,7 +312,8 @@ class AppLocalizationsEl extends AppLocalizations {
   String get styleWatercolor => 'Ακουαρέλα';
 
   @override
-  String get styleWatercolorDesc => 'Απλωμένα χρώματα, το χαρτί φαίνεται από κάτω';
+  String get styleWatercolorDesc =>
+      'Απλωμένα χρώματα, το χαρτί φαίνεται από κάτω';
 
   @override
   String get styleFlag => 'Σημαίες';
@@ -377,6 +382,130 @@ class AppLocalizationsEl extends AppLocalizations {
   String get styleVanGoghDesc => 'Μετα-ιμπρεσιονιστικές στροβιλιστές πινελιές';
 
   @override
+  String get styleVectorFlat => 'Γεωμετρικά σχήματα';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Καθαρά επίπεδα σχήματα με σαφές περίγραμμα';
+
+  @override
+  String get styleGouache => 'Γκουάς';
+
+  @override
+  String get styleGouacheDesc => 'Αδιαφανές, ματ χρώμα σε έντονους τόνους';
+
+  @override
+  String get styleWatercolorWet => 'Υγρή ακουαρέλα';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Χρώματα που απλώνονται απαλά σε υγρό χαρτί';
+
+  @override
+  String get styleWatercolorInkLine => 'Μελάνι και ακουαρέλα';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Λεπτές γραμμές μελανιού με ελαφριά χρώματα';
+
+  @override
+  String get styleEtching => 'Οξυγραφία';
+
+  @override
+  String get styleEtchingDesc =>
+      'Λεπτές χαραγμένες γραμμές, σαν παλιό χαρακτικό';
+
+  @override
+  String get styleLinocut => 'Λινοχαρακτική';
+
+  @override
+  String get styleLinocutDesc => 'Έντονα σκαλισμένα σχήματα σε λίγα χρώματα';
+
+  @override
+  String get styleCrayon => 'Κηρομπογιές';
+
+  @override
+  String get styleCrayonDesc => 'Γραμμές με κηρομπογιά, σαν παιδική ζωγραφιά';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Φτιαγμένο από επίπεδα τρίγωνα';
+
+  @override
+  String get styleClaymation => 'Πλαστελίνη';
+
+  @override
+  String get styleClaymationDesc => 'Πλασμένο από μαλακή πλαστελίνη';
+
+  @override
+  String get styleStickerCollage => 'Κολάζ αυτοκόλλητων';
+
+  @override
+  String get styleStickerCollageDesc =>
+      'Κομμένα αυτοκόλλητα με λευκό περίγραμμα';
+
+  @override
+  String get stylePressedFlowers => 'Αποξηραμένα λουλούδια';
+
+  @override
+  String get stylePressedFlowersDesc => 'Από αποξηραμένα πέταλα και φύλλα';
+
+  @override
+  String get stylePaperSculptureLayered => 'Κομμένο χαρτί';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Στρώσεις κομμένου χαρτιού με απαλές σκιές';
+
+  @override
+  String get stylePolishPoster => 'Ρετρό αφίσα';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Τολμηρή τέχνη αφίσας των μέσων του αιώνα';
+
+  @override
+  String get styleChalkboard => 'Μαυροπίνακας';
+
+  @override
+  String get styleChalkboardDesc => 'Σχέδιο με κιμωλία σε σκούρο πίνακα';
+
+  @override
+  String get styleBlueprint => 'Τεχνικό σχέδιο';
+
+  @override
+  String get styleBlueprintDesc => 'Λευκές τεχνικές γραμμές σε μπλε φόντο';
+
+  @override
+  String get styleIllumination => 'Εικονογραφημένο χειρόγραφο';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Μεσαιωνική τέχνη βιβλίου με φύλλα χρυσού';
+
+  @override
+  String get styleRackham => 'Παραμυθένιο μελάνι';
+
+  @override
+  String get styleRackhamDesc =>
+      'Λεπτές γραμμές μελανιού και απαλά χρώματα, όπως στα παλιά βιβλία παραμυθιών';
+
+  @override
+  String get styleMoebius => 'Σχέδιο κόμικ';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Καθαρές γραμμές κόμικ και φωτεινά επίπεδα χρώματα';
+
+  @override
+  String get styleHiroshige => 'Ξυλογραφία';
+
+  @override
+  String get styleHiroshigeDesc => 'Ιαπωνικό τοπίο με απαλές διαβαθμίσεις';
+
+  @override
   String get langAr => 'Αραβικά';
 
   @override
@@ -428,22 +557,62 @@ class AppLocalizationsEl extends AppLocalizations {
   String get langZhCN => 'Κινεζικά';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Όλες οι τράπουλες';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Κάθε τράπουλα, και όσες προστεθούν αργότερα';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Έχεις ήδη $count τράπουλες, τις αφαιρέσαμε από την τιμή',
+      one: 'Έχεις ήδη 1 τράπουλα, την αφαιρέσαμε από την τιμή',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Η αγορά ξεκλειδώνει όλες τις τράπουλες, και όσες προστεθούν αργότερα, σε κάθε γλώσσα και κάθε στυλ. Αυτός ο συνδυασμός θα προστεθεί στην αρχική σου οθόνη.';
+
+  @override
+  String get langBg => 'Βουλγαρικά';
+
+  @override
+  String get langDa => 'Δανικά';
+
+  @override
+  String get langHr => 'Κροατικά';
+
+  @override
+  String get langIt => 'Ιταλικά';
+
+  @override
+  String get langNb => 'Νορβηγικά';
+
+  @override
+  String get langNl => 'Ολλανδικά';
+
+  @override
+  String get langPl => 'Πολωνικά';
+
+  @override
+  String get langRo => 'Ρουμανικά';
+
+  @override
+  String get langSk => 'Σλοβακικά';
+
+  @override
+  String get langSl => 'Σλοβενικά';
+
+  @override
+  String get langSr => 'Σερβικά';
+
+  @override
+  String get langSv => 'Σουηδικά';
+
+  @override
+  String get langUk => 'Ουκρανικά';
 }

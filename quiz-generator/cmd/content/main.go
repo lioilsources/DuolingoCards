@@ -610,14 +610,15 @@ func runImages(args []string) error {
 	}
 
 	type job struct {
-		deck     *content.Deck
-		card     content.CardYAML
-		style    string
-		backend  prompt.Backend
-		outPath  string
-		positive string
-		negative string
-		seed     int64 // from a tuned sidecar override; 0 = random
+		deck       *content.Deck
+		card       content.CardYAML
+		style      string
+		backend    prompt.Backend
+		outPath    string
+		positive   string
+		negative   string
+		seed       int64  // from a tuned sidecar override; 0 = random
+		checkpoint string // per-style SDXL checkpoint override; "" = backend default
 		// img2img restyle (e.g. pony-watercolor / illustrious-anime): repaint basePath.
 		img2img  bool
 		basePath string  // base image to restyle (images/<baseStyle>/<image>)
@@ -683,6 +684,7 @@ func runImages(args []string) error {
 				j.img2img = true
 				j.basePath = basePath
 				j.denoise = st.Denoise
+				j.checkpoint = st.Checkpoint
 				if *denoiseOverride > 0 {
 					j.denoise = *denoiseOverride
 				}
@@ -730,6 +732,13 @@ func runImages(args []string) error {
 				// image through an SDXL model instead of text-to-image.
 				if j.img2img {
 					restyleClient, ok := restyleClients[j.backend]
+					if ok && j.checkpoint != "" && j.backend == prompt.BackendIllustrious {
+						restyleClient = comfyuiimage.NewClient(*comfyURL, "", "",
+							comfyuiimage.WithWorkflow(comfyuiimage.IllustriousControlNetWorkflow()),
+							comfyuiimage.WithNodeRoles(comfyuiimage.IllustriousControlNetNodeRoles()),
+							comfyuiimage.WithCheckpoint(j.checkpoint),
+							comfyuiimage.WithControlNet(*controlNetModel))
+					}
 					if !ok {
 						mu.Lock()
 						failed++

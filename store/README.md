@@ -44,20 +44,21 @@ never shows them on the store — and each is 1242x2208, a canonical App Store s
 | `com.ol1n.duolingocards.deck.animals_sea` | Deck Marine Animals | Marine Animals | `animals-sea.png` |
 | `com.ol1n.duolingocards.deck.animals_wild` | Deck Wild animals | Wild animals | `animals-wild.png` |
 | `com.ol1n.duolingocards.deck.body_parts` | Deck Parts of the Body | Parts of the Body | `body-parts.png` |
-| `com.ol1n.duolingocards.deck.construction_machines` | Deck Construction Machines | Construction Machines | `construction-machines.png` (chybí) |
+| `com.ol1n.duolingocards.deck.construction_machines` | Deck Construction Machines | Construction Machines | `construction-machines.png` |
 | `com.ol1n.duolingocards.deck.emotions` | Deck Emotions | Emotions | `emotions.png` |
-| `com.ol1n.duolingocards.deck.dinosaurs` | Deck Dinosaurs | Dinosaurs | `dinosaurs.png` (chybí) |
+| `com.ol1n.duolingocards.deck.dinosaurs` | Deck Dinosaurs | Dinosaurs | `dinosaurs.png` |
 | `com.ol1n.duolingocards.deck.food_fruits` | Deck Fruit | Fruit | `food-fruits.png` |
 | `com.ol1n.duolingocards.deck.food_vegetables` | Deck Vegetables | Vegetables | `food-vegetables.png` |
 | `com.ol1n.duolingocards.deck.weather` | Deck Weather | Weather | `weather.png` |
-| `com.ol1n.duolingocards.deck.cars_iconic` | Deck Iconic Cars | Iconic Cars | `cars-iconic.png` (chybí) |
+| `com.ol1n.duolingocards.deck.cars_iconic` | Deck Iconic Cars | Iconic Cars | `cars-iconic.png` |
 
 ## All decks bundle (complete-the-set) — manual step, NOT DONE YET
 
-> Status: none of these five products exists in App Store Connect or Play
-> Console yet. The app already asks the store for them and simply hides the
-> offer while the store returns nothing. Create them by hand; IDs and the
-> number of tiers are irreversible once created.
+> Status (2026-11-28): all five products exist in both stores. On Play they are
+> ACTIVE at the prices below. In App Store Connect they are MISSING_METADATA:
+> each has its price, 175 territories, en-US + cs localizations and a review
+> note, but no review screenshot yet. While the store returns nothing the app
+> hides the offer. IDs and the number of tiers are irreversible.
 
 Five non-consumables that unlock the **same** content: every paid deck,
 including decks added later. The app offers exactly one, chosen by how many
@@ -111,3 +112,64 @@ python3 tools/iap_review_shot.py --size 640x920   # if ASC rejects the size
 
 The product list is derived from `assets/catalog.json` and `assets/decks/*.json`,
 so it cannot drift from what the app ships.
+
+# Listing screenshots per language
+
+A store locale with no screenshots of its own shows the primary (English) set,
+so a Japanese listing would show an English app. `make store-screenshots`
+(on its own `Lexify-Shots-iPhone` simulator, booted) captures the eight scenes in all 19 UI languages and sizes
+them for both stores — about 25 MB per language, so the output stays in the
+git-ignored `store/listing_screenshots/<lang>/<target>/` (not under `build/`,
+which `flutter clean` wipes). `LANGS="ja ko"` redoes
+only those.
+
+| Folder | App Store Connect | Google Play |
+|---|---|---|
+| `en` | English (U.S.), English (U.K.), English (Australia), English (Canada) | en-US, en-GB, en-AU, en-CA, en-IN |
+| `cs` | Czech | cs-CZ |
+| `ar` | Arabic | ar |
+| `de` | German | de-DE |
+| `el` | Greek | el-GR |
+| `es` | Spanish (Spain), Spanish (Mexico) | es-ES, es-419, es-US |
+| `fr` | French, French (Canada) | fr-FR, fr-CA |
+| `he` | Hebrew | iw-IL |
+| `hi` | Hindi | hi-IN |
+| `id` | Indonesian | id |
+| `ja` | Japanese | ja-JP |
+| `ko` | Korean | ko-KR |
+| `pt-BR` | Portuguese (Brazil) | pt-BR |
+| `pt-PT` | Portuguese (Portugal) | pt-PT |
+| `ru` | Russian | ru-RU |
+| `tr` | Turkish | tr-TR |
+| `vi` | Vietnamese | vi |
+| `zh-Hans` | Chinese (Simplified) | zh-CN |
+| `zh-Hant` | Chinese (Traditional) | zh-TW, zh-HK |
+
+Each set is the captioned listing layout: a headline from
+`store/screenshot_captions.json` above the whole phone screen, the swipe shot
+first. Edit the captions there and rerun `python3 tools/appstore_shots.py --src
+store/listing_screenshots/raw/<lang> --out store/listing_screenshots/<lang>
+--captions <lang>` — no need to recapture.
+
+Japanese and Chinese have no spaces, so a headline that needs two lines breaks
+only at a zero-width space (U+200B) placed between words in the JSON, or else
+after a comma; without either it stays on one line, shrunk to fit.
+
+Targets: `iphone-6.9` and `ipad-13` are the two App Store Connect requires
+(the 6.3" slot scales down from 6.9" if left empty); `play-phone` and
+`play-tablet` go to Play. Apple takes up to 10 per device size, Play up to 8.
+
+# Listing text per locale (ASO)
+
+`fastlane/metadata/<locale>/` holds the subtitle, keywords and promotional
+text for the 23 App Store locales the listing has, in `fastlane deliver`'s
+layout. Check them with
+`python3 tools/check_listing.py` (limits, and keywords that repeat the name or
+subtitle, which Apple already indexes). Subtitles and keywords only change with
+a new app version; the promotional text can change any time.
+
+Keywords aim at the long tail, not at "flashcards" and "vocabulary" where
+Duolingo, Anki and Quizlet own the results: the language a visitor wants to
+learn, in their own language ("englisch", "英単語", "背单词"), plus "kids" and
+"picture". Apple indexes several locales per storefront (the US also reads
+es-MX), so neighbouring locales repeat less than they could.

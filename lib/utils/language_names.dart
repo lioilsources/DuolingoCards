@@ -119,7 +119,9 @@ String langDisplayName(String code, AppLocalizations l10n) {
   return flag == null ? localized : '$flag $localized';
 }
 
-/// The 17 languages every deck ships in. Keep in step with the ARB files.
+/// The 17 languages every deck ships in, plus the 13 more `geo-flags` has
+/// (country names come from CLDR, so it covers more). Keep in step with the
+/// ARB files.
 String? _localizedName(String code, AppLocalizations l10n) => switch (code) {
       'ar' => l10n.langAr,
       'cs' => l10n.langCs,
@@ -138,5 +140,18 @@ String? _localizedName(String code, AppLocalizations l10n) => switch (code) {
       'tr' => l10n.langTr,
       'vi' => l10n.langVi,
       'zh-CN' => l10n.langZhCN,
+      'bg' => l10n.langBg,
+      'da' => l10n.langDa,
+      'hr' => l10n.langHr,
+      'it' => l10n.langIt,
+      'nb' => l10n.langNb,
+      'nl' => l10n.langNl,
+      'pl' => l10n.langPl,
+      'ro' => l10n.langRo,
+      'sk' => l10n.langSk,
+      'sl' => l10n.langSl,
+      'sr' => l10n.langSr,
+      'sv' => l10n.langSv,
+      'uk' => l10n.langUk,
       _ => null,
     };

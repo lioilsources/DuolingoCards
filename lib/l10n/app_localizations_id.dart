@@ -18,7 +18,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get homeEmptyTitle => 'Belum ada dek';
 
   @override
-  String get homeReorderHint => 'Tekan lama dek lalu seret untuk mengubah urutan';
+  String get homeReorderHint =>
+      'Tekan lama dek lalu seret untuk mengubah urutan';
 
   @override
   String get homeBrowseStore => 'Jelajahi Toko Dek';
@@ -143,10 +144,12 @@ class AppLocalizationsId extends AppLocalizations {
   String get styleSectionTitle => 'Gaya gambar';
 
   @override
-  String get confirmBuyNote => 'Pembelian membuka seluruh dek — semua bahasa dan semua gaya. Kombinasi ini akan ditambahkan ke layar utama.';
+  String get confirmBuyNote =>
+      'Pembelian membuka seluruh dek — semua bahasa dan semua gaya. Kombinasi ini akan ditambahkan ke layar utama.';
 
   @override
-  String get confirmAddNote => 'Kombinasi ini akan ditambahkan ke layar utama. Kamu bisa menambah bahasa atau gaya lain kapan saja.';
+  String get confirmAddNote =>
+      'Kombinasi ini akan ditambahkan ke layar utama. Kamu bisa menambah bahasa atau gaya lain kapan saja.';
 
   @override
   String get purchaseFailedToStart => 'Pembelian tidak dapat dimulai.';
@@ -308,7 +311,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get styleWatercolor => 'Cat air';
 
   @override
-  String get styleWatercolorDesc => 'Sapuan warna mengalir, kertas tampak di baliknya';
+  String get styleWatercolorDesc =>
+      'Sapuan warna mengalir, kertas tampak di baliknya';
 
   @override
   String get styleFlag => 'Bendera';
@@ -377,6 +381,127 @@ class AppLocalizationsId extends AppLocalizations {
   String get styleVanGoghDesc => 'Sapuan berpusar pasca-impresionis';
 
   @override
+  String get styleVectorFlat => 'Bentuk geometris';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Bentuk datar yang tegas dengan garis tepi bersih';
+
+  @override
+  String get styleGouache => 'Guas';
+
+  @override
+  String get styleGouacheDesc => 'Cat buram dan doff dengan warna berani';
+
+  @override
+  String get styleWatercolorWet => 'Cat air basah';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Warna yang meresap lembut di kertas basah';
+
+  @override
+  String get styleWatercolorInkLine => 'Tinta & cat air';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Garis tinta halus dengan sapuan warna tipis';
+
+  @override
+  String get styleEtching => 'Etsa';
+
+  @override
+  String get styleEtchingDesc => 'Garis gores halus seperti cetakan kuno';
+
+  @override
+  String get styleLinocut => 'Cukil lino';
+
+  @override
+  String get styleLinocutDesc =>
+      'Bentuk ukiran tegas dicetak dengan sedikit warna';
+
+  @override
+  String get styleCrayon => 'Krayon';
+
+  @override
+  String get styleCrayonDesc => 'Goresan krayon seperti gambar anak-anak';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Tersusun dari segitiga berbayang datar';
+
+  @override
+  String get styleClaymation => 'Plastisin';
+
+  @override
+  String get styleClaymationDesc => 'Dibentuk dari plastisin lembut';
+
+  @override
+  String get styleStickerCollage => 'Kolase stiker';
+
+  @override
+  String get styleStickerCollageDesc => 'Stiker guntingan dengan tepi putih';
+
+  @override
+  String get stylePressedFlowers => 'Bunga kering';
+
+  @override
+  String get stylePressedFlowersDesc => 'Terbuat dari kelopak dan daun kering';
+
+  @override
+  String get stylePaperSculptureLayered => 'Guntingan kertas';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Lapisan kertas guntingan dengan bayangan lembut';
+
+  @override
+  String get stylePolishPoster => 'Poster retro';
+
+  @override
+  String get stylePolishPosterDesc => 'Seni poster tegas ala pertengahan abad';
+
+  @override
+  String get styleChalkboard => 'Papan tulis';
+
+  @override
+  String get styleChalkboardDesc => 'Gambar kapur di papan gelap';
+
+  @override
+  String get styleBlueprint => 'Cetak biru';
+
+  @override
+  String get styleBlueprintDesc => 'Garis teknis putih di atas biru';
+
+  @override
+  String get styleIllumination => 'Manuskrip iluminasi';
+
+  @override
+  String get styleIlluminationDesc => 'Seni buku abad pertengahan berhias emas';
+
+  @override
+  String get styleRackham => 'Tinta dongeng';
+
+  @override
+  String get styleRackhamDesc =>
+      'Garis tinta halus dan warna lembut seperti buku dongeng lama';
+
+  @override
+  String get styleMoebius => 'Garis komik';
+
+  @override
+  String get styleMoebiusDesc => 'Garis komik bersih dan warna datar cerah';
+
+  @override
+  String get styleHiroshige => 'Cetak kayu';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Lanskap Jepang cetak kayu dengan gradasi lembut';
+
+  @override
   String get langAr => 'Bahasa Arab';
 
   @override
@@ -428,22 +553,61 @@ class AppLocalizationsId extends AppLocalizations {
   String get langZhCN => 'Bahasa Mandarin';
 
   @override
-  String get allDecksTitle => 'All decks';
+  String get allDecksTitle => 'Semua dek';
 
   @override
-  String get allDecksSubtitle => 'Every deck, including ones added later';
+  String get allDecksSubtitle => 'Setiap dek, termasuk yang ditambahkan nanti';
 
   @override
   String allDecksCredited(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You already own $count decks, we\'ve credited them',
-      one: 'You already own 1 deck, we\'ve credited it',
+      other: 'Kamu sudah punya $count dek, harganya sudah kami potong',
     );
     return '$_temp0';
   }
 
   @override
-  String get confirmBuyAllNote => 'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.';
+  String get confirmBuyAllNote =>
+      'Pembelian ini membuka semua dek, termasuk yang ditambahkan nanti, dalam semua bahasa dan gaya. Kombinasi ini akan ditambahkan ke layar utama.';
+
+  @override
+  String get langBg => 'Bahasa Bulgaria';
+
+  @override
+  String get langDa => 'Bahasa Denmark';
+
+  @override
+  String get langHr => 'Bahasa Kroasia';
+
+  @override
+  String get langIt => 'Bahasa Italia';
+
+  @override
+  String get langNb => 'Bahasa Norwegia';
+
+  @override
+  String get langNl => 'Bahasa Belanda';
+
+  @override
+  String get langPl => 'Bahasa Polandia';
+
+  @override
+  String get langRo => 'Bahasa Rumania';
+
+  @override
+  String get langSk => 'Bahasa Slovakia';
+
+  @override
+  String get langSl => 'Bahasa Slovenia';
+
+  @override
+  String get langSr => 'Bahasa Serbia';
+
+  @override
+  String get langSv => 'Bahasa Swedia';
+
+  @override
+  String get langUk => 'Bahasa Ukraina';
 }

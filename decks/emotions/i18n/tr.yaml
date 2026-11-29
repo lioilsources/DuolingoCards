@@ -2,219 +2,353 @@ lang: tr
 pivot: false
 title: Duygular
 cards:
-  emotion.amazed:
-    label: ' Şaşkınlık '
-    summary: '''Bir olayla veya duruşla ilgili olumsuzluklar'''
-    info: |-
-      Etimoloji olarak 'şaşkınlık' anlamına gelen korkunç bir şey ya da devasa bir şeyle karşılaşınca oluşan yoğun duygudur
-      Kendi önemsizliğini azaltır ve çevre ile bağlanma hissi artar
-      Araştırmalar şaşırtıcı şeylerin strese karşı etkin olduğunu göstermiştir
-  emotion.amused:
-    label: neşe
-    summary: Eğlenecek ya da rahatlamak gibi hafif memnuniyet hissi.
-    info: |-
-      Neşelenmek, bir şeyin eğlenceli veya ilginç olmasından kaynaklanan hafif ve olumlu duygudur.
-      Gülümsemekten farklıdır çünkü gülüşmenin sonucu neşe değildir ama her zaman neşe gülmeye yol açmayabilir.
-      sosyal olarak paylaşılan bu duygu bize diğer insanların ilettiği mesajları daha komik bulmakta yardımcı olmaktadır.
-  emotion.angry:
-    label: öfke
-    summary: Kuvvetli bir kızgınlık ya da öfkeyi hissetmek, sinirlenmek.
-    info: Öfke, algılanan adaletsizlik veya tehditlere karşı duygusal bir reaksiyondur. Kalp atış hızını artırır ve bedeni 'mücadele et ya da kaç' cevabına hazırlar.
-  emotion.annoyed:
-    label: sinirlilik
-    summary: Tekrarlayan bir uyarıcıya bağlı olarak ortaya çıkan az miktarda öfkelenme duygusu.
-    info: Sinirli olma hissi tekrar eden rahatsız etkilerden kaynaklanır ve genellikle daha yoğun öfkeye dönüşebilir. Uygun dinlenmemek, açlık veya yorgunluk gibi faktörler bu duruma neden olabilir.
-  emotion.anxious:
-    label: Endişe
-    summary: Belirsizlikle ilgili sinirli korku veya hareketlenme hissetmek.
-    info: Anksiyete gelecekten kaynaklanan olumsuz bir duygu ve endişe hissi olarak tanımlanır; hafif düzeyde anksiyeteyse performansı artırıcı etkisi vardır.
-  emotion.bored:
-    label: bos zaman
-    summary: Uyarılara tepki vermeksizin ilgisizlik hissi.
-    info: Boş zaman duygusu uyaranların veya anlamlı bir aktivitenin yokluğundan kaynaklanır ve olumsuz duygu durumu olarak tanımlanabilir. Yeni deneyimler aramaya ya da yaratıcı düşünmeye yol açabilir; ayrıca fırsatları bulmada motive edici etki gösterir. Araştırmalar ise kronik boş zamanda depresyon riskinin arttığını ortaya koymaktadır.
-  emotion.calm:
-    label: sakin
-    summary: İçsel barış ve rahatlık hissi; sakin olmak.
-    info: Sakın, zihinsel ve fiziksel denge durumudur. Kalbin atımını yavaşlatır, nefes almayı derinleştirir ve net düşünmeyi ve iyi karar vermeyi sağlar.
-  emotion.cheerful:
-    label: mutluluğun
-    summary: Olumsucunluğu içeren keyifli hali
-    info: Nezamankı bir duygusal durumdur ve neşeli bir tutumu ile olumluykenliği karakterize eder.Radostnost dış yönlü kişilikle ilişkilidir ve yüksek miktarda olumlu etkiyle bağlantılıdır.Bulaştırıcıdır çünkü mutluluk içinde olan kişilerin varlığı çevresindekileri daha iyi hissettirebilir.Araştırmalar göstermiştir ki mutlu insanlar güçlü bağışıklık sistemine sahiptir.
-  emotion.confident:
-    label: özgüven
-    summary: Kendini güvensiz hissetmekten kaçınmak için küçük adımlarla ilerlemek önemlidir.
-    info: Özgüven duygusal olarak kendine olan güvenin bir durumudur. Dik oturma ya da konuşma gibi hareketlerle ifade edilir.
-  emotion.confused:
-    label: karışıklık
-    summary: Bir şeyden emin olmakta veya anlamakta zorlanma duygusu.
-    info: Karmaşık bir durumu ya da bilgiyi anlayamadığımızda karışıklık hissi oluşur ve öğrenmenin doğal parçasıdır.
-  emotion.content:
-    label: memnu
-    summary: Daha fazlasını istemeyerek yarattığı sakinliğiyle tanınır.
-    info: Memnuniyet, değişime ihtiyaç duymayan sakin ve olumsuz bir duygu durumu olarak tanımlanır. Memnunluk mutluluktan farklıdır çünkü memnuncülük sessizken mutluluğa göre daha hareketli hale gelir. Budizm'in aydınlanma yolunda santos olan bu değer temel etik ilke sayılır.
-  emotion.curious:
-    label: meraklı
-    summary: Yeni öğrenmeye veya anlayışa duyulan heves.
-    info: İnatçılık yeni bilgileri ve deneyimleri aramaya başlayan motivasyonel bir durumdur. Ödüllendirme sistemi olan dopamin ile ilişkilidir; gerçekten keyif vermektedir.
-  emotion.delighted:
-    label: neşelenmiş mutluluğa
-    summary: Hoş bir şeyin yaşanmasıyla oluşan yoğun bir愉悦.
-    info: 'Neşeli mutluluk hoş olaylardan veya sürprizlerden kaynaklanır ve bu güçlü olumlu duyguya yol açar. Temel memnutluktan daha fazla enerjisini gösterir: atlamak, bağırma ya da gülümsemelerle ifade eder. Evrimsel olarak istenen sonuçları pekiştirici bir davranıştır.'
-  emotion.determined:
-    label: azım
-    summary: Engellere rağmen belirlenmiş amaçları gerçekleştirmeyi amaçlayan azime sahip olmaktan bahsediyoruz.
-    info: Azim bir motivasyonel duygusal durumdur ve kararlılıkla ilgili olarak karakteristik özelliklerini taşır; bu da engelleri aşmak için güçlü niyet ile ilişkilidir. Azım Angela Duckworth'un 'grit' kavramıyla yakından bağlantılıdır ki burada tutkuyla sabırlı olma karışık hale gelmektedir.
-  emotion.disappointed:
-    label: hayalkırıklığı
-    summary: Gerçeklik beklentinizi karşılamadığında oluşan kötü bir his.
-    info: Hayal kırıklığına duygu ya da çaba açısından yüksek yatırım yapıldığında daha güçlü olur. Araştırmalar beklentilerin temel olduğunu gösteriyor ve düşük beklenti az hayal kırıklığı demektir.
-  emotion.disgusted:
-    label: iskençe
-    summary: Olumsuz uyaranla karşılaşma durumuyla oluşan güçlü itici his.
-    info: İskence temelde zararlı şeylerden koruyan bir duygudur (toksik besinler ve hastalıklardır). Evrimleşmiş işlevi bozuğ yemeği tüketmekten kaçınmak için çalışmaktadır. Burun kıvrılması, dil dili dışarı çıkarma gibi belirgin ifadelere yol açabilir.
-  emotion.embarrassed:
-    label: utanka
-    summary: Sosyal bir durumdaki utanma hissi.
-    info: Utangaçlık sosyal bir duygusaldır ve topluluk kurallarını ihlal ettiğimizi düşünerek ortaya çıkar. Bu durumu kızarıklıkla yüz ifadesi değişimiyle ya da gözlerin başka yöne çevrilmesi ile belli ederken bedeni çökmüş hale gelir. Sosyal işlevleri vardır çünkü diğer insanlar için bizim de bu standartları bilgiye sahip olduğumuzu göstermektedir.
-  emotion.excited:
-    label: heyecanlı
-    summary: Güçlü bir heyecan ve memnunluk dolu beklenti hissi.
-    info: Heyecan, olumlu bir duygu olan keyifli bir etkinliğin beklenmesiyle ilişkili yoğun bir duygudur. Enerjiyi artırır, kalp atışını hızlandırır ve yaratıcı düşünmeyi destekler.
-  emotion.frustrated:
-    label: frustasyon
-    summary: Hedeфинe ulaşmakta zorlanıldığında hissedilen sinirli durum.
-    info: Frustasyon, hedeflerimiz engeller yüzünden bozulduğunda ortaya çıkan bir duygudadır. Konştrüktif eylem yani alternatif arama ya da agresyon gibi yıkıcı davranışlara yol açabilir. Frustum-teorisi adı verilen bu psikolojik kuram yüzyılın otuz yılında etkin olmuştur.
-  emotion.grateful:
-    label: minnet
-    summary: Bizim sahip olduğumuza veya aldığımıza karşı değer vermenin sıcak hissi.
-    info: Minnet duygusu bizim hayatımızda olan iyilikleri fark ettiğinde ortaya çıkan olumludur bir duygu olarak tanımlanır. Pozitif bilimin araştırmalarına göre düzenli minnettari ifade edebilmek mutluluğu artırabilir ve fiziki keyfin olduğu gibi beynin ödüllendirilmesi merkezlerini aktive eder.
-  emotion.guilty:
-    label: guilt
-    summary: Pain felt upon violating personal ethical standards.
-    info: Guilt is an emotion that arises when we commit what we consider to be bad actions. It differs from shame; guilt focuses on specific behavior while shame concerns oneself entirely. Guilt has social functions such as motivating apologies and corrections thus strengthening moral conduct.
   emotion.happy:
     label: mutlu
-    summary: Nezehirli bir duygudur; iyi hissedebilmekle ilişkilidir.
-    info: Mutluluk dopamin ve seratonin salgılanmasıyla bağlantılı olumlu bir duygudur. Gülümseme, canlı el gönüllü hareketleri ve açık bedensel duruşlar ile kendini gösterir.
-  emotion.hopeful:
-    label: Umutsuzluk
-    summary: Geleceğe dair optimistik his.
-    info: |-
-      Umut bir duygudur ve daha iyi bir gelecek için arzuyu ile onun ulaşılabilir olduğuna olan imanı içerir.
-      Zor durumlarda dirençli olmanın ana unsurlarından birisidir.
-      Araştırmalar umut düzeyleri yüksek hastalardaki iyiyşmenin hızlı olduğunu göstermiştir.
-  emotion.hopeless:
-    label: Umutsuzluk
-    summary: Yaklaşan geleceğe dair hiçbir iyi şey beklenmediği hissi
-    info: Umut yokluğu olumsuz duygusal bir durumdur ve bu durumun temel özelliği mevcut durumu iyileştiremeyeceği düşüncesiyle karakterize edilir. Umutsızlık depresyon için belirgin bir özelliktir ayrıca intihar riskini artıran etkenlerden biri olarak kabul edilmektedir Aaron Becks’in bilişsel tedavi yaklaşımı umutsuzluğun merkezi fikri olduğunu ortaya koymuştur Görüş değiştirme ve bilgi yeniden yapılandırma ise oldukça verimli müdahale yöntemleri haline gelmiştir
-  emotion.inspired:
-    label: ilham
-    summary: Yaratıcı eylemlere yönelten yaratıcılığı artıran duygusal durum.
-    info: İnceleme ya da muazzam bir eser veya kişiyle karşılaşmayla ilişkilidir. Sinir bilim açısından öncelikli korteks ve ödül merkezini aktive eder.
-  emotion.irritated:
-    label: sinirlilik
-    summary: Küçük uyarılara karşı yüksek duyarlılık halidir.
-    info: Sinir bozukluğu emosyonel olarak artan bir tepki durumudur ve küçük uyaranlar bile daha güçlü olumsuz tepkilere neden olabilir.
-  emotion.jealous:
-    label: nefret
-    summary: Başka kimseyle kıyaslandığında doğabilecek olumsuz duygudur.
-    info: Nezamankarlıktan kaynaklanır; karşılaştırılarak ortaya çıkar ve başkasının sahip olduğu bir şeyi istemeyi içerir.
-  emotion.joyful:
-    label: sevince
-    summary: Yoğun sevincin hissiyle dolar; coşkulu.
-    info: Sevinç yoğun bir olumlu duygudur ve mutlulukla dolup taşar. İçsel motive ile ilişkilidir ayrıca Csikszentmiha'lı'nın akış durumuyla bağlantılıdır. Evrimsel işlev olarak sosyal bağları güçlendirip faydalı davranışlar için teşvik eder.
-  emotion.lonely:
-    label: yalnızlık
-    summary: Diğer kişilerle iletişim eksiliğinden dolayı üzüntülü olma duygusu.
-    info: Yalnızlık çevredeki insan sayısından bağımsız olarak bireysel bir izole hissidir. Uygun tedavi olmadan sağlıksı sorunların güçlü bir öngörücüsüdür; kronik yalnızlık yaşam süresini kısaltır. Beyin sosyal acıyı fiziki ağrı gibi tepkilendiriyor.
-  emotion.loving:
-    label: aşk
-    summary: Başkasına karşı güçlü bir ilgi hissi.
-    info: Aşkı kompleks bir duygudur ki yakınlık, bakım, güven ve samimiği içerir. Nörokimyasal olarak oksitosine bağlıdır ayrıca dopamina ve serotonina da bağlanır. Helen Fisherman cinsel arzuyu, romatik aşkı ve derini tutunmayı ayırt eder.Aşık her kültürde bulunan evrensel bir duygu olmasına rağmen ifade şekillerinde farklılık göstermektedir.
-  emotion.melancholy:
-    label: melencolia
-    summary: Düşünce ile güzellik öğelerini barındıran sessiz üzüntüler.
-    info: |-
-      Melenholi mavi ruahsu birleştiren düşünmek ve belirli tatlılık duygularını içeren düşünceli bir duygu durumudur.
-      Eski doktorlar bu hissi siyah safra artışıyla ilişkilendirirdiler çünkü kelime Yunanca 'mela' yani koyun anlamına gelirken 'chole', safra demektir.
-      melankoliyi depresyonla karıştırmayın - sanat eserleri ya da şiirler genellikle melancolideki etkinliği övdüğü için burada daha çok estetik unsurlar vardır.
-  emotion.miserable:
-    label: muazzam
-    summary: Derin nefret ve ağrı hissi; üzüntünün en kötü hali.
-    info: Muazzamlık yoğun bir olumsuz duygusal durumdur ve derin nefret ile acıya karakteristik olarak tanımlanır.
-  emotion.nervous:
-    label: sinirdirmek
-    summary: Bazı etkinliklerden önce hissedilen hafif endişe.
-    info: Sinirdirme genellikle önemli bir olayın öncüsü olarak görülen hafif kaygı durumuna denmektedir ve fiziyolojik açıdan sempatik sinir sisteminin artan aktive edilmesine bağlıdır ki bunun belirtisi kalbin hızlı atması ya da terlemektir. Hafif düzeydeki sinirdirim performansı artırırken aşırı olanlar ise bozucu olabilir.
-  emotion.nostalgic:
-    label: eskizim
-    summary: Geçmişe özlem hissi.
-    info: Eskizm bir eylemdir tatlı-bitterlikle dolu duygusudur; geçmişe dair anılar memurluk verici ama aynı zamanda acılıdır.Esinti kelimesi Yunanca 'nostos' (evine dönüş), ve 'algos'(ağrı)'dan gelir.Araştırmalar eskizmin sosyal bağları arttırdığını gösteriyor.
-  emotion.optimistic:
-    label: iyinamcılık
-    summary: Olumsuzluklardan kaçınmak yerine iyi şeyleri bekleyen bir tutumdur.
-    info: İyinamcilik olumlu sonuçlar beklemeyle karakterize edilen bilişsel-duygusal bir tarzdır. Martin Seligman (iyi psikoloji), iyinamlılığı dirençli olmanın temel unsuru olarak belirlemişti. İynamlı insanlar daha uzun yaşar ve sağlıklıdırlar.
-  emotion.overwhelmed:
-    label: yorgunluk
-    summary: Bir anda çok fazla şeyle başa çıkmak isteyen hissetme.
-    info: Yanlış yönetilen beklentilerin kaynaklarımızı aşması durumunda yorgunluk oluşur ve bilişsel bir çöküşe veya duygusal patlamalara yol açar.
-  emotion.peaceful:
-    label: huzursuzluksızlık
-    summary: Duygusal olarak rahatlamış hissetmek.
-    info: Calmness is defined by being stress-free without any disturbances; it's considered an important goal for meditation practices such as mindful awareness and Zen-style sitting still to achieve inner peace through focused attention on breath regulation techniques that activate your body’s natural relaxation response system which lowers heart rate variability levels while also reducing blood pressure readings over time when practiced consistently.
-  emotion.pessimistic:
-    label: pesimmiz
-    summary: Bağlamda olumsuzluklarla ilgilenmekten kaçınmak için riskleri değerlendirmeye yardımcı olan gerçekçi değerlendirme yararı sağlayabilir.
-    info: Pesimmizm bir kelimeyle ifade edilebilen ve kötü sonuçları beklemeyi içeren duygusal-bilişsel bir tarzdır.
-  emotion.playful:
-    label: oyunculuk
-    summary: Canlı hissedilip eğlenmek isteme durumu.
-    info: Oyun ruhu bir duygusal durumdur ve oyunun keyfiyle, eğlenebilirliği ile tanınır; bu da deneyimlerle ilgili olumlu düşünme tarzıdır. Yetişkinlikte yaratıcılık için güçlü bir öngörücüdür ayrıca iyi psikolojik sağlıkla ilişkilidir. Evrimci fonksiyon olarak ise becerilerin güvenli ortamlarda gelişmesini sağlar.
-  emotion.proud:
-    label: gökgürültüsü
-    summary: Başarıdan dolayı duyulan olumlu memnuniyet.
-    info: Gururluluk başarı hissi veya değerli bir şeye üyelikle ilişkilendirilen duygudur. Dikkat çekici duruşlar ve başı yukarı kaldırma gibi hareketler gururu ifade eden evrenselleşmiş davranışlardır.
-  emotion.relieved:
-    label: nefeste rahatlama
-    summary: Tansiyon veya tehdidin geçmesinden sonra hoş bir his.
-    info: Nefes almanın kolaylaşması ve kasların gevşemesini içerir.
+    summary: Kendini iyi hissetmek ve gülümsemek
+    info: |
+      Bir arkadaşınla oynamak ya da birine sarılmak gibi güzel bir şey olduğunda mutlu olursun.
+      Mutluyken gülümsersin, gözlerin parlar ve belki zıplamak istersin.
+      Mutluluk bulaşıcıdır: birine gülümsediğinde o da çoğu zaman sana gülümser.
   emotion.sad:
     label: üzgün
-    summary: Üzüntü ya da memnakiyetsizlik hissi; depresif durumda olmak.
-    info: Üzgünlük kayıp veya hayal kırıklığına karşı doğal bir duygudur. Gözyaşları, dudak uçlarının aşağı dönmesi ve yorgun bir duruşla kendini gösterir.
+    summary: Mutsuz ve ağlamaklı hissetmek
+    info: |
+      Bir şeyini kaybettiğinde, bir arkadaşın uzağa taşındığında ya da birini özlediğinde üzgün olabilirsin.
+      Üzgünken ağzının kenarları aşağı düşer ve bazen ağlarsın.
+      Nasıl hissettiğini birine anlatmak ya da birine sarılmak iyi gelir.
+  emotion.angry:
+    label: kızgın
+    summary: Öfkelenmek ve içinin ısınması
+    info: |
+      Haksızlığa uğradığında ya da biri eşyalarını kırdığında kızabilirsin.
+      Yüzün kızarıp ısınabilir, kaşlarını çatar ve yumruklarını sıkarsın.
+      Konuşmadan önce birkaç kez yavaş ve derin nefes almak sakinleşmene yardım eder.
+  emotion.surprised:
+    label: şaşırmış
+    summary: Beklenmedik bir şeyle irkilmek
+    info: |
+      Sürpriz bir parti gibi beklemediğin bir şey olduğunda şaşırırsın.
+      Gözlerin kocaman açılır, kaşların kalkar ve ağzın "O" şeklini alır.
+      Bir sürpriz hoş da olabilir, pek hoş olmayan da.
   emotion.scared:
     label: korkmuş
-    summary: Tehlikeden veya tehditten korkma hissi.
-    info: Korku temel bir savunma duygusudur. Adrenaliği serbest bırakmaya başlar, kalp atışını hızlandırır ve vücuttan kaçmak ya da korunmak için hazırlık yapar.
-  emotion.serious:
-    label: ciddi
-    summary: Komik olmayan sessiz davranış; ciddi meselelere yoğunlaşma.
-    info: Ciddiyet odaklanma ve hafiflikten uzak durmakla karakterize edilen duygusal bir tutumdur.
-  emotion.shocked:
-    label: şok
-    summary: Beklenmedik bir haber ya da olayla aniden şaşırtılma hissi.
-    info: Şok beklenmedik veya şoke edici bir bilgiye maruz kalma sonucunda ortaya çıkan yoğun bir duygudur. Aniden donmak, ağzı açık ve göz bebeklerinin genişlemesiyle karakterizedir. Evrimci fonksiyon olarak bu durum etkinliği durdurarak yeni gelen bilgileri işleyebilmeyi sağlar.
-  emotion.shy:
-    label: utangaçlıktır
-    summary: Sosyal durumlarda özellikle de bilinemeyen kişiler karşısında duyulan heyecanlanma hissi.
-    info: Utangaçlık sosyal bir duygudur ve yabancı insanlarla olan etkileşimde sinirlilik ile çekingenlikle karakterize olunmaktadır. Utanka içe dönük kişiliğe bağlıdır ancak ikisi aynı şey değildir. Hafif utangacılık normaldir ama şiddetli formu yani toplumsal panik bozukluğu işlevsel engel oluşturabilir.
-  emotion.surprised:
-    label: şaşkın
-    summary: Beklenmedik bir durum karşısında aniden hayrete dalmak.
-    info: Şaşkınlık sadece birkaç saniye süren çok kısa bir duygudur. Ağız açık, kaşlar yukarı ve göz bebekleri genişlemiş haldedir.
+    summary: Korkmak ve saklanmak istemek
+    info: |
+      Karanlıkta, gök gürültülü bir fırtınada ya da büyük bir köpek havladığında korkabilirsin.
+      Kalbin hızlı atar; belki kaçmak, saklanmak ya da birinin elini tutmak istersin.
+      Korku seni güvende tutmaya yarar; bir yetişkine anlatınca da küçülür.
   emotion.tired:
     label: yorgun
-    summary: Fiziksel ya da zihinsel yorgunluk hissi, dinlenmeye ihtiyaç duyulması.
-    info: Yorgunluk bedenden dinleneceğine dair bir sinyaldir. Uykuya eğilim, tepki süresinin uzaması ve dikkat kapasitesinde azalma ile kendini gösterir.
-  emotion.upset:
-    label: oğruluk
-    summary: Olumsız bir hadise nedeniyle meydana gelen kötü hissettirici duygu bozukluğu.
-    info: Oğruluk, üzüntüyü, öfkeler ve kaygıyı birleştiren genel olumsuz duygusal durumdur. Olumlu olaylar ya da çatışmalar gibi isteksizin oluşan etkinliklere karşı tepki olarak ortaya çıkar. Fiziolojik açıdan strese yol açan eksenleri aktive ederek kortizolu artırır.
+    summary: Uykulu ve ağır hissetmek
+    info: |
+      Uzun bir günün sonunda, çok koşturduktan sonra ya da geç yattığında yorgun olursun.
+      Göz kapakların ağırlaşır, esnersin ve vücudun dinlenmek ister.
+      Güzel bir gece uykusu ertesi gün için sana yeniden enerji verir.
+  emotion.excited:
+    label: heyecanlı
+    summary: Sevinçli bir enerjiyle dolu olmak
+    info: |
+      Doğum günü ya da bir gezi gibi harika bir şey olmak üzereyken heyecanlanırsın.
+      Belki yerinde zıplar, hızlı hızlı konuşur ve yerinde duramazsın.
+      Bazen bu his o kadar güçlüdür ki önceki gece uyumakta zorlanırsın.
+  emotion.calm:
+    label: sakin
+    summary: Huzurlu ve rahat hissetmek
+    info: |
+      Hiçbir şey seni endişelendirmezken, örneğin kitap okurken ya da çimenlere uzanmışken sakin olursun.
+      Vücudun gevşer, nefesin yavaş ve rahattır.
+      Canın sıkkınken yavaş ve derin nefesler yeniden sakinleşmene yardım edebilir.
+  emotion.bored:
+    label: sıkılmış
+    summary: Yapacak hiçbir şey yokmuş gibi hissetmek
+    info: |
+      Uzun bir beklemede ya da yağmurlu bir öğleden sonra olduğu gibi hiçbir şey ilginç gelmediğinde sıkılırsın.
+      Belki esner, yayılır ve yapacak bir şey ararsın.
+      Sıkılmak, yeni bir oyun uydurmak için iyi bir zamandır.
+  emotion.confused:
+    label: kafası karışmış
+    summary: Neler olduğunu anlamamak
+    info: |
+      Zor bir yapboz ya da yeni kurallar gibi bir şeyi anlamadığında kafan karışır.
+      Belki başını yana eğer, kaşlarını çatar ya da başını kaşırsın.
+      Soru sormak, kafa karışıklığından kurtulmanın en iyi yoludur.
+  emotion.disgusted:
+    label: iğrenmiş
+    summary: "\"Iyy!\" demek"
+    info: |
+      Bozulmuş yiyecek gibi bir şeyin görüntüsü, kokusu ya da tadı çok kötüyse iğrenirsin.
+      Burnunu kırıştırır, dilini çıkarır ve başını çevirirsin.
+      İğrenme, seni hasta edebilecek şeyleri yemekten korur.
+  emotion.embarrassed:
+    label: mahcup
+    summary: Başkalarının önünde gülünç duruma düşmek
+    info: |
+      Başkalarının önünde tökezlediğinde ya da yanlışlıkla bir şey söylediğinde mahcup olabilirsin.
+      Yüzün kızarır ve belki onu ellerinle saklamak istersin.
+      Herkes bazen böyle hisseder ve bu his çabucak geçer.
+  emotion.proud:
+    label: gururlu
+    summary: Yaptığın şeyden memnun olmak
+    info: |
+      Bisiklete binmeyi öğrenmek gibi bir şeyi iyi yaptığında gurur duyarsın.
+      Dimdik durur, gülümser ve herkese göstermek istersin.
+      Bir kardeşin ya da arkadaşın gibi başka biriyle de gurur duyabilirsin.
+  emotion.jealous:
+    label: kıskanç
+    summary: Başkasının sahip olduğunu istemek
+    info: |
+      Yeni bir oyuncak ya da daha fazla ilgi gibi istediğin bir şeyi başkası aldığında kıskanabilirsin.
+      Belki kaşlarını çatar, kollarını kavuşturur ve ona göz ucuyla bakarsın.
+      Bu duygu hakkında konuşmak da, öbürü için sevinmek de iyi gelir.
+  emotion.lonely:
+    label: yalnız
+    summary: Tek başına olduğun için üzülmek
+    info: |
+      Oynayacak kimsen olmadığında ya da evden uzaktayken kendini yalnız hissedebilirsin.
+      Belki bir köşede tek başına oturur ve biraz üzülürsün.
+      Birini oyuna çağırmak ya da bir arkadaşını veya büyükanneni, büyükbabanı aramak iyi gelir.
+  emotion.grateful:
+    label: minnettar
+    summary: Teşekkür etmek istemek
+    info: |
+      Biri sana yardım ettiğinde ya da bir şey verdiğinde minnettar olursun.
+      Gülümser, "teşekkür ederim" der ve içinde sıcak bir his duyarsın.
+      Günündeki güzel şeyleri düşünmek seni minnettar hissettirir.
+  emotion.hopeful:
+    label: umutlu
+    summary: Güzel bir şey olmasını beklemek
+    info: |
+      Gezide güneş olması gibi güzel bir şeyin olabileceğini düşündüğünde umutlu olursun.
+      Belki biraz gülümser ve o anı dört gözle beklersin.
+      Umut, işler zorken denemeye devam etmene yardım eder.
   emotion.worried:
-    label: endise
-    summary: Olası gelecekteki sorunlardaki yinelemli negatif düşünceler.
-    info: |-
-      Endişe bilişsel duygusal bir durumdur ve olası tehditleri önceden görmenin odaklıdır.
-      Hafif endişeler uyum sağlar ve hazırlık yapmaya motive eder.
-      Pisleyici endişelere sahip olan kişilerde günlük işlevler bozulabilir çünkü bu tür davranışlara anksiyete hastalığı denir.
-      Farkındalık kazanma becerisi ile endişeli döngüye son vermek etkili teknolojilerdir.
+    label: endişeli
+    summary: Kötü bir şey olabileceğini düşünmek
+    info: |
+      Bir sınavdan önce, biri hastayken ya da bir şeyini kaybettiğinde endişelenebilirsin.
+      Alnın kırışır, belki dudağını ısırırsın ve o düşünce aklına gelip durur.
+      Endişeni bir yetişkine anlatmak çoğu zaman onu küçültür.
+  emotion.frustrated:
+    label: bıkkın
+    summary: Bir şey bir türlü olmayınca tıkanıp kalmak
+    info: |
+      Çok uğraştığın hâlde inatçı bir fermuar ya da bir yapboz gibi bir şey bir türlü olmadığında bıkarsın.
+      Belki dişlerini sıkar, yumruklarını sıkar ve vazgeçmek istersin.
+      Kısa bir mola verip sonra yeniden denemek çoğu zaman işe yarar.
+  emotion.relieved:
+    label: rahatlamış
+    summary: Bir endişe bitince daha iyi hissetmek
+    info: |
+      Kaybolan bir oyuncağı bulmak gibi, endişelendiğin bir şey iyi bitince rahatlarsın.
+      Derin bir nefes verirsin ve vücudun gevşer.
+      İnsanlar rahatladıklarında sık sık "oh be!" der.
+  emotion.amused:
+    label: eğlenmiş
+    summary: Bir şeyi komik bulmak
+    info: |
+      Bir şaka ya da komik bir surat gibi eğlenceli bir şey olduğunda eğlenirsin.
+      Gülümser, kıkırdar ya da kahkahayla gülersin.
+      Başkalarıyla birlikte gülmek en güzel duygulardan biridir.
+  emotion.nostalgic:
+    label: nostaljik
+    summary: Geçmişi özlemle hatırlamak
+    info: |
+      Eski fotoğraflara bakarken olduğu gibi geçmişteki güzel zamanları hatırladığında nostaljik hissedersin.
+      İçinde biraz hüzün olan mutlu bir histir, çünkü o zamanlar geride kalmıştır.
+      Eski oyuncaklar, şarkılar ve kokular böyle anıları geri getirebilir.
+  emotion.curious:
+    label: meraklı
+    summary: Daha fazlasını öğrenmek istemek
+    info: |
+      Bir şeyin nasıl çalıştığını ya da bir kutunun içinde ne olduğunu bilmek istediğinde merak edersin.
+      Daha yakına eğilir, dikkatle bakar ve bir sürü soru sorarsın.
+      Bilim insanları ve kâşifler yeni keşiflerini merak sayesinde yapar.
+  emotion.confident:
+    label: kendinden emin
+    summary: Yapabileceğinden emin olmak
+    info: |
+      Yüzmek ya da sınıfta konuşmak gibi bir şeyi yapabileceğine inandığında kendinden emin olursun.
+      Dik durur, insanların gözüne bakar ve net konuşursun.
+      Bir şeyi ne kadar çok çalışırsan kendine o kadar güvenirsin.
+  emotion.anxious:
+    label: kaygılı
+    summary: Çok huzursuz ve gergin hissetmek
+    info: |
+      Örneğin yeni bir okuldaki ilk gününde olduğu gibi ne olacağından emin olmadığında kaygılanabilirsin.
+      Kalbin hızlı atar, ellerin terleyebilir ve yerinde durmakta zorlanırsın.
+      Yavaş nefes almak ve güvendiğin biriyle konuşmak çok iyi gelir.
+  emotion.cheerful:
+    label: neşeli
+    summary: Keyfi yerinde ve içi aydınlık olmak
+    info: |
+      Neşeli birinin keyfi yerindedir ve çok gülümser.
+      Güneşli günler, müzik ve iyi arkadaşlar seni neşelendirebilir.
+      Neşeli biri çoğu zaman çevresindeki herkesi de neşelendirir.
+  emotion.melancholy:
+    label: hüzünlü
+    summary: Sessizce üzgün ve düşünceli olmak
+    info: |
+      Hüzün, gri ve yağmurlu bir gün gibi sessiz, yumuşak bir üzüntüdür.
+      Belki pencerenin önüne oturur, bir şeyler düşünür ve oyun oynamak istemezsin.
+      Genellikle geçer, özellikle de sevdiğin bir şeyi yaptığında.
+  emotion.disappointed:
+    label: hayal kırıklığına uğramış
+    summary: İşler kötü gidince üzülmek
+    info: |
+      Dört gözle beklediğin bir şey, örneğin bir gezi iptal olunca hayal kırıklığına uğrarsın.
+      Omuzların düşer ve yere bakarsın.
+      Bunun hakkında konuşmak ve güzel başka bir şey planlamak iyi gelir.
+  emotion.content:
+    label: memnun
+    summary: Her şeyden sessizce mutlu olmak
+    info: |
+      Sahip olduklarından mutluyken ve başka hiçbir şeye ihtiyacın yokken memnun olursun.
+      Bunu güzel bir yemekten sonra ya da bir kitapla kıvrılıp oturduğunda hissedebilirsin.
+      Sakin, yumuşak bir mutluluktur.
+  emotion.nervous:
+    label: gergin
+    summary: Önemli bir şeyden önce içi içine sığmamak
+    info: |
+      Okul gösterisi ya da bir yarış gibi önemli bir şeyden önce gergin olabilirsin.
+      Midende kelebekler uçuşabilir ve ellerin, ayakların yerinde durmayabilir.
+      Çoğu insan büyük anlardan önce gerilir ve bu his çoğu zaman başlayınca geçer.
+  emotion.loving:
+    label: âşık
+    summary: Özel birine sevgi duymak
+    info: |
+      Âşık olmak, özel birine çok güçlü bir sevgi duymak demektir.
+      Çizgi filmlerde âşık olanların gözlerinde kalpler, yanaklarında pembelik olur.
+      Ailemizi, arkadaşlarımızı ve evcil hayvanlarımızı da severiz.
+  emotion.shocked:
+    label: şoke olmuş
+    summary: Büyük, ani bir şaşkınlık yaşamak
+    info: |
+      Yüksek bir gürültüyle bir şeyin çarpması gibi büyük ve beklenmedik bir şey olduğunda şoke olursun.
+      Ağzın açık kalır, gözlerin kocaman açılır ve belki bir an donup kalırsın.
+      Şok, şaşkınlıktan daha güçlüdür ve çoğu zaman hoş bir his değildir.
+  emotion.determined:
+    label: kararlı
+    summary: Ne olursa olsun hedefe ulaşmak istemek
+    info: |
+      Bir şeyi gerçekten yapmak istediğinde ve vazgeçmeyeceğinde kararlısındır.
+      Yüzün ciddileşir, odaklanır ve denemeye devam edersin.
+      Kararlılık, ayakkabı bağcığını bağlamak ya da yüzmek gibi zor şeyleri öğrenmene yardım eder.
+  emotion.shy:
+    label: utangaç
+    summary: Yeni insanların yanında çekingen hissetmek
+    info: |
+      Yeni insanlarla tanıştığında ya da başkalarının önünde konuşman gerektiğinde utanabilirsin.
+      Belki yere bakar, biraz kızarır ya da bir yetişkinin arkasına saklanırsın.
+      Utangaçlık, insanları tanıdıkça çoğu zaman azalır.
+  emotion.guilty:
+    label: suçlu
+    summary: Yanlış bir şey yaptığın için kötü hissetmek
+    info: |
+      Bir şeyi kırıp saklamak gibi yanlış bir şey yaptığını bildiğinde kendini suçlu hissedersin.
+      Belki yere bakar ve kimsenin yüzüne bakmak istemezsin.
+      Özür dilemek ve hatanı düzeltmek bu hissin geçmesini sağlar.
+  emotion.overwhelmed:
+    label: bunalmış
+    summary: Her şeyin fazla geldiğini hissetmek
+    info: |
+      Bir sürü gürültü, iş ya da yeni şey gibi aynı anda çok fazla şey olduğunda bunalırsın.
+      Belki başını tutmak, kulaklarını kapatmak ya da ağlamak istersin.
+      Sessiz bir yer bulmak ve her seferinde tek bir işi yapmak iyi gelir.
+  emotion.peaceful:
+    label: huzurlu
+    summary: İçin sakin ve dingin olmak
+    info: |
+      Çevrendeki ve içindeki her şey sessizken huzurlu hissedersin.
+      Belki gözlerini kapar, kuşları dinler ya da bulutları izlersin.
+      Doğada olmak huzur bulmanın güzel bir yoludur.
+  emotion.playful:
+    label: oyuncu
+    summary: Eğlenmek ve oynamak istemek
+    info: |
+      Eğlenmek, şaka yapmak ve oyun oynamak istediğinde oyuncu olursun.
+      Belki sırıtır, göz kırpar ya da birini gıdıklarsın.
+      Köpek yavruları ve kedi yavruları da çok oyuncudur.
+  emotion.serious:
+    label: ciddi
+    summary: Şaka yapmamak, derin düşünmek
+    info: |
+      Derin düşünürken ya da önemli bir şey olurken ciddi görünürsün.
+      Gülümsemez, şaka yapmazsın; yüzün kıpırdamaz.
+      Yetişkinler önemli bir şeyi anlatırken çoğu zaman ciddi görünür.
+  emotion.upset:
+    label: morali bozuk
+    summary: Mutsuz ve sarsılmış hissetmek
+    info: |
+      Bir arkadaşınla tartışmak gibi kötü ya da haksız bir şey olduğunda moralin bozulur.
+      Belki aynı anda hem üzgün hem kızgın olur ve ağlamak istersin.
+      Sevecen biriyle sarılmak ve konuşmak daha iyi hissetmene yardım eder.
+  emotion.amazed:
+    label: hayran kalmış
+    summary: Hayranlıkla dolu olmak
+    info: |
+      Havai fişekler, bir gökkuşağı ya da bir sihir numarası gibi harika bir şey gördüğünde hayran kalırsın.
+      Gözlerin kocaman açılır, ağzın açılır ve belki "vay canına!" dersin.
+      Hayran kalmak, sevinçli bir şaşkınlıktır.
+  emotion.annoyed:
+    label: sinirlenmiş
+    summary: Biraz kızmış olmak
+    info: |
+      Birinin sandalyene tekrar tekrar tekme atması gibi küçük bir şey seni rahatsız ettiğinde sinirlenirsin.
+      Belki gözlerini devirir, kollarını kavuşturur ve iç çekersin.
+      Seni neyin rahatsız ettiğini sakince söylemek çoğu zaman sorunu çözer.
+  emotion.delighted:
+    label: çok sevinmiş
+    summary: Çok ama çok memnun olmak
+    info: |
+      Güzel bir hediye gibi bir şey seni gerçekten çok mutlu ettiğinde çok sevinirsin.
+      Belki sevinçten zıplar, el çırpar ve ağzın kulaklarına varır.
+      Çok sevinmek, memnun olmaktan bile daha mutlu bir histir.
+  emotion.hopeless:
+    label: umutsuz
+    summary: Hiçbir şeyin düzelmeyeceğini hissetmek
+    info: |
+      Yaptığın hiçbir şeyin işe yaramayacağını düşündüğünde umutsuz hissedebilirsin.
+      Belki çöker, başını ellerinin arasına alır ve vazgeçmek istersin.
+      Nasıl hissettiğini birine anlatmak önemlidir, çünkü yardımla işler düzelebilir.
+  emotion.inspired:
+    label: ilham almış
+    summary: Yeni fikirlerle dolu olmak
+    info: |
+      Aklına birden harika bir fikir geldiğinde ve hemen başlamak istediğinde ilham almışsındır.
+      Çizgi filmlerde birinin başının üstünde bir ampul yanar.
+      Kitaplar, müzik, doğa ve başka insanlar sana ilham verebilir.
+  emotion.irritated:
+    label: huysuz
+    summary: Aksi ve gergin olmak
+    info: |
+      Vızıldayan bir sinek ya da kaşındıran bir kazak gibi bir şey seni rahatsız edip durduğunda huysuzlaşırsın.
+      Belki dişlerini sıkar ve insanlara daha kolay çıkışırsın.
+      Yorgun ya da aç olmak seni daha çabuk huysuzlaştırabilir.
+  emotion.joyful:
+    label: sevinçli
+    summary: Büyük bir mutlulukla dolu olmak
+    info: |
+      Örneğin bir partide ya da tatildeyken çok ama çok mutlu olduğunda sevinçle dolarsın.
+      Belki güler, dans eder ve herkese sarılmak istersin.
+      Sevinç, mutluluktan bile daha güçlüdür.
+  emotion.miserable:
+    label: perişan
+    summary: Çok mutsuz hissetmek
+    info: |
+      Örneğin hastayken ya da her şey ters gittiğinde çok mutsuz olursan kendini perişan hissedersin.
+      Sanki başının üstünde gri bir yağmur bulutu asılıymış gibi gelebilir.
+      Başkalarının ilgisi ve güzel sözleri iyi gelir ve bu his geçer.
+  emotion.optimistic:
+    label: iyimser
+    summary: Güzel şeyler olacağını beklemek
+    info: |
+      İyimser biri işlerin iyi sonuçlanacağını bekler.
+      Bir şey ters gitse bile işin iyi tarafına bakar ve başparmağını kaldırır.
+      İyimser olmak yeni şeyler denemene yardım eder.
+  emotion.pessimistic:
+    label: kötümser
+    summary: Kötü şeyler olacağını beklemek
+    info: |
+      Kötümser biri işlerin kötü gideceğini bekler.
+      Daha denemeden "bu asla olmaz" diyebilir.
+      İşlerin iyi gittiği zamanları hatırlamak daha umutlu hissetmene yardım edebilir.
