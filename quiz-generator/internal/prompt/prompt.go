@@ -72,6 +72,10 @@ type Style struct {
 	// chalk on a blackboard only take on Juggernaut XL, which shares the SDXL
 	// architecture and so the same ControlNet. Empty → the backend default.
 	Checkpoint string
+	// DropBackground strips the card brief's background/surface tags (e.g.
+	// "white background") from the prompt: a style whose medium *is* the
+	// background, like chalkboard, cannot take while the brief asks for white.
+	DropBackground bool
 }
 
 // Prompt is the expanded result for one (brief, style) pair.
@@ -436,11 +440,12 @@ var (
 	StyleLabStickerCollage = Style{
 		Name:            "sticker-collage",
 		Backend:         BackendIllustrious,
-		PositiveSuffix:  "(sticker (medium):1.5), (die-cut sticker:1.3), collage, thick white outline, glossy, overlapping layers, peeling edges, colorful",
-		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, brush stroke, paper texture, monochrome, (text:1.4), letters, words, logo, label",
+		PositiveSuffix:  "(die-cut sticker:1.5), (single sticker:1.3), thick white outline border, flat cartoon colors, simple cel shading, glossy vinyl, pastel background",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, brush stroke, paper texture, monochrome, (text:1.4), letters, words, logo, label, (small stickers:1.4), (stickers on object:1.4), multiple stickers, patches, badges",
 		Img2Img:         true,
 		BaseStyle:       "photo",
-		Denoise:         0.80,
+		Denoise:         0.85,
+		DropBackground:  true,
 		ControlNet:      true,
 		ControlStrength: 0.72,
 		ControlEnd:      0.52,
@@ -493,6 +498,7 @@ var (
 		ControlStrength: 0.80,
 		ControlEnd:      0.60,
 		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+		DropBackground:  true,
 	}
 	StyleLabBlueprint = Style{
 		Name:            "blueprint",
@@ -718,8 +724,8 @@ func expandTags(b content.VisualBrief, s Style, qualityTags, baseNegative string
 	if b.Subject != "" {
 		tags = append(tags, b.Subject)
 	}
-	tags = append(tags, b.Attrs...)
-	tags = append(tags, b.Setting...)
+	tags = append(tags, keepTags(b.Attrs, s.DropBackground)...)
+	tags = append(tags, keepTags(b.Setting, s.DropBackground)...)
 	if s.PositiveSuffix != "" {
 		tags = append(tags, s.PositiveSuffix)
 	}
@@ -738,4 +744,20 @@ func expandTags(b content.VisualBrief, s Style, qualityTags, baseNegative string
 		Positive: pos,
 		Negative: strings.Join(negParts, ", "),
 	}
+}
+
+// keepTags returns tags without background/surface descriptions when drop is set.
+func keepTags(tags []string, drop bool) []string {
+	if !drop {
+		return tags
+	}
+	out := make([]string, 0, len(tags))
+	for _, t := range tags {
+		l := strings.ToLower(t)
+		if strings.Contains(l, "background") || strings.Contains(l, "surface") {
+			continue
+		}
+		out = append(out, t)
+	}
+	return out
 }
