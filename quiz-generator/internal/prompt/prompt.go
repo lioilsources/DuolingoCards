@@ -489,8 +489,8 @@ var (
 	StyleLabChalkboard = Style{
 		Name:            "chalkboard",
 		Backend:         BackendIllustrious,
-		PositiveSuffix:  "(chalk drawing on a black chalkboard:1.6), (black background:1.4), white and pastel chalk strokes, dusty soft edges, smudge, eraser haze",
-		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, white background, paper, digital vector, glossy",
+		PositiveSuffix:  "(chalk drawing on a black chalkboard:1.6), (black background:1.4), (bright white and pastel chalk lines:1.4), high contrast, light chalk numerals and shapes, dusty soft edges, smudge, eraser haze",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, white background, paper, digital vector, glossy, (black shapes:1.3), dark on dark, low contrast",
 		Img2Img:         true,
 		BaseStyle:       "photo",
 		Denoise:         1.0,

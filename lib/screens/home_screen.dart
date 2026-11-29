@@ -115,14 +115,25 @@ class _HomeScreenState extends State<HomeScreen> {
             }
             final deck = await _langDeckService.load(e.deckSlug);
             // download-before-show: only show when images are accessible.
-            if (!await _imagesReady(deck, e.style)) return null;
+            // A style the deck has since dropped (2.4.0 replaced most) still
+            // works if its pictures were downloaded; a free deck's old
+            // bundled default is gone from the binary, so it moves to the
+            // deck's current default rather than vanishing from home.
+            var style = e.style;
+            if (!await _imagesReady(deck, style)) {
+              if (deck.styles.contains(style) ||
+                  !await _imagesReady(deck, deck.preferredStyle)) {
+                return null;
+              }
+              style = deck.preferredStyle;
+            }
             await _priorityService.loadPriorities(e.deckSlug, deck.cards);
             stats[e.deckSlug] = _priorityService.getStats(deck.cards);
             return (
                   deck: deck,
                   l1: e.sourceLang,
                   l2: e.targetLang,
-                  style: e.style,
+                  style: style,
                   entitlement: e,
                   stats: stats[e.deckSlug],
                   coverCards: PriorityService.leastKnown(
