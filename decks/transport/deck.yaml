@@ -4,17 +4,17 @@
 # modern everyday boats only; historic ships live in the ships deck.
 # Emergency vehicles are described by colour, light bar and ladder, never by
 # lettering or a real agency's livery. One whole, empty vehicle per card in side
-# or three-quarter view with clean outlines: the photo base is rendered only as
-# the source for the crayon and blueprint restyles, and blueprint needs a clear
-# silhouette to turn into line drawings.
+# or three-quarter view with clean outlines, so the restyles have a clear
+# silhouette to follow. The photo base turned out the strongest set and leads;
+# blueprint lost too many light subjects against sky and water and is not listed.
 slug: transport
 version: 1
 tier: 1
 brief_attrs: ["(professional photography:1.3)", "(entire vehicle in frame:1.2)", "(clean clear silhouette:1.2)", "(accurate proportions:1.2)", "(highly detailed:1.1)"]
 styles:
+  - photo
   - crayon
-  - blueprint
-default_style: crayon
+default_style: photo
 
 cards:
   - key: transport.bicycle
