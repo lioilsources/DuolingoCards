@@ -1,6 +1,6 @@
 lang: tr
 pivot: false
-title: Tarihteki Gemiler
+title: Gemiler ve Tekneler
 cards:
   ship.dugout_canoe:
     label: oyma kano
@@ -9,13 +9,6 @@ cards:
       Oyma kano, tek bir ağaç gövdesinin içi oyularak yapılır.
       Bulunmuş en eski tekne, Hollanda'da bulunan yaklaşık 10.000 yıllık bir oyma kano olan Pesse kanosudur.
       Yalnızca 3 metre kadar uzunluğundadır.
-  ship.raft:
-    label: sal
-    summary: Birbirine bağlı kütükler · Kon-Tiki
-    info: |
-      Sal, birbirine bağlanmış kütüklerden yapılır ve üstünden dalgalar geçse bile yüzmeye devam eder.
-      Thor Heyerdahl 1947'de balsa ağacından yapılmış Kon-Tiki salıyla Peru'dan yola çıkıp Pasifik Okyanusu'nu aştı.
-      Yolculuk 101 gün sürdü ve Polinezya'da bir mercan resifinde sona erdi.
   ship.reed_boat:
     label: saz tekne
     summary: Antik Çağ'dan bugüne · saz demetleri
@@ -37,20 +30,6 @@ cards:
       Kayağı İnuitler ve Arktik'in öteki halkları icat etti.
       Tahtadan ya da kemikten bir iskeletin üzerine fok derisi gererlerdi ve "kayak" sözcüğü de onların dilinden gelir.
       Kürekçi kayağı dışarı çıkmadan baş aşağı çevirip yeniden doğrultabilir.
-  ship.egyptian_ship:
-    label: Mısır gemisi
-    summary: Eski Mısır · Nil gemisi
-    info: |
-      Mısır gemileri Nil'de rüzgârla yukarı doğru yol alır, akıntıyla geri inerdi.
-      1954'te Büyük Piramit'in hemen yanında, toprağa gömülü, yaklaşık 4.500 yıllık bütün bir tahta gemi bulundu.
-      Firavun Keops için yapılmıştı ve 40 metreden uzundur.
-  ship.trireme:
-    label: trireme
-    summary: Antik Yunan · kürekli savaş gemisi
-    info: |
-      Triremenin üst üste üç sıra küreği ve yaklaşık 170 kürekçisi vardı.
-      Önünde, suyun hemen altında, düşman gemilerine çarpmak için tunçtan bir mahmuz vardı.
-      Yunan triremeleri MÖ 480'de Salamis'te çok daha büyük bir Pers donanmasını yendi.
   ship.viking_longship:
     label: Viking gemisi
     summary: Vikingler · kürekli ve yelkenli gemi
@@ -58,13 +37,6 @@ cards:
       Viking gemisi açık denizde yol alabildiği gibi, sığ nehirlerde kürekle çok yukarılara da çıkabilirdi.
       1000 yılı civarında Leif Erikson, Kolomb'dan yaklaşık 500 yıl önce yelken açıp Kuzey Amerika'ya ulaştı.
       Viking gemileri birbirinin üstüne binen tahtalardan yapılırdı, bu da onları dalgalarda hafif ve esnek kılardı.
-  ship.polynesian_canoe:
-    label: Polinezya kanosu
-    summary: Polinezya · çift gövdeli kano
-    info: |
-      Polinezya kanosunun bir güverteyle birleştirilmiş iki gövdesi vardır, bu yüzden büyük dalgalarda devrilmez.
-      Polinezyalılar bu kanolarla Hawaii ve Yeni Zelanda da dahil olmak üzere Pasifik'in her yanındaki adalara yerleşti.
-      1976'da Hōkūleʻa kanosu, yolunu yalnızca yıldızlara ve dalgalara bakarak bulup Hawaii'den Tahiti'ye gitti.
   ship.junk:
     label: jonk
     summary: Çin · yelpaze gibi yelkenleri olan gemi
@@ -72,34 +44,6 @@ cards:
       Jonkun yelkenleri bambu çıtalarla sertleştirilmiştir, bu yüzden yelpaze gibi katlanır.
       Çinli gemi yapımcıları gövdeyi su geçirmez bölmelere ayırırdı, böylece bir bölmedeki su sızıntısı gemiyi batırmazdı.
       1400'lerin başında Amiral Zheng He büyük jonk filolarını Afrika'ya kadar götürdü.
-  ship.dhow:
-    label: dau
-    summary: Arabistan · üçgen yelkenli gemi
-    info: |
-      Davun büyük, üçgen bir yelkeni vardır ve bu yelken rüzgâra karşı iyi gitmesini sağlar.
-      Arap denizciler, mevsimlere göre yön değiştiren muson rüzgârlarından yararlanarak Hindistan'a ve Doğu Afrika'ya gidip gelirdi.
-      Tahta daular Arap Denizi'nin çevresinde hâlâ elle yapılıyor.
-  ship.cog:
-    label: kog
-    summary: Orta Çağ · ticaret gemisi
-    info: |
-      Kogun tek direği, büyük, kare bir yelkeni ve yük taşımak için geniş, yuvarlak bir karnı vardı.
-      Baltık ve Kuzey Denizi çevresindeki ticaret kentlerinin birliği olan Hansa Birliği'nin başlıca gemisiydi.
-      1962'de Almanya'nın Bremen kentinde bir nehrin çamurunda 1380 yılından kalma bir kog bulundu.
-  ship.caravel:
-    label: karavela
-    summary: Keşifler Çağı · küçük kâşif gemisi
-    info: |
-      Karavela küçük ve hafifti; üçgen yelkenleri rüzgâra çok yakın seyretmesini sağlardı.
-      Portekizli kâşifler karavelalarla Afrika kıyıları boyunca ilerledi ve Bartolomeu Dias 1488'de kıtanın güney ucunu dolaştı.
-      Kolomb'un üç gemisinden ikisi, Niña ve Pinta, karavelaydı.
-  ship.carrack:
-    label: karaka
-    summary: Keşifler Çağı · büyük okyanus gemisi
-    info: |
-      Karaka, önünde ve arkasında yüksek kasaraları olan, uzun yolculuklar için yiyecek taşıyacak yeri bulunan büyük bir gemiydi.
-      Kolomb 1492'de Amerika'ya bir karakayla, Santa María ile gitti.
-      Başka bir karaka olan Victoria, 1519'dan 1522'ye kadar dünyanın çevresini baştan sona dolaşan ilk gemi oldu.
   ship.ship_of_the_line:
     label: hat gemisi
     summary: Yelkenliler Çağı · büyük savaş gemisi
@@ -114,13 +58,6 @@ cards:
       Klipperler, hız için yapılmış, bulut gibi kocaman yelkenleri olan ince yelkenli gemilerdi.
       Britanya'ya Çin'den çay, Avustralya'dan yün getirmek için yarışırlardı.
       1869'da denize indirilen Cutty Sark klipperi hâlâ Londra'nın Greenwich semtinde duruyor.
-  ship.schooner:
-    label: uskuna
-    summary: Yelkenli · baştan kıça uzanan yelkenler
-    info: |
-      Uskunanın yelkenleri baştan kıça doğru uzanır, bu yüzden onları küçük bir tayfa idare edebilir.
-      1851'de America adlı uskuna, İngiltere'deki Wight Adası'nın çevresinde yapılan bir yarışı kazandı.
-      Kupaya onun adı verildi: uluslararası sporun en eski ödülü olan America's Cup, yani Amerika Kupası.
   ship.gondola:
     label: gondol
     summary: Venedik · kanalların teknesi
@@ -212,3 +149,66 @@ cards:
       Römorkör küçüktür, ama çok güçlü bir motoru vardır.
       Römorkörler, büyük gemilerin iyi manevra yapamadığı limanlarda dev gemileri iterek ve çekerek içeri alır ve dışarı çıkarır.
       Yanlarında çoğu zaman tampon olarak eski lastikler asılıdır.
+  ship.rowing_eight:
+    label: sekizli kürek teknesi
+    summary: Spor · sekiz kürekçi ve bir dümenci
+    info: |
+      Sekizli kürek teknesi, sekiz kürekçinin her birinin uzun bir kürek çektiği bir yarış teknesidir.
+      Dokuzuncu kişi olan dümenci arkada oturur, tekneyi yönlendirir ve ritmi yüksek sesle söyler.
+      Kürekçiler arkaya dönük oturur, bu yüzden nereye gittiklerini yalnızca dümenci görebilir.
+  ship.water_scooter:
+    label: su motosikleti
+    summary: Spor · suyun motosikleti
+    info: |
+      Su motosikleti, su için bir motosiklet gibidir: üstüne oturur ve gidonla yönlendirirsin.
+      Dışarı çıkan bir pervanesi yoktur. Suyu içine çeker ve arkadan güçlü bir fışkırtmayla dışarı püskürtür.
+      Bu fışkırtma onu ileri iter; tıpkı havası kaçan bir balonun vınlayarak uçup gitmesi gibi.
+  ship.catamaran:
+    label: katamaran
+    summary: Yelken · yan yana iki gövde
+    info: |
+      Katamaranın yan yana duran iki ince gövdesi vardır ve bunlar bir güverteyle birbirine bağlanır.
+      İki gövde üzerinde durduğu için çok dengelidir ve rüzgârda neredeyse hiç yatmaz.
+      Adı, Güney Hindistan'da konuşulan Tamil dilinden gelir ve "bağlanmış kütükler" demektir.
+  ship.windsurf:
+    label: rüzgâr sörfü tahtası
+    summary: Spor · yelkenli bir sörf tahtası
+    info: |
+      Rüzgâr sörfü tahtası, üstünde yelken olan bir sörf tahtasıdır.
+      Direk, her yöne bükülebilen bir eklemin üzerinde durur; sörfçü de yelkeni yatırarak yön verir.
+      Rüzgâr sörfü 1984'ten beri olimpik bir spordur.
+  ship.fireboat:
+    label: itfaiye teknesi
+    summary: Liman · yüzen bir itfaiye aracı
+    info: |
+      İtfaiye teknesi gemilerde, iskelelerde ve suya yakın binalarda çıkan yangınları söndürür.
+      Pompaları suyu doğrudan denizden ya da nehirden çeker, bu yüzden suyu hiç bitmez.
+      Su topları, suyu havaya çok yükseğe fışkırtabilir.
+  ship.lifeboat:
+    label: cankurtaran botu
+    summary: Kurtarma · herkes dönerken o denize açılır
+    info: |
+      Cankurtaran botu, denizde tehlikedeki insanlara yardım etmek için fırtınada denize açılır.
+      Dev bir dalga onu ters çevirirse kendi kendine yeniden doğrulacak şekilde yapılmıştır.
+      Parlak turuncu rengi gri dalgaların arasında kolayca görülür.
+  ship.fishing_boat:
+    label: balıkçı teknesi
+    summary: Deniz · balık için kocaman bir ağ
+    info: |
+      Trol teknesi, trol denen büyük bir ağı denizde sürükleyen bir balıkçı teknesidir.
+      Arkadaki güçlü vinçler balık dolu ağır ağı güverteye çeker.
+      Martılar, bir lokma kapmayı umarak sık sık balıkçı teknelerinin peşinden gider.
+  ship.pedal_boat:
+    label: deniz bisikleti
+    summary: Göl · bisiklet gibi pedal çevir
+    info: |
+      Deniz bisikleti, tıpkı bisiklette olduğu gibi pedal çevirince ilerler.
+      Pedallar, suyu iten küçük bir kanatlı çarkı döndürür.
+      Yazın pek çok göl ve gölette deniz bisikleti kiralayabilirsin.
+  ship.houseboat:
+    label: yüzen ev
+    summary: Kanal · suyun üstünde bir ev
+    info: |
+      Yüzen ev, suyun üstünde yüzen bir evdir.
+      Tıpkı bir daire gibi mutfağı, yatakları ve banyosu vardır.
+      Amsterdam'da pek çok kanalın kenarı yüzen evlerle doludur.

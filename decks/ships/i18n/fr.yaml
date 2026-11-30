@@ -1,6 +1,6 @@
 lang: fr
 pivot: false
-title: Les navires de l'histoire
+title: Navires et bateaux
 cards:
   ship.dugout_canoe:
     label: pirogue monoxyle
@@ -9,13 +9,6 @@ cards:
       Une pirogue monoxyle se fabrique en creusant un seul tronc d'arbre.
       Le plus vieux bateau jamais trouvé est une pirogue des Pays-Bas, la pirogue de Pesse, vieille d'environ 10 000 ans.
       Elle ne mesure qu'environ 3 mètres de long.
-  ship.raft:
-    label: radeau
-    summary: Des troncs attachés ensemble · le Kon-Tiki
-    info: |
-      Un radeau est fait de troncs attachés ensemble, et il continue de flotter même quand les vagues passent par-dessus.
-      En 1947, Thor Heyerdahl a navigué du Pérou à travers l'océan Pacifique sur le Kon-Tiki, un radeau en balsa.
-      Le voyage a duré 101 jours et s'est terminé sur un récif de corail en Polynésie.
   ship.reed_boat:
     label: bateau de roseaux
     summary: De l'Antiquité à aujourd'hui · des bottes de roseaux
@@ -37,20 +30,6 @@ cards:
       Le kayak a été inventé par les Inuits et d'autres peuples de l'Arctique.
       Ils tendaient de la peau de phoque sur une armature en bois ou en os, et le mot « kayak » vient de leur langue.
       Un kayakiste peut faire un tour complet sous l'eau avec son kayak et remonter sans en sortir.
-  ship.egyptian_ship:
-    label: navire égyptien
-    summary: Égypte ancienne · navire du Nil
-    info: |
-      Les navires égyptiens remontaient le Nil grâce au vent et le redescendaient en se laissant porter par le courant.
-      En 1954, on a découvert un navire en bois entier, vieux d'environ 4 500 ans, enterré à côté de la Grande Pyramide.
-      Il a été construit pour le pharaon Khéops et mesure plus de 40 mètres de long.
-  ship.trireme:
-    label: trière
-    summary: Grèce antique · navire de guerre à rames
-    info: |
-      Une trière avait trois rangées de rames, les unes au-dessus des autres, et environ 170 rameurs.
-      À l'avant, juste sous l'eau, elle avait un éperon en bronze pour foncer dans les navires ennemis.
-      Les trières grecques ont battu une flotte perse beaucoup plus grande à Salamine, en 480 av. J.-C.
   ship.viking_longship:
     label: drakkar
     summary: Vikings · navire à rames et à voile
@@ -58,13 +37,6 @@ cards:
       Un drakkar pouvait naviguer en haute mer et aussi remonter loin des rivières peu profondes à la rame.
       Vers l'an 1000, Leif Erikson a navigué jusqu'en Amérique du Nord, environ 500 ans avant Christophe Colomb.
       Les drakkars étaient faits de planches qui se chevauchaient, ce qui les rendait légers et souples dans les vagues.
-  ship.polynesian_canoe:
-    label: pirogue double
-    summary: Polynésie · pirogue à deux coques
-    info: |
-      Une pirogue double a deux coques reliées par un pont, alors elle ne chavire pas dans les grosses vagues.
-      Les Polynésiens s'en servaient pour aller s'installer sur des îles partout dans le Pacifique, y compris Hawaï et la Nouvelle-Zélande.
-      En 1976, la pirogue Hōkūleʻa a navigué d'Hawaï à Tahiti en trouvant son chemin seulement grâce aux étoiles et aux vagues.
   ship.junk:
     label: jonque
     summary: Chine · navire aux voiles en éventail
@@ -72,34 +44,6 @@ cards:
       Les voiles d'une jonque sont raidies par des lattes de bambou, alors elles se replient comme un éventail.
       Les constructeurs chinois divisaient la coque en compartiments étanches, pour qu'une fuite dans l'un d'eux ne fasse pas couler le navire.
       Au début du 15e siècle, l'amiral Zheng He a mené d'immenses flottes de jonques jusqu'en Afrique.
-  ship.dhow:
-    label: boutre
-    summary: Arabie · navire à voile triangulaire
-    info: |
-      Un boutre a une grande voile triangulaire qui lui permet de bien naviguer contre le vent.
-      Les marins arabes utilisaient les vents de mousson, qui changent de direction selon les saisons, pour aller en Inde et en Afrique de l'Est, puis revenir.
-      On construit encore des boutres en bois à la main autour de la mer d'Arabie.
-  ship.cog:
-    label: cogue
-    summary: Moyen Âge · navire marchand
-    info: |
-      Une cogue avait un seul mât, une grande voile carrée et un ventre large et rond pour transporter des marchandises.
-      C'était le principal navire de la Hanse, un groupe de villes marchandes autour de la mer Baltique et de la mer du Nord.
-      En 1962, on a trouvé une cogue de l'an 1380 dans la vase d'une rivière, à Brême, en Allemagne.
-  ship.caravel:
-    label: caravelle
-    summary: Grandes découvertes · petit navire d'exploration
-    info: |
-      Une caravelle était petite et légère, et ses voiles triangulaires lui permettaient de remonter au vent.
-      Les explorateurs portugais longeaient les côtes de l'Afrique en caravelle, et Bartolomeu Dias a contourné sa pointe sud en 1488.
-      Deux des trois navires de Christophe Colomb, la Niña et la Pinta, étaient des caravelles.
-  ship.carrack:
-    label: caraque
-    summary: Grandes découvertes · grand navire océanique
-    info: |
-      Une caraque était un grand navire avec de hauts châteaux à l'avant et à l'arrière, et de la place pour la nourriture des longs voyages.
-      Christophe Colomb a navigué jusqu'en Amérique en 1492 sur une caraque, la Santa María.
-      Une autre caraque, la Victoria, a été le premier navire à faire le tour complet du monde, de 1519 à 1522.
   ship.ship_of_the_line:
     label: vaisseau de ligne
     summary: Marine à voile · grand navire de guerre
@@ -114,13 +58,6 @@ cards:
       Les clippers étaient des voiliers fins construits pour la vitesse, avec d'immenses nuages de voiles.
       Ils faisaient la course pour rapporter le thé de Chine et la laine d'Australie jusqu'en Grande-Bretagne.
       Le clipper Cutty Sark, lancé en 1869, se trouve toujours à Greenwich, à Londres.
-  ship.schooner:
-    label: goélette
-    summary: Voilier · voiles dans l'axe du bateau
-    info: |
-      Les voiles d'une goélette vont de l'avant vers l'arrière, alors un petit équipage peut les manœuvrer.
-      En 1851, la goélette America a gagné une course autour de l'île de Wight, en Angleterre.
-      Le trophée a pris son nom : la Coupe de l'America, le plus ancien prix du sport international.
   ship.gondola:
     label: gondole
     summary: Venise · bateau des canaux
@@ -212,3 +149,66 @@ cards:
       Un remorqueur est petit, mais il a un moteur très puissant.
       Les remorqueurs poussent et tirent des navires énormes pour les faire entrer et sortir des ports, où les grands navires ont du mal à manœuvrer.
       De vieux pneus pendent souvent sur leurs côtés pour amortir les chocs.
+  ship.rowing_eight:
+    label: huit d'aviron
+    summary: Sport · huit rameurs et un barreur
+    info: |
+      Le huit est un bateau de course pour huit rameurs, qui tirent chacun une longue rame.
+      Une neuvième personne, le barreur, est assise à l'arrière : il dirige le bateau et annonce le rythme à voix haute.
+      Les rameurs sont assis à l'envers, dos à la direction du bateau, alors seul le barreur voit où ils vont.
+  ship.water_scooter:
+    label: scooter des mers
+    summary: Sport · une moto pour l'eau
+    info: |
+      Un scooter des mers, c'est comme une moto pour l'eau : on s'assoit dessus et on le dirige avec un guidon.
+      Il n'a pas d'hélice qui dépasse. Il aspire de l'eau et la recrache à l'arrière en un jet puissant.
+      Ce jet le pousse vers l'avant, comme un ballon de baudruche qui file en se dégonflant.
+  ship.catamaran:
+    label: catamaran
+    summary: Voile · deux coques côte à côte
+    info: |
+      Un catamaran a deux coques fines, côte à côte, reliées par un pont.
+      Comme il repose sur deux coques, il est très stable et penche à peine dans le vent.
+      Son nom vient du tamoul, une langue du sud de l'Inde, et veut dire « troncs attachés ».
+  ship.windsurf:
+    label: planche à voile
+    summary: Sport · une planche de surf avec une voile
+    info: |
+      Une planche à voile, c'est une planche de surf avec une voile dessus.
+      Le mât est fixé sur une articulation qui plie dans tous les sens, alors le véliplanchiste se dirige en inclinant la voile.
+      La planche à voile est un sport olympique depuis 1984.
+  ship.fireboat:
+    label: bateau-pompe
+    summary: Port · un camion de pompiers qui flotte
+    info: |
+      Un bateau-pompe combat les incendies sur les navires, les jetées et les bâtiments au bord de l'eau.
+      Ses pompes aspirent l'eau directement dans la mer ou la rivière, alors il ne manque jamais d'eau.
+      Ses canons à eau peuvent projeter des jets très haut dans les airs.
+  ship.lifeboat:
+    label: canot de sauvetage
+    summary: Sauvetage · il sort quand les autres rentrent
+    info: |
+      Un canot de sauvetage sort en pleine tempête pour aider les gens en danger en mer.
+      Il est construit pour que, si une énorme vague le retourne, il se redresse tout seul.
+      Sa couleur orange vif se repère facilement au milieu des vagues grises.
+  ship.fishing_boat:
+    label: bateau de pêche
+    summary: Mer · un grand filet à poissons
+    info: |
+      Un chalutier est un bateau de pêche qui traîne dans la mer un grand filet, appelé chalut.
+      À l'arrière, de puissants treuils hissent à bord le lourd filet plein de poissons.
+      Les mouettes suivent souvent les bateaux de pêche en espérant un petit casse-croûte.
+  ship.pedal_boat:
+    label: pédalo
+    summary: Lac · on pédale comme à vélo
+    info: |
+      Un pédalo avance quand on pédale, exactement comme à vélo.
+      Les pédales font tourner une petite roue à aubes qui pousse contre l'eau.
+      En été, on peut louer des pédalos sur beaucoup de lacs et d'étangs.
+  ship.houseboat:
+    label: péniche-maison
+    summary: Canal · une maison sur l'eau
+    info: |
+      Une péniche-maison est une maison qui flotte sur l'eau.
+      Elle a une cuisine, des lits et une salle de bains, comme un appartement.
+      À Amsterdam, des péniches-maisons bordent beaucoup de canaux.

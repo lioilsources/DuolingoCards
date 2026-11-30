@@ -1,6 +1,6 @@
 lang: ro
 pivot: false
-title: Nave de-a lungul istoriei
+title: Nave și bărci
 cards:
   ship.dugout_canoe:
     label: monoxilă
@@ -9,13 +9,6 @@ cards:
       O monoxilă se face scobind un singur trunchi de copac.
       Cea mai veche barcă găsită vreodată este o monoxilă din Țările de Jos, canoea de la Pesse, veche de aproximativ 10.000 de ani.
       Are doar vreo 3 metri lungime.
-  ship.raft:
-    label: plută
-    summary: Bușteni legați · Kon-Tiki
-    info: |
-      O plută e făcută din bușteni legați laolaltă și rămâne pe apă chiar și când valurile trec peste ea.
-      În 1947, Thor Heyerdahl a navigat din Peru peste Oceanul Pacific cu pluta din lemn de balsa Kon-Tiki.
-      Călătoria a durat 101 zile și s-a terminat pe un recif de corali din Polinezia.
   ship.reed_boat:
     label: barcă de stuf
     summary: Din Antichitate până azi · snopi de stuf
@@ -37,20 +30,6 @@ cards:
       Caiacul a fost inventat de inuiți și de alte popoare din Arctica.
       Ei întindeau piele de focă pe un schelet de lemn sau de os, iar cuvântul „caiac” vine din limba lor.
       Un caiacist poate răsturna caiacul cu fundul în sus și îl poate întoarce la loc fără să iasă din el.
-  ship.egyptian_ship:
-    label: corabie egipteană
-    summary: Egiptul antic · corabia Nilului
-    info: |
-      Corăbiile egiptene urcau pe Nil cu ajutorul vântului și coborau plutind odată cu curentul.
-      În 1954, lângă Marea Piramidă a fost găsită îngropată o corabie întreagă de lemn, veche de aproximativ 4.500 de ani.
-      A fost construită pentru faraonul Keops și are peste 40 de metri lungime.
-  ship.trireme:
-    label: trieră
-    summary: Grecia antică · navă de război cu vâsle
-    info: |
-      Triera avea trei rânduri de vâsle, unul deasupra altuia, și aproximativ 170 de vâslași.
-      În față, chiar sub apă, avea un pinten de bronz cu care izbea corăbiile dușmane.
-      Trierele grecești au învins o flotă persană mult mai mare la Salamina, în anul 480 î.Hr.
   ship.viking_longship:
     label: drakkar
     summary: Vikingii · corabie cu vâsle și pânze
@@ -58,13 +37,6 @@ cards:
       Un drakkar putea naviga pe marea deschisă, dar putea și urca cu vâslele mult în susul râurilor puțin adânci.
       Pe la anul 1000, Leif Erikson a navigat până în America de Nord, cu aproximativ 500 de ani înaintea lui Columb.
       Drakkarele erau construite din scânduri suprapuse, care le făceau ușoare și flexibile pe valuri.
-  ship.polynesian_canoe:
-    label: canoe polineziană
-    summary: Polinezia · canoe cu două corpuri
-    info: |
-      O canoe polineziană de călătorie are două corpuri unite printr-o punte, așa că nu se răstoarnă pe valuri mari.
-      Polinezienii le-au folosit ca să se așeze pe insule din tot Pacificul, inclusiv în Hawaii și în Noua Zeelandă.
-      În 1976, canoea Hōkūleʻa a navigat din Hawaii până în Tahiti, găsindu-și drumul doar după stele și valuri.
   ship.junk:
     label: joncă
     summary: China · corabie cu pânze ca un evantai
@@ -72,34 +44,6 @@ cards:
       Pânzele unei jonci sunt întărite cu fâșii de bambus, așa că se strâng ca un evantai.
       Constructorii chinezi împărțeau corpul corabiei în încăperi etanșe, ca o spărtură într-o încăpere să nu scufunde toată corabia.
       La începutul anilor 1400, amiralul Zheng He a condus flote uriașe de jonci până în Africa.
-  ship.dhow:
-    label: dau
-    summary: Arabia · corabie cu pânză triunghiulară
-    info: |
-      Daul are o pânză mare, triunghiulară, care îl ajută să navigheze bine împotriva vântului.
-      Marinarii arabi foloseau musonii, vânturi care își schimbă direcția după anotimp, ca să navigheze până în India și în Africa de Est și înapoi.
-      Dauri de lemn se construiesc și azi de mână pe țărmurile Mării Arabiei.
-  ship.cog:
-    label: cogă
-    summary: Evul Mediu · corabie de negoț
-    info: |
-      Coga avea un catarg, o pânză mare pătrată și o burtă lată și rotunjită pentru marfă.
-      Era principala corabie a Ligii Hanseatice, o grupare de orașe negustorești din jurul Mării Baltice și al Mării Nordului.
-      În 1962, o cogă din anul 1380 a fost găsită în mâlul unui râu din Bremen, Germania.
-  ship.caravel:
-    label: caravelă
-    summary: Epoca Marilor Descoperiri · corabie mică de explorare
-    info: |
-      Caravela era mică și ușoară, iar pânzele ei triunghiulare o lăsau să navigheze aproape de direcția vântului.
-      Exploratorii portughezi au navigat cu caravele de-a lungul coastei Africii, iar Bartolomeu Dias i-a ocolit vârful sudic în 1488.
-      Două dintre cele trei corăbii ale lui Columb, Niña și Pinta, erau caravele.
-  ship.carrack:
-    label: caracă
-    summary: Epoca Marilor Descoperiri · corabie mare de ocean
-    info: |
-      Caraca era o corabie mare, cu castele înalte în față și în spate și cu loc de provizii pentru călătorii lungi.
-      Columb a navigat spre America în 1492 cu o caracă, Santa María.
-      O altă caracă, Victoria, a fost prima corabie care a făcut înconjurul lumii, din 1519 până în 1522.
   ship.ship_of_the_line:
     label: navă de linie
     summary: Epoca velierelor · mare navă de război
@@ -114,13 +58,6 @@ cards:
       Clipperele erau veliere zvelte, făcute pentru viteză, cu nori uriași de pânze.
       Se întreceau ca să aducă ceai din China și lână din Australia în Marea Britanie.
       Clipperul Cutty Sark, lansat la apă în 1869, se află și azi la Greenwich, în Londra.
-  ship.schooner:
-    label: goeletă
-    summary: Velier · pânze întinse din față în spate
-    info: |
-      Pânzele unei goelete sunt întinse din față în spate, așa că un echipaj mic le poate mânui.
-      În 1851, goeleta America a câștigat o cursă în jurul insulei Wight, în Anglia.
-      Trofeul a primit numele ei: Cupa Americii, cel mai vechi premiu din sportul internațional.
   ship.gondola:
     label: gondolă
     summary: Veneția · barca de pe canale
@@ -212,3 +149,66 @@ cards:
       Remorcherul e mic, dar are un motor foarte puternic.
       Remorcherele împing și trag navele uriașe în porturi și afară din ele, acolo unde navele mari nu pot manevra bine.
       Pe laterale le atârnă adesea cauciucuri vechi, pe post de apărători.
+  ship.rowing_eight:
+    label: barcă de opt
+    summary: Sport · opt vâslași și un cârmaci
+    info: |
+      Barca de opt este o barcă de curse pentru opt vâslași, fiecare trăgând de o vâslă lungă.
+      A noua persoană, cârmaciul, stă în spate, cârmește și strigă ritmul.
+      Vâslașii stau cu spatele spre direcția de mers, așa că doar cârmaciul vede încotro merg.
+  ship.water_scooter:
+    label: scuter de apă
+    summary: Sport · o motocicletă pentru apă
+    info: |
+      Scuterul de apă e ca o motocicletă pentru apă: stai pe el și îl conduci cu ghidonul.
+      Nu are elice care să iasă în afară. Trage apa înăuntru și o aruncă prin spate într-un jet puternic.
+      Jetul acesta îl împinge înainte, la fel cum zboară vâjâind un balon din care iese aerul.
+  ship.catamaran:
+    label: catamaran
+    summary: Navigație cu vele · două carene una lângă alta
+    info: |
+      Un catamaran are două carene subțiri, una lângă alta, unite printr-o punte.
+      Pentru că stă pe două carene, este foarte stabil și aproape că nu se apleacă în vânt.
+      Numele lui vine din tamilă, o limbă din sudul Indiei, și înseamnă „bușteni legați”.
+  ship.windsurf:
+    label: placă de windsurf
+    summary: Sport · o placă de surf cu velă
+    info: |
+      O placă de windsurf este o placă de surf cu o velă deasupra.
+      Catargul stă pe o încheietură care se îndoaie în toate direcțiile, așa că surferul conduce înclinând vela.
+      Windsurfingul este sport olimpic din 1984.
+  ship.fireboat:
+    label: barcă de pompieri
+    summary: Port · o mașină de pompieri care plutește
+    info: |
+      O barcă de pompieri stinge incendii pe nave, pe cheiuri și în clădirile de lângă apă.
+      Pompele ei trag apa direct din mare sau din râu, așa că nu rămâne niciodată fără apă.
+      Tunurile ei de apă pot arunca jeturi sus în aer.
+  ship.lifeboat:
+    label: barcă de salvare
+    summary: Salvare · pleacă atunci când ceilalți se întorc
+    info: |
+      Barca de salvare iese pe furtună ca să ajute oamenii aflați în pericol pe mare.
+      E construită astfel încât, dacă un val uriaș o răstoarnă, se ridică singură la loc.
+      Culoarea ei portocalie aprinsă se vede ușor printre valurile cenușii.
+  ship.fishing_boat:
+    label: barcă de pescuit
+    summary: Mare · o plasă mare pentru pești
+    info: |
+      Traulerul este o barcă de pescuit care trage prin mare o plasă mare, numită traul.
+      Trolii puternice din spate ridică la bord plasa grea, plină de pește.
+      Pescărușii urmăresc des bărcile de pescuit, în speranța unei gustări.
+  ship.pedal_boat:
+    label: hidrobicicletă
+    summary: Lac · pedalezi ca pe bicicletă
+    info: |
+      Hidrobicicleta înaintează când pedalezi, exact ca pe o bicicletă.
+      Pedalele învârt o roată mică cu palete, care împinge în apă.
+      Vara poți închiria hidrobiciclete pe multe lacuri și iazuri.
+  ship.houseboat:
+    label: casă plutitoare
+    summary: Canal · o casă pe apă
+    info: |
+      O casă plutitoare este o locuință care plutește pe apă.
+      Are bucătărie, paturi și baie, exact ca un apartament.
+      În Amsterdam, multe canale sunt mărginite de case plutitoare.

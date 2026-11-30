@@ -1,4 +1,4 @@
-# ships - 30 ship and boat types through history for kids 4-10.
+# ships - 30 ships and boats, old and new, for kids 4-10.
 # The card is the ship TYPE, never a named ship: FLUX cannot tell the Santa Maria
 # from the Golden Hind and draws every old sailing ship as a generic carrack.
 # The famous ship and its captain live in the info text instead. Each brief
@@ -6,8 +6,9 @@
 # lateen, junk battens, crab-claw, gaff), oars, hull, paddle wheels, funnels.
 # Galleon, frigate, East Indiaman and training barque were dropped: at thumbnail
 # size they render as the same three-masted square-rigger as the carrack, ship
-# of the line and clipper. Roman galley merged into the trireme, cargo steamer
-# into the container ship. Whole ship, side or three-quarter view, open water,
+# of the line and clipper. A second cut (2026-11-30) replaced caravel, carrack,
+# cog, dhow, Egyptian ship, Polynesian canoe, raft, trireme and schooner with
+# modern and sport boats: FLUX drew all of them as the same longship. Whole ship, side or three-quarter view, open water,
 # no flags, no text on hulls; warships at peace, no smoke or fire.
 slug: ships
 version: 1
@@ -28,15 +29,6 @@ cards:
       setting: [calm forest lake, reeds at the shore, misty morning light]
       avoid: [text, people, other boats]
 
-  - key: ship.raft
-    hint: log raft with a sail, like the balsa raft Kon-Tiki
-    image: ship.raft.png
-    brief:
-      subject: flat open raft built only from thick round balsa logs tied side by side, no hull, with a square sail
-      attrs: [thick logs lashed side by side with rope, small bamboo cabin with a leaf roof, one square sail on a two-legged mast, long steering oar at the back, three-quarter view, whole raft in frame]
-      setting: [open Pacific Ocean, gentle swell, bright tropical sunlight]
-      avoid: [text, flags, logos, people]
-
   - key: ship.reed_boat
     hint: reed boat, a boat made of bundles of tied reeds (Lake Titicaca, ancient Egypt)
     image: ship.reed_boat.png
@@ -50,8 +42,8 @@ cards:
     hint: coracle, the small round basket boat from Wales
     image: ship.coracle.png
     brief:
-      subject: round coracle boat
-      attrs: [almost circular bowl shape, woven willow frame, dark tarred covering, single plank seat across the middle, one short paddle resting on it, three-quarter view from above, whole boat in frame]
+      subject: perfectly round bowl-shaped coracle boat, as wide as it is long, like a floating basket
+      attrs: [circular rim seen from above, no pointed bow or stern, woven willow frame, dark tarred covering, single plank seat across the middle, one short paddle resting on it, three-quarter view from above, whole boat in frame]
       setting: [slow green river, grassy bank, soft daylight]
       avoid: [text, people, other boats]
 
@@ -64,24 +56,6 @@ cards:
       setting: [calm Arctic bay, floating ice, snowy shore, cold blue light]
       avoid: [text, people, other boats]
 
-  - key: ship.egyptian_ship
-    hint: ancient Egyptian wooden ship on the Nile, with one tall sail and steering oars
-    image: ship.egyptian_ship.png
-    brief:
-      subject: ancient Egyptian wooden Nile ship
-      attrs: [long crescent-shaped wooden hull, papyrus-flower shaped ends curling upward, one tall rectangular sail, small deck cabin, two big steering oars at the stern, row of oars along the side, side view, whole ship in frame]
-      setting: [wide Nile river, palm trees and desert on the bank, warm golden light]
-      avoid: [text, people, pyramids]
-
-  - key: ship.trireme
-    hint: trireme, the ancient Greek warship with three rows of oars and a ram
-    image: ship.trireme.png
-    brief:
-      subject: ancient Greek trireme warship
-      attrs: [long slim wooden hull, three stacked rows of oars along the side, bronze ram at the waterline of the bow, painted eye on the bow, one square sail, curved upswept stern, side view, whole ship in frame]
-      setting: [calm Mediterranean sea, rocky island coast, clear sunny day]
-      avoid: [text, flags, people, smoke, fire]
-
   - key: ship.viking_longship
     hint: Viking longship, the long rowing ship with a dragon head and a striped sail
     image: ship.viking_longship.png
@@ -91,15 +65,6 @@ cards:
       setting: [Norwegian fjord, steep green cliffs, grey-blue water, cool daylight]
       avoid: [text, flags, people, smoke, fire]
 
-  - key: ship.polynesian_canoe
-    hint: Polynesian voyaging canoe, a double-hulled sailing canoe with crab-claw sails
-    image: ship.polynesian_canoe.png
-    brief:
-      subject: Polynesian voyaging catamaran canoe with two separate parallel hulls joined by a deck
-      attrs: [two long narrow parallel hulls, wooden deck platform lashed between them, two crab-claw sails shaped like curved upside-down triangles, small thatched shelter on the deck, three-quarter view, whole canoe in frame]
-      setting: [turquoise Pacific Ocean, distant green volcanic island, bright sunlight]
-      avoid: [text, flags, people]
-
   - key: ship.junk
     hint: Chinese junk, the sailing ship with stiff ribbed fan-like sails
     image: ship.junk.png
@@ -108,42 +73,6 @@ cards:
       attrs: [three masts, stiff red-brown sails with horizontal bamboo battens like a folding fan, high square stern, flat bow, painted eye on the bow, wooden hull, side view, whole ship in frame]
       setting: [calm South China Sea, misty green karst hills on the horizon, soft daylight]
       avoid: [text, flags, people]
-
-  - key: ship.dhow
-    hint: dhow, the Arab wooden sailing ship with a big triangular sail
-    image: ship.dhow.png
-    brief:
-      subject: Arab wooden dhow
-      attrs: [one huge triangular lateen sail on a long slanting yard, forward-leaning mast, pointed bow sweeping upward, raised square stern, honey-coloured teak hull, side view, whole ship in frame]
-      setting: [turquoise Arabian Sea, desert coastline, bright hot sunlight]
-      avoid: [text, flags, people]
-
-  - key: ship.cog
-    hint: cog, the medieval round-bellied cargo ship with one mast and one square sail
-    image: ship.cog.png
-    brief:
-      subject: medieval Hanseatic cog, a short tubby round merchant ship with a plain bow and no carving
-      attrs: [short wide round-bellied hull, one single mast, one big square sail, small boxy wooden castle at the stern, straight steep bow and stern posts, rudder hanging on the stern, side view, whole ship in frame]
-      setting: [grey Baltic Sea, low flat coastline, overcast light]
-      avoid: [text, flags, people]
-
-  - key: ship.caravel
-    hint: caravel, the small light Portuguese exploring ship with triangular sails
-    image: ship.caravel.png
-    brief:
-      subject: Portuguese caravel
-      attrs: [small low slender wooden hull, three masts all carrying triangular lateen sails, no square sails, small raised deck at the stern only, no front castle, side view, whole ship in frame]
-      setting: [open Atlantic Ocean, blue waves, white clouds, bright daylight]
-      avoid: [text, flags, crosses on sails, people]
-
-  - key: ship.carrack
-    hint: carrack, the big ocean sailing ship of Columbus's time with tall castles front and back
-    image: ship.carrack.png
-    brief:
-      subject: late medieval carrack
-      attrs: [big round bulky wooden hull, very tall castle at the front overhanging the bow, tall castle at the stern, three masts with big square sails, small triangular sail on the rear mast, side view, whole ship in frame]
-      setting: [open Atlantic Ocean, rolling waves, dramatic clouds, daylight]
-      avoid: [text, flags, crosses on sails, people]
 
   - key: ship.ship_of_the_line
     hint: ship of the line, the big wooden warship with several rows of cannon ports
@@ -162,15 +91,6 @@ cards:
       attrs: [long slim low black hull, sharp pointed bow, three very tall masts, towering cloud of many white square sails, no gun ports, leaning slightly in the wind, side view, whole ship in frame]
       setting: [windy open ocean, white-capped waves, bright sky]
       avoid: [text, flags, people]
-
-  - key: ship.schooner
-    hint: schooner, the sailing ship with two masts and sails running front to back
-    image: ship.schooner.png
-    brief:
-      subject: two-masted wooden racing schooner
-      attrs: [sleek low dark hull, two raked masts, big fore-and-aft gaff sails, triangular jib sails at the bow, no square sails, long bowsprit, side view, whole ship in frame]
-      setting: [sparkling blue sea, steady breeze, sunny day]
-      avoid: [text, flags, sail numbers, people]
 
   - key: ship.gondola
     hint: gondola, the long black rowing boat of Venice
@@ -288,3 +208,84 @@ cards:
       attrs: [short wide chunky hull, red lower hull and black upper hull, tall white wheelhouse with many windows, old black rubber tyres hanging along the sides as bumpers, thick rope coiled on the deck, three-quarter view, whole boat in frame]
       setting: [calm harbour water, cranes far in the background, soft daylight]
       avoid: [text, logos, flags, people, smoke]
+
+  - key: ship.rowing_eight
+    hint: rowing eight, a long narrow racing rowing boat for eight rowers and a cox
+    image: ship.rowing_eight.png
+    brief:
+      subject: rowing eight racing shell
+      attrs: [extremely long thin narrow white hull, long row of slim oars sticking out on both sides, row of empty sliding seats, small seat at the stern for the cox, no sail, no motor, side view, whole boat in frame]
+      setting: [calm river, green trees on the bank, morning mist, soft light]
+      avoid: [text, logos, people, other boats]
+
+  - key: ship.water_scooter
+    hint: water scooter (personal watercraft), a small motor craft you ride like a motorbike
+    image: ship.water_scooter.png
+    brief:
+      subject: personal watercraft water scooter
+      attrs: [short sleek glossy hull, padded seat for riding astride, handlebars at the front, no propeller visible, white spray jet shooting out of the back, three-quarter view, whole craft in frame]
+      setting: [sunny turquoise sea, small waves, bright daylight]
+      avoid: [text, logos, brand names, people]
+
+  - key: ship.catamaran
+    hint: catamaran, a boat with two slim hulls side by side
+    image: ship.catamaran.png
+    brief:
+      subject: modern sailing catamaran
+      attrs: [two separate slim white hulls side by side, wide deck and net trampoline stretched between them, one tall mast, big white triangular sail, three-quarter view, whole boat in frame]
+      setting: [turquoise sea, gentle swell, distant green island, bright sunlight]
+      avoid: [text, logos, flags, people]
+
+  - key: ship.windsurf
+    hint: windsurf board, a surfboard with a sail
+    image: ship.windsurf.png
+    brief:
+      subject: windsurf board with its sail
+      attrs: [flat white surfboard, colourful triangular sail on a short mast, curved wishbone boom around the sail, mast joined to the middle of the board, three-quarter view, whole board and sail in frame]
+      setting: [sandy beach at the water's edge, blue sea behind, bright sunny day]
+      avoid: [text, logos, brand names, people]
+
+  - key: ship.fireboat
+    hint: fireboat, a boat with water cannons that fights fires on ships and in harbours
+    image: ship.fireboat.png
+    brief:
+      subject: red harbour fireboat spraying water
+      attrs: [red hull, white cabin, water cannons on the deck and roof, tall white arcs of water spraying high into the air, three-quarter view, whole boat in frame]
+      setting: [calm harbour water, blue sky, bright daylight]
+      avoid: [text, logos, flags, people, fire, smoke]
+
+  - key: ship.lifeboat
+    hint: lifeboat, the rescue boat that saves people in danger at sea
+    image: ship.lifeboat.png
+    brief:
+      subject: orange and dark blue all-weather rescue lifeboat
+      attrs: [sturdy high hull, dark blue lower hull, bright orange cabin and upper hull, tall enclosed wheelhouse with windows, short mast with antennas, three-quarter view, whole boat in frame]
+      setting: [rough grey-green sea, white-capped waves, cloudy sky]
+      avoid: [text, logos, flags, people]
+
+  - key: ship.fishing_boat
+    hint: fishing trawler, a boat that catches fish with a big net
+    image: ship.fishing_boat.png
+    brief:
+      subject: fishing trawler
+      attrs: [sturdy blue and white hull, wheelhouse at the front, tall arms and winches at the back, big fishing net hanging from the arms, seagulls flying around, side view, whole boat in frame]
+      setting: [grey-blue sea, small waves, cloudy sky]
+      avoid: [text, logos, flags, people]
+
+  - key: ship.pedal_boat
+    hint: pedal boat (pedalo), the small boat you pedal on a lake
+    image: ship.pedal_boat.png
+    brief:
+      subject: small plastic pedal boat
+      attrs: [white and blue moulded plastic body, two seats side by side, bicycle pedals in front of the seats, small paddle wheel at the back, little steering lever between the seats, three-quarter view, whole boat in frame]
+      setting: [calm summer lake, reeds and trees on the shore, sunny day]
+      avoid: [text, logos, people, other boats]
+
+  - key: ship.houseboat
+    hint: houseboat, a home that floats on the water
+    image: ship.houseboat.png
+    brief:
+      subject: wooden houseboat moored on a canal
+      attrs: [looks like a small wooden house sitting on a flat floating hull, windows with curtains, flower pots on the deck, small chimney on the roof, side view, whole houseboat in frame]
+      setting: [quiet city canal, trees and old brick houses on the bank, soft daylight]
+      avoid: [text, logos, people]

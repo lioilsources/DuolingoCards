@@ -1,6 +1,6 @@
 lang: sl
 pivot: false
-title: Ladje skozi zgodovino
+title: Ladje in čolni
 cards:
   ship.dugout_canoe:
     label: deblak
@@ -9,13 +9,6 @@ cards:
       Deblak naredijo tako, da izdolbejo eno samo drevesno deblo.
       Najstarejši čoln, kar so jih kdaj našli, je deblak z Nizozemske, kanu iz Pesseja, star približno 10.000 let.
       Dolg je samo okoli 3 metre.
-  ship.raft:
-    label: splav
-    summary: Povezana debla · Kon-Tiki
-    info: |
-      Splav je iz povezanih debel in plava naprej, tudi ko ga preplavijo valovi.
-      Leta 1947 je Thor Heyerdahl s splavom iz balze Kon-Tiki odplul iz Peruja čez Tihi ocean.
-      Pot je trajala 101 dan in se končala na koralnem grebenu v Polineziji.
   ship.reed_boat:
     label: čoln iz trstičja
     summary: Od davnine do danes · snopi trstičja
@@ -37,20 +30,6 @@ cards:
       Kajak so izumili Inuiti in druga ljudstva Arktike.
       Tjuljnjo kožo so napeli čez ogrodje iz lesa ali kosti, beseda »kajak« pa izhaja iz njihovega jezika.
       Veslač lahko kajak obrne na glavo in spet nazaj, ne da bi izstopil.
-  ship.egyptian_ship:
-    label: egipčanska ladja
-    summary: Stari Egipt · ladja na Nilu
-    info: |
-      Egipčanske ladje so po Nilu navzgor plule z vetrom, navzdol pa jih je nesel tok.
-      Leta 1954 so ob Veliki piramidi našli zakopano celo leseno ladjo, staro približno 4500 let.
-      Zgradili so jo za faraona Kufuja in je dolga več kot 40 metrov.
-  ship.trireme:
-    label: triera
-    summary: Stara Grčija · bojna ladja z vesli
-    info: |
-      Triera je imela tri vrste vesel, eno nad drugo, in približno 170 veslačev.
-      Spredaj, tik pod vodo, je imela bronast oven za zaletavanje v sovražne ladje.
-      Grške triere so leta 480 pr. n. št. pri Salamini premagale veliko večje perzijsko ladjevje.
   ship.viking_longship:
     label: vikinška ladja
     summary: Vikingi · ladja na vesla in jadra
@@ -58,13 +37,6 @@ cards:
       Vikinška ladja je lahko plula po odprtem morju, z vesli pa tudi daleč navzgor po plitvih rekah.
       Okoli leta 1000 je Leif Erikson priplul do Severne Amerike, približno 500 let pred Kolumbom.
       Vikinške ladje so gradili iz desk, ki se prekrivajo, zato so bile lahke in na valovih prožne.
-  ship.polynesian_canoe:
-    label: polinezijski dvojni kanu
-    summary: Polinezija · kanu z dvema trupoma
-    info: |
-      Polinezijski dvojni kanu ima dva trupa, povezana s palubo, zato se na velikih valovih ne prevrne.
-      Polinezijci so z njimi naselili otoke po vsem Tihem oceanu, med njimi Havaje in Novo Zelandijo.
-      Leta 1976 je kanu Hōkūleʻa priplul s Havajev na Tahiti in pot iskal samo po zvezdah in valovih.
   ship.junk:
     label: džunka
     summary: Kitajska · ladja z jadri kot pahljača
@@ -72,34 +44,6 @@ cards:
       Jadra džunke so utrjena z bambusovimi letvicami, zato se zlagajo kot pahljača.
       Kitajski ladjedelci so trup razdelili na vodotesne prostore, zato ladja ni potonila, če je zamakalo v enega.
       V začetku 15. stoletja je admiral Zheng He vodil ogromna ladjevja džunk vse do Afrike.
-  ship.dhow:
-    label: dau
-    summary: Arabija · ladja s trikotnim jadrom
-    info: |
-      Dau ima veliko trikotno jadro, s katerim dobro pluje proti vetru.
-      Arabski mornarji so izkoriščali monsunske vetrove, ki z letnimi časi spreminjajo smer, da so pluli do Indije in Vzhodne Afrike in nazaj.
-      Lesene daue okoli Arabskega morja še danes gradijo ročno.
-  ship.cog:
-    label: koga
-    summary: Srednji vek · trgovska ladja
-    info: |
-      Koga je imela en jambor, eno veliko štirioglato jadro in širok, zaobljen trebuh za tovor.
-      Bila je glavna ladja Hanse, zveze trgovskih mest ob Baltiku in Severnem morju.
-      Leta 1962 so v rečnem blatu v Bremnu v Nemčiji našli kogo iz leta 1380.
-  ship.caravel:
-    label: karavela
-    summary: Doba odkritij · majhna raziskovalna ladja
-    info: |
-      Karavela je bila majhna in lahka, s trikotnimi jadri pa je lahko plula blizu proti vetru.
-      Portugalski raziskovalci so s karavelami pluli ob afriški obali, Bartolomeu Dias pa je leta 1488 obplul njen južni rt.
-      Dve od treh Kolumbovih ladij, Niña in Pinta, sta bili karaveli.
-  ship.carrack:
-    label: karaka
-    summary: Doba odkritij · velika oceanska ladja
-    info: |
-      Karaka je bila velika ladja z visokima kaštelama spredaj in zadaj ter s prostorom za hrano za dolga potovanja.
-      Kolumb je leta 1492 do Amerike priplul s karako Santa María.
-      Druga karaka, Victoria, je bila prva ladja, ki je obplula ves svet, od leta 1519 do 1522.
   ship.ship_of_the_line:
     label: linijska ladja
     summary: Doba jadrnic · velika bojna ladja
@@ -114,13 +58,6 @@ cards:
       Kliperji so bili vitke jadrnice, zgrajene za hitrost, z ogromnimi oblaki jader.
       Tekmovali so, kdo bo prej pripeljal čaj iz Kitajske in volno iz Avstralije v Britanijo.
       Kliper Cutty Sark, splovljen leta 1869, še danes stoji v Greenwichu v Londonu.
-  ship.schooner:
-    label: škuna
-    summary: Jadrnica · jadra od premca proti krmi
-    info: |
-      Jadra škune potekajo od premca proti krmi, zato jih lahko upravlja majhna posadka.
-      Leta 1851 je škuna America zmagala na regati okoli otoka Wight v Angliji.
-      Po njej se imenuje pokal America's Cup, najstarejša nagrada v mednarodnem športu.
   ship.gondola:
     label: gondola
     summary: Benetke · čoln na kanalih
@@ -212,3 +149,66 @@ cards:
       Vlačilec je majhen, a ima zelo močan motor.
       Vlačilci potiskajo in vlečejo ogromne ladje v pristanišča in iz njih, kjer velike ladje ne morejo dobro manevrirati.
       Na bokih jim pogosto visijo stare pnevmatike kot odbijači.
+  ship.rowing_eight:
+    label: osmerec
+    summary: Šport · osem veslačev in krmar
+    info: |
+      Osmerec je tekmovalni čoln za osem veslačev, vsak od njih vleče eno dolgo veslo.
+      Deveti član posadke, krmar, sedi zadaj, krmari in narekuje ritem.
+      Veslači sedijo s hrbtom v smeri vožnje, zato naprej vidi samo krmar.
+  ship.water_scooter:
+    label: vodni skuter
+    summary: Šport · motor za na vodo
+    info: |
+      Vodni skuter je kot motor za na vodo: sediš na njem in ga vodiš s krmilom.
+      Nima propelerja, ki bi štrlel ven. Vsrka vodo in jo zadaj izbrizga v močnem curku.
+      Ta curek ga poganja naprej, tako kot odleti balon, iz katerega uhaja zrak.
+  ship.catamaran:
+    label: katamaran
+    summary: Jadranje · dva trupa drug ob drugem
+    info: |
+      Katamaran ima dva vitka trupa drug ob drugem, povezana s palubo.
+      Ker stoji na dveh trupih, je zelo stabilen in se v vetru skoraj ne nagne.
+      Njegovo ime izvira iz tamilščine, jezika z juga Indije, in pomeni »zvezana debla«.
+  ship.windsurf:
+    label: jadralna deska
+    summary: Šport · deska za surfanje z jadrom
+    info: |
+      Jadralna deska je deska za surfanje z jadrom na vrhu.
+      Jambor stoji na zglobu, ki se upogiba na vse strani, zato deskar krmari z nagibanjem jadra.
+      Jadranje na deski je olimpijski šport od leta 1984.
+  ship.fireboat:
+    label: gasilska ladja
+    summary: Pristanišče · plavajoči gasilski avto
+    info: |
+      Gasilska ladja gasi požare na ladjah, pomolih in stavbah ob vodi.
+      Njene črpalke črpajo vodo naravnost iz morja ali reke, zato ji voda nikoli ne zmanjka.
+      Njeni vodni topovi lahko brizgajo curke visoko v zrak.
+  ship.lifeboat:
+    label: reševalni čoln
+    summary: Reševanje · izpluje, ko se drugi vračajo
+    info: |
+      Reševalni čoln izpluje tudi v nevihti, da pomaga ljudem v nevarnosti na morju.
+      Zgrajen je tako, da se sam spet postavi pokonci, če ga ogromen val prevrne.
+      Njegovo živo oranžno barvo je med sivimi valovi lahko opaziti.
+  ship.fishing_boat:
+    label: ribiška ladja
+    summary: Morje · velika mreža za ribe
+    info: |
+      Kočarica je ribiška ladja, ki po morju vleče veliko mrežo, imenovano koča.
+      Močni vitli zadaj potegnejo težko mrežo, polno rib, na krov.
+      Za ribiškimi ladjami pogosto letijo galebi, ki upajo na kakšen prigrizek.
+  ship.pedal_boat:
+    label: pedolin
+    summary: Jezero · poganjaš ga kot kolo
+    info: |
+      Pedolin se premika, ko poganjaš pedala, čisto tako kot na kolesu.
+      Pedala vrtijo majhno kolo z lopaticami, ki se odriva od vode.
+      Poleti si lahko pedolin izposodiš na marsikaterem jezeru in ribniku.
+  ship.houseboat:
+    label: hišni čoln
+    summary: Kanal · dom na vodi
+    info: |
+      Hišni čoln je dom, ki plava na vodi.
+      Ima kuhinjo, postelje in kopalnico, čisto kot stanovanje.
+      V Amsterdamu ob mnogih kanalih stojijo hišni čolni.

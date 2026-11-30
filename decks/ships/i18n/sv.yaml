@@ -1,6 +1,6 @@
 lang: sv
 pivot: false
-title: Skepp genom historien
+title: Skepp och båtar
 cards:
   ship.dugout_canoe:
     label: stockbåt
@@ -9,13 +9,6 @@ cards:
       En stockbåt görs genom att man urholkar en enda trädstam.
       Den äldsta båt som någonsin hittats är en stockbåt från Nederländerna, Pessekanoten, som är ungefär 10 000 år gammal.
       Den är bara ungefär 3 meter lång.
-  ship.raft:
-    label: flotte
-    summary: Hopbundna stockar · Kon-Tiki
-    info: |
-      En flotte är gjord av hopbundna stockar, och den fortsätter att flyta även när vågorna sköljer över den.
-      År 1947 seglade Thor Heyerdahl balsaflotten Kon-Tiki från Peru över Stilla havet.
-      Resan tog 101 dagar och slutade på ett korallrev i Polynesien.
   ship.reed_boat:
     label: vassbåt
     summary: Från forntiden till i dag · knippen av vass
@@ -37,20 +30,6 @@ cards:
       Kajaken uppfanns av inuiterna och andra folk i Arktis.
       De spände sälskinn över en stomme av trä eller ben, och ordet ”kajak” kommer från deras språk.
       En paddlare kan rulla runt en kajak upp och ner och tillbaka igen utan att kliva ur.
-  ship.egyptian_ship:
-    label: egyptiskt skepp
-    summary: Forntidens Egypten · Nilens skepp
-    info: |
-      Egyptiska skepp seglade uppför Nilen med vinden och flöt tillbaka nedför med strömmen.
-      År 1954 hittade man ett helt träskepp, ungefär 4 500 år gammalt, begravt bredvid den stora pyramiden.
-      Det byggdes åt farao Cheops och är mer än 40 meter långt.
-  ship.trireme:
-    label: trier
-    summary: Antikens Grekland · krigsskepp med åror
-    info: |
-      En trier hade tre rader åror ovanför varandra och ungefär 170 roddare.
-      Längst fram, precis under vattnet, hade den en ramm av brons för att stöta in i fiendens skepp.
-      Grekiska trierer besegrade en mycket större persisk flotta vid Salamis år 480 f.Kr.
   ship.viking_longship:
     label: vikingaskepp
     summary: Vikingar · rodd- och segelskepp
@@ -58,13 +37,6 @@ cards:
       Ett vikingaskepp kunde segla på öppet hav och också ros långt uppför grunda floder.
       Omkring år 1000 seglade Leif Eriksson till Nordamerika, ungefär 500 år före Columbus.
       Vikingaskeppen byggdes av överlappande plankor, vilket gjorde dem lätta och smidiga i vågorna.
-  ship.polynesian_canoe:
-    label: dubbelkanot
-    summary: Polynesien · kanot med två skrov
-    info: |
-      En polynesisk dubbelkanot har två skrov som är förenade av ett däck, så den välter inte i höga vågor.
-      Polynesierna använde dem för att bosätta sig på öar över hela Stilla havet, bland annat Hawaii och Nya Zeeland.
-      År 1976 seglade kanoten Hōkūleʻa från Hawaii till Tahiti och hittade vägen bara med hjälp av stjärnorna och vågorna.
   ship.junk:
     label: djonk
     summary: Kina · skepp med solfjäderlika segel
@@ -72,34 +44,6 @@ cards:
       Seglen på en djonk är förstärkta med bamburibbor, så de kan vikas ihop som en solfjäder.
       Kinesiska skeppsbyggare delade in skrovet i vattentäta rum, så att en läcka i ett rum inte fick skeppet att sjunka.
       I början av 1400-talet ledde amiral Zheng He enorma flottor av djonker ända till Afrika.
-  ship.dhow:
-    label: dhow
-    summary: Arabien · skepp med triangelsegel
-    info: |
-      En dhow har ett stort triangelformat segel som gör att den kan segla bra mot vinden.
-      Arabiska sjömän använde monsunvindarna, som byter riktning med årstiderna, för att segla till Indien och Östafrika och tillbaka.
-      Runt Arabiska havet byggs dhower av trä fortfarande för hand.
-  ship.cog:
-    label: kogg
-    summary: Medeltiden · handelsskepp
-    info: |
-      En kogg hade en mast, ett stort råsegel och en bred, rund buk för lasten.
-      Den var det viktigaste skeppet i Hansan, ett förbund av handelsstäder runt Östersjön och Nordsjön.
-      År 1962 hittades en kogg från år 1380 i dyn i en flod i Bremen i Tyskland.
-  ship.caravel:
-    label: karavell
-    summary: Upptäcktsresornas tid · litet upptäckarskepp
-    info: |
-      En karavell var liten och lätt, och dess triangelsegel gjorde att den kunde segla högt upp mot vinden.
-      Portugisiska upptäcktsresande seglade karaveller längs Afrikas kust, och Bartolomeu Dias rundade kontinentens sydspets 1488.
-      Två av Columbus tre skepp, Niña och Pinta, var karaveller.
-  ship.carrack:
-    label: karack
-    summary: Upptäcktsresornas tid · stort oceanskepp
-    info: |
-      En karack var ett stort skepp med höga kastell i fören och aktern och plats för mat för långa resor.
-      Columbus seglade till Amerika 1492 på en karack, Santa María.
-      En annan karack, Victoria, var det första skeppet som seglade hela vägen runt jorden, från 1519 till 1522.
   ship.ship_of_the_line:
     label: linjeskepp
     summary: Segelfartygens tid · stort krigsskepp
@@ -114,13 +58,6 @@ cards:
       Klipperskepp var smala segelfartyg byggda för fart, med enorma moln av segel.
       De tävlade om att frakta te från Kina och ull från Australien till Storbritannien.
       Klipperskeppet Cutty Sark, som sjösattes 1869, står fortfarande i Greenwich i London.
-  ship.schooner:
-    label: skonare
-    summary: Segelfartyg · segel från för till akter
-    info: |
-      En skonares segel går från för till akter, så en liten besättning kan sköta dem.
-      År 1851 vann skonaren America en kappsegling runt Isle of Wight i England.
-      Pokalen fick sitt namn efter henne: America's Cup, det äldsta priset inom internationell idrott.
   ship.gondola:
     label: gondol
     summary: Venedig · kanalernas båt
@@ -212,3 +149,66 @@ cards:
       En bogserbåt är liten, men den har en väldigt stark motor.
       Bogserbåtar knuffar och drar jättestora fartyg in i och ut ur hamnar, där stora fartyg har svårt att styra.
       På sidorna hänger ofta gamla däck som fendrar.
+  ship.rowing_eight:
+    label: åtta med styrman
+    summary: Sport · åtta roddare och en styrman
+    info: |
+      En åtta är en tävlingsbåt för åtta roddare, och var och en drar en lång åra.
+      En nionde person, styrmannen, sitter längst bak, styr och ropar ut takten.
+      Roddarna sitter baklänges, så bara styrmannen ser vart de är på väg.
+  ship.water_scooter:
+    label: vattenskoter
+    summary: Sport · en motorcykel för vattnet
+    info: |
+      En vattenskoter är som en motorcykel för vattnet: man sitter på den och styr med ett styre.
+      Den har ingen propeller som sticker ut. Den suger in vatten och sprutar ut det baktill i en kraftig stråle.
+      Strålen skjuter den framåt, på samma sätt som en ballong susar iväg när luften pyser ut.
+  ship.catamaran:
+    label: katamaran
+    summary: Segling · två skrov sida vid sida
+    info: |
+      En katamaran har två smala skrov sida vid sida, sammanfogade av ett däck.
+      Eftersom den står på två skrov är den väldigt stadig och lutar knappt i vinden.
+      Namnet kommer från tamil, ett språk i södra Indien, och betyder ”hopbundna stockar”.
+  ship.windsurf:
+    label: vindsurfingbräda
+    summary: Sport · en surfbräda med segel
+    info: |
+      En vindsurfingbräda är en surfbräda med ett segel ovanpå.
+      Masten sitter i en led som kan böjas åt alla håll, så surfaren styr genom att luta seglet.
+      Vindsurfing har varit en olympisk sport sedan 1984.
+  ship.fireboat:
+    label: brandbåt
+    summary: Hamnen · en flytande brandbil
+    info: |
+      En brandbåt släcker bränder på fartyg, bryggor och byggnader nära vattnet.
+      Dess pumpar suger upp vatten direkt ur havet eller floden, så vattnet tar aldrig slut.
+      Dess vattenkanoner kan spruta strålar högt upp i luften.
+  ship.lifeboat:
+    label: räddningsbåt
+    summary: Räddning · åker ut när andra åker in
+    info: |
+      En räddningsbåt ger sig ut i storm för att hjälpa människor i nöd till havs.
+      Den är byggd så att den reser sig själv igen om en jättevåg välter den.
+      Dess klarorange färg syns lätt bland grå vågor.
+  ship.fishing_boat:
+    label: fiskebåt
+    summary: Havet · ett stort nät för fisk
+    info: |
+      En trålare är en fiskebåt som drar ett stort nät, en trål, genom havet.
+      Starka vinschar baktill hissar det tunga nätet fullt med fisk ombord.
+      Måsar följer ofta fiskebåtar och hoppas på ett mellanmål.
+  ship.pedal_boat:
+    label: trampbåt
+    summary: Sjön · trampa som på en cykel
+    info: |
+      En trampbåt rör sig när man trampar, precis som på en cykel.
+      Pedalerna driver runt ett litet skovelhjul som trycker mot vattnet.
+      På sommaren kan man hyra trampbåtar på många sjöar och dammar.
+  ship.houseboat:
+    label: husbåt
+    summary: Kanalen · ett hem på vattnet
+    info: |
+      En husbåt är ett hem som flyter på vattnet.
+      Den har kök, sängar och badrum, precis som en lägenhet.
+      I Amsterdam ligger husbåtar längs många av kanalerna.

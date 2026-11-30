@@ -1,6 +1,6 @@
 lang: de
 pivot: false
-title: Schiffe der Geschichte
+title: Schiffe und Boote
 cards:
   ship.dugout_canoe:
     label: Einbaum
@@ -9,13 +9,6 @@ cards:
       Ein Einbaum entsteht, indem man einen einzigen Baumstamm aushöhlt.
       Das älteste Boot, das je gefunden wurde, ist ein Einbaum aus den Niederlanden, der Einbaum von Pesse, etwa 10.000 Jahre alt.
       Er ist nur etwa 3 Meter lang.
-  ship.raft:
-    label: Floß
-    summary: Zusammengebundene Stämme · die Kon-Tiki
-    info: |
-      Ein Floß besteht aus zusammengebundenen Baumstämmen, und es schwimmt weiter, auch wenn Wellen darüberschwappen.
-      Im Jahr 1947 segelte Thor Heyerdahl mit dem Balsaholzfloß Kon-Tiki von Peru über den Pazifik.
-      Die Reise dauerte 101 Tage und endete auf einem Korallenriff in Polynesien.
   ship.reed_boat:
     label: Schilfboot
     summary: Vom Altertum bis heute · Bündel aus Schilf
@@ -37,20 +30,6 @@ cards:
       Das Kajak wurde von den Inuit und anderen Völkern der Arktis erfunden.
       Sie spannten Seehundfell über ein Gerüst aus Holz oder Knochen, und das Wort „Kajak“ stammt aus ihrer Sprache.
       Ein Paddler kann ein Kajak kopfüber drehen und wieder aufrichten, ohne auszusteigen.
-  ship.egyptian_ship:
-    label: Ägyptisches Schiff
-    summary: Altes Ägypten · Schiff auf dem Nil
-    info: |
-      Ägyptische Schiffe segelten mit dem Wind den Nil hinauf und ließen sich mit der Strömung wieder hinabtreiben.
-      Im Jahr 1954 fand man neben der Großen Pyramide ein ganzes, etwa 4.500 Jahre altes Holzschiff, das dort vergraben war.
-      Es wurde für den Pharao Cheops gebaut und ist mehr als 40 Meter lang.
-  ship.trireme:
-    label: Triere
-    summary: Altes Griechenland · Kriegsschiff mit Rudern
-    info: |
-      Eine Triere hatte drei Reihen Ruder übereinander und etwa 170 Ruderer.
-      Vorn, knapp unter dem Wasser, hatte sie einen Rammsporn aus Bronze, mit dem sie feindliche Schiffe rammte.
-      Griechische Trieren besiegten 480 v. Chr. bei Salamis eine viel größere persische Flotte.
   ship.viking_longship:
     label: Wikingerschiff
     summary: Wikinger · Ruder- und Segelschiff
@@ -58,13 +37,6 @@ cards:
       Ein Wikingerschiff konnte auf dem offenen Meer segeln und auch weit flache Flüsse hinaufrudern.
       Um das Jahr 1000 segelte Leif Eriksson nach Nordamerika, etwa 500 Jahre vor Kolumbus.
       Wikingerschiffe wurden aus überlappenden Planken gebaut, dadurch waren sie leicht und biegsam in den Wellen.
-  ship.polynesian_canoe:
-    label: Doppelrumpfkanu
-    summary: Polynesien · Kanu mit zwei Rümpfen
-    info: |
-      Ein polynesisches Doppelrumpfkanu hat zwei Rümpfe, die durch ein Deck verbunden sind, deshalb kentert es in hohen Wellen nicht.
-      Die Polynesier besiedelten damit Inseln im ganzen Pazifik, darunter Hawaii und Neuseeland.
-      Im Jahr 1976 segelte das Kanu Hōkūleʻa von Hawaii nach Tahiti und fand den Weg nur mithilfe der Sterne und der Wellen.
   ship.junk:
     label: Dschunke
     summary: China · Schiff mit fächerartigen Segeln
@@ -72,34 +44,6 @@ cards:
       Die Segel einer Dschunke sind mit Bambusstreifen verstärkt, deshalb lassen sie sich wie ein Fächer zusammenfalten.
       Chinesische Schiffbauer teilten den Rumpf in wasserdichte Räume, sodass ein Leck in einem Raum das Schiff nicht versenkte.
       Anfang des 15. Jahrhunderts führte Admiral Zheng He riesige Flotten von Dschunken bis nach Afrika.
-  ship.dhow:
-    label: Dau
-    summary: Arabien · Schiff mit dreieckigem Segel
-    info: |
-      Eine Dau hat ein großes dreieckiges Segel, mit dem sie gut gegen den Wind segeln kann.
-      Arabische Seeleute nutzten die Monsunwinde, die mit den Jahreszeiten ihre Richtung ändern, um nach Indien und Ostafrika und wieder zurück zu segeln.
-      Rund um das Arabische Meer werden noch heute hölzerne Daus von Hand gebaut.
-  ship.cog:
-    label: Kogge
-    summary: Mittelalter · Handelsschiff
-    info: |
-      Eine Kogge hatte einen Mast, ein großes Rahsegel und einen breiten, runden Bauch für die Ladung.
-      Sie war das wichtigste Schiff der Hanse, eines Bundes von Handelsstädten rund um Ostsee und Nordsee.
-      Im Jahr 1962 fand man in Bremen im Schlamm eines Flusses eine Kogge aus dem Jahr 1380.
-  ship.caravel:
-    label: Karavelle
-    summary: Zeitalter der Entdeckungen · kleines Entdeckerschiff
-    info: |
-      Eine Karavelle war klein und leicht, und mit ihren dreieckigen Segeln konnte sie hoch am Wind segeln.
-      Portugiesische Entdecker segelten mit Karavellen an der Küste Afrikas entlang, und Bartolomeu Dias umrundete 1488 seine Südspitze.
-      Zwei der drei Schiffe von Kolumbus, die Niña und die Pinta, waren Karavellen.
-  ship.carrack:
-    label: Karacke
-    summary: Zeitalter der Entdeckungen · großes Hochseeschiff
-    info: |
-      Eine Karacke war ein großes Schiff mit hohen Kastellen vorn und hinten und mit Platz für Vorräte für lange Reisen.
-      Kolumbus segelte 1492 mit einer Karacke, der Santa María, nach Amerika.
-      Eine andere Karacke, die Victoria, segelte als erstes Schiff einmal ganz um die Welt, von 1519 bis 1522.
   ship.ship_of_the_line:
     label: Linienschiff
     summary: Zeitalter der Segelschiffe · großes Kriegsschiff
@@ -114,13 +58,6 @@ cards:
       Klipper waren schlanke, auf Schnelligkeit gebaute Segelschiffe mit riesigen Wolken aus Segeln.
       Sie lieferten sich Wettrennen, um Tee aus China und Wolle aus Australien nach Großbritannien zu bringen.
       Der Klipper Cutty Sark, 1869 vom Stapel gelaufen, steht noch heute in Greenwich in London.
-  ship.schooner:
-    label: Schoner
-    summary: Segelschiff · Segel von vorn nach hinten
-    info: |
-      Die Segel eines Schoners verlaufen von vorn nach hinten, deshalb kann eine kleine Mannschaft sie bedienen.
-      Im Jahr 1851 gewann der Schoner America ein Rennen rund um die Isle of Wight in England.
-      Der Pokal wurde nach ihm benannt: der America’s Cup, der älteste Preis im internationalen Sport.
   ship.gondola:
     label: Gondel
     summary: Venedig · Boot der Kanäle
@@ -212,3 +149,66 @@ cards:
       Ein Schlepper ist klein, aber er hat einen sehr starken Motor.
       Schlepper schieben und ziehen riesige Schiffe in Häfen hinein und wieder hinaus, wo große Schiffe schlecht manövrieren können.
       An ihren Seiten hängen oft alte Reifen als Puffer.
+  ship.rowing_eight:
+    label: Achter
+    summary: Sport · acht Ruderer und ein Steuermann
+    info: |
+      Ein Achter ist ein Rennboot für acht Ruderer, und jeder zieht ein langes Ruder.
+      Eine neunte Person, der Steuermann, sitzt hinten, lenkt und ruft laut den Takt.
+      Die Ruderer sitzen mit dem Rücken nach vorn, darum sieht nur der Steuermann, wohin es geht.
+  ship.water_scooter:
+    label: Wassermotorrad
+    summary: Sport · ein Motorrad fürs Wasser
+    info: |
+      Ein Wassermotorrad ist wie ein Motorrad fürs Wasser: Man sitzt darauf und lenkt mit einem Lenker.
+      Es hat keine Schiffsschraube, die herausschaut. Es saugt Wasser an und schießt es hinten in einem kräftigen Strahl wieder hinaus.
+      Dieser Strahl schiebt es nach vorn, so wie ein Luftballon davonsaust, wenn die Luft aus ihm entweicht.
+  ship.catamaran:
+    label: Katamaran
+    summary: Segeln · zwei Rümpfe nebeneinander
+    info: |
+      Ein Katamaran hat zwei schmale Rümpfe nebeneinander, die durch ein Deck verbunden sind.
+      Weil er auf zwei Rümpfen steht, ist er sehr stabil und neigt sich im Wind kaum zur Seite.
+      Sein Name kommt aus dem Tamil, einer Sprache aus dem Süden Indiens, und bedeutet „zusammengebundene Stämme“.
+  ship.windsurf:
+    label: Windsurfbrett
+    summary: Sport · ein Surfbrett mit Segel
+    info: |
+      Ein Windsurfbrett ist ein Surfbrett mit einem Segel obendrauf.
+      Der Mast steckt in einem Gelenk, das sich in alle Richtungen biegen lässt, deshalb lenkt der Surfer, indem er das Segel kippt.
+      Windsurfen ist seit 1984 eine olympische Sportart.
+  ship.fireboat:
+    label: Feuerlöschboot
+    summary: Hafen · ein schwimmendes Feuerwehrauto
+    info: |
+      Ein Feuerlöschboot löscht Brände auf Schiffen, Anlegestegen und Gebäuden nahe am Wasser.
+      Seine Pumpen saugen das Wasser direkt aus dem Meer oder dem Fluss, so geht ihm das Wasser nie aus.
+      Seine Wasserwerfer können Strahlen hoch in die Luft spritzen.
+  ship.lifeboat:
+    label: Seenotrettungsboot
+    summary: Rettung · fährt raus, wenn alle anderen reinkommen
+    info: |
+      Ein Seenotrettungsboot fährt bei Sturm hinaus, um Menschen zu helfen, die auf dem Meer in Gefahr sind.
+      Es ist so gebaut, dass es sich von selbst wieder aufrichtet, wenn eine Riesenwelle es umwirft.
+      Seine leuchtend orange Farbe sieht man zwischen grauen Wellen gut.
+  ship.fishing_boat:
+    label: Fischerboot
+    summary: Meer · ein großes Netz für Fische
+    info: |
+      Ein Trawler ist ein Fischerboot, das ein großes Netz, das Schleppnetz, durchs Meer zieht.
+      Starke Winden am Heck ziehen das schwere Netz voller Fische an Bord.
+      Möwen folgen Fischerbooten oft und hoffen auf einen Happen.
+  ship.pedal_boat:
+    label: Tretboot
+    summary: See · strampeln wie auf dem Fahrrad
+    info: |
+      Ein Tretboot fährt, wenn man in die Pedale tritt, genau wie beim Fahrrad.
+      Die Pedale drehen ein kleines Schaufelrad, das sich gegen das Wasser stemmt.
+      Im Sommer kann man auf vielen Seen und Teichen Tretboote mieten.
+  ship.houseboat:
+    label: Hausboot
+    summary: Kanal · ein Zuhause auf dem Wasser
+    info: |
+      Ein Hausboot ist ein Zuhause, das auf dem Wasser schwimmt.
+      Es hat eine Küche, Betten und ein Bad, genau wie eine Wohnung.
+      In Amsterdam liegen an vielen Grachten Hausboote.

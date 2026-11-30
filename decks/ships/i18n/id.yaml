@@ -1,6 +1,6 @@
 lang: id
 pivot: false
-title: Kapal dalam Sejarah
+title: Kapal dan Perahu
 cards:
   ship.dugout_canoe:
     label: perahu lesung
@@ -9,13 +9,6 @@ cards:
       Perahu lesung dibuat dengan melubangi sebatang pohon utuh.
       Perahu tertua yang pernah ditemukan adalah perahu lesung dari Belanda, kano Pesse, yang umurnya sekitar 10.000 tahun.
       Panjangnya hanya sekitar 3 meter.
-  ship.raft:
-    label: rakit
-    summary: Batang kayu yang diikat · Kon-Tiki
-    info: |
-      Rakit dibuat dari batang-batang kayu yang diikat menjadi satu, dan tetap mengapung walaupun tersapu ombak.
-      Pada tahun 1947 Thor Heyerdahl berlayar dari Peru menyeberangi Samudra Pasifik dengan rakit kayu balsa bernama Kon-Tiki.
-      Perjalanan itu memakan waktu 101 hari dan berakhir di sebuah terumbu karang di Polinesia.
   ship.reed_boat:
     label: perahu alang-alang
     summary: Zaman kuno sampai sekarang · ikatan alang-alang
@@ -37,20 +30,6 @@ cards:
       Kayak diciptakan oleh suku Inuit dan bangsa-bangsa lain di Arktik.
       Mereka merentangkan kulit anjing laut pada rangka dari kayu atau tulang, dan kata "kayak" berasal dari bahasa mereka.
       Pendayung bisa membalikkan kayak sampai terbalik lalu menegakkannya lagi tanpa keluar dari perahu.
-  ship.egyptian_ship:
-    label: kapal Mesir
-    summary: Mesir Kuno · kapal Sungai Nil
-    info: |
-      Kapal-kapal Mesir berlayar ke hulu Sungai Nil dibantu angin, lalu hanyut kembali ke hilir mengikuti arus.
-      Pada tahun 1954 sebuah kapal kayu utuh yang umurnya sekitar 4.500 tahun ditemukan terkubur di samping Piramida Agung.
-      Kapal itu dibuat untuk firaun Khufu dan panjangnya lebih dari 40 meter.
-  ship.trireme:
-    label: trireme
-    summary: Yunani Kuno · kapal perang berdayung
-    info: |
-      Trireme punya tiga baris dayung, yang satu di atas yang lain, dan sekitar 170 pendayung.
-      Di bagian depan, tepat di bawah permukaan air, ada pelantak dari perunggu untuk menabrak kapal musuh.
-      Trireme Yunani mengalahkan armada Persia yang jauh lebih besar di Salamis pada tahun 480 SM.
   ship.viking_longship:
     label: kapal panjang Viking
     summary: Viking · kapal dayung dan layar
@@ -58,13 +37,6 @@ cards:
       Kapal panjang Viking bisa berlayar di laut lepas dan juga didayung jauh ke hulu sungai yang dangkal.
       Sekitar tahun 1000, Leif Erikson berlayar ke Amerika Utara, kira-kira 500 tahun sebelum Columbus.
       Kapal panjang dibuat dari papan-papan yang saling bertumpuk, sehingga ringan dan lentur di tengah ombak.
-  ship.polynesian_canoe:
-    label: kano pelayaran Polinesia
-    summary: Polinesia · kano berlambung ganda
-    info: |
-      Kano pelayaran punya dua lambung yang disatukan oleh sebuah geladak, jadi tidak terbalik di ombak besar.
-      Orang Polinesia memakainya untuk menghuni pulau-pulau di seluruh Pasifik, termasuk Hawaii dan Selandia Baru.
-      Pada tahun 1976 kano Hōkūleʻa berlayar dari Hawaii ke Tahiti dan menemukan jalan hanya dengan bintang dan ombak.
   ship.junk:
     label: jung
     summary: Tiongkok · kapal berlayar seperti kipas
@@ -72,34 +44,6 @@ cards:
       Layar jung diperkuat dengan bilah-bilah bambu, jadi bisa dilipat seperti kipas.
       Para pembuat kapal Tiongkok membagi lambung kapal menjadi ruang-ruang kedap air, jadi kebocoran di satu ruang tidak menenggelamkan kapal.
       Pada awal tahun 1400-an Laksamana Cheng Ho memimpin armada jung yang sangat besar sampai ke Afrika.
-  ship.dhow:
-    label: dau
-    summary: Arab · kapal berlayar segitiga
-    info: |
-      Dau punya layar segitiga yang besar sehingga bisa berlayar dengan baik melawan angin.
-      Pelaut Arab memanfaatkan angin muson, yang arahnya berganti mengikuti musim, untuk berlayar ke India dan Afrika Timur lalu kembali lagi.
-      Dau kayu masih dibuat dengan tangan di sekitar Laut Arab.
-  ship.cog:
-    label: kog
-    summary: Abad Pertengahan · kapal dagang
-    info: |
-      Kog punya satu tiang, satu layar persegi yang besar, dan perut yang lebar dan bundar untuk mengangkut muatan.
-      Kog adalah kapal utama Liga Hanseatik, sekelompok kota dagang di sekitar Laut Baltik dan Laut Utara.
-      Pada tahun 1962 sebuah kog dari tahun 1380 ditemukan di lumpur sebuah sungai di Bremen, Jerman.
-  ship.caravel:
-    label: karavel
-    summary: Zaman Penjelajahan · kapal penjelajah kecil
-    info: |
-      Karavel itu kecil dan ringan, dan layar segitiganya membuatnya bisa berlayar dekat dengan arah angin.
-      Para penjelajah Portugis berlayar dengan karavel menyusuri pantai Afrika, dan Bartolomeu Dias mengitari ujung selatannya pada tahun 1488.
-      Dua dari tiga kapal Columbus, Niña dan Pinta, adalah karavel.
-  ship.carrack:
-    label: karak
-    summary: Zaman Penjelajahan · kapal samudra yang besar
-    info: |
-      Karak adalah kapal besar dengan kastel tinggi di depan dan belakang, serta ruang untuk bekal makanan dalam pelayaran panjang.
-      Columbus berlayar ke Amerika pada tahun 1492 dengan sebuah karak, Santa María.
-      Karak lainnya, Victoria, adalah kapal pertama yang berlayar mengelilingi seluruh dunia, dari tahun 1519 sampai 1522.
   ship.ship_of_the_line:
     label: kapal barisan
     summary: Zaman Layar · kapal perang besar
@@ -114,13 +58,6 @@ cards:
       Kliper adalah kapal layar ramping yang dibuat untuk kecepatan, dengan layar yang sangat banyak seperti gumpalan awan.
       Kliper-kliper berlomba membawa teh dari Tiongkok dan wol dari Australia ke Inggris.
       Kliper Cutty Sark, yang diluncurkan pada tahun 1869, masih berdiri di Greenwich, London.
-  ship.schooner:
-    label: sekunar
-    summary: Kapal layar · layar membentang dari depan ke belakang
-    info: |
-      Layar sekunar membentang dari depan ke belakang, jadi awak yang sedikit pun bisa mengendalikannya.
-      Pada tahun 1851 sekunar America memenangi lomba mengelilingi Pulau Wight di Inggris.
-      Pialanya dinamai sesuai nama kapal itu: America's Cup, hadiah tertua dalam olahraga internasional.
   ship.gondola:
     label: gondola
     summary: Venesia · perahu kanal
@@ -212,3 +149,66 @@ cards:
       Kapal tunda itu kecil, tetapi mesinnya sangat kuat.
       Kapal tunda mendorong dan menarik kapal-kapal raksasa masuk ke dan keluar dari pelabuhan, tempat kapal besar sulit bermanuver.
       Ban-ban bekas sering digantung di sisinya sebagai bantalan.
+  ship.rowing_eight:
+    label: perahu dayung delapan
+    summary: Olahraga · delapan pendayung dan seorang juru mudi
+    info: |
+      Perahu dayung delapan adalah perahu balap untuk delapan pendayung, masing-masing menarik satu dayung panjang.
+      Orang kesembilan, si juru mudi, duduk di belakang, mengemudikan perahu, dan meneriakkan irama.
+      Para pendayung duduk menghadap ke belakang, jadi hanya juru mudi yang bisa melihat ke mana mereka pergi.
+  ship.water_scooter:
+    label: skuter air
+    summary: Olahraga · sepeda motor untuk di air
+    info: |
+      Skuter air itu seperti sepeda motor untuk di air: pengendaranya duduk di atasnya dan mengemudikannya dengan setang.
+      Skuter air tidak punya baling-baling yang mencuat. Ia menyedot air lalu menyemburkannya dari belakang dalam pancaran yang kuat.
+      Pancaran itulah yang mendorongnya maju, sama seperti balon yang kempis melesat terbang.
+  ship.catamaran:
+    label: katamaran
+    summary: Berlayar · dua lambung berdampingan
+    info: |
+      Katamaran punya dua lambung ramping yang berdampingan, disambungkan oleh sebuah dek.
+      Karena berdiri di atas dua lambung, katamaran sangat stabil dan hampir tidak miring tertiup angin.
+      Namanya berasal dari bahasa Tamil, bahasa di India bagian selatan, dan artinya "kayu-kayu yang diikat".
+  ship.windsurf:
+    label: papan selancar angin
+    summary: Olahraga · papan selancar berlayar
+    info: |
+      Papan selancar angin adalah papan selancar dengan layar di atasnya.
+      Tiangnya berdiri di atas sambungan yang bisa menekuk ke segala arah, jadi peselancar mengemudi dengan memiringkan layar.
+      Selancar angin sudah menjadi cabang olahraga Olimpiade sejak tahun 1984.
+  ship.fireboat:
+    label: kapal pemadam kebakaran
+    summary: Pelabuhan · mobil pemadam yang mengapung
+    info: |
+      Kapal pemadam kebakaran memadamkan api di kapal, dermaga, dan bangunan di dekat air.
+      Pompanya menyedot air langsung dari laut atau sungai, jadi airnya tidak pernah habis.
+      Meriam airnya bisa menyemburkan pancaran air tinggi ke udara.
+  ship.lifeboat:
+    label: kapal penyelamat
+    summary: Penyelamatan · berangkat saat yang lain pulang
+    info: |
+      Kapal penyelamat berangkat di tengah badai untuk menolong orang yang dalam bahaya di laut.
+      Kapal ini dibuat sedemikian rupa sehingga jika ombak raksasa membaliknya, ia akan tegak kembali dengan sendirinya.
+      Warnanya yang oranye terang mudah terlihat di antara ombak yang kelabu.
+  ship.fishing_boat:
+    label: kapal nelayan
+    summary: Laut · jaring besar untuk ikan
+    info: |
+      Kapal pukat adalah kapal penangkap ikan yang menyeret jaring besar, yang disebut pukat, mengarungi laut.
+      Derek-derek kuat di bagian belakang menarik jaring berat penuh ikan ke atas kapal.
+      Burung camar sering mengikuti kapal nelayan, berharap mendapat camilan.
+  ship.pedal_boat:
+    label: sepeda air
+    summary: Danau · dikayuh seperti sepeda
+    info: |
+      Sepeda air bergerak kalau pedalnya dikayuh, persis seperti sepeda.
+      Pedalnya memutar roda dayung kecil yang mendorong air.
+      Saat musim panas, sepeda air bisa disewa di banyak danau dan kolam.
+  ship.houseboat:
+    label: rumah perahu
+    summary: Kanal · rumah di atas air
+    info: |
+      Rumah perahu adalah rumah yang mengapung di atas air.
+      Di dalamnya ada dapur, tempat tidur, dan kamar mandi, persis seperti apartemen.
+      Di Amsterdam, rumah-rumah perahu berjajar di sepanjang banyak kanal.

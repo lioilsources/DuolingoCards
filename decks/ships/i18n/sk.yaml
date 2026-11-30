@@ -1,6 +1,6 @@
 lang: sk
 pivot: false
-title: Lode v dejinách
+title: Lode a člny
 cards:
   ship.dugout_canoe:
     label: monoxyl
@@ -9,13 +9,6 @@ cards:
       Monoxyl sa vyrába tak, že sa vydlabe jediný kmeň stromu.
       Najstarší čln, aký sa kedy našiel, je monoxyl z Holandska, čln z Pesse, starý asi 10 000 rokov.
       Je dlhý iba asi 3 metre.
-  ship.raft:
-    label: plť
-    summary: Zviazané kmene · Kon-Tiki
-    info: |
-      Plť je zo zviazaných kmeňov a pláva, aj keď sa cez ňu prelievajú vlny.
-      V roku 1947 sa Thor Heyerdahl plavil na balzovej plti Kon-Tiki z Peru cez Tichý oceán.
-      Cesta trvala 101 dní a skončila na koralovom útese v Polynézii.
   ship.reed_boat:
     label: trstinový čln
     summary: Od staroveku po dnešok · zväzky trstiny
@@ -37,20 +30,6 @@ cards:
       Kajak vynašli Inuiti a ďalšie národy Arktídy.
       Na rám z dreva alebo kostí napínali tuleniu kožu a slovo „kajak“ pochádza z ich jazyka.
       Kajakár dokáže kajak prevrátiť hore dnom a zase späť bez toho, aby z neho vystúpil.
-  ship.egyptian_ship:
-    label: egyptská loď
-    summary: Staroveký Egypt · loď na Níle
-    info: |
-      Egyptské lode sa plavili proti prúdu Nílu s vetrom a späť sa nechali niesť prúdom.
-      V roku 1954 našli vedľa Veľkej pyramídy zakopanú celú drevenú loď starú asi 4 500 rokov.
-      Postavili ju pre faraóna Chufua a je dlhá viac ako 40 metrov.
-  ship.trireme:
-    label: triéra
-    summary: Staroveké Grécko · vojnová loď s veslami
-    info: |
-      Triéra mala tri rady vesiel nad sebou a asi 170 veslárov.
-      Vpredu, tesne pod vodou, mala bronzové baranidlo na narážanie do nepriateľských lodí.
-      Grécke triéry porazili oveľa väčšie perzské loďstvo pri Salamíne v roku 480 pred n. l.
   ship.viking_longship:
     label: vikingská loď
     summary: Vikingovia · loď na veslovanie aj plachtenie
@@ -58,13 +37,6 @@ cards:
       Vikingská loď sa dokázala plaviť na šírom mori a na veslách aj ďaleko proti prúdu plytkých riek.
       Okolo roku 1000 sa Leif Eriksson doplavil do Severnej Ameriky, asi 500 rokov pred Kolumbom.
       Vikingské lode sa stavali z prekrývajúcich sa dosiek, vďaka čomu boli ľahké a na vlnách pružné.
-  ship.polynesian_canoe:
-    label: polynézske dvojité kanoe
-    summary: Polynézia · kanoe s dvoma trupmi
-    info: |
-      Polynézske dvojité kanoe má dva trupy spojené palubou, preto sa na veľkých vlnách neprevráti.
-      Polynézania sa na nich plavili a osídlili ostrovy v celom Tichomorí, aj Havaj a Nový Zéland.
-      V roku 1976 sa kanoe Hōkūleʻa doplavilo z Havaja na Tahiti a cestu hľadalo iba podľa hviezd a vĺn.
   ship.junk:
     label: džunka
     summary: Čína · loď s plachtami ako vejár
@@ -72,34 +44,6 @@ cards:
       Plachty džunky sú vystužené bambusovými latkami, takže sa skladajú ako vejár.
       Čínski staviteľia lodí rozdeľovali trup na vodotesné komory, takže diera v jednej komore loď nepotopila.
       Začiatkom 15. storočia viedol admirál Čeng Che obrovské flotily džuniek až do Afriky.
-  ship.dhow:
-    label: dau
-    summary: Arábia · loď s trojuholníkovou plachtou
-    info: |
-      Dau má veľkú trojuholníkovú plachtu, vďaka ktorej sa dobre plaví proti vetru.
-      Arabskí námorníci využívali monzúny, vetry, ktoré menia smer podľa ročného obdobia, aby sa plavili do Indie a východnej Afriky a späť.
-      Drevené dau sa okolo Arabského mora dodnes stavajú ručne.
-  ship.cog:
-    label: koga
-    summary: Stredovek · obchodná loď
-    info: |
-      Koga mala jeden sťažeň, jednu veľkú štvorcovú plachtu a široké, oblé brucho na náklad.
-      Bola hlavnou loďou Hanzy, spolku obchodných miest okolo Baltského a Severného mora.
-      V roku 1962 našli v bahne rieky v nemeckých Brémach kogu z roku 1380.
-  ship.caravel:
-    label: karavela
-    summary: Zámorské objavy · malá prieskumná loď
-    info: |
-      Karavela bola malá a ľahká a jej trojuholníkové plachty jej umožňovali plaviť sa ostro proti vetru.
-      Portugalskí moreplavci sa na karavelách plavili popri pobreží Afriky a Bartolomeu Dias oboplával jej južný cíp v roku 1488.
-      Dve z troch Kolumbových lodí, Niña a Pinta, boli karavely.
-  ship.carrack:
-    label: karaka
-    summary: Zámorské objavy · veľká zaoceánska loď
-    info: |
-      Karaka bola veľká loď s vysokými kaštieľmi vpredu a vzadu a s miestom na jedlo na dlhé plavby.
-      Kolumbus sa v roku 1492 plavil do Ameriky na karake Santa María.
-      Iná karaka, Victoria, bola prvá loď, ktorá oboplávala celý svet, v rokoch 1519 až 1522.
   ship.ship_of_the_line:
     label: radová loď
     summary: Éra plachetníc · veľká vojnová loď
@@ -114,13 +58,6 @@ cards:
       Klipre boli štíhle plachetnice postavené na rýchlosť, s obrovskými oblakmi plachiet.
       Pretekali sa, ktorá skôr dovezie do Británie čaj z Číny a vlnu z Austrálie.
       Kliper Cutty Sark, spustený na vodu v roku 1869, dodnes stojí v londýnskom Greenwichi.
-  ship.schooner:
-    label: škuner
-    summary: Plachetnica · plachty spredu dozadu
-    info: |
-      Plachty škunera sú natiahnuté spredu dozadu, takže ich zvládne aj malá posádka.
-      V roku 1851 vyhral škuner America preteky okolo ostrova Wight v Anglicku.
-      Trofej dostala meno po ňom: Americký pohár je najstaršia cena v medzinárodnom športe.
   ship.gondola:
     label: gondola
     summary: Benátky · čln na kanáloch
@@ -212,3 +149,66 @@ cards:
       Remorkér je malý, ale má veľmi silný motor.
       Remorkéry tlačia a ťahajú obrovské lode do prístavov a z nich, kde veľké lode nevedia dobre manévrovať.
       Na bokoch im často visia staré pneumatiky ako nárazníky.
+  ship.rowing_eight:
+    label: osemka
+    summary: Šport · osem veslárov a kormidelník
+    info: |
+      Osemka je pretekárska loď pre ôsmich veslárov a každý z nich ťahá jedno dlhé veslo.
+      Deviaty člen posádky, kormidelník, sedí vzadu, riadi loď a udáva rytmus.
+      Veslári sedia chrbtom k smeru jazdy, takže dopredu vidí iba kormidelník.
+  ship.water_scooter:
+    label: vodný skúter
+    summary: Šport · motorka na vodu
+    info: |
+      Vodný skúter je ako motorka na vodu: sedí sa na ňom a riadi sa riadidlami.
+      Nemá zvonka žiadnu vrtuľu. Nasáva vodu a vystrekuje ju dozadu silným prúdom.
+      Ten prúd ho ženie dopredu, podobne ako odletí balónik, z ktorého uniká vzduch.
+  ship.catamaran:
+    label: katamarán
+    summary: Plachtenie · dva trupy vedľa seba
+    info: |
+      Katamarán má dva štíhle trupy vedľa seba, spojené palubou.
+      Vďaka dvom trupom je veľmi stabilný a vo vetre sa takmer nenakláňa.
+      Jeho meno pochádza z tamilčiny, jazyka z juhu Indie, a znamená „zviazané kmene“.
+  ship.windsurf:
+    label: windsurf
+    summary: Šport · surfovacia doska s plachtou
+    info: |
+      Windsurf je surfovacia doska s plachtou.
+      Sťažeň stojí na kĺbe, ktorý sa ohýba na všetky strany, a surfista riadi nakláňaním plachty.
+      Windsurfing je olympijským športom od roku 1984.
+  ship.fireboat:
+    label: hasičská loď
+    summary: Prístav · plávajúce hasičské auto
+    info: |
+      Hasičská loď hasí požiare na lodiach, móloch a budovách pri vode.
+      Jej čerpadlá nasávajú vodu priamo z mora alebo z rieky, takže jej voda nikdy nedôjde.
+      Jej vodné delá dokážu striekať prúdy vysoko do vzduchu.
+  ship.lifeboat:
+    label: záchranný čln
+    summary: Záchrana · vypláva, keď sa ostatní vracajú
+    info: |
+      Záchranný čln vypláva aj v búrke, aby pomohol ľuďom v nebezpečenstve na mori.
+      Je postavený tak, že keď ho obrovská vlna prevráti, sám sa zase postaví.
+      Jeho jasne oranžová farba je medzi sivými vlnami dobre viditeľná.
+  ship.fishing_boat:
+    label: rybárska loď
+    summary: More · veľká sieť na ryby
+    info: |
+      Trawler je rybárska loď, ktorá ťahá morom veľkú sieť nazývanú vlečná sieť.
+      Silné navijaky vzadu vytiahnu ťažkú sieť plnú rýb na palubu.
+      Za rybárskymi loďami často letia čajky a dúfajú, že sa im ujde nejaká maškrta.
+  ship.pedal_boat:
+    label: vodný bicykel
+    summary: Jazero · šliape sa ako na bicykli
+    info: |
+      Vodný bicykel sa rozbehne, keď šliapeš do pedálov, úplne ako na bicykli.
+      Pedále točia malé lopatkové koleso, ktoré sa opiera o vodu.
+      V lete si vodný bicykel môžeš požičať na mnohých jazerách a rybníkoch.
+  ship.houseboat:
+    label: hausbót
+    summary: Kanál · domov na vode
+    info: |
+      Hausbót je domov, ktorý pláva na vode.
+      Má kuchyňu, postele aj kúpeľňu, úplne ako byt.
+      V Amsterdame stoja hausbóty pozdĺž mnohých kanálov.

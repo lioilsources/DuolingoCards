@@ -1,6 +1,6 @@
 lang: en
 pivot: true
-title: Ships in History
+title: Ships and Boats
 cards:
   ship.dugout_canoe:
     label: dugout canoe
@@ -9,13 +9,6 @@ cards:
       A dugout canoe is made by hollowing out a single tree trunk.
       The oldest boat ever found is a dugout from the Netherlands, the Pesse canoe, about 10,000 years old.
       It is only about 3 metres long.
-  ship.raft:
-    label: raft
-    summary: Logs tied together · the Kon-Tiki
-    info: |
-      A raft is made of logs tied together, and it keeps floating even when waves wash over it.
-      In 1947 Thor Heyerdahl sailed the balsa raft Kon-Tiki from Peru across the Pacific Ocean.
-      The trip took 101 days and ended on a coral reef in Polynesia.
   ship.reed_boat:
     label: reed boat
     summary: Ancient times to today · bundles of reeds
@@ -37,20 +30,6 @@ cards:
       The kayak was invented by the Inuit and other peoples of the Arctic.
       They stretched sealskin over a frame of wood or bone, and the word "kayak" comes from their language.
       A paddler can roll a kayak upside down and back up again without getting out.
-  ship.egyptian_ship:
-    label: Egyptian ship
-    summary: Ancient Egypt · ship of the Nile
-    info: |
-      Egyptian ships sailed up the Nile with the wind and floated back down with the current.
-      In 1954 a whole wooden ship about 4,500 years old was found buried next to the Great Pyramid.
-      It was built for the pharaoh Khufu and is more than 40 metres long.
-  ship.trireme:
-    label: trireme
-    summary: Ancient Greece · warship with oars
-    info: |
-      A trireme had three rows of oars, one above the other, and about 170 rowers.
-      At the front, just under the water, it had a bronze ram for crashing into enemy ships.
-      Greek triremes beat a much larger Persian fleet at Salamis in 480 BC.
   ship.viking_longship:
     label: Viking longship
     summary: Vikings · rowing and sailing ship
@@ -58,13 +37,6 @@ cards:
       A Viking longship could sail on the open sea and also row far up shallow rivers.
       Around the year 1000, Leif Erikson sailed to North America, about 500 years before Columbus.
       Longships were built of overlapping planks, which made them light and flexible in the waves.
-  ship.polynesian_canoe:
-    label: voyaging canoe
-    summary: Polynesia · double-hulled canoe
-    info: |
-      A voyaging canoe has two hulls joined by a deck, so it does not tip over in big waves.
-      Polynesians used them to settle islands all over the Pacific, including Hawaii and New Zealand.
-      In 1976 the canoe Hōkūleʻa sailed from Hawaii to Tahiti, finding the way by the stars and waves alone.
   ship.junk:
     label: junk
     summary: China · ship with fan-like sails
@@ -72,34 +44,6 @@ cards:
       The sails of a junk are stiffened with bamboo strips, so they fold up like a fan.
       Chinese shipbuilders split the hull into watertight rooms, so a leak in one room did not sink the ship.
       In the early 1400s Admiral Zheng He led huge fleets of junks as far as Africa.
-  ship.dhow:
-    label: dhow
-    summary: Arabia · ship with a triangular sail
-    info: |
-      A dhow has a big triangular sail that lets it sail well against the wind.
-      Arab sailors used the monsoon winds, which change direction with the seasons, to sail to India and East Africa and back.
-      Wooden dhows are still built by hand around the Arabian Sea.
-  ship.cog:
-    label: cog
-    summary: Middle Ages · merchant ship
-    info: |
-      A cog had one mast, one big square sail and a wide round belly for carrying cargo.
-      It was the main ship of the Hanseatic League, a group of trading towns around the Baltic and North Sea.
-      In 1962 a cog from the year 1380 was found in the mud of a river in Bremen, Germany.
-  ship.caravel:
-    label: caravel
-    summary: Age of Discovery · small explorer ship
-    info: |
-      A caravel was small and light, and its triangular sails let it sail close to the wind.
-      Portuguese explorers sailed caravels along the coast of Africa, and Bartolomeu Dias rounded its southern tip in 1488.
-      Two of Columbus's three ships, the Niña and the Pinta, were caravels.
-  ship.carrack:
-    label: carrack
-    summary: Age of Discovery · big ocean ship
-    info: |
-      A carrack was a big ship with tall castles at the front and back and room for food for long voyages.
-      Columbus sailed to America in 1492 on a carrack, the Santa María.
-      Another carrack, the Victoria, was the first ship to sail all the way around the world, from 1519 to 1522.
   ship.ship_of_the_line:
     label: ship of the line
     summary: Age of Sail · great warship
@@ -114,13 +58,6 @@ cards:
       Clippers were slim sailing ships built for speed, with huge clouds of sails.
       They raced to bring tea from China and wool from Australia to Britain.
       The clipper Cutty Sark, launched in 1869, still stands in Greenwich, London.
-  ship.schooner:
-    label: schooner
-    summary: Sailing ship · sails running front to back
-    info: |
-      A schooner's sails run from front to back, so a small crew can handle them.
-      In 1851 the schooner America won a race around the Isle of Wight in England.
-      The trophy was named after her: the America's Cup, the oldest prize in international sport.
   ship.gondola:
     label: gondola
     summary: Venice · boat of the canals
@@ -212,3 +149,66 @@ cards:
       A tugboat is small, but it has a very powerful engine.
       Tugboats push and pull huge ships into and out of harbours, where big ships cannot steer well.
       Old tyres often hang on their sides as bumpers.
+  ship.rowing_eight:
+    label: rowing eight
+    summary: Sport · eight rowers and a cox
+    info: |
+      A rowing eight is a racing boat for eight rowers, each pulling one long oar.
+      A ninth person, the cox, sits at the back, steers and calls out the rhythm.
+      The rowers sit facing backwards, so only the cox can see where they are going.
+  ship.water_scooter:
+    label: water scooter
+    summary: Sport · a motorbike for the water
+    info: |
+      A water scooter is like a motorbike for the water: you sit on it and steer with handlebars.
+      It has no propeller sticking out. It sucks in water and shoots it out of the back in a strong jet.
+      That jet pushes it forward, the same way a deflating balloon whooshes away.
+  ship.catamaran:
+    label: catamaran
+    summary: Sailing · two hulls side by side
+    info: |
+      A catamaran has two slim hulls side by side, joined by a deck.
+      Standing on two hulls makes it very steady, so it hardly leans over in the wind.
+      Its name comes from Tamil, a language of southern India, and means "tied logs".
+  ship.windsurf:
+    label: windsurf board
+    summary: Sport · a surfboard with a sail
+    info: |
+      A windsurf board is a surfboard with a sail on top.
+      The mast sits on a joint that bends in every direction, so the surfer steers by tilting the sail.
+      Windsurfing has been an Olympic sport since 1984.
+  ship.fireboat:
+    label: fireboat
+    summary: Harbour · a fire engine that floats
+    info: |
+      A fireboat fights fires on ships, piers and buildings near the water.
+      Its pumps suck water straight out of the sea or river, so it never runs out of water.
+      Its water cannons can shoot jets high into the air.
+  ship.lifeboat:
+    label: lifeboat
+    summary: Rescue · goes out when others come in
+    info: |
+      A rescue lifeboat heads out in storms to help people in danger at sea.
+      It is built so that if a huge wave turns it over, it rolls back upright by itself.
+      Its bright orange colour is easy to spot among grey waves.
+  ship.fishing_boat:
+    label: fishing boat
+    summary: Sea · a big net for fish
+    info: |
+      A trawler is a fishing boat that drags a big net, called a trawl, through the sea.
+      Strong winches at the back haul the heavy net full of fish on board.
+      Seagulls often follow fishing boats, hoping for a snack.
+  ship.pedal_boat:
+    label: pedal boat
+    summary: Lake · pedal it like a bike
+    info: |
+      A pedal boat moves when you pedal, just like on a bicycle.
+      The pedals turn a small paddle wheel that pushes against the water.
+      In summer you can rent pedal boats on many lakes and ponds.
+  ship.houseboat:
+    label: houseboat
+    summary: Canal · a home on the water
+    info: |
+      A houseboat is a home that floats on the water.
+      It has a kitchen, beds and a bathroom, just like a flat.
+      In Amsterdam, houseboats line many of the canals.

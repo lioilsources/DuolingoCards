@@ -1,6 +1,6 @@
 lang: pt-BR
 pivot: false
-title: Navios na história
+title: Navios e barcos
 cards:
   ship.dugout_canoe:
     label: canoa escavada
@@ -9,13 +9,6 @@ cards:
       A canoa escavada é feita escavando por dentro um único tronco de árvore.
       O barco mais antigo já encontrado é uma canoa escavada da Holanda, a canoa de Pesse, com cerca de 10.000 anos.
       Ela tem só uns 3 metros de comprimento.
-  ship.raft:
-    label: jangada
-    summary: Troncos amarrados · a Kon-Tiki
-    info: |
-      A jangada é feita de troncos amarrados juntos e continua boiando mesmo quando as ondas passam por cima dela.
-      Em 1947, Thor Heyerdahl saiu do Peru e atravessou o oceano Pacífico na jangada de pau-de-balsa Kon-Tiki.
-      A viagem durou 101 dias e terminou num recife de coral na Polinésia.
   ship.reed_boat:
     label: barco de junco
     summary: Da Antiguidade até hoje · feixes de junco
@@ -37,20 +30,6 @@ cards:
       O caiaque foi inventado pelos inuítes e por outros povos do Ártico.
       Eles esticavam pele de foca sobre uma armação de madeira ou de osso, e a palavra "caiaque" vem da língua deles.
       Quem rema consegue virar o caiaque de cabeça para baixo e desvirá-lo de novo sem sair dele.
-  ship.egyptian_ship:
-    label: navio egípcio
-    summary: Antigo Egito · navio do Nilo
-    info: |
-      Os navios egípcios subiam o Nilo com a ajuda do vento e desciam boiando com a correnteza.
-      Em 1954, encontraram um navio de madeira inteiro, de cerca de 4.500 anos, enterrado ao lado da Grande Pirâmide.
-      Ele foi construído para o faraó Quéops e tem mais de 40 metros de comprimento.
-  ship.trireme:
-    label: trirreme
-    summary: Grécia antiga · navio de guerra a remo
-    info: |
-      A trirreme tinha três fileiras de remos, uma em cima da outra, e cerca de 170 remadores.
-      Na frente, logo abaixo da água, ela tinha um esporão de bronze para bater nos navios inimigos.
-      As trirremes gregas venceram uma frota persa muito maior em Salamina, em 480 a.C.
   ship.viking_longship:
     label: drakkar
     summary: Vikings · navio a remo e a vela
@@ -58,13 +37,6 @@ cards:
       O drakkar viking conseguia navegar em mar aberto e também subir, a remo, rios rasos até bem longe.
       Por volta do ano 1000, Leif Erikson navegou até a América do Norte, cerca de 500 anos antes de Colombo.
       Os drakkars eram feitos de tábuas sobrepostas, o que os deixava leves e flexíveis nas ondas.
-  ship.polynesian_canoe:
-    label: canoa polinésia
-    summary: Polinésia · canoa de dois cascos
-    info: |
-      A canoa polinésia de viagem tem dois cascos unidos por um convés, por isso não vira nas ondas grandes.
-      Os polinésios usaram essas canoas para povoar ilhas em todo o Pacífico, incluindo o Havaí e a Nova Zelândia.
-      Em 1976, a canoa Hōkūleʻa navegou do Havaí até o Taiti, encontrando o caminho só pelas estrelas e pelas ondas.
   ship.junk:
     label: junco chinês
     summary: China · navio com velas em leque
@@ -72,34 +44,6 @@ cards:
       As velas de um junco são reforçadas com tiras de bambu, por isso se dobram como um leque.
       Os construtores chineses dividiam o casco em compartimentos estanques, assim um vazamento num deles não afundava o navio.
       No começo do século XV, o almirante Zheng He comandou enormes frotas de juncos até a África.
-  ship.dhow:
-    label: dau
-    summary: Arábia · navio com vela triangular
-    info: |
-      O dau tem uma grande vela triangular que o ajuda a navegar bem contra o vento.
-      Os marinheiros árabes aproveitavam as monções, ventos que mudam de direção com as estações do ano, para ir até a Índia e a África Oriental e voltar.
-      Daus de madeira ainda são construídos à mão em volta do mar da Arábia.
-  ship.cog:
-    label: coca
-    summary: Idade Média · navio mercante
-    info: |
-      A coca tinha um mastro, uma grande vela quadrada e uma barriga larga e redonda para levar carga.
-      Ela era o principal navio da Liga Hanseática, um grupo de cidades comerciais em volta do mar Báltico e do mar do Norte.
-      Em 1962, uma coca do ano 1380 foi encontrada na lama de um rio em Bremen, na Alemanha.
-  ship.caravel:
-    label: caravela
-    summary: Era dos Descobrimentos · pequeno navio explorador
-    info: |
-      A caravela era pequena e leve, e suas velas triangulares a deixavam navegar bem perto da direção do vento.
-      Os exploradores portugueses navegaram em caravelas pela costa da África, e Bartolomeu Dias contornou a ponta sul do continente em 1488.
-      Dois dos três navios de Colombo, a Niña e a Pinta, eram caravelas.
-  ship.carrack:
-    label: nau
-    summary: Era dos Descobrimentos · grande navio oceânico
-    info: |
-      A nau era um navio grande, com castelos altos na frente e atrás e espaço para comida em viagens longas.
-      Colombo navegou até a América em 1492 numa nau, a Santa María.
-      Outra nau, a Victoria, foi o primeiro navio a dar a volta ao mundo inteiro, de 1519 a 1522.
   ship.ship_of_the_line:
     label: nau de linha
     summary: Era da Vela · grande navio de guerra
@@ -114,13 +58,6 @@ cards:
       Os clíperes eram veleiros esguios feitos para a velocidade, com enormes nuvens de velas.
       Eles apostavam corrida para levar chá da China e lã da Austrália até a Grã-Bretanha.
       O clíper Cutty Sark, lançado ao mar em 1869, ainda está em Greenwich, em Londres.
-  ship.schooner:
-    label: escuna
-    summary: Veleiro · velas de proa a popa
-    info: |
-      As velas da escuna vão da frente para trás, por isso uma tripulação pequena consegue manejá-las.
-      Em 1851, a escuna America venceu uma regata em volta da Ilha de Wight, na Inglaterra.
-      O troféu ganhou o nome dela: a America's Cup, o prêmio mais antigo do esporte internacional.
   ship.gondola:
     label: gôndola
     summary: Veneza · barco dos canais
@@ -212,3 +149,66 @@ cards:
       O rebocador é pequeno, mas tem um motor muito potente.
       Os rebocadores empurram e puxam navios enormes para dentro e para fora dos portos, onde os navios grandes não conseguem manobrar bem.
       Muitas vezes, pneus velhos ficam pendurados nas laterais deles como para-choques.
+  ship.rowing_eight:
+    label: oito com timoneiro
+    summary: Esporte · oito remadores e um timoneiro
+    info: |
+      O oito é um barco de corrida para oito remadores, e cada um puxa um remo comprido.
+      Uma nona pessoa, o timoneiro, senta lá atrás, conduz o barco e grita o ritmo.
+      Os remadores sentam de costas, então só o timoneiro vê para onde eles estão indo.
+  ship.water_scooter:
+    label: moto aquática
+    summary: Esporte · uma moto para a água
+    info: |
+      A moto aquática é como uma moto para a água: você senta em cima e guia com um guidão.
+      Ela não tem hélice para fora. Ela suga água e a lança pela traseira num jato forte.
+      Esse jato a empurra para a frente, do mesmo jeito que um balão de festa sai voando quando esvazia.
+  ship.catamaran:
+    label: catamarã
+    summary: Vela · dois cascos lado a lado
+    info: |
+      O catamarã tem dois cascos finos, lado a lado, ligados por um convés.
+      Como se apoia em dois cascos, ele é muito firme e quase não se inclina com o vento.
+      O nome vem do tâmil, uma língua do sul da Índia, e quer dizer "troncos amarrados".
+  ship.windsurf:
+    label: prancha de windsurfe
+    summary: Esporte · uma prancha de surfe com vela
+    info: |
+      A prancha de windsurfe é uma prancha de surfe com uma vela em cima.
+      O mastro fica preso numa junta que dobra para todos os lados, então o surfista guia a prancha inclinando a vela.
+      O windsurfe é esporte olímpico desde 1984.
+  ship.fireboat:
+    label: barco de bombeiros
+    summary: Porto · um caminhão de bombeiros que flutua
+    info: |
+      O barco de bombeiros combate incêndios em navios, cais e prédios perto da água.
+      As bombas dele puxam água direto do mar ou do rio, então a água nunca acaba.
+      Os canhões de água dele conseguem lançar jatos bem alto no ar.
+  ship.lifeboat:
+    label: barco salva-vidas
+    summary: Resgate · sai quando os outros voltam
+    info: |
+      O barco salva-vidas sai no meio das tempestades para ajudar pessoas em perigo no mar.
+      Ele é construído para, se uma onda gigante o virar, voltar a ficar de pé sozinho.
+      A cor laranja forte dele é fácil de ver no meio das ondas cinzentas.
+  ship.fishing_boat:
+    label: barco de pesca
+    summary: Mar · uma rede grande para peixes
+    info: |
+      O barco de arrasto é um barco de pesca que puxa uma rede grande, chamada rede de arrasto, pelo mar.
+      Guinchos fortes na traseira puxam para bordo a rede pesada cheia de peixes.
+      As gaivotas muitas vezes seguem os barcos de pesca, esperando ganhar um lanchinho.
+  ship.pedal_boat:
+    label: pedalinho
+    summary: Lago · pedale como numa bicicleta
+    info: |
+      O pedalinho anda quando você pedala, igualzinho a uma bicicleta.
+      Os pedais giram uma pequena roda de pás que empurra a água.
+      No verão, dá para alugar pedalinhos em muitos lagos e lagoas.
+  ship.houseboat:
+    label: casa flutuante
+    summary: Canal · um lar sobre a água
+    info: |
+      A casa flutuante é uma casa que flutua na água.
+      Ela tem cozinha, camas e banheiro, igualzinho a um apartamento.
+      Em Amsterdã, há casas flutuantes ao longo de muitos canais.

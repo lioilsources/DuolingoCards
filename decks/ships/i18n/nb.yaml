@@ -1,6 +1,6 @@
 lang: nb
 pivot: false
-title: Skip gjennom historien
+title: Skip og båter
 cards:
   ship.dugout_canoe:
     label: stokkebåt
@@ -9,13 +9,6 @@ cards:
       En stokkebåt lages ved å hule ut én enkelt trestamme.
       Den eldste båten som noen gang er funnet, er en stokkebåt fra Nederland, Pesse-kanoen, omtrent 10 000 år gammel.
       Den er bare omtrent 3 meter lang.
-  ship.raft:
-    label: flåte
-    summary: Stokker bundet sammen · Kon-Tiki
-    info: |
-      En flåte er laget av stokker som er bundet sammen, og den holder seg flytende selv når bølgene skyller over den.
-      I 1947 seilte Thor Heyerdahl balsaflåten Kon-Tiki fra Peru over Stillehavet.
-      Turen tok 101 dager og endte på et korallrev i Polynesia.
   ship.reed_boat:
     label: sivbåt
     summary: Fra oldtiden til i dag · bunter av siv
@@ -37,20 +30,6 @@ cards:
       Kajakken ble oppfunnet av inuittene og andre folk i Arktis.
       De spente selskinn over en ramme av tre eller bein, og ordet «kajakk» kommer fra språket deres.
       En padler kan rulle kajakken rundt opp ned og opp igjen uten å komme seg ut.
-  ship.egyptian_ship:
-    label: egyptisk skip
-    summary: Oldtidens Egypt · skip på Nilen
-    info: |
-      Egyptiske skip seilte opp Nilen med vinden og fløt ned igjen med strømmen.
-      I 1954 ble et helt treskip, omtrent 4500 år gammelt, funnet begravd ved siden av den store pyramiden.
-      Det ble bygd for faraoen Kheops og er mer enn 40 meter langt.
-  ship.trireme:
-    label: triere
-    summary: Oldtidens Hellas · krigsskip med årer
-    info: |
-      En triere hadde tre rader med årer, den ene over den andre, og omtrent 170 roere.
-      Foran, like under vannet, hadde den en vær av bronse som den kunne ramme fiendens skip med.
-      Greske trierer slo en mye større persisk flåte ved Salamis i 480 f.Kr.
   ship.viking_longship:
     label: vikingskip
     summary: Vikingene · skip for roing og seiling
@@ -58,13 +37,6 @@ cards:
       Et vikingskip kunne seile på åpent hav og også ro langt opp grunne elver.
       Rundt år 1000 seilte Leiv Eiriksson til Nord-Amerika, omtrent 500 år før Columbus.
       Vikingskipene var klinkbygd av planker som lå omlott, og det gjorde dem lette og smidige i bølgene.
-  ship.polynesian_canoe:
-    label: havkano
-    summary: Polynesia · kano med to skrog
-    info: |
-      En polynesisk havkano har to skrog som er bundet sammen med et dekk, så den ikke velter i store bølger.
-      Polynesierne brukte dem til å bosette øyer over hele Stillehavet, også Hawaii og New Zealand.
-      I 1976 seilte kanoen Hōkūleʻa fra Hawaii til Tahiti og fant veien bare ved hjelp av stjernene og bølgene.
   ship.junk:
     label: djunke
     summary: Kina · skip med vifteseil
@@ -72,34 +44,6 @@ cards:
       Seilene på en djunke er avstivet med bambuslister, så de kan foldes sammen som en vifte.
       Kinesiske skipsbyggere delte skroget i vanntette rom, så en lekkasje i ett rom ikke fikk skipet til å synke.
       Tidlig på 1400-tallet ledet admiral Zheng He enorme flåter av djunker helt til Afrika.
-  ship.dhow:
-    label: dhow
-    summary: Arabia · skip med trekantseil
-    info: |
-      En dhow har et stort trekantet seil som gjør at den seiler godt mot vinden.
-      Arabiske sjøfolk brukte monsunvindene, som skifter retning med årstidene, til å seile til India og Øst-Afrika og tilbake.
-      Dhower av tre bygges fortsatt for hånd rundt Arabiahavet.
-  ship.cog:
-    label: kogge
-    summary: Middelalderen · handelsskip
-    info: |
-      En kogge hadde én mast, ett stort råseil og en bred, rund buk for å frakte last.
-      Den var hovedskipet til Hansaforbundet, en gruppe handelsbyer rundt Østersjøen og Nordsjøen.
-      I 1962 ble en kogge fra år 1380 funnet i gjørma i en elv i Bremen i Tyskland.
-  ship.caravel:
-    label: karavell
-    summary: Oppdagelsestiden · lite oppdagelsesskip
-    info: |
-      En karavell var liten og lett, og de trekantede seilene lot den seile høyt mot vinden.
-      Portugisiske oppdagere seilte karaveller langs kysten av Afrika, og Bartolomeu Dias rundet sørspissen i 1488.
-      To av Columbus' tre skip, Niña og Pinta, var karaveller.
-  ship.carrack:
-    label: karakk
-    summary: Oppdagelsestiden · stort havgående skip
-    info: |
-      En karakk var et stort skip med høye kastell foran og bak og plass til mat for lange reiser.
-      Columbus seilte til Amerika i 1492 med en karakk, Santa María.
-      En annen karakk, Victoria, var det første skipet som seilte helt rundt jorda, fra 1519 til 1522.
   ship.ship_of_the_line:
     label: linjeskip
     summary: Seilskutetiden · stort krigsskip
@@ -114,13 +58,6 @@ cards:
       Klippere var slanke seilskip bygd for fart, med enorme skyer av seil.
       De kappseilte for å frakte te fra Kina og ull fra Australia til Storbritannia.
       Klipperen Cutty Sark, sjøsatt i 1869, står fortsatt i Greenwich i London.
-  ship.schooner:
-    label: skonnert
-    summary: Seilskip · seil som går fra forut til akter
-    info: |
-      Seilene på en skonnert går fra forut til akter, så et lite mannskap kan håndtere dem.
-      I 1851 vant skonnerten America en regatta rundt Isle of Wight i England.
-      Pokalen ble oppkalt etter henne: America's Cup, den eldste premien i internasjonal idrett.
   ship.gondola:
     label: gondol
     summary: Venezia · båt på kanalene
@@ -212,3 +149,66 @@ cards:
       En slepebåt er liten, men den har en veldig kraftig motor.
       Slepebåter skyver og drar kjempestore skip inn i og ut av havner, der store skip ikke kan styre så godt.
       Gamle bildekk henger ofte på sidene som fendere.
+  ship.rowing_eight:
+    label: åtter
+    summary: Sport · åtte roere og en styrmann
+    info: |
+      En åtter er en kapprobåt for åtte roere, som hver trekker én lang åre.
+      En niende person, styrmannen, sitter bakerst, styrer og roper ut takten.
+      Roerne sitter med ryggen i fartsretningen, så bare styrmannen ser hvor de skal.
+  ship.water_scooter:
+    label: vannscooter
+    summary: Sport · en motorsykkel for vannet
+    info: |
+      En vannscooter er som en motorsykkel for vannet: du sitter på den og styrer med et styre.
+      Den har ingen propell som stikker ut. Den suger inn vann og spruter det ut bak i en kraftig stråle.
+      Strålen dytter den fremover, på samme måte som en ballong suser av gårde når lufta slipper ut.
+  ship.catamaran:
+    label: katamaran
+    summary: Seiling · to skrog side om side
+    info: |
+      En katamaran har to smale skrog side om side, som er bundet sammen av et dekk.
+      Fordi den står på to skrog, er den veldig stødig og krenger nesten ikke i vinden.
+      Navnet kommer fra tamil, et språk i Sør-India, og betyr «bundne stokker».
+  ship.windsurf:
+    label: seilbrett
+    summary: Sport · et surfebrett med seil
+    info: |
+      Et seilbrett er et surfebrett med et seil på toppen.
+      Masta står på et ledd som kan bøye seg i alle retninger, så surferen styrer ved å vippe seilet.
+      Brettseiling har vært olympisk idrett siden 1984.
+  ship.fireboat:
+    label: brannbåt
+    summary: Havn · en brannbil som flyter
+    info: |
+      En brannbåt slokker brann på skip, kaier og bygninger nær vannet.
+      Pumpene suger vann rett fra sjøen eller elva, så den går aldri tom for vann.
+      Vannkanonene kan sprute stråler høyt opp i lufta.
+  ship.lifeboat:
+    label: redningsbåt
+    summary: Redning · drar ut når andre søker havn
+    info: |
+      En redningsbåt drar ut i storm for å hjelpe folk som er i fare på sjøen.
+      Den er bygd slik at hvis en kjempebølge velter den, reiser den seg opp igjen av seg selv.
+      Den klare oransje fargen er lett å se blant grå bølger.
+  ship.fishing_boat:
+    label: fiskebåt
+    summary: Sjø · et stort nett for fisk
+    info: |
+      En tråler er en fiskebåt som sleper et stort nett, en trål, gjennom sjøen.
+      Sterke vinsjer bak hiver det tunge nettet fullt av fisk om bord.
+      Måker følger ofte etter fiskebåter i håp om litt mat.
+  ship.pedal_boat:
+    label: pedalbåt
+    summary: Innsjø · tråkk som på en sykkel
+    info: |
+      En pedalbåt går fremover når du tråkker, akkurat som på en sykkel.
+      Pedalene driver et lite skovlhjul som skyver mot vannet.
+      Om sommeren kan du leie pedalbåt på mange innsjøer og dammer.
+  ship.houseboat:
+    label: husbåt
+    summary: Kanal · et hjem på vannet
+    info: |
+      En husbåt er et hjem som flyter på vannet.
+      Den har kjøkken, senger og bad, akkurat som en leilighet.
+      I Amsterdam ligger det husbåter langs mange av kanalene.

@@ -1,6 +1,6 @@
 lang: it
 pivot: false
-title: Navi nella storia
+title: Navi e barche
 cards:
   ship.dugout_canoe:
     label: piroga monossile
@@ -9,13 +9,6 @@ cards:
       Una piroga monossile si fa scavando un unico tronco d'albero.
       La barca più antica mai trovata è una piroga dei Paesi Bassi, la canoa di Pesse, vecchia di circa 10.000 anni.
       È lunga solo circa 3 metri.
-  ship.raft:
-    label: zattera
-    summary: Tronchi legati insieme · il Kon-Tiki
-    info: |
-      Una zattera è fatta di tronchi legati insieme, e continua a galleggiare anche quando le onde ci passano sopra.
-      Nel 1947 Thor Heyerdahl navigò dal Perù attraverso l'Oceano Pacifico sul Kon-Tiki, una zattera di balsa.
-      Il viaggio durò 101 giorni e finì su una barriera corallina in Polinesia.
   ship.reed_boat:
     label: barca di giunchi
     summary: Dall'antichità a oggi · fasci di giunchi
@@ -37,20 +30,6 @@ cards:
       Il kayak fu inventato dagli Inuit e da altri popoli dell'Artico.
       Tendevano pelle di foca su un'intelaiatura di legno o di osso, e la parola "kayak" viene dalla loro lingua.
       Chi pagaia può capovolgere il kayak e raddrizzarlo di nuovo senza uscirne.
-  ship.egyptian_ship:
-    label: nave egizia
-    summary: Antico Egitto · nave del Nilo
-    info: |
-      Le navi egizie risalivano il Nilo con il vento e lo ridiscendevano portate dalla corrente.
-      Nel 1954, accanto alla Grande Piramide, fu trovata sepolta un'intera nave di legno di circa 4.500 anni fa.
-      Fu costruita per il faraone Cheope ed è lunga più di 40 metri.
-  ship.trireme:
-    label: trireme
-    summary: Antica Grecia · nave da guerra a remi
-    info: |
-      Una trireme aveva tre file di remi, una sopra l'altra, e circa 170 rematori.
-      Davanti, appena sotto l'acqua, aveva un rostro di bronzo per speronare le navi nemiche.
-      Le triremi greche sconfissero una flotta persiana molto più grande a Salamina, nel 480 a.C.
   ship.viking_longship:
     label: nave vichinga
     summary: Vichinghi · nave a remi e a vela
@@ -58,13 +37,6 @@ cards:
       Una nave vichinga poteva navigare in mare aperto e anche risalire a remi fiumi poco profondi per un lungo tratto.
       Intorno all'anno 1000 Leif Erikson arrivò in Nord America, circa 500 anni prima di Cristoforo Colombo.
       Le navi vichinghe erano fatte di assi sovrapposte, che le rendevano leggere e flessibili tra le onde.
-  ship.polynesian_canoe:
-    label: canoa polinesiana
-    summary: Polinesia · canoa a doppio scafo
-    info: |
-      Una canoa polinesiana ha due scafi uniti da un ponte, così non si rovescia tra le onde grandi.
-      I Polinesiani le usarono per andare a vivere su isole in tutto il Pacifico, comprese le Hawaii e la Nuova Zelanda.
-      Nel 1976 la canoa Hōkūleʻa navigò dalle Hawaii a Tahiti, trovando la strada solo con le stelle e le onde.
   ship.junk:
     label: giunca
     summary: Cina · nave con le vele a ventaglio
@@ -72,34 +44,6 @@ cards:
       Le vele di una giunca sono irrigidite con stecche di bambù, così si ripiegano come un ventaglio.
       I costruttori cinesi dividevano lo scafo in stanze stagne, così una falla in una stanza non faceva affondare la nave.
       All'inizio del Quattrocento l'ammiraglio Zheng He guidò enormi flotte di giunche fino in Africa.
-  ship.dhow:
-    label: dhow
-    summary: Arabia · nave con la vela triangolare
-    info: |
-      Il dhow ha una grande vela triangolare che gli permette di navigare bene controvento.
-      I marinai arabi usavano i monsoni, venti che cambiano direzione con le stagioni, per andare in India e in Africa orientale e tornare.
-      Intorno al Mare Arabico si costruiscono ancora a mano dhow di legno.
-  ship.cog:
-    label: cocca
-    summary: Medioevo · nave mercantile
-    info: |
-      Una cocca aveva un solo albero, una grande vela quadra e una pancia larga e rotonda per portare le merci.
-      Era la nave principale della Lega anseatica, un gruppo di città mercantili intorno al Mar Baltico e al Mare del Nord.
-      Nel 1962 una cocca dell'anno 1380 fu trovata nel fango di un fiume a Brema, in Germania.
-  ship.caravel:
-    label: caravella
-    summary: Età delle scoperte · piccola nave da esplorazione
-    info: |
-      Una caravella era piccola e leggera, e le sue vele triangolari le permettevano di stringere il vento.
-      Gli esploratori portoghesi navigavano sulle caravelle lungo le coste dell'Africa, e Bartolomeu Dias ne doppiò la punta meridionale nel 1488.
-      Due delle tre navi di Colombo, la Niña e la Pinta, erano caravelle.
-  ship.carrack:
-    label: caracca
-    summary: Età delle scoperte · grande nave oceanica
-    info: |
-      Una caracca era una grande nave con alti castelli a prua e a poppa e spazio per il cibo dei lunghi viaggi.
-      Colombo arrivò in America nel 1492 su una caracca, la Santa María.
-      Un'altra caracca, la Victoria, fu la prima nave a fare il giro completo del mondo, dal 1519 al 1522.
   ship.ship_of_the_line:
     label: vascello di linea
     summary: Età della vela · grande nave da guerra
@@ -114,13 +58,6 @@ cards:
       I clipper erano velieri snelli costruiti per la velocità, con enormi nuvole di vele.
       Facevano a gara per portare in Gran Bretagna il tè dalla Cina e la lana dall'Australia.
       Il clipper Cutty Sark, varato nel 1869, si trova ancora a Greenwich, a Londra.
-  ship.schooner:
-    label: goletta
-    summary: Veliero · vele da prua a poppa
-    info: |
-      Le vele di una goletta vanno da prua a poppa, così bastano pochi marinai per manovrarle.
-      Nel 1851 la goletta America vinse una regata intorno all'isola di Wight, in Inghilterra.
-      Il trofeo prese il suo nome: l'America's Cup, il premio più antico dello sport internazionale.
   ship.gondola:
     label: gondola
     summary: Venezia · barca dei canali
@@ -212,3 +149,66 @@ cards:
       Un rimorchiatore è piccolo, ma ha un motore potentissimo.
       I rimorchiatori spingono e tirano navi enormi dentro e fuori dai porti, dove le grandi navi non riescono a manovrare bene.
       Spesso sui fianchi sono appese vecchie gomme d'auto che fanno da paraurti.
+  ship.rowing_eight:
+    label: otto con timoniere
+    summary: Sport · otto rematori e un timoniere
+    info: |
+      L'otto è una barca da corsa per otto rematori, e ognuno tira un lungo remo.
+      Una nona persona, il timoniere, siede dietro, guida la barca e scandisce il ritmo ad alta voce.
+      I rematori siedono rivolti all'indietro, così solo il timoniere vede dove stanno andando.
+  ship.water_scooter:
+    label: moto d'acqua
+    summary: Sport · una moto per l'acqua
+    info: |
+      Una moto d'acqua è come una moto per l'acqua: ci si siede sopra e si guida con il manubrio.
+      Non ha un'elica che sporge. Risucchia l'acqua e la spara fuori dal retro con un getto potente.
+      Quel getto la spinge in avanti, proprio come un palloncino che si sgonfia e schizza via.
+  ship.catamaran:
+    label: catamarano
+    summary: Vela · due scafi uno accanto all'altro
+    info: |
+      Un catamarano ha due scafi sottili uno accanto all'altro, uniti da un ponte.
+      Poggiando su due scafi è molto stabile, e con il vento quasi non si inclina.
+      Il suo nome viene dal tamil, una lingua dell'India del sud, e significa "tronchi legati".
+  ship.windsurf:
+    label: windsurf
+    summary: Sport · una tavola da surf con la vela
+    info: |
+      Il windsurf è una tavola da surf con sopra una vela.
+      L'albero è fissato su un giunto che si piega in tutte le direzioni, così chi va in windsurf sterza inclinando la vela.
+      Il windsurf è uno sport olimpico dal 1984.
+  ship.fireboat:
+    label: battello antincendio
+    summary: Porto · un camion dei pompieri che galleggia
+    info: |
+      Un battello antincendio spegne gli incendi su navi, moli ed edifici vicino all'acqua.
+      Le sue pompe aspirano l'acqua direttamente dal mare o dal fiume, così l'acqua non finisce mai.
+      I suoi cannoni ad acqua possono sparare getti altissimi nell'aria.
+  ship.lifeboat:
+    label: battello di salvataggio
+    summary: Soccorso · esce quando gli altri rientrano
+    info: |
+      Un battello di salvataggio esce in mezzo alle tempeste per aiutare le persone in pericolo in mare.
+      È costruito in modo che, se un'onda gigante lo rovescia, si raddrizza da solo.
+      Il suo colore arancione acceso si vede bene tra le onde grigie.
+  ship.fishing_boat:
+    label: peschereccio
+    summary: Mare · una grande rete per i pesci
+    info: |
+      Un peschereccio a strascico è una barca da pesca che trascina nel mare una grande rete, chiamata rete a strascico.
+      Potenti verricelli sul retro tirano a bordo la rete pesante piena di pesci.
+      Spesso i gabbiani seguono i pescherecci, sperando in uno spuntino.
+  ship.pedal_boat:
+    label: pedalò
+    summary: Lago · si pedala come in bici
+    info: |
+      Il pedalò si muove quando pedali, proprio come in bicicletta.
+      I pedali fanno girare una piccola ruota a pale che spinge contro l'acqua.
+      D'estate si possono noleggiare i pedalò su tanti laghi e laghetti.
+  ship.houseboat:
+    label: casa galleggiante
+    summary: Canale · una casa sull'acqua
+    info: |
+      Una casa galleggiante è un'abitazione che sta a galla sull'acqua.
+      Ha una cucina, i letti e un bagno, proprio come un appartamento.
+      Ad Amsterdam molti canali sono costeggiati da case galleggianti.

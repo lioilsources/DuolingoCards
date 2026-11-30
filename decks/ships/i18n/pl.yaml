@@ -1,6 +1,6 @@
 lang: pl
 pivot: false
-title: Statki w historii
+title: Statki i łodzie
 cards:
   ship.dugout_canoe:
     label: dłubanka
@@ -9,13 +9,6 @@ cards:
       Dłubankę robi się, wydrążając jeden pień drzewa.
       Najstarsza łódź, jaką kiedykolwiek znaleziono, to dłubanka z Holandii, łódź z Pesse, licząca około 10 000 lat.
       Ma tylko około 3 metrów długości.
-  ship.raft:
-    label: tratwa
-    summary: Związane pnie · Kon-Tiki
-    info: |
-      Tratwa jest zrobiona z pni związanych razem i utrzymuje się na wodzie nawet wtedy, gdy przelewają się przez nią fale.
-      W 1947 roku Thor Heyerdahl przepłynął z Peru przez Ocean Spokojny na balsowej tratwie Kon-Tiki.
-      Podróż trwała 101 dni i skończyła się na rafie koralowej w Polinezji.
   ship.reed_boat:
     label: łódź z trzciny
     summary: Od starożytności do dziś · wiązki trzciny
@@ -37,20 +30,6 @@ cards:
       Kajak wymyślili Inuici i inne ludy Arktyki.
       Naciągali foczą skórę na szkielet z drewna albo kości, a słowo „kajak” pochodzi z ich języka.
       Kajakarz potrafi obrócić kajak do góry dnem i z powrotem, nie wysiadając z niego.
-  ship.egyptian_ship:
-    label: statek egipski
-    summary: Starożytny Egipt · statek na Nilu
-    info: |
-      Egipskie statki płynęły w górę Nilu z wiatrem, a z powrotem spływały z prądem.
-      W 1954 roku obok Wielkiej Piramidy znaleziono zakopany cały drewniany statek sprzed około 4500 lat.
-      Zbudowano go dla faraona Cheopsa i ma ponad 40 metrów długości.
-  ship.trireme:
-    label: triera
-    summary: Starożytna Grecja · okręt wojenny z wiosłami
-    info: |
-      Triera miała trzy rzędy wioseł, jeden nad drugim, i około 170 wioślarzy.
-      Z przodu, tuż pod wodą, miała brązowy taran do uderzania w okręty wroga.
-      Greckie triery pokonały znacznie większą flotę perską pod Salaminą w 480 roku p.n.e.
   ship.viking_longship:
     label: łódź wikingów
     summary: Wikingowie · statek wiosłowo-żaglowy
@@ -58,13 +37,6 @@ cards:
       Łódź wikingów mogła pływać po otwartym morzu, a także płynąć na wiosłach daleko w górę płytkich rzek.
       Około 1000 roku Leif Eriksson popłynął do Ameryki Północnej, mniej więcej 500 lat przed Kolumbem.
       Łodzie wikingów budowano z zachodzących na siebie desek, dzięki czemu były lekkie i giętkie na falach.
-  ship.polynesian_canoe:
-    label: łódź polinezyjska
-    summary: Polinezja · łódź o dwóch kadłubach
-    info: |
-      Polinezyjska łódź do dalekich podróży ma dwa kadłuby połączone pokładem, więc nie przewraca się na dużych falach.
-      Polinezyjczycy płynęli nimi, żeby zasiedlić wyspy na całym Pacyfiku, w tym Hawaje i Nową Zelandię.
-      W 1976 roku łódź Hōkūleʻa popłynęła z Hawajów na Tahiti, odnajdując drogę tylko dzięki gwiazdom i falom.
   ship.junk:
     label: dżonka
     summary: Chiny · statek z żaglami jak wachlarz
@@ -72,34 +44,6 @@ cards:
       Żagle dżonki są usztywnione bambusowymi listwami, więc składają się jak wachlarz.
       Chińscy szkutnicy dzielili kadłub na wodoszczelne komory, więc przeciek w jednej komorze nie zatapiał statku.
       Na początku XV wieku admirał Zheng He prowadził ogromne floty dżonek aż do Afryki.
-  ship.dhow:
-    label: dau
-    summary: Arabia · statek z trójkątnym żaglem
-    info: |
-      Dau ma duży trójkątny żagiel, który pozwala mu dobrze płynąć pod wiatr.
-      Arabscy żeglarze korzystali z monsunów, wiatrów, które zmieniają kierunek zależnie od pory roku, żeby płynąć do Indii i Afryki Wschodniej i z powrotem.
-      Drewniane dau wciąż buduje się ręcznie nad Morzem Arabskim.
-  ship.cog:
-    label: koga
-    summary: Średniowiecze · statek kupiecki
-    info: |
-      Koga miała jeden maszt, jeden duży prostokątny żagiel i szeroki, pękaty kadłub na ładunek.
-      Był to główny statek Hanzy, związku miast kupieckich nad Bałtykiem i Morzem Północnym.
-      W 1962 roku w mule rzeki w Bremie w Niemczech znaleziono kogę z 1380 roku.
-  ship.caravel:
-    label: karawela
-    summary: Epoka wielkich odkryć · mały statek odkrywców
-    info: |
-      Karawela była mała i lekka, a jej trójkątne żagle pozwalały płynąć ostro pod wiatr.
-      Portugalscy odkrywcy płynęli karawelami wzdłuż wybrzeży Afryki, a Bartolomeu Dias opłynął jej południowy kraniec w 1488 roku.
-      Dwa z trzech statków Kolumba, Niña i Pinta, były karawelami.
-  ship.carrack:
-    label: karaka
-    summary: Epoka wielkich odkryć · duży statek oceaniczny
-    info: |
-      Karaka była dużym statkiem z wysokimi kasztelami na dziobie i rufie i miejscem na jedzenie na długie podróże.
-      Kolumb popłynął do Ameryki w 1492 roku na karace Santa María.
-      Inna karaka, Victoria, jako pierwszy statek opłynęła cały świat, w latach 1519–1522.
   ship.ship_of_the_line:
     label: okręt liniowy
     summary: Epoka żagla · wielki okręt wojenny
@@ -114,13 +58,6 @@ cards:
       Klipry były smukłymi żaglowcami zbudowanymi dla szybkości, z ogromnymi chmurami żagli.
       Ścigały się, żeby przywieźć do Wielkiej Brytanii herbatę z Chin i wełnę z Australii.
       Kliper Cutty Sark, zwodowany w 1869 roku, wciąż stoi w Greenwich w Londynie.
-  ship.schooner:
-    label: szkuner
-    summary: Żaglowiec · żagle ustawione wzdłuż statku
-    info: |
-      Żagle szkunera są ustawione wzdłuż statku, od przodu do tyłu, więc może je obsługiwać mała załoga.
-      W 1851 roku szkuner America wygrał wyścig wokół wyspy Wight w Anglii.
-      Trofeum nazwano jego imieniem: Puchar Ameryki to najstarsza nagroda w sporcie międzynarodowym.
   ship.gondola:
     label: gondola
     summary: Wenecja · łódź na kanałach
@@ -212,3 +149,66 @@ cards:
       Holownik jest mały, ale ma bardzo mocny silnik.
       Holowniki pchają i ciągną ogromne statki do portów i z portów, gdzie duże statki nie potrafią dobrze manewrować.
       Na ich burtach często wiszą stare opony, które służą jako odbijacze.
+  ship.rowing_eight:
+    label: ósemka wioślarska
+    summary: Sport · ośmiu wioślarzy i sternik
+    info: |
+      Ósemka to wyścigowa łódź dla ośmiu wioślarzy, z których każdy ciągnie jedno długie wiosło.
+      Dziewiąta osoba, sternik, siedzi z tyłu, steruje i podaje rytm.
+      Wioślarze siedzą tyłem do kierunku płynięcia, więc tylko sternik widzi, dokąd płyną.
+  ship.water_scooter:
+    label: skuter wodny
+    summary: Sport · motocykl na wodę
+    info: |
+      Skuter wodny jest jak motocykl na wodę: siadasz na nim i kierujesz kierownicą.
+      Nie ma wystającej śruby. Zasysa wodę i wyrzuca ją z tyłu silnym strumieniem.
+      Ten strumień pcha go do przodu, tak jak odlatuje balonik, z którego uchodzi powietrze.
+  ship.catamaran:
+    label: katamaran
+    summary: Żeglarstwo · dwa kadłuby obok siebie
+    info: |
+      Katamaran ma dwa smukłe kadłuby ustawione obok siebie i połączone pokładem.
+      Dzięki dwóm kadłubom jest bardzo stabilny i na wietrze prawie się nie przechyla.
+      Jego nazwa pochodzi z tamilskiego, języka z południa Indii, i oznacza „związane kłody”.
+  ship.windsurf:
+    label: deska windsurfingowa
+    summary: Sport · deska surfingowa z żaglem
+    info: |
+      Deska windsurfingowa to deska surfingowa z żaglem.
+      Maszt stoi na przegubie, który zgina się we wszystkie strony, więc surfer steruje, przechylając żagiel.
+      Windsurfing jest dyscypliną olimpijską od 1984 roku.
+  ship.fireboat:
+    label: łódź strażacka
+    summary: Port · pływający wóz strażacki
+    info: |
+      Łódź strażacka gasi pożary na statkach, pomostach i w budynkach nad wodą.
+      Jej pompy zasysają wodę prosto z morza albo z rzeki, więc woda nigdy jej się nie kończy.
+      Jej działka wodne potrafią strzelać strumieniami wysoko w powietrze.
+  ship.lifeboat:
+    label: łódź ratownicza
+    summary: Ratownictwo · wypływa, gdy inni wracają
+    info: |
+      Łódź ratownicza wypływa nawet w sztorm, żeby pomóc ludziom w niebezpieczeństwie na morzu.
+      Jest zbudowana tak, że gdy ogromna fala ją przewróci, sama wraca do pionu.
+      Jej jaskrawopomarańczowy kolor łatwo dostrzec wśród szarych fal.
+  ship.fishing_boat:
+    label: kuter rybacki
+    summary: Morze · wielka sieć na ryby
+    info: |
+      Trawler to statek rybacki, który ciągnie przez morze wielką sieć zwaną włokiem.
+      Mocne wciągarki z tyłu wyciągają na pokład ciężką sieć pełną ryb.
+      Za kutrami rybackimi często latają mewy, licząc na przekąskę.
+  ship.pedal_boat:
+    label: rower wodny
+    summary: Jezioro · pedałujesz jak na rowerze
+    info: |
+      Rower wodny płynie, kiedy pedałujesz, zupełnie jak zwykły rower.
+      Pedały obracają małe koło łopatkowe, które odpycha się od wody.
+      Latem rowery wodne można wypożyczyć na wielu jeziorach i stawach.
+  ship.houseboat:
+    label: łódź mieszkalna
+    summary: Kanał · dom na wodzie
+    info: |
+      Łódź mieszkalna to dom, który unosi się na wodzie.
+      Ma kuchnię, łóżka i łazienkę, zupełnie jak mieszkanie.
+      W Amsterdamie łodzie mieszkalne stoją wzdłuż wielu kanałów.

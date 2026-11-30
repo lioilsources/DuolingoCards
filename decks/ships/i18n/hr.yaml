@@ -1,6 +1,6 @@
 lang: hr
 pivot: false
-title: Brodovi kroz povijest
+title: Brodovi i čamci
 cards:
   ship.dugout_canoe:
     label: monoksil
@@ -9,13 +9,6 @@ cards:
       Monoksil se izrađuje tako da se izdubi jedno jedino deblo.
       Najstariji čamac ikad pronađen je monoksil iz Nizozemske, kanu iz Pessea, star oko 10.000 godina.
       Dug je samo oko 3 metra.
-  ship.raft:
-    label: splav
-    summary: Povezana debla · Kon-Tiki
-    info: |
-      Splav je napravljena od povezanih debala i pluta čak i kad je preplave valovi.
-      Godine 1947. Thor Heyerdahl preplovio je na splavi od balze Kon-Tiki od Perua preko Tihog oceana.
-      Putovanje je trajalo 101 dan i završilo na koraljnom grebenu u Polineziji.
   ship.reed_boat:
     label: čamac od trske
     summary: Od davnina do danas · svežnjevi trske
@@ -37,20 +30,6 @@ cards:
       Kajak su izumili Inuiti i drugi narodi Arktika.
       Napinjali su tuljanovu kožu preko kostura od drveta ili kostiju, a riječ „kajak“ dolazi iz njihova jezika.
       Veslač može kajak prevrnuti naopako i opet ga uspraviti, a da ne izađe iz njega.
-  ship.egyptian_ship:
-    label: egipatski brod
-    summary: Stari Egipat · brod na Nilu
-    info: |
-      Egipatski brodovi plovili su uzvodno Nilom uz pomoć vjetra, a natrag nizvodno ih je nosila struja.
-      Godine 1954. pokraj Velike piramide pronađen je zakopan cijeli drveni brod star oko 4500 godina.
-      Izgrađen je za faraona Kufua i dug je više od 40 metara.
-  ship.trireme:
-    label: trirema
-    summary: Stara Grčka · ratni brod s veslima
-    info: |
-      Trirema je imala tri reda vesala, jedan iznad drugoga, i oko 170 veslača.
-      Sprijeda, tik ispod vode, imala je brončani kljun za zabijanje u neprijateljske brodove.
-      Grčke trireme pobijedile su mnogo veću perzijsku flotu kod Salamine 480. pr. Kr.
   ship.viking_longship:
     label: vikinški brod
     summary: Vikinzi · brod na vesla i jedra
@@ -58,13 +37,6 @@ cards:
       Vikinški brod mogao je ploviti otvorenim morem, ali i veslati daleko uzvodno plitkim rijekama.
       Oko 1000. godine Leif Eriksson doplovio je do Sjeverne Amerike, oko 500 godina prije Kolumba.
       Vikinški brodovi građeni su od dasaka koje se preklapaju, pa su bili lagani i savitljivi na valovima.
-  ship.polynesian_canoe:
-    label: polinezijski dvostruki kanu
-    summary: Polinezija · kanu s dva trupa
-    info: |
-      Polinezijski dvostruki kanu ima dva trupa spojena palubom, pa se ne prevrće na velikim valovima.
-      Polinežani su njima naselili otoke diljem Tihog oceana, među njima Havaje i Novi Zeland.
-      Godine 1976. kanu Hōkūleʻa doplovio je s Havaja na Tahiti, a put je pronalazio samo po zvijezdama i valovima.
   ship.junk:
     label: džunka
     summary: Kina · brod s jedrima poput lepeze
@@ -72,34 +44,6 @@ cards:
       Jedra džunke ukrućena su bambusovim letvicama, pa se slažu kao lepeza.
       Kineski brodograditelji podijelili su trup na vodonepropusne prostorije, pa brod nije potonuo kad je jedna prostorija procurila.
       Početkom 15. stoljeća admiral Zheng He vodio je goleme flote džunki sve do Afrike.
-  ship.dhow:
-    label: dau
-    summary: Arabija · brod s trokutastim jedrom
-    info: |
-      Dau ima veliko trokutasto jedro s kojim dobro plovi protiv vjetra.
-      Arapski moreplovci koristili su monsunske vjetrove, koji mijenjaju smjer s godišnjim dobima, da doplove do Indije i istočne Afrike i natrag.
-      Drveni daui i danas se grade ručno oko Arapskog mora.
-  ship.cog:
-    label: koga
-    summary: Srednji vijek · trgovački brod
-    info: |
-      Koga je imala jedan jarbol, jedno veliko četvrtasto jedro i širok, zaobljen trbuh za teret.
-      Bila je glavni brod Hanze, saveza trgovačkih gradova oko Baltičkog i Sjevernog mora.
-      Godine 1962. u mulju rijeke u Bremenu u Njemačkoj pronađena je koga iz 1380.
-  ship.caravel:
-    label: karavela
-    summary: Doba otkrića · mali istraživački brod
-    info: |
-      Karavela je bila mala i lagana, a trokutasta jedra omogućavala su joj da plovi blizu vjetra.
-      Portugalski istraživači plovili su karavelama uz obalu Afrike, a Bartolomeu Dias oplovio je njezin južni vrh 1488.
-      Dva od tri Kolumbova broda, Niña i Pinta, bila su karavele.
-  ship.carrack:
-    label: karaka
-    summary: Doba otkrića · veliki oceanski brod
-    info: |
-      Karaka je bila velik brod s visokim kaštelima sprijeda i straga i s mjesta za hranu za duga putovanja.
-      Kolumbo je 1492. doplovio do Amerike na karaki Santa María.
-      Druga karaka, Victoria, bila je prvi brod koji je oplovio cijeli svijet, od 1519. do 1522.
   ship.ship_of_the_line:
     label: linijski brod
     summary: Doba jedrenjaka · veliki ratni brod
@@ -114,13 +58,6 @@ cards:
       Kliperi su bili vitki jedrenjaci građeni za brzinu, s golemim oblacima jedara.
       Natjecali su se tko će prije dovesti čaj iz Kine i vunu iz Australije u Britaniju.
       Kliper Cutty Sark, porinut 1869., i danas stoji u Greenwichu u Londonu.
-  ship.schooner:
-    label: škuna
-    summary: Jedrenjak · jedra od pramca prema krmi
-    info: |
-      Jedra škune pružaju se od pramca prema krmi, pa njima može upravljati mala posada.
-      Godine 1851. škuna America pobijedila je u regati oko otoka Wighta u Engleskoj.
-      Pehar je dobio ime po njoj: America's Cup, najstarija nagrada u međunarodnom sportu.
   ship.gondola:
     label: gondola
     summary: Venecija · čamac na kanalima
@@ -212,3 +149,66 @@ cards:
       Tegljač je malen, ali ima vrlo snažan motor.
       Tegljači guraju i vuku goleme brodove u luke i iz njih, gdje veliki brodovi ne mogu dobro manevrirati.
       Na bokovima im često vise stare gume kao branici.
+  ship.rowing_eight:
+    label: osmerac
+    summary: Sport · osam veslača i kormilar
+    info: |
+      Osmerac je trkaći čamac za osam veslača, a svaki od njih vuče jedno dugo veslo.
+      Deveti član posade, kormilar, sjedi straga, upravlja čamcem i zadaje ritam.
+      Veslači sjede leđima okrenuti smjeru plovidbe, pa naprijed vidi samo kormilar.
+  ship.water_scooter:
+    label: vodeni skuter
+    summary: Sport · motocikl za vodu
+    info: |
+      Vodeni skuter je poput motocikla za vodu: sjedneš na njega i upravljaš upravljačem.
+      Nema propeler koji strši van. Usisava vodu i snažnim je mlazom izbacuje straga.
+      Taj ga mlaz gura naprijed, baš kao što odleti balon iz kojeg izlazi zrak.
+  ship.catamaran:
+    label: katamaran
+    summary: Jedrenje · dva trupa jedan uz drugi
+    info: |
+      Katamaran ima dva vitka trupa jedan uz drugi, povezana palubom.
+      Budući da stoji na dva trupa, vrlo je stabilan pa se na vjetru gotovo ne naginje.
+      Ime mu dolazi iz tamilskoga, jezika s juga Indije, i znači „povezana debla“.
+  ship.windsurf:
+    label: daska za jedrenje
+    summary: Sport · daska za surfanje s jedrom
+    info: |
+      Daska za jedrenje je daska za surfanje s jedrom.
+      Jarbol stoji na zglobu koji se savija na sve strane, pa surfer upravlja naginjanjem jedra.
+      Jedrenje na dasci olimpijski je sport od 1984.
+  ship.fireboat:
+    label: vatrogasni brod
+    summary: Luka · vatrogasno vozilo koje pluta
+    info: |
+      Vatrogasni brod gasi požare na brodovima, gatovima i zgradama uz vodu.
+      Njegove pumpe usisavaju vodu ravno iz mora ili rijeke, pa mu voda nikad ne ponestane.
+      Njegovi vodeni topovi mogu izbacivati mlazove visoko u zrak.
+  ship.lifeboat:
+    label: spasilački čamac
+    summary: Spašavanje · isplovljava kad se drugi vraćaju
+    info: |
+      Spasilački čamac isplovljava i po oluji kako bi pomogao ljudima u nevolji na moru.
+      Napravljen je tako da se sam ponovno uspravi ako ga golem val prevrne.
+      Njegovu jarko narančastu boju lako je uočiti među sivim valovima.
+  ship.fishing_boat:
+    label: ribarski brod
+    summary: More · velika mreža za ribu
+    info: |
+      Koćarica je ribarski brod koji po moru vuče veliku mrežu zvanu koća.
+      Snažna vitla straga izvlače tešku mrežu punu ribe na palubu.
+      Za ribarskim brodovima često lete galebovi u nadi da će i njima nešto pasti.
+  ship.pedal_boat:
+    label: pedalina
+    summary: Jezero · vozi se kao bicikl
+    info: |
+      Pedalina se pokreće kad okrećeš pedale, baš kao na biciklu.
+      Pedale okreću malo kolo s lopaticama koje se odupire o vodu.
+      Ljeti se pedaline mogu iznajmiti na mnogim jezerima i ribnjacima.
+  ship.houseboat:
+    label: kuća na vodi
+    summary: Kanal · plutajući dom
+    info: |
+      Kuća na vodi je dom koji pluta na vodi.
+      Ima kuhinju, krevete i kupaonicu, baš kao stan.
+      U Amsterdamu kuće na vodi stoje uz mnoge kanale.
