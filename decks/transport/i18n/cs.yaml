@@ -1,0 +1,214 @@
+lang: cs
+pivot: false
+title: Doprava
+cards:
+  transport.bicycle:
+    label: kolo
+    summary: Silnice · síla nohou
+    info: |
+      První kolo sestrojili v Německu v roce 1817 a nemělo šlapky: jezdec se odrážel nohama od země.
+      Když šlapeš, řetěz přenáší otáčení na zadní kolo.
+      Kolo nepotřebuje žádné palivo, jen tvoje nohy.
+  transport.kick_scooter:
+    label: koloběžka
+    summary: Silnice · odrážení nohou
+    info: |
+      Na koloběžce se jezdí vestoje a odráží se jednou nohou.
+      Zastavíš tak, že nohou šlápneš na brzdu nad zadním kolečkem.
+      Děti jezdí na podomácku vyrobených dřevěných koloběžkách už víc než 100 let.
+  transport.motorbike:
+    label: motorka
+    summary: Silnice · motor
+    info: |
+      První motorku postavili v Německu v roce 1885 a byla skoro celá ze dřeva.
+      V zatáčce se motorkář nakloní i s celou motorkou do strany.
+      Motorkáři vždycky nosí helmu, která jim chrání hlavu.
+  transport.bus:
+    label: autobus
+    summary: Silnice · hromadná doprava
+    info: |
+      Slovo „autobus“ pochází z latinského „omnibus“, což znamená „pro všechny“.
+      Jeden autobus odveze tolik lidí jako desítky aut, a tak je v ulicích méně tlačenice.
+      Některé dlouhé autobusy mají uprostřed kloub, aby projely i ostrou zatáčkou.
+  transport.double_decker_bus:
+    label: patrový autobus
+    summary: Silnice · dvě patra
+    info: |
+      Patrový autobus má dvě patra sedadel, jedno nad druhým.
+      V Londýně musí nové patrové autobusy vydržet velký náklon do strany, aniž by se převrátily.
+      Nejlepší výhled je z prvního sedadla nahoře.
+  transport.fire_engine:
+    label: hasičské auto
+    summary: Silnice · záchranáři
+    info: |
+      Hasičské auto veze vlastní nádrž s vodou a čerpadlo, které ji stříká dlouhými hadicemi.
+      Když nádrž dojde, umí čerpat vodu z hydrantu, nebo dokonce z rybníka.
+      Dlouhý žebřík pomáhá hasičům dostat se k vysokým oknům.
+  transport.ambulance:
+    label: sanitka
+    summary: Silnice · záchranáři
+    info: |
+      Sanitka rychle veze nemocné a zraněné lidi do nemocnice.
+      Uvnitř je jako malá nemocnice: má nosítka, kyslík a léky.
+      Na kapotě mnoha sanitek je nápis napsaný pozpátku, aby si ho řidiči přečetli ve zpětném zrcátku.
+  transport.police_car:
+    label: policejní auto
+    summary: Silnice · záchranáři
+    info: |
+      Policejní auto má blikající majáky a hlasitou sirénu, aby mu ostatní řidiči uhnuli z cesty.
+      Policisté hlídkují také na motorkách, na kolech, na koních a na lodích.
+      Když se stane něco zlého, zavoláš policii o pomoc.
+  transport.tractor:
+    label: traktor
+    summary: Pole · tahoun
+    info: |
+      Traktor má obrovská zadní kola s hlubokým vzorkem, aby se nezabořil v měkkém a blátivém poli.
+      Táhne pluhy, vlečky a spoustu dalších zemědělských strojů.
+      České traktory Zetor se vyrábějí v Brně od roku 1946.
+  transport.lorry:
+    label: kamion
+    summary: Silnice · náklad
+    info: |
+      Velký kamion má dvě části: vpředu tahač s motorem a kabinou a za ním dlouhý návěs.
+      V Evropě smí být takový kamion dlouhý až 16,5 metru, delší než městský autobus.
+      Kamiony vozí jídlo a zboží skoro do každého obchodu.
+  transport.auto_rickshaw:
+    label: tuk-tuk
+    summary: Silnice · tři kola
+    info: |
+      Tuk-tuk je malé taxi na třech kolech, které jezdí hlavně v Indii a Thajsku.
+      Jméno dostal podle zvuku motoru: „tuk-tuk-tuk“.
+      Slovo „rikša“ pochází z japonštiny a znamená „vozík tažený člověkem“.
+  transport.horse_carriage:
+    label: kočár
+    summary: Silnice · koňská síla
+    info: |
+      Než se objevila auta, lidé cestovali v kočárech tažených koňmi.
+      Prvním autům se dokonce říkalo „kočáry bez koní“.
+      Sílu motorů dodnes měříme v „koňských silách“, které vymysleli, aby parní stroje mohli porovnat s koňmi.
+  transport.snowmobile:
+    label: sněžný skútr
+    summary: Sníh · pás a lyže
+    info: |
+      Sněžný skútr zatáčí dvěma lyžemi vpředu a pohání ho gumový pás vzadu.
+      Široký pás rozloží jeho váhu, takže se nepropadne do hlubokého sněhu.
+      Horská služba na nich v zimě rychle dojede za lidmi, kteří potřebují pomoc.
+  transport.tram:
+    label: tramvaj
+    summary: Koleje · město
+    info: |
+      Tramvaj jezdí po kolejích v ulici a elektřinu bere z drátu nad sebou.
+      První elektrická tramvaj na světě začala jezdit v Berlíně v roce 1881.
+      Předtím tramvaje tahali koně.
+  transport.steam_locomotive:
+    label: parní lokomotiva
+    summary: Koleje · pára
+    info: |
+      Parní lokomotiva spaluje uhlí, aby vařila vodu, a pára tlačí písty, které točí koly.
+      Nejrychlejší parní lokomotiva všech dob se jmenuje Mallard a v roce 1938 jela rychlostí 203 kilometrů za hodinu.
+      Bílé obláčky, které z ní stoupají, jsou pára, ne kouř.
+  transport.high_speed_train:
+    label: rychlovlak
+    summary: Koleje · velká rychlost
+    info: |
+      Vysokorychlostní vlaky vozí cestující rychlostí kolem 300 kilometrů za hodinu.
+      První trať pro takové vlaky otevřeli v Japonsku v roce 1964.
+      Jeden japonský vlak dostal dlouhý nos podle zobáku ledňáčka, aby byl v tunelech tišší.
+  transport.metro_train:
+    label: metro
+    summary: Koleje · pod zemí
+    info: |
+      Metro jezdí v tunelech pod městem, takže nikdy neuvízne v zácpě.
+      První podzemní dráha na světě začala jezdit v Londýně v roce 1863.
+      Pražské metro jezdí od roku 1974.
+  transport.cable_car:
+    label: lanovka
+    summary: Vzduch · lano
+    info: |
+      Kabinová lanovka visí na silném ocelovém laně vysoko nad zemí.
+      Kabina nemá motor: lano táhne velký motor ve stanici.
+      Lanovky vyjedou i do hor, kde by byla silnice moc strmá.
+  transport.aeroplane:
+    label: letadlo
+    summary: Vzduch · křídla a motory
+    info: |
+      Velké dopravní letadlo létá asi 10 kilometrů vysoko, výš než vrchol Mount Everestu.
+      Bratři Wrightové uskutečnili první let s motorovým letadlem v roce 1903 a trval jen 12 sekund.
+      Křídla jsou zakřivená tak, aby je proudící vzduch nadnášel.
+  transport.helicopter:
+    label: vrtulník
+    summary: Vzduch · rotor
+    info: |
+      Vrtulník umí vzlétnout kolmo vzhůru, viset na jednom místě, a dokonce letět pozpátku.
+      Malá vrtule na ocase brání tomu, aby se celý vrtulník točil dokola.
+      Leonardo da Vinci nakreslil létající šroub už před více než 500 lety.
+  transport.hot_air_balloon:
+    label: horkovzdušný balon
+    summary: Vzduch · horký vzduch
+    info: |
+      Horký vzduch je lehčí než studený, a proto balon plný horkého vzduchu stoupá vzhůru.
+      Prvními cestujícími v roce 1783 byli ovce, kachna a kohout.
+      Balon neumí zatáčet, letí tam, kam ho zanese vítr.
+  transport.airship:
+    label: vzducholoď
+    summary: Vzduch · lehčí než vzduch
+    info: |
+      Vzducholoď se vznáší, protože je naplněná plynem lehčím než vzduch.
+      Slavná vzducholoď Hindenburg měřila 245 metrů, víc než dvě fotbalová hřiště za sebou.
+      Dnešní vzducholodě plní hélium, plyn, který nemůže hořet.
+  transport.glider:
+    label: větroň
+    summary: Vzduch · bez motoru
+    info: |
+      Větroň nemá vůbec žádný motor.
+      Do vzduchu ho vytáhne letadlo nebo naviják a pak se veze na stoupajícím teplém vzduchu jako plachtící pták.
+      Dlouhá úzká křídla mu pomáhají doplachtit daleko a přitom moc neklesat.
+  transport.dog_sled:
+    label: psí spřežení
+    summary: Sníh · psí síla
+    info: |
+      Saně klouzají po sněhu na dvou úzkých ližinách a táhne je spřežení psů, třeba husky.
+      Vůdčí psi vpředu poslouchají povely jezdce a vybírají cestu.
+      V roce 1925 dovezla psí spřežení přes zamrzlou Aljašku lék, který zachránil nemocné děti ve městě Nome.
+  transport.ferry:
+    label: trajekt
+    summary: Voda · auta a lidé
+    info: |
+      Trajekt převáží přes řeku, jezero nebo moře lidi a často i auta a kamiony.
+      Auta na něj vjedou rovnou na velkou palubu uvnitř lodi.
+      V Praze jsou malé přívozy přes Vltavu součástí městské hromadné dopravy.
+  transport.sailing_boat:
+    label: plachetnice
+    summary: Voda · síla větru
+    info: |
+      Plachetnici žene dopředu vítr, který se opírá do plachty.
+      Přímo proti větru plout nedokáže, a tak tím směrem křižuje cik-cak.
+      Plachta funguje trochu jako křídlo letadla postavené na výšku.
+  transport.canoe:
+    label: kánoe
+    summary: Voda · pádlo
+    info: |
+      Kánoe je otevřená loďka, na které se pádluje pádlem s jedním listem.
+      Nejstarší loď, jakou kdy lidé našli, je kánoe vydlabaná z kmene stromu asi před 10 000 lety.
+      Kajak vypadá podobně, ale shora je zakrytý a jeho pádlo má dva listy.
+  transport.monorail:
+    label: jednokolejka
+    summary: Dráha · jeden nosník
+    info: |
+      Jednokolejka nejezdí po dvou kolejnicích, ale po jediném nosníku, většinou vysoko nad ulicí.
+      Jednokolejka v německém Wuppertalu visí pod svým nosníkem a jezdí už od roku 1901.
+      Mnoho jednokolejek jezdí na gumových pneumatikách, a proto jsou tišší než obyčejné vlaky.
+  transport.seaplane:
+    label: hydroplán
+    summary: Vzduch i voda · plováky
+    info: |
+      Hydroplán má místo kol plováky, takže startuje z vody a na vodu i přistává.
+      První hydroplán vzlétl ve Francii v roce 1910.
+      Tam, kde je hodně jezer nebo ostrovů, slouží hydroplány jako létající taxíky.
+  transport.cargo_ship:
+    label: nákladní loď
+    summary: Voda · náklad
+    info: |
+      Největší kontejnerové lodě jsou dlouhé asi 400 metrů, víc, než je vysoká Eiffelova věž.
+      Kovové kontejnery mají všechny stejnou velikost, takže se vejdou i na kamiony a vlaky.
+      Spousta věcí z našich obchodů urazila kus cesty lodí.

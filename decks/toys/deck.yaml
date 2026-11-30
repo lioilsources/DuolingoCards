@@ -1,0 +1,286 @@
+# toys - 30 classic, generic toys from around the world for kids 4-10.
+# Toy types, not products: every brief asks for a plain unbranded toy, so FLUX
+# draws the shape a child names instead of a catalogue photo of one brand.
+# One whole toy per card on a simple surface, with the part that makes it that
+# toy (strings, crank, rockers, cups, coils) spelled out so no two cards render
+# alike at thumbnail size. No toy weapons. The hobby horse was dropped because
+# its carved horse head reads like the rocking horse when small.
+slug: toys
+version: 1
+tier: 1
+brief_attrs: ["(professional product photography:1.3)", "(entire toy in frame:1.2)", "(accurate proportions:1.2)", "(soft natural lighting:1.1)", "(highly detailed:1.1)"]
+styles:
+  - photo
+  - crayon
+default_style: photo
+
+cards:
+  - key: toy.teddy_bear
+    hint: teddy bear, the soft stuffed toy bear
+    image: toy.teddy_bear.png
+    brief:
+      subject: brown plush teddy bear sitting upright
+      attrs: [soft fuzzy fur, round ears, button eyes, stitched nose, jointed arms and legs, front view, whole bear in frame]
+      setting: [on a cream knitted blanket, cosy bedroom, warm window light]
+      avoid: [text, logos, labels, brand names, people]
+
+  - key: toy.doll
+    hint: doll, a toy shaped like a small person (here a soft cloth rag doll)
+    image: toy.doll.png
+    brief:
+      subject: handmade cloth rag doll sitting
+      attrs: [yarn hair in two braids, simple embroidered face, floral cotton dress, floppy stuffed arms and legs, front view, whole doll in frame]
+      setting: [on a wooden chair seat, plain light wall, soft daylight]
+      avoid: [text, logos, brand names, people, other dolls]
+
+  - key: toy.spinning_top
+    hint: spinning top, the toy that spins on a single point
+    image: toy.spinning_top.png
+    brief:
+      subject: painted wooden spinning top spinning on its tip
+      attrs: [round body tapering to a sharp point, short handle on top, bright painted rings of red, yellow and blue, slight motion blur of the colour rings]
+      setting: [smooth wooden table, plain background, soft light]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.yo_yo
+    hint: yo-yo, two discs joined by an axle that roll up and down a string
+    image: toy.yo_yo.png
+    brief:
+      subject: red wooden yo-yo hanging from its string
+      attrs: [two round discs joined by a short axle, string wound in the middle gap, string rising straight up out of frame, side three-quarter view]
+      setting: [plain pale blue background, studio light]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: toy.kite
+    hint: kite, a light frame covered with fabric or paper that flies on a string
+    image: toy.kite.png
+    brief:
+      subject: diamond-shaped kite flying high
+      attrs: [bright red and yellow diamond sail, crossed sticks visible, long tail with small bows, thin string trailing down out of frame]
+      setting: [clear blue sky, a few white clouds, sunny day]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.rubber_duck
+    hint: rubber duck, the yellow bath toy duck that floats
+    image: toy.rubber_duck.png
+    brief:
+      subject: yellow rubber duck floating
+      attrs: [glossy yellow body, orange flat beak, small black eyes, curled tail, side view]
+      setting: [bath water with soap bubbles, white tiles, soft light]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.building_blocks
+    hint: wooden building blocks, plain wooden shapes for stacking and building
+    image: toy.building_blocks.png
+    brief:
+      subject: small tower of colourful wooden building blocks
+      attrs: [plain cubes, cylinders, arches and a triangle roof, red, yellow, blue and green painted wood, smooth flat surfaces without studs]
+      setting: [light wooden floor, plain wall, warm daylight]
+      avoid: [text, letters, numbers, logos, brand names, people]
+
+  - key: toy.jigsaw_puzzle
+    hint: jigsaw puzzle, a picture cut into interlocking pieces
+    image: toy.jigsaw_puzzle.png
+    brief:
+      subject: partly finished jigsaw puzzle seen from above
+      attrs: [interlocking pieces with round knobs and holes, colourful landscape picture of hills and sky, a few loose pieces beside it, top-down view]
+      setting: [wooden table top, soft daylight]
+      avoid: [text, logos, brand names, people, box]
+
+  - key: toy.marbles
+    hint: marbles, small glass balls for rolling games
+    image: toy.marbles.png
+    brief:
+      subject: handful of glass marbles
+      attrs: [small clear glass balls, colourful twisted swirls inside, shiny reflections, close-up]
+      setting: [on a dusty playground floor with a chalk circle, low sunlight]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.rocking_horse
+    hint: rocking horse, a toy horse on curved runners that a child sits on and rocks
+    image: toy.rocking_horse.png
+    brief:
+      subject: traditional wooden rocking horse
+      attrs: [carved horse head with real-looking mane, dapple grey paint, red saddle, long curved wooden rockers under the legs, side view, whole horse and rockers in frame]
+      setting: [old nursery with wooden floorboards, warm window light]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.toy_train
+    hint: toy train, a small wooden toy locomotive with carriages
+    image: toy.toy_train.png
+    brief:
+      subject: wooden toy train with an engine and two carriages
+      attrs: [painted wooden locomotive with a chimney, red, blue and yellow wagons, round wooden wheels, magnets joining the cars, on a curved wooden track, three-quarter view]
+      setting: [playroom rug, soft daylight]
+      avoid: [text, faces on the engine, logos, brand names, people]
+
+  - key: toy.ball
+    hint: ball, here an inflatable beach ball
+    image: toy.ball.png
+    brief:
+      subject: inflatable beach ball
+      attrs: [large round ball, wide panels of red, yellow, blue and white, glossy plastic, small white cap at the top]
+      setting: [on sunny beach sand, blue sea in the background]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.skipping_rope
+    hint: skipping rope (jump rope), a rope with two handles for jumping over
+    image: toy.skipping_rope.png
+    brief:
+      subject: skipping rope lying in a loose loop
+      attrs: [two red wooden handles, long braided white rope between them, rope curving in a big relaxed loop]
+      setting: [grey playground asphalt, sunny day]
+      avoid: [text, logos, brand names, people, chalk drawings]
+
+  - key: toy.hoop
+    hint: hula hoop, a large light plastic hoop spun around the waist
+    image: toy.hoop.png
+    brief:
+      subject: large plastic hula hoop standing upright on its edge
+      attrs: [big thin ring, bright pink and purple stripes spiralling around the tube, perfectly round, front view]
+      setting: [green lawn in a garden, sunny day]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.kaleidoscope
+    hint: kaleidoscope, a tube with mirrors and coloured beads that makes patterns
+    image: toy.kaleidoscope.png
+    brief:
+      subject: kaleidoscope tube lying on its side
+      attrs: [long round tube covered in colourful patterned paper, small eyepiece at one end, clear chamber with coloured beads at the other end, three-quarter view]
+      setting: [white table, soft daylight]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.jack_in_the_box
+    hint: jack-in-the-box, a box with a crank from which a clown figure pops out
+    image: toy.jack_in_the_box.png
+    brief:
+      subject: jack-in-the-box with the clown popped out
+      attrs: [colourful cube box, lid flipped open, smiling clown head with ruffled collar on a fabric-covered spring, metal crank handle on the side]
+      setting: [plain wooden table, plain wall, warm light]
+      avoid: [text, letters, logos, brand names, people]
+
+  - key: toy.matryoshka
+    hint: matryoshka, the Russian wooden nesting dolls that fit inside each other
+    image: toy.matryoshka.png
+    brief:
+      subject: three Russian nesting dolls standing in a row from big to small
+      attrs: [rounded egg-shaped wooden bodies, painted headscarves, red and gold floral painted dresses, rosy cheeks, glossy lacquer]
+      setting: [plain light wooden shelf, soft daylight]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.drum
+    hint: toy drum, a small drum hit with two sticks
+    image: toy.drum.png
+    brief:
+      subject: children's toy drum with two drumsticks
+      attrs: [short wide cylinder, white drumhead on top, red sides with zig-zag cords, two wooden sticks crossed on top, three-quarter view]
+      setting: [playroom wooden floor, soft daylight]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.xylophone
+    hint: xylophone, a row of wooden bars of different lengths hit with a small mallet
+    image: toy.xylophone.png
+    brief:
+      subject: wooden toy xylophone
+      attrs: [row of rainbow-coloured bars from long to short on a wooden frame, two mallets with round wooden heads, slight top-down view]
+      setting: [white table, soft daylight]
+      avoid: [text, letters, numbers, logos, brand names, people]
+
+  - key: toy.marionette
+    hint: marionette, a puppet moved by strings from a wooden cross above it
+    image: toy.marionette.png
+    brief:
+      subject: wooden jester marionette hanging from its strings
+      attrs: [carved painted wooden head, red and yellow jester costume with bells, jointed arms and legs, thin strings to a wooden cross control bar above, whole puppet and control bar in frame]
+      setting: [small puppet theatre stage with a dark red curtain, warm stage light]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: toy.spring_toy
+    hint: walking spring toy, a loose metal coil spring that can walk down stairs
+    image: toy.spring_toy.png
+    brief:
+      subject: shiny metal coil spring toy arching between two stair steps
+      attrs: [many thin flat silver coils, spring bent in an arch from one step down to the next, metallic reflections]
+      setting: [carpeted stairs, soft light]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.bubble_wand
+    hint: bubble wand, a stick with a ring for blowing soap bubbles
+    image: toy.bubble_wand.png
+    brief:
+      subject: plastic bubble wand with soap bubbles floating away
+      attrs: [stick with a round ring at the end, thin soap film in the ring, large shimmering rainbow-coloured bubbles]
+      setting: [green garden background, bright sunlight]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: toy.paper_plane
+    hint: paper plane, a sheet of paper folded into a plane that glides
+    image: toy.paper_plane.png
+    brief:
+      subject: white folded paper plane gliding
+      attrs: [sharp pointed nose, crisp folded wings, visible fold lines, side three-quarter view in flight]
+      setting: [clear blue sky, soft clouds]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.toy_car
+    hint: toy car, a small metal model car for children
+    image: toy.toy_car.png
+    brief:
+      subject: small red die-cast toy car
+      attrs: [rounded generic car body, shiny red paint, silver bumpers, black rubber wheels, clear windows, three-quarter view]
+      setting: [wooden floor, soft daylight]
+      avoid: [text, number plates, logos, badges, brand names, people]
+
+  - key: toy.dominoes
+    hint: dominoes, black rectangular tiles marked with dots
+    image: toy.dominoes.png
+    brief:
+      subject: domino tiles standing on edge in a short curved line, one starting to tip over
+      attrs: [black rectangular tiles, white round dots, white dividing line across the middle of each tile]
+      setting: [green felt table, soft light]
+      avoid: [text, numbers, logos, brand names, people]
+
+  - key: toy.pinwheel
+    hint: pinwheel, a paper windmill on a stick that spins in the wind
+    image: toy.pinwheel.png
+    brief:
+      subject: colourful paper pinwheel on a stick
+      attrs: [four curled paper blades meeting at a centre pin, bright pink, yellow, blue and green paper, thin wooden stick, front view]
+      setting: [summer meadow background, blue sky, sunny]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: toy.kendama
+    hint: kendama, the Japanese wooden cup-and-ball toy
+    image: toy.kendama.png
+    brief:
+      subject: wooden kendama standing upright
+      attrs: [wooden handle with a cross piece holding two cups of different sizes, pointed spike on top, red wooden ball with a hole on a string, three-quarter view]
+      setting: [plain wooden floor, plain background, soft light]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.bucket_and_spade
+    hint: bucket and spade, the plastic sand bucket and shovel for the beach or sandpit
+    image: toy.bucket_and_spade.png
+    brief:
+      subject: blue plastic sand bucket and a yellow plastic spade
+      attrs: [round bucket with a handle, filled with sand, small spade stuck in the sand beside it]
+      setting: [sandy beach, small sandcastle, sunny day]
+      avoid: [text, logos, brand names, people]
+
+  - key: toy.dollhouse
+    hint: dollhouse, a small toy house with rooms and furniture for dolls
+    image: toy.dollhouse.png
+    brief:
+      subject: wooden dollhouse with an open front
+      attrs: [two floors, pitched red roof, open front showing tiny furnished rooms, tiny bed, table and chairs, staircase inside, front view, whole house in frame]
+      setting: [playroom, plain wall, warm daylight]
+      avoid: [text, logos, brand names, people, dolls]
+
+  - key: toy.robot
+    hint: toy robot, a wind-up tin robot toy
+    image: toy.robot.png
+    brief:
+      subject: retro wind-up tin toy robot standing
+      attrs: [boxy metal body, square head with round eyes and an antenna, jointed arms, wind-up key on the back, shiny silver and red painted tin, front view]
+      setting: [plain wooden table, plain background, soft light]
+      avoid: [text, letters, logos, brand names, people]

@@ -1,0 +1,214 @@
+lang: cs
+pivot: false
+title: Lodě v dějinách
+cards:
+  ship.dugout_canoe:
+    label: monoxyl
+    summary: Doba kamenná · člun z jednoho kmene
+    info: |
+      Monoxyl je člun vydlabaný z jediného kmene stromu.
+      Nejstarší loď, jakou kdy lidé našli, je monoxyl z Nizozemska, člun z Pesse starý asi 10 000 let.
+      Je dlouhý jen asi 3 metry.
+  ship.raft:
+    label: vor
+    summary: Svázané kmeny · Kon-Tiki
+    info: |
+      Vor je z kmenů svázaných k sobě a drží se na vodě, i když přes něj přelévají vlny.
+      V roce 1947 přeplul Thor Heyerdahl na balzovém voru Kon-Tiki z Peru přes Tichý oceán.
+      Plavba trvala 101 dní a skončila na korálovém útesu v Polynésii.
+  ship.reed_boat:
+    label: rákosový člun
+    summary: Od starověku po dnešek · svazky rákosu
+    info: |
+      Rákosový člun je ze svazků suchého rákosu pevně svázaných k sobě.
+      Staří Egypťané je stavěli z papyru a na jezeře Titicaca v Andách je lidé stavějí dodnes.
+      V roce 1970 přeplul papyrový člun Ra II celý Atlantský oceán.
+  ship.coracle:
+    label: korakl
+    summary: Wales · kulatý proutěný člun
+    info: |
+      Korakl je malý kulatý člun s pleteným proutěným rámem, který se dřív potahoval zvířecí kůží.
+      Je tak lehký, že ho jeden člověk unese na zádech.
+      Rybáři ve Walesu jezdí v koraklech po řekách už stovky let.
+  ship.kayak:
+    label: kajak
+    summary: Arktida · lovecký člun pro jednoho
+    info: |
+      Kajak vymysleli Inuité a další národy Arktidy.
+      Na rám ze dřeva nebo z kostí napínali tulení kůži a slovo „kajak“ pochází z jejich jazyka.
+      Zkušený kajakář se umí převrátit dnem vzhůru a zase zpátky, aniž by vystoupil.
+  ship.egyptian_ship:
+    label: egyptská loď
+    summary: Starověký Egypt · loď na Nilu
+    info: |
+      Egyptské lodě pluly proti proudu Nilu s větrem a zpátky se nechaly unášet proudem.
+      V roce 1954 našli vedle Velké pyramidy zakopanou celou dřevěnou loď starou asi 4 500 let.
+      Postavili ji pro faraona Chufua a je dlouhá přes 40 metrů.
+  ship.trireme:
+    label: triéra
+    summary: Starověké Řecko · válečná veslice
+    info: |
+      Triéra měla tři řady vesel nad sebou a asi 170 veslařů.
+      Vpředu těsně pod hladinou měla bronzový kloun, kterým narážela do nepřátelských lodí.
+      Řecké triéry porazily mnohem větší perské loďstvo u Salamíny v roce 480 před naším letopočtem.
+  ship.viking_longship:
+    label: vikinská loď
+    summary: Vikingové · veslice s plachtou
+    info: |
+      Vikinská loď mohla plout po otevřeném moři i daleko proti proudu mělkých řek.
+      Kolem roku 1000 doplul Leif Eriksson do Severní Ameriky, asi 500 let před Kolumbem.
+      Lodě byly z prken, která se navzájem překrývala, a proto byly lehké a ve vlnách pružné.
+  ship.polynesian_canoe:
+    label: polynéská dvojitá kánoe
+    summary: Polynésie · kánoe se dvěma trupy
+    info: |
+      Polynéská kánoe má dva trupy spojené palubou, a tak se ani ve velkých vlnách nepřevrátí.
+      Polynésané na nich osídlili ostrovy po celém Tichém oceánu, i Havaj a Nový Zéland.
+      V roce 1976 doplula kánoe Hōkūleʻa z Havaje na Tahiti a cestu našla jen podle hvězd a vln.
+  ship.junk:
+    label: džunka
+    summary: Čína · loď s plachtami jako vějíř
+    info: |
+      Plachty džunky jsou vyztužené bambusovými laťkami, takže se skládají jako vějíř.
+      Čínští stavitelé rozdělili trup na vodotěsné komory, a když jedna začala téct, loď se nepotopila.
+      Na začátku 15. století vedl admirál Čeng Che obrovská loďstva džunek až do Afriky.
+  ship.dhow:
+    label: dau
+    summary: Arábie · loď s trojúhelníkovou plachtou
+    info: |
+      Dau má velkou trojúhelníkovou plachtu, se kterou dobře pluje i proti větru.
+      Arabští námořníci využívali monzuny, větry, které se podle ročního období obracejí, a pluli s nimi do Indie a východní Afriky a zpátky.
+      Kolem Arabského moře se dřevěné dau dodnes stavějí ručně.
+  ship.cog:
+    label: koga
+    summary: Středověk · obchodní loď
+    info: |
+      Koga měla jeden stěžeň, jednu velkou čtvercovou plachtu a široké břicho na náklad.
+      Byla to hlavní loď Hanzy, spolku obchodních měst kolem Baltského a Severního moře.
+      V roce 1962 našli v bahně řeky v německých Brémách kogu z roku 1380.
+  ship.caravel:
+    label: karavela
+    summary: Zámořské objevy · malá loď objevitelů
+    info: |
+      Karavela byla malá a lehká a s trojúhelníkovými plachtami dokázala plout ostře proti větru.
+      Portugalští mořeplavci se na karavelách plavili podél břehů Afriky a Bartolomeu Dias v roce 1488 obeplul její jižní cíp.
+      Dvě ze tří Kolumbových lodí, Niña a Pinta, byly karavely.
+  ship.carrack:
+    label: karaka
+    summary: Zámořské objevy · velká zaoceánská loď
+    info: |
+      Karaka byla velká loď s vysokými nástavbami vpředu i vzadu a s místem pro zásoby na dlouhé plavby.
+      Kolumbus doplul v roce 1492 do Ameriky na karace Santa María.
+      Jiná karaka, Victoria, jako první obeplula celý svět, v letech 1519 až 1522.
+  ship.ship_of_the_line:
+    label: řadová loď
+    summary: Věk plachetnic · velká válečná loď
+    info: |
+      Řadová loď měla dvě nebo tři paluby s děly a ty největší nesly přes 100 děl.
+      Jméno dostala podle toho, jak tyto lodě bojovaly: pluly jedna za druhou v dlouhé řadě.
+      Nelsonovu loď HMS Victory, spuštěnou na vodu v roce 1765, si můžete dodnes prohlédnout v anglickém Portsmouthu.
+  ship.clipper:
+    label: klipr
+    summary: 19. století · nejrychlejší nákladní plachetnice
+    info: |
+      Klipry byly štíhlé plachetnice postavené pro rychlost, s obrovským mrakem plachet.
+      Závodily, kdo dřív doveze do Británie čaj z Číny a vlnu z Austrálie.
+      Klipr Cutty Sark, spuštěný na vodu v roce 1869, stojí dodnes v Greenwichi v Londýně.
+  ship.schooner:
+    label: škuner
+    summary: Plachetnice · plachty po délce lodi
+    info: |
+      Škuner má plachty natažené po délce lodi, takže je zvládne i malá posádka.
+      V roce 1851 vyhrál škuner America závod kolem ostrova Wight v Anglii.
+      Pohár dostal jméno po něm, Americký pohár, a je to nejstarší trofej v mezinárodním sportu.
+  ship.gondola:
+    label: gondola
+    summary: Benátky · loďka na kanálech
+    info: |
+      Gondola je dlouhá asi 11 metrů a vesluje s ní jeden člověk, který stojí vzadu a má jediné veslo.
+      Je postavená trochu nakřivo, a proto i s jedním veslem pluje rovně.
+      Benátské gondoly jsou natřené načerno už stovky let.
+  ship.paddle_steamer:
+    label: kolesový parník
+    summary: 19. století · říční loď na páru
+    info: |
+      Kolesový parník pohání velké kolo s lopatkami, které otáčí parní stroj.
+      V roce 1807 vozil parník Clermont Roberta Fultona cestující po řece Hudson v Americe.
+      Spisovatel Mark Twain byl kormidelníkem parníku na Mississippi dřív, než začal psát knihy.
+  ship.ironclad:
+    label: obrněná loď
+    summary: 60. léta 19. století · válečná loď v železe
+    info: |
+      Obrněné lodě byly první válečné lodě pokryté železem, takže se od nich dělové koule odrážely.
+      V roce 1862 spolu v Americe bojovaly dvě obrněné lodě, Monitor a Virginia, a ani jedna tu druhou nepotopila.
+      Lidé říkali, že Monitor vypadá jako krabička od sýra na voru.
+  ship.ocean_liner:
+    label: zaoceánský parník
+    summary: Začátek 20. století · osobní loď přes oceán
+    info: |
+      Než začala létat letadla, vozily zaoceánské parníky lidi přes Atlantik asi za týden.
+      Nejslavnější z nich, Titanic, se v roce 1912 potopil na své první plavbě po srážce s ledovcem.
+      Titanic měl čtyři komíny, ale poslední z nich byl hlavně na ozdobu a na větrání.
+  ship.battleship:
+    label: bitevní loď
+    summary: 20. století · válečná loď s obřími děly
+    info: |
+      Bitevní lodě byly ocelové válečné lodě s obrovskými děly v otočných věžích.
+      Britská HMS Dreadnought z roku 1906 byla tak nová, že se podobným lodím začalo říkat dreadnoughty.
+      Největší bitevní lodě všech dob byly japonská Jamato a její sesterská loď Musaši.
+  ship.submarine:
+    label: ponorka
+    summary: Pod hladinou · loď, která se potápí
+    info: |
+      Když se chce ponorka ponořit, napustí do nádrží mořskou vodu, a když se chce vynořit, vytlačí ji vzduchem.
+      V roce 1958 proplula jaderná ponorka Nautilus jako první loď pod severním pólem.
+      Jméno dostala po ponorce z knihy Julese Verna.
+  ship.icebreaker:
+    label: ledoborec
+    summary: Polární moře · loď, která láme led
+    info: |
+      Ledoborec led neřeže: najede na něj přídí a rozláme ho svou velkou váhou.
+      Jeho trup je mimořádně silný a pevný.
+      V roce 1977 doplul sovětský jaderný ledoborec Arktika jako první hladinová loď až na severní pól.
+  ship.aircraft_carrier:
+    label: letadlová loď
+    summary: Námořnictvo · plovoucí letiště
+    info: |
+      Letadlová loď je válečná loď s plochou palubou, ze které letadla startují a na kterou přistávají.
+      Letadlo při přistání zachytí háčkem silné ocelové lano, které ho zastaví během pár sekund.
+      Největší letadlové lodě jsou dlouhé přes 300 metrů a žijí na nich tisíce lidí.
+  ship.container_ship:
+    label: kontejnerová loď
+    summary: Dnešek · loď plná kovových beden
+    info: |
+      Kontejnerová loď vozí zboží ve velkých kovových bednách, které se dají naložit rovnou na kamiony a vlaky.
+      První kontejnerová loď vyplula v Americe v roce 1956.
+      Ty největší jsou dlouhé asi 400 metrů, skoro jako čtyři fotbalová hřiště za sebou.
+  ship.oil_tanker:
+    label: ropný tanker
+    summary: Dnešek · loď, která vozí ropu
+    info: |
+      Ropný tanker vozí ropu v obřích nádržích uvnitř trupu.
+      Nejdelší loď, jaká kdy byla postavena, byl tanker Seawise Giant, dlouhý 458 metrů.
+      Byl tak velký, že plně naložený neproplul Suezským ani Panamským průplavem.
+  ship.hydrofoil:
+    label: křídlový člun
+    summary: Rychlý člun · na křídlech pod vodou
+    info: |
+      Křídlový člun má pod vodou křídla, která s rostoucí rychlostí zvednou trup nad hladinu.
+      Když je trup z vody venku, může člun plout mnohem rychleji.
+      V roce 1919 vytvořil křídlový člun Alexandra Grahama Bella, vynálezce telefonu, světový rychlostní rekord.
+  ship.hovercraft:
+    label: vznášedlo
+    summary: Vynález 50. let · pluje na vzduchu
+    info: |
+      Vznášedlo fouká pod sebe vzduch a vznáší se na vzduchovém polštáři uvnitř gumové sukně.
+      Dokáže jezdit po vodě, písku, bahně i ledu.
+      Vynalezl ho Christopher Cockerell a v roce 1959 jeho první velké vznášedlo přeplulo kanál La Manche.
+  ship.tugboat:
+    label: remorkér
+    summary: Přístav · malý, ale silný pomocník
+    info: |
+      Remorkér je malý, ale má velmi silný motor.
+      Tlačí a táhne obří lodě do přístavu a ven, kde by samy špatně manévrovaly.
+      Na bocích mu často visí staré pneumatiky jako nárazníky.

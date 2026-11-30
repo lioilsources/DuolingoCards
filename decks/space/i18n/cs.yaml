@@ -1,0 +1,214 @@
+lang: cs
+pivot: false
+title: Vesmír
+cards:
+  space.sun:
+    label: Slunce
+    summary: Hvězda · střed sluneční soustavy
+    info: |
+      Slunce je hvězda, obrovská koule žhavého plynu.
+      Je tak velké, že by se přes něj vedle sebe vešlo 109 Zemí.
+      Jeho světlo k nám letí asi 8 minut.
+  space.mercury:
+    label: Merkur
+    summary: Planeta · nejblíž ke Slunci
+    info: |
+      Merkur je nejmenší planeta, jen o kousek větší než náš Měsíc.
+      Kolem Slunce oběhne za pouhých 88 dní, rychleji než kterákoli jiná planeta.
+      Skoro nemá vzduch, a tak jsou tam dny rozpálené a noci mrazivé.
+  space.venus:
+    label: Venuše
+    summary: Planeta · ta nejteplejší
+    info: |
+      Venuše je nejteplejší planeta, i když Merkur je blíž ke Slunci.
+      Hustá oblaka drží teplo jako peřina, takže je tam takové horko, že by se roztavilo olovo.
+      Otáčí se tak pomalu, že jeden den tam trvá déle než celý její rok.
+  space.earth:
+    label: Země
+    summary: Planeta · náš domov
+    info: |
+      Země je jediná planeta, o které víme, že na ní žije něco živého.
+      Asi sedm desetin jejího povrchu pokrývá voda, a proto z vesmíru vypadá modře.
+      Jednou kolem Slunce oběhne za rok a jednou se otočí za den.
+  space.mars:
+    label: Mars
+    summary: Planeta · ta červená
+    info: |
+      Mars je červený, protože jeho prach je plný rzi.
+      Je tam největší sopka sluneční soustavy, Olympus Mons, asi dvaapůlkrát vyšší než Mount Everest.
+      Mars má dva malé měsíce, Phobos a Deimos.
+  space.jupiter:
+    label: Jupiter
+    summary: Planeta · ta největší
+    info: |
+      Jupiter je největší planeta: vešlo by se do něj přes 1 300 Zemí.
+      Je skoro celý z plynu, takže by se na něm nedalo stát.
+      Jeho Velká rudá skvrna je bouře širší než celá Země a zuří už stovky let.
+  space.saturn:
+    label: Saturn
+    summary: Planeta · ta s prstenci
+    info: |
+      Saturnovy prstence tvoří miliardy kousků ledu a kamení.
+      Některé jsou malé jako zrnka písku, jiné velké jako dům.
+      Saturn je tak lehký, že by plaval na vodě, kdyby existovala dost velká vana.
+  space.uranus:
+    label: Uran
+    summary: Planeta · ledový obr
+    info: |
+      Uran se točí vleže na boku, jako by se kutálel kolem Slunce.
+      Byl první planetou, kterou lidé objevili dalekohledem, a to v roce 1781.
+      Bledě modrozelenou barvu mu dává plyn metan.
+  space.neptune:
+    label: Neptun
+    summary: Planeta · nejdál od Slunce
+    info: |
+      Neptun je planeta nejvzdálenější od Slunce.
+      Fouká tam nejrychlejší vítr ve sluneční soustavě, přes 2 000 kilometrů za hodinu.
+      Jeden oběh kolem Slunce mu trvá 165 našich let.
+  space.moon:
+    label: Měsíc
+    summary: Měsíc Země · přirozená družice
+    info: |
+      Měsíc je jediné místo mimo Zemi, kde chodili lidé: 12 astronautů v letech 1969 až 1972.
+      Na Měsíci nefouká vítr, a tak jsou tam jejich stopy dodnes.
+      Měsíc k nám je natočený pořád stejnou stranou.
+  space.pluto:
+    label: Pluto
+    summary: Trpasličí planeta · daleká a ledová
+    info: |
+      Pluto se dřív počítalo jako devátá planeta, ale od roku 2006 je to trpasličí planeta.
+      Je menší než náš Měsíc a je na něm velká zima.
+      V roce 2015 kolem něj proletěla sonda a objevila velkou světlou pláň ve tvaru srdce.
+  space.comet:
+    label: kometa
+    summary: Ledový poutník · zářící ohon
+    info: |
+      Kometa je hrouda ledu a prachu, něco jako špinavá sněhová koule.
+      Když se přiblíží ke Slunci, led se mění v plyn a vytvoří dlouhý zářící ohon.
+      Ohon míří vždycky od Slunce.
+  space.asteroid:
+    label: planetka
+    summary: Vesmírný kámen · zbytek po stavbě planet
+    info: |
+      Planetky, kterým se říká i asteroidy, jsou kameny, které zbyly, když vznikaly planety.
+      Většina jich obíhá kolem Slunce v pásu mezi Marsem a Jupiterem.
+      Velká planetka, která asi před 66 miliony let dopadla na Zemi, pomohla vyhubit dinosaury.
+  space.shooting_star:
+    label: padající hvězda
+    summary: Meteor · hořící vesmírný prach
+    info: |
+      Padající hvězda vůbec není hvězda.
+      Je to drobné zrnko vesmírného prachu, často menší než zrnko písku, které shoří vysoko ve vzduchu.
+      Každý srpen jich můžeš vidět spoustu v meteorickém roji Perseidy.
+  space.meteorite:
+    label: meteorit
+    summary: Vesmírný kámen · spadlý na Zemi
+    info: |
+      Meteorit je kus vesmírného kamene, který dopadl až na zem.
+      Největší nalezený leží v Namibii a váží asi 60 tun, takže s ním nikdo nikdy nepohnul.
+      Příbramský meteorit z roku 1959 byl první, jehož pád se podařilo vyfotit tak dobře, že vědci spočítali, odkud z vesmíru přiletěl.
+  space.galaxy:
+    label: galaxie
+    summary: Obří rodina hvězd · miliardy hvězd
+    info: |
+      Galaxie je obrovská rodina miliard hvězd, které drží pohromadě gravitace.
+      My žijeme ve spirální galaxii, která se jmenuje Mléčná dráha.
+      Galaxie v Andromedě je to nejvzdálenější, co uvidíš bez dalekohledu.
+  space.nebula:
+    label: mlhovina
+    summary: Oblak plynu a prachu · tady se rodí hvězdy
+    info: |
+      Mlhovina je obrovský oblak plynu a prachu ve vesmíru.
+      Rodí se v ní nové hvězdy, když se plyn shlukne dohromady.
+      Mlhovinu v Orionu uvidíš i bez dalekohledu jako mlhavou skvrnku pod Orionovým pásem.
+  space.black_hole:
+    label: černá díra
+    summary: Nejsilnější gravitace · neunikne ani světlo
+    info: |
+      Černá díra přitahuje tak silně, že z ní nic neunikne, dokonce ani světlo.
+      Mnoho černých děr vznikne, když obří hvězdě dojde palivo a zhroutí se.
+      První skutečný snímek černé díry svět uviděl v roce 2019.
+  space.star_cluster:
+    label: hvězdokupa
+    summary: Skupina hvězd · narozené spolu
+    info: |
+      Hvězdokupa je velká skupina hvězd, které se narodily spolu ze stejného oblaku.
+      Plejády, kterým se u nás říká Kuřátka, uvidíš i bez dalekohledu.
+      Jejich hvězdy jsou mladé: narodily se, když na Zemi ještě žili dinosauři.
+  space.solar_eclipse:
+    label: zatmění Slunce
+    summary: Měsíc zakryje Slunce · ve dne se setmí
+    info: |
+      Při zatmění Slunce projde Měsíc před Sluncem a zakryje ho.
+      Slunce je asi 400krát širší než Měsíc, ale taky asi 400krát dál, a proto vypadají stejně velké.
+      Nikdy se nedívej do Slunce bez speciálních brýlí na zatmění.
+  space.aurora:
+    label: polární záře
+    summary: Zářící nebe · světelné závěsy
+    info: |
+      Polární záře vznikne, když drobné částice ze Slunce narazí do vzduchu vysoko nad Zemí a rozzáří ho.
+      Zelenou barvu jí dává kyslík.
+      Nejčastěji ji uvidíš blízko severního a jižního pólu.
+  space.rocket:
+    label: raketa
+    summary: Nosná raketa · letí do vesmíru
+    info: |
+      Aby raketa zůstala na oběžné dráze kolem Země, musí letět asi 28 000 kilometrů za hodinu.
+      Ve vesmíru není vzduch, a tak si raketa veze vlastní kyslík, aby jí hořelo palivo.
+      Většina raket má části zvané stupně, které odpadnou, když jim dojde palivo.
+  space.astronaut:
+    label: kosmonaut
+    summary: Vesmírný cestovatel · ve skafandru
+    info: |
+      Skafandr je jako malá vesmírná loď: dává kosmonautovi vzduch, hřeje ho nebo chladí a chrání ho.
+      Zlaté hledí na přilbě zachytí ostré sluneční světlo.
+      Prvním člověkem ve vesmíru byl Jurij Gagarin v roce 1961 a prvním Čechem Vladimír Remek v roce 1978.
+  space.space_station:
+    label: vesmírná stanice
+    summary: Domov na oběžné dráze · laboratoř
+    info: |
+      Vesmírná stanice je domov a laboratoř, kde astronauti žijí celé měsíce.
+      Mezinárodní vesmírná stanice je velká asi jako fotbalové hřiště.
+      Obíhá Zemi tak rychle, že posádka vidí každý den asi 16 východů Slunce.
+  space.satellite:
+    label: družice
+    summary: Stroj na oběžné dráze · pomáhá nám na Zemi
+    info: |
+      Družice obíhá kolem Země a pomáhá s televizí, mapami v mobilu a předpovědí počasí.
+      První z nich, Sputnik 1, vzlétla v roce 1957 a uměla jen vysílat pípavý signál.
+      Dnes kolem naší planety obíhají tisíce družic.
+  space.space_telescope:
+    label: vesmírný dalekohled
+    summary: Oko ve vesmíru · vidí hodně daleko
+    info: |
+      Nad vzduchem vidí dalekohled hvězdy ostřeji než dalekohled na zemi.
+      Vesmírný dalekohled Jamese Webba má zrcadlo široké 6,5 metru, složené z 18 pozlacených dílů.
+      Jeho sluneční štít je velký asi jako tenisový kurt.
+  space.mars_rover:
+    label: marsovské vozítko
+    summary: Robotický průzkumník · jezdí po Marsu
+    info: |
+      Marsovské vozítko je robotické auto, které zkoumá Mars a jeho kameny.
+      Zprávy ze Země k němu letí několik minut, a tak umí kameny objíždět samo.
+      Ta největší jsou velká asi jako auto a mají šest kol.
+  space.lunar_lander:
+    label: měsíční modul
+    summary: Přistávací loď · dovezla astronauty na Měsíc
+    info: |
+      Měsíční modul snesl dva astronauty na Měsíc, zatímco třetí čekal na oběžné dráze.
+      Neměl sedačky: astronauti ho řídili vestoje.
+      Při odletu zůstala spodní polovina na Měsíci a posloužila jako startovací rampa.
+  space.space_shuttle:
+    label: raketoplán
+    summary: Vesmírné letadlo · létal v letech 1981 až 2011
+    info: |
+      Raketoplán startoval jako raketa a přistával jako kluzák, s vypnutými motory.
+      V letech 1981 až 2011 absolvoval 135 letů.
+      Pomáhal stavět Mezinárodní vesmírnou stanici a vynesl do vesmíru Hubbleův dalekohled.
+  space.observatory:
+    label: hvězdárna
+    summary: Budova na pozorování hvězd · velký dalekohled
+    info: |
+      Hvězdárna je budova s velkým dalekohledem na pozorování hvězd.
+      Její kopule se otáčí a otevírá štěrbinu, takže dalekohled může mířit kamkoli na obloze.
+      Ty největší stojí na vysokých horách, nad mraky a daleko od světel měst.
