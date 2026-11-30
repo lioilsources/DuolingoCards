@@ -1,0 +1,214 @@
+lang: pl
+pivot: false
+title: Środki transportu
+cards:
+  transport.bicycle:
+    label: rower
+    summary: Droga · siła pedałów
+    info: |
+      Pierwszy rower, zbudowany w Niemczech w 1817 roku, nie miał pedałów: jeździło się na nim, odpychając się nogami od ziemi.
+      Kiedy pedałujesz, łańcuch przenosi obroty na tylne koło.
+      Rower nie potrzebuje żadnego paliwa, tylko twoich nóg.
+  transport.kick_scooter:
+    label: hulajnoga
+    summary: Droga · siła nogi
+    info: |
+      Na hulajnodze jedziesz na stojąco i odpychasz się jedną nogą.
+      Żeby się zatrzymać, naciskasz stopą hamulec nad tylnym kołem.
+      Dzieci jeżdżą na drewnianych hulajnogach domowej roboty od ponad 100 lat.
+  transport.motorbike:
+    label: motocykl
+    summary: Droga · silnik
+    info: |
+      Pierwszy motocykl zbudowano w Niemczech w 1885 roku i był zrobiony głównie z drewna.
+      Żeby wjechać w zakręt, motocyklista przechyla cały motocykl na bok.
+      Motocykliści zawsze noszą kask, żeby chronić głowę.
+  transport.bus:
+    label: autobus
+    summary: Droga · komunikacja miejska
+    info: |
+      Słowo „autobus” pochodzi od łacińskiego słowa „omnibus”, które znaczy „dla wszystkich”.
+      Jeden autobus może przewieźć tyle osób co kilkadziesiąt samochodów, więc na ulicach jest mniejszy tłok.
+      Niektóre długie autobusy zginają się w środku, żeby mogły skręcać na ciasnych zakrętach.
+  transport.double_decker_bus:
+    label: autobus piętrowy
+    summary: Droga · dwa piętra
+    info: |
+      Autobus piętrowy ma dwa piętra siedzeń, jedno nad drugim.
+      W Londynie nowe autobusy piętrowe muszą umieć mocno przechylić się na bok i się nie przewrócić.
+      Najlepszy widok jest z przedniego siedzenia na górze.
+  transport.fire_engine:
+    label: wóz strażacki
+    summary: Droga · służby ratunkowe
+    info: |
+      Wóz strażacki wozi własny zbiornik wody i pompę, która tryska nią przez długie węże.
+      Kiedy zbiornik jest pusty, może pompować wodę z hydrantu, a nawet ze stawu.
+      Długa drabina pomaga strażakom dosięgnąć wysokich okien.
+  transport.ambulance:
+    label: karetka
+    summary: Droga · służby ratunkowe
+    info: |
+      Karetka szybko zawozi chorych i rannych do szpitala.
+      W środku jest jak malutki szpital, z noszami, tlenem i lekami.
+      Na wielu karetkach napis na masce jest odwrócony, żeby kierowcy mogli go przeczytać w lusterkach.
+  transport.police_car:
+    label: radiowóz
+    summary: Droga · służby ratunkowe
+    info: |
+      Radiowóz ma migające światła i głośną syrenę, żeby inni kierowcy wiedzieli, że trzeba zjechać mu z drogi.
+      Policjanci patrolują też na motocyklach, rowerach, koniach i łodziach.
+      W razie niebezpieczeństwa dzwonisz na policję po pomoc.
+  transport.tractor:
+    label: traktor
+    summary: Gospodarstwo · siła ciągu
+    info: |
+      Traktor ma ogromne tylne koła z głębokim bieżnikiem, więc nie ślizga się na miękkich, błotnistych polach.
+      Ciągnie pługi, przyczepy i wiele innych maszyn rolniczych.
+      Czeskie traktory Zetor produkuje się w Brnie od 1946 roku.
+  transport.lorry:
+    label: ciężarówka
+    summary: Droga · towary
+    info: |
+      Duża ciężarówka ma dwie części: kabinę z silnikiem z przodu i długą naczepę z tyłu.
+      W Europie taka ciężarówka może mieć do 16,5 metra długości, więcej niż autobus miejski.
+      Ciężarówki przywożą jedzenie i towary prawie do każdego sklepu.
+  transport.auto_rickshaw:
+    label: tuk-tuk
+    summary: Droga · trzy koła
+    info: |
+      Tuk-tuk to mała taksówka na trzech kołach, bardzo popularna w Indiach i Tajlandii.
+      Swoją nazwę zawdzięcza dźwiękowi silnika: „tuk-tuk-tuk”.
+      Słowo „riksza” pochodzi z japońskiego i znaczy „wóz ciągnięty przez człowieka”.
+  transport.horse_carriage:
+    label: powóz
+    summary: Droga · siła koni
+    info: |
+      Zanim pojawiły się samochody, ludzie podróżowali powozami ciągniętymi przez konie.
+      Pierwsze samochody nazywano nawet „powozami bez koni”.
+      Moc silników nadal mierzy się w „koniach mechanicznych”, a to określenie wymyślono, żeby porównać maszyny parowe z końmi.
+  transport.snowmobile:
+    label: skuter śnieżny
+    summary: Śnieg · gąsienica i płozy
+    info: |
+      Skuter śnieżny skręca dwiema płozami z przodu, a pcha go gumowa gąsienica z tyłu.
+      Szeroka gąsienica rozkłada jego ciężar, więc nie zapada się w głęboki śnieg.
+      Ratownicy górscy używają skuterów śnieżnych, żeby zimą szybko dotrzeć do ludzi.
+  transport.tram:
+    label: tramwaj
+    summary: Szyny · miasto
+    info: |
+      Tramwaj jeździ po szynach ułożonych w ulicy i bierze prąd z przewodu nad nim.
+      Pierwsza linia tramwaju elektrycznego powstała w Berlinie w 1881 roku.
+      Wcześniej tramwaje ciągnęły konie.
+  transport.steam_locomotive:
+    label: lokomotywa parowa
+    summary: Szyny · siła pary
+    info: |
+      Lokomotywa parowa spala węgiel, żeby zagotować wodę, a para pcha tłoki, które obracają koła.
+      Najszybsza lokomotywa parowa w historii, Mallard, osiągnęła w 1938 roku 203 kilometry na godzinę.
+      Białe kłęby, które wypuszcza, to para, a nie dym.
+  transport.high_speed_train:
+    label: pociąg dużych prędkości
+    summary: Szyny · bardzo szybki
+    info: |
+      Pociągi dużych prędkości wiozą pasażerów z prędkością około 300 kilometrów na godzinę.
+      Pierwsza linia dużych prędkości powstała w Japonii w 1964 roku.
+      Długi nos jednego japońskiego pociągu ma kształt dzioba zimorodka, żeby pociąg był cichszy, kiedy wjeżdża do tuneli.
+  transport.metro_train:
+    label: metro
+    summary: Szyny · pod ziemią
+    info: |
+      Metro jeździ tunelami pod miastem, więc nigdy nie stoi w korkach.
+      Pierwsza na świecie kolej podziemna powstała w Londynie w 1863 roku.
+      Metro w Pradze kursuje od 1974 roku.
+  transport.cable_car:
+    label: kolejka linowa
+    summary: Powietrze · lina
+    info: |
+      Kolejka linowa wisi na grubej stalowej linie wysoko nad ziemią.
+      Kabina nie ma silnika: linę ciągnie wielki silnik na stacji.
+      Kolejki linowe wjeżdżają na góry, które są o wiele za strome dla drogi.
+  transport.aeroplane:
+    label: samolot
+    summary: Powietrze · skrzydła i silniki odrzutowe
+    info: |
+      Duży samolot pasażerski leci na wysokości około 10 kilometrów, wyżej niż szczyt Mount Everestu.
+      Bracia Wright odbyli pierwszy lot samolotem z silnikiem w 1903 roku i trwał on tylko 12 sekund.
+      Skrzydła są wygięte tak, żeby powietrze, które je opływa, unosiło samolot w górę.
+  transport.helicopter:
+    label: helikopter
+    summary: Powietrze · wirnik
+    info: |
+      Helikopter potrafi wystartować prosto w górę, zawisnąć w jednym miejscu, a nawet lecieć do tyłu.
+      Mały wirnik na ogonie sprawia, że kadłub nie kręci się w kółko.
+      Leonardo da Vinci narysował latającą maszynę w kształcie śruby ponad 500 lat temu.
+  transport.hot_air_balloon:
+    label: balon na gorące powietrze
+    summary: Powietrze · gorące powietrze
+    info: |
+      Gorące powietrze jest lżejsze od chłodnego, więc balon pełen gorącego powietrza unosi się w górę.
+      Pierwszymi pasażerami w 1783 roku były owca, kaczka i kogut.
+      Balonem nie da się sterować, leci tam, gdzie poniesie go wiatr.
+  transport.airship:
+    label: sterowiec
+    summary: Powietrze · lżejszy od powietrza
+    info: |
+      Sterowiec unosi się w powietrzu, bo jest wypełniony gazem lżejszym od powietrza.
+      Słynny sterowiec Hindenburg miał 245 metrów długości, ponad dwa razy więcej niż boisko piłkarskie.
+      Dzisiejsze sterowce używają helu, gazu, który nie może się zapalić.
+  transport.glider:
+    label: szybowiec
+    summary: Powietrze · bez silnika
+    info: |
+      Szybowiec w ogóle nie ma silnika.
+      Na niebo wciąga go samolot albo wyciągarka, a potem unosi się na ciepłym, wznoszącym się powietrzu, jak szybujący ptak.
+      Bardzo długie, cienkie skrzydła pomagają mu szybować daleko i nie tracić dużo wysokości.
+  transport.dog_sled:
+    label: psi zaprzęg
+    summary: Śnieg · siła psów
+    info: |
+      Sanie psiego zaprzęgu suną po śniegu na dwóch cienkich płozach, a ciągnie je drużyna psów, na przykład husky.
+      Psy prowadzące z przodu słuchają komend maszera i wybierają drogę.
+      W 1925 roku psie zaprzęgi przewiozły lekarstwo przez zamarzniętą Alaskę, żeby uratować chore dzieci z miasteczka Nome.
+  transport.ferry:
+    label: prom
+    summary: Woda · samochody i ludzie
+    info: |
+      Prom przewozi ludzi, a często też samochody i ciężarówki, przez rzekę, jezioro albo morze.
+      Samochody wjeżdżają prosto na duży pokład w środku statku.
+      W Pradze małe promy należą do komunikacji miejskiej i przepływają przez Wełtawę.
+  transport.sailing_boat:
+    label: żaglówka
+    summary: Woda · siła wiatru
+    info: |
+      Żaglówkę pcha wiatr, który dmucha w żagiel.
+      Nie może płynąć prosto pod wiatr, więc żeby popłynąć w tę stronę, płynie zygzakiem.
+      Żagiel działa trochę jak skrzydło samolotu postawione pionowo.
+  transport.canoe:
+    label: kanadyjka
+    summary: Woda · wiosło
+    info: |
+      Kanadyjka to otwarta łódka, którą napędza się wiosłem z jednym piórem.
+      Najstarsza łódź, jaką kiedykolwiek znaleziono, to czółno wydrążone z pnia drzewa około 10 000 lat temu.
+      Kajak wygląda podobnie, ale jest zakryty od góry, a jego wiosło ma dwa pióra.
+  transport.monorail:
+    label: kolej jednoszynowa
+    summary: Szyny · jedna belka
+    info: |
+      Kolej jednoszynowa jeździ po jednej belce zamiast po dwóch szynach, zwykle wysoko nad ulicą.
+      Kolej jednoszynowa w Wuppertalu w Niemczech wisi pod swoją belką i kursuje od 1901 roku.
+      Wiele takich kolei jeździ na gumowych oponach, więc są cichsze od zwykłych pociągów.
+  transport.seaplane:
+    label: wodnosamolot
+    summary: Powietrze i woda · pływaki
+    info: |
+      Wodnosamolot ma pływaki zamiast kół, więc startuje z wody i na niej ląduje.
+      Pierwszy wodnosamolot poleciał we Francji w 1910 roku.
+      Tam, gdzie jest dużo jezior albo wysp, wodnosamoloty służą jako latające taksówki.
+  transport.cargo_ship:
+    label: statek towarowy
+    summary: Woda · towary
+    info: |
+      Największe kontenerowce mają około 400 metrów długości, więcej niż wysokość wieży Eiffla.
+      Metalowe kontenery mają wszystkie ten sam rozmiar, więc mieszczą się też na ciężarówkach i pociągach.
+      Wiele rzeczy z naszych sklepów przebyło część drogi statkiem.
