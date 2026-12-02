@@ -1,0 +1,214 @@
+lang: cs
+pivot: false
+title: Lodě a čluny
+cards:
+  ship.dugout_canoe:
+    label: monoxyl
+    summary: Doba kamenná · člun z jednoho kmene
+    info: |
+      Monoxyl je člun vydlabaný z jediného kmene stromu.
+      Nejstarší loď, jakou kdy lidé našli, je monoxyl z Nizozemska, člun z Pesse starý asi 10 000 let.
+      Je dlouhý jen asi 3 metry.
+  ship.reed_boat:
+    label: rákosový člun
+    summary: Od starověku po dnešek · svazky rákosu
+    info: |
+      Rákosový člun je ze svazků suchého rákosu pevně svázaných k sobě.
+      Staří Egypťané je stavěli z papyru a na jezeře Titicaca v Andách je lidé stavějí dodnes.
+      V roce 1970 přeplul papyrový člun Ra II celý Atlantský oceán.
+  ship.coracle:
+    label: korakl
+    summary: Wales · kulatý proutěný člun
+    info: |
+      Korakl je malý kulatý člun s pleteným proutěným rámem, který se dřív potahoval zvířecí kůží.
+      Je tak lehký, že ho jeden člověk unese na zádech.
+      Rybáři ve Walesu jezdí v koraklech po řekách už stovky let.
+  ship.kayak:
+    label: kajak
+    summary: Arktida · lovecký člun pro jednoho
+    info: |
+      Kajak vymysleli Inuité a další národy Arktidy.
+      Na rám ze dřeva nebo z kostí napínali tulení kůži a slovo „kajak“ pochází z jejich jazyka.
+      Zkušený kajakář se umí převrátit dnem vzhůru a zase zpátky, aniž by vystoupil.
+  ship.viking_longship:
+    label: vikinská loď
+    summary: Vikingové · veslice s plachtou
+    info: |
+      Vikinská loď mohla plout po otevřeném moři i daleko proti proudu mělkých řek.
+      Kolem roku 1000 doplul Leif Eriksson do Severní Ameriky, asi 500 let před Kolumbem.
+      Lodě byly z prken, která se navzájem překrývala, a proto byly lehké a ve vlnách pružné.
+  ship.junk:
+    label: džunka
+    summary: Čína · loď s plachtami jako vějíř
+    info: |
+      Plachty džunky jsou vyztužené bambusovými laťkami, takže se skládají jako vějíř.
+      Čínští stavitelé rozdělili trup na vodotěsné komory, a když jedna začala téct, loď se nepotopila.
+      Na začátku 15. století vedl admirál Čeng Che obrovská loďstva džunek až do Afriky.
+  ship.ship_of_the_line:
+    label: řadová loď
+    summary: Věk plachetnic · velká válečná loď
+    info: |
+      Řadová loď měla dvě nebo tři paluby s děly a ty největší nesly přes 100 děl.
+      Jméno dostala podle toho, jak tyto lodě bojovaly: pluly jedna za druhou v dlouhé řadě.
+      Nelsonovu loď HMS Victory, spuštěnou na vodu v roce 1765, si můžete dodnes prohlédnout v anglickém Portsmouthu.
+  ship.clipper:
+    label: klipr
+    summary: 19. století · nejrychlejší nákladní plachetnice
+    info: |
+      Klipry byly štíhlé plachetnice postavené pro rychlost, s obrovským mrakem plachet.
+      Závodily, kdo dřív doveze do Británie čaj z Číny a vlnu z Austrálie.
+      Klipr Cutty Sark, spuštěný na vodu v roce 1869, stojí dodnes v Greenwichi v Londýně.
+  ship.gondola:
+    label: gondola
+    summary: Benátky · loďka na kanálech
+    info: |
+      Gondola je dlouhá asi 11 metrů a vesluje s ní jeden člověk, který stojí vzadu a má jediné veslo.
+      Je postavená trochu nakřivo, a proto i s jedním veslem pluje rovně.
+      Benátské gondoly jsou natřené načerno už stovky let.
+  ship.paddle_steamer:
+    label: kolesový parník
+    summary: 19. století · říční loď na páru
+    info: |
+      Kolesový parník pohání velké kolo s lopatkami, které otáčí parní stroj.
+      V roce 1807 vozil parník Clermont Roberta Fultona cestující po řece Hudson v Americe.
+      Spisovatel Mark Twain byl kormidelníkem parníku na Mississippi dřív, než začal psát knihy.
+  ship.ironclad:
+    label: obrněná loď
+    summary: 60. léta 19. století · válečná loď v železe
+    info: |
+      Obrněné lodě byly první válečné lodě pokryté železem, takže se od nich dělové koule odrážely.
+      V roce 1862 spolu v Americe bojovaly dvě obrněné lodě, Monitor a Virginia, a ani jedna tu druhou nepotopila.
+      Lidé říkali, že Monitor vypadá jako krabička od sýra na voru.
+  ship.ocean_liner:
+    label: zaoceánský parník
+    summary: Začátek 20. století · osobní loď přes oceán
+    info: |
+      Než začala létat letadla, vozily zaoceánské parníky lidi přes Atlantik asi za týden.
+      Nejslavnější z nich, Titanic, se v roce 1912 potopil na své první plavbě po srážce s ledovcem.
+      Titanic měl čtyři komíny, ale poslední z nich byl hlavně na ozdobu a na větrání.
+  ship.battleship:
+    label: bitevní loď
+    summary: 20. století · válečná loď s obřími děly
+    info: |
+      Bitevní lodě byly ocelové válečné lodě s obrovskými děly v otočných věžích.
+      Britská HMS Dreadnought z roku 1906 byla tak nová, že se podobným lodím začalo říkat dreadnoughty.
+      Největší bitevní lodě všech dob byly japonská Jamato a její sesterská loď Musaši.
+  ship.submarine:
+    label: ponorka
+    summary: Pod hladinou · loď, která se potápí
+    info: |
+      Když se chce ponorka ponořit, napustí do nádrží mořskou vodu, a když se chce vynořit, vytlačí ji vzduchem.
+      V roce 1958 proplula jaderná ponorka Nautilus jako první loď pod severním pólem.
+      Jméno dostala po ponorce z knihy Julese Verna.
+  ship.icebreaker:
+    label: ledoborec
+    summary: Polární moře · loď, která láme led
+    info: |
+      Ledoborec led neřeže: najede na něj přídí a rozláme ho svou velkou váhou.
+      Jeho trup je mimořádně silný a pevný.
+      V roce 1977 doplul sovětský jaderný ledoborec Arktika jako první hladinová loď až na severní pól.
+  ship.aircraft_carrier:
+    label: letadlová loď
+    summary: Námořnictvo · plovoucí letiště
+    info: |
+      Letadlová loď je válečná loď s plochou palubou, ze které letadla startují a na kterou přistávají.
+      Letadlo při přistání zachytí háčkem silné ocelové lano, které ho zastaví během pár sekund.
+      Největší letadlové lodě jsou dlouhé přes 300 metrů a žijí na nich tisíce lidí.
+  ship.container_ship:
+    label: kontejnerová loď
+    summary: Dnešek · loď plná kovových beden
+    info: |
+      Kontejnerová loď vozí zboží ve velkých kovových bednách, které se dají naložit rovnou na kamiony a vlaky.
+      První kontejnerová loď vyplula v Americe v roce 1956.
+      Ty největší jsou dlouhé asi 400 metrů, skoro jako čtyři fotbalová hřiště za sebou.
+  ship.oil_tanker:
+    label: ropný tanker
+    summary: Dnešek · loď, která vozí ropu
+    info: |
+      Ropný tanker vozí ropu v obřích nádržích uvnitř trupu.
+      Nejdelší loď, jaká kdy byla postavena, byl tanker Seawise Giant, dlouhý 458 metrů.
+      Byl tak velký, že plně naložený neproplul Suezským ani Panamským průplavem.
+  ship.hydrofoil:
+    label: křídlový člun
+    summary: Rychlý člun · na křídlech pod vodou
+    info: |
+      Křídlový člun má pod vodou křídla, která s rostoucí rychlostí zvednou trup nad hladinu.
+      Když je trup z vody venku, může člun plout mnohem rychleji.
+      V roce 1919 vytvořil křídlový člun Alexandra Grahama Bella, vynálezce telefonu, světový rychlostní rekord.
+  ship.hovercraft:
+    label: vznášedlo
+    summary: Vynález 50. let · pluje na vzduchu
+    info: |
+      Vznášedlo fouká pod sebe vzduch a vznáší se na vzduchovém polštáři uvnitř gumové sukně.
+      Dokáže jezdit po vodě, písku, bahně i ledu.
+      Vynalezl ho Christopher Cockerell a v roce 1959 jeho první velké vznášedlo přeplulo kanál La Manche.
+  ship.tugboat:
+    label: remorkér
+    summary: Přístav · malý, ale silný pomocník
+    info: |
+      Remorkér je malý, ale má velmi silný motor.
+      Tlačí a táhne obří lodě do přístavu a ven, kde by samy špatně manévrovaly.
+      Na bocích mu často visí staré pneumatiky jako nárazníky.
+  ship.rowing_eight:
+    label: osmiveslice
+    summary: Sport · osm veslařů a kormidelník
+    info: |
+      Osmiveslice je závodní loď pro osm veslařů a každý z nich tahá za jedno dlouhé veslo.
+      Devátý člen posádky, kormidelník, sedí vzadu, řídí loď a udává rytmus.
+      Veslaři sedí zády ke směru jízdy, takže dopředu vidí jen kormidelník.
+  ship.water_scooter:
+    label: vodní skútr
+    summary: Sport · motorka na vodu
+    info: |
+      Vodní skútr je jako motorka na vodě: sedí se na něm obkročmo a řídí se řídítky.
+      Nemá venku žádnou vrtuli. Nasává vodu a vystřikuje ji dozadu silným proudem.
+      Ten proud ho žene dopředu, podobně jako uletí vypouštěný nafukovací balónek.
+  ship.catamaran:
+    label: katamarán
+    summary: Plachtění · dva trupy vedle sebe
+    info: |
+      Katamarán má dva štíhlé trupy vedle sebe, spojené palubou.
+      Díky dvěma trupům je velmi stabilní a ve větru se skoro nenaklání.
+      Jeho jméno pochází z tamilštiny, jazyka z jihu Indie, a znamená „svázané kmeny“.
+  ship.windsurf:
+    label: windsurf
+    summary: Sport · surfovací prkno s plachtou
+    info: |
+      Windsurf je surfovací prkno s plachtou.
+      Stěžeň stojí na kloubu, který se ohne na všechny strany, a surfař řídí nakláněním plachty.
+      Windsurfing je olympijským sportem od roku 1984.
+  ship.fireboat:
+    label: hasičská loď
+    summary: Přístav · plovoucí hasičské auto
+    info: |
+      Hasičská loď hasí požáry na lodích, mólech a domech u vody.
+      Čerpadla nasávají vodu přímo z moře nebo z řeky, takže jí voda nikdy nedojde.
+      Její vodní děla dokážou stříkat proudy vysoko do vzduchu.
+  ship.lifeboat:
+    label: záchranný člun
+    summary: Záchrana · vyplouvá, když ostatní prchají
+    info: |
+      Záchranný člun vyplouvá i v bouři, aby pomohl lidem v nouzi na moři.
+      Je postavený tak, že když ho obrovská vlna převrátí, sám se zase postaví.
+      Jeho jasně oranžová barva je mezi šedými vlnami dobře vidět.
+  ship.fishing_boat:
+    label: rybářská loď
+    summary: Moře · velká síť na ryby
+    info: |
+      Trawler je rybářská loď, která za sebou táhne mořem velkou síť zvanou vlečná síť.
+      Silné navijáky vzadu vytáhnou těžkou síť plnou ryb na palubu.
+      Za rybářskými loděmi často letí racci a doufají, že něco uloví i oni.
+  ship.pedal_boat:
+    label: šlapadlo
+    summary: Rybník · šlape se jako kolo
+    info: |
+      Šlapadlo se rozjede, když šlapete, úplně jako na kole.
+      Pedály točí malé lopatkové kolo, které se opírá o vodu.
+      V létě si šlapadlo můžete půjčit na spoustě rybníků a jezer.
+  ship.houseboat:
+    label: hausbót
+    summary: Kanál · domov na vodě
+    info: |
+      Hausbót je domov, který plave na vodě.
+      Má kuchyň, postele i koupelnu, úplně jako byt.
+      V Amsterdamu stojí hausbóty podél mnoha kanálů.

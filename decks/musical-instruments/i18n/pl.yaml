@@ -1,0 +1,214 @@
+lang: pl
+pivot: false
+title: Instrumenty muzyczne
+cards:
+  instrument.piano:
+    label: fortepian
+    summary: Instrument klawiszowy · młoteczki i struny
+    info: |
+      Kiedy naciśniesz klawisz, mały filcowy młoteczek uderza w strunę w środku fortepianu.
+      Fortepian ma ponad 200 strun i 88 klawiszy.
+      Wynaleziono go we Włoszech około 1700 roku, a jego pełna nazwa, pianoforte, znaczy „cicho-głośno”.
+  instrument.violin:
+    label: skrzypce
+    summary: Instrument smyczkowy · gra się smyczkiem
+    info: |
+      Skrzypce są najmniejszym i najwyżej brzmiącym instrumentem w swojej rodzinie.
+      Smyczek ma włosie z końskiego ogona, natarte lepką kalafonią, żeby dobrze chwytało struny.
+      Niektóre skrzypce zrobione we Włoszech około 300 lat temu należą do najcenniejszych instrumentów na świecie.
+  instrument.cello:
+    label: wiolonczela
+    summary: Instrument smyczkowy · gra się smyczkiem
+    info: |
+      Wiolonczela jest mniej więcej tak wysoka jak siedmioletnie dziecko, więc muzyk gra na siedząco i trzyma ją między kolanami.
+      Metalowy kolec na dole opiera się o podłogę i trzyma ją nieruchomo.
+      Jej pełna nazwa to violoncello, co po włosku znaczy „mała duża wiola”.
+  instrument.double_bass:
+    label: kontrabas
+    summary: Instrument smyczkowy · najniższy ze smyczkowych
+    info: |
+      Kontrabas to największy instrument z rodziny skrzypiec i jest wyższy od większości dorosłych.
+      Muzyk gra na stojąco albo siedzi na wysokim stołku, żeby sięgnąć do jego górnej części.
+      W jazzie struny zwykle szarpie się palcami, zamiast grać na nich smyczkiem.
+  instrument.acoustic_guitar:
+    label: gitara
+    summary: Instrument strunowy · szarpany
+    info: |
+      Gitara ma zwykle sześć strun, które szarpie się palcami albo uderza w nie wszystkie naraz.
+      Puste drewniane pudło i okrągły otwór sprawiają, że struny brzmią głośniej.
+      Kiedy przyciśniesz strunę do jednego z metalowych progów na gryfie, dźwięk będzie wyższy.
+  instrument.electric_guitar:
+    label: gitara elektryczna
+    summary: Instrument strunowy · podłączany do wzmacniacza
+    info: |
+      Gitara elektryczna ma pełny korpus, więc bez prądu gra bardzo cicho.
+      Małe magnesy pod strunami, zwane przetwornikami, zamieniają drgania strun na sygnał elektryczny.
+      Kabel przesyła ten sygnał do wzmacniacza, który robi z niego głośny dźwięk.
+  instrument.harp:
+    label: harfa
+    summary: Instrument strunowy · szarpany palcami
+    info: |
+      Harfa koncertowa ma około 47 strun i jest wyższa od osoby, która na niej gra.
+      Niektóre struny są czerwone, żeby harfiarz mógł szybko znaleźć właściwy dźwięk.
+      Harfy należą do najstarszych instrumentów: grano na nich już tysiące lat temu w starożytnym Egipcie.
+  instrument.flute:
+    label: flet poprzeczny
+    summary: Instrument dęty drewniany · dmucha się nad otworem
+    info: |
+      Na flecie gra się, dmuchając nad małym otworem, tak samo jak dmucha się nad szyjką butelki.
+      Zwykle jest zrobiony z metalu, ale i tak należy do rodziny instrumentów dętych drewnianych.
+      Najstarsze flety, jakie znaleziono, są zrobione z ptasich kości i mają ponad 35 000 lat.
+  instrument.clarinet:
+    label: klarnet
+    summary: Instrument dęty drewniany · jeden stroik
+    info: |
+      Klarnet ma w ustniku jeden cienki stroik, który drga, kiedy dmuchasz.
+      Zwykle jest zrobiony z czarnego drewna i ma wiele błyszczących klapek.
+      Klarnet wynaleziono w Niemczech nieco ponad 300 lat temu.
+  instrument.saxophone:
+    label: saksofon
+    summary: Instrument dęty drewniany · z mosiądzu
+    info: |
+      Saksofon jest zrobiony z mosiądzu, ale należy do instrumentów dętych drewnianych, bo dźwięk powstaje dzięki stroikowi.
+      Wynalazł go Belg Adolphe Sax i od jego nazwiska pochodzi nazwa instrumentu.
+      To jeden z ulubionych instrumentów w jazzie.
+  instrument.trumpet:
+    label: trąbka
+    summary: Instrument dęty blaszany · trzy wentyle
+    info: |
+      Na trąbce gra się, wprawiając wargi w drgania w ustniku.
+      Ma trzy wentyle; kiedy się je naciska, powietrze płynie przez dodatkowe rurki i dźwięk się zmienia.
+      Gdyby rozwinąć trąbkę, jej rura miałaby prawie półtora metra długości.
+  instrument.trombone:
+    label: puzon
+    summary: Instrument dęty blaszany · z suwakiem
+    info: |
+      Puzon nie ma wentyli; zamiast tego muzyk wysuwa i wsuwa długi suwak.
+      Kiedy wysuwa się suwak, rura się wydłuża, a dźwięk się obniża.
+      Suwak przesuwa się płynnie, więc puzon potrafi płynnie przejechać od jednego dźwięku do drugiego.
+  instrument.french_horn:
+    label: waltornia
+    summary: Instrument dęty blaszany · zwinięty w koło
+    info: |
+      Rura waltorni jest zwinięta w koło, a po rozprostowaniu miałaby prawie 4 metry.
+      Jej szeroka czara głosowa jest skierowana do tyłu, a muzyk trzyma w niej jedną rękę.
+      Pochodzi od rogów, na których kiedyś grali myśliwi, żeby się nawoływać.
+  instrument.tuba:
+    label: tuba
+    summary: Instrument dęty blaszany · największy i najniższy
+    info: |
+      Tuba to największy i najniżej brzmiący instrument dęty blaszany.
+      Rura dużej tuby może mieć ponad 5 metrów i jest zwinięta, żeby dało się ją trzymać.
+      Jej czara głosowa jest skierowana prosto w sufit.
+  instrument.drum_kit:
+    label: perkusja
+    summary: Instrument perkusyjny · jeden perkusista, ręce i nogi
+    info: |
+      Perkusja to zestaw bębnów i talerzy, na którym gra jeden perkusista.
+      Perkusista gra pałkami w obu rękach i naciska pedały stopami.
+      Na dużym bębnie basowym z przodu gra się pedałem.
+  instrument.timpani:
+    label: kotły
+    summary: Instrument perkusyjny · bębny, które grają nuty
+    info: |
+      Kotły to duże bębny z okrągłymi miedzianymi czaszami, które wyglądają jak kotły, i stąd ich nazwa.
+      W przeciwieństwie do większości bębnów grają prawdziwe nuty.
+      Pedałem muzyk napina albo luzuje membranę, żeby dźwięk był wyższy albo niższy.
+  instrument.xylophone:
+    label: ksylofon
+    summary: Instrument perkusyjny · drewniane sztabki
+    info: |
+      Ksylofon ma drewniane sztabki, w które uderza się pałeczkami.
+      Krótkie sztabki grają wysokie dźwięki, a długie – niskie.
+      Jego nazwa pochodzi z greki i znaczy „dźwięk drewna”.
+  instrument.triangle:
+    label: trójkąt
+    summary: Instrument perkusyjny · wygięty stalowy pręt
+    info: |
+      Trójkąt to stalowy pręt wygięty w trójkąt, z jednym rogiem otwartym.
+      Wisi na sznurku, żeby mógł swobodnie dzwonić, kiedy uderzasz w niego metalową pałeczką.
+      Chociaż jest mały, jego jasny dźwięk słychać ponad całą orkiestrą.
+  instrument.tambourine:
+    label: tamburyn
+    summary: Instrument perkusyjny · potrząsany albo uderzany
+    info: |
+      Tamburyn to mały okrągły bębenek z metalowymi brzękadłami w obręczy.
+      Możesz nim potrząsać, żeby grzechotał, albo uderzać w niego dłonią.
+      W wielu krajach ludzie grają na podobnych bębenkach od tysięcy lat.
+  instrument.maracas:
+    label: marakasy
+    summary: Instrument perkusyjny · potrząsane
+    info: |
+      Marakasy to grzechotki wypełnione nasionami, koralikami albo kamyczkami.
+      Pochodzą z Ameryki Łacińskiej, gdzie najpierw robiono je z suszonych tykw.
+      Zwykle gra się na nich parami, jedną marakasą w każdej ręce.
+  instrument.accordion:
+    label: akordeon
+    summary: Instrument stroikowy · ściskany miech
+    info: |
+      Na akordeonie gra się, ściskając i rozciągając miech, który tłoczy powietrze przez małe metalowe stroiki.
+      Z jednej strony ma klawisze jak pianino, a z drugiej guziki.
+      Ponieważ się go ściska, po angielsku czasem nazywa się go squeezebox, czyli „ściskane pudełko”.
+  instrument.bagpipes:
+    label: dudy
+    summary: Instrument dęty drewniany · worek pełen powietrza
+    info: |
+      Muzyk wdmuchuje powietrze do worka i ściska go ramieniem, żeby dźwięk się nie urywał.
+      Długie piszczałki burdonowe grają cały czas jeden dźwięk, a przebierka gra melodię.
+      Dudy są najbardziej znane ze Szkocji, ale gra się na nich w wielu krajach, także w Czechach.
+  instrument.banjo:
+    label: banjo
+    summary: Instrument strunowy · pudło jak bęben
+    info: |
+      Banjo ma okrągłe pudło pokryte skórą, jak bęben, i dlatego ma jasny, brzęczący dźwięk.
+      Wywodzi się z instrumentów, które robili w Ameryce zniewoleni Afrykanie.
+      Wiele banjo ma pięć strun, a piąta jest krótsza od pozostałych.
+  instrument.sitar:
+    label: sitar
+    summary: Instrument strunowy · z Indii
+    info: |
+      Sitar pochodzi z Indii i ma długi gryf oraz okrągłe pudło zrobione z tykwy.
+      Niektórych jego strun nigdy się nie szarpie: brzęczą same, kiedy grają inne struny.
+      Muzyk szarpie struny drucianym plektronem założonym na palec.
+  instrument.djembe:
+    label: djembe
+    summary: Instrument perkusyjny · z Afryki Zachodniej
+    info: |
+      Djembe to bęben w kształcie kielicha z Afryki Zachodniej, na którym gra się gołymi dłońmi.
+      Jego korpus jest wyrzeźbiony z jednego kawałka drewna, a górę pokrywa kozia skóra.
+      Uderzenie w środek daje niski dźwięk, a uderzenie w brzeg – ostre klaśnięcie.
+  instrument.koto:
+    label: koto
+    summary: Instrument strunowy · z Japonii
+    info: |
+      Koto to narodowy instrument Japonii i jest mniej więcej tak długie, jak wysoki jest dorosły człowiek.
+      Leży płasko na podłodze i zwykle ma 13 strun.
+      Każda struna opiera się na małym mostku, który muzyk może przesuwać, żeby zmienić jej dźwięk.
+  instrument.balalaika:
+    label: bałałajka
+    summary: Instrument strunowy · z Rosji
+    info: |
+      Bałałajka pochodzi z Rosji i ma pudło w kształcie trójkąta.
+      Ma tylko trzy struny.
+      Bałałajki są w wielu rozmiarach, od małej, którą trzyma się w rękach, do ogromnej basowej, która stoi na podłodze.
+  instrument.pan_flute:
+    label: fletnia Pana
+    summary: Instrument dęty drewniany · rząd piszczałek
+    info: |
+      Fletnia Pana to rząd piszczałek różnej długości połączonych ze sobą.
+      Dmucha się nad górnym końcem piszczałki; długie piszczałki grają niskie dźwięki, a krótkie – wysokie.
+      Jej nazwa pochodzi od Pana, greckiego boga pasterzy, który na niej grał.
+  instrument.gong:
+    label: gong
+    summary: Instrument perkusyjny · wiszący metalowy dysk
+    info: |
+      Gong to duży metalowy dysk, który wisi w ramie i uderza się w niego miękką pałką.
+      Gongi pochodzą z Azji Wschodniej i Południowo-Wschodniej.
+      Po jednym uderzeniu duży gong może brzmieć jeszcze przez długi czas.
+  instrument.pipe_organ:
+    label: organy
+    summary: Instrument klawiszowy · powietrze w piszczałkach
+    info: |
+      Organy to największy ze wszystkich instrumentów muzycznych, a dźwięk powstaje, gdy powietrze płynie przez ich piszczałki.
+      Organista gra rękami na klawiaturach, a stopami na rzędzie pedałów.
+      Największe organy mają dziesiątki tysięcy piszczałek, a najdłuższa piszczałka może mieć około 10 metrów.

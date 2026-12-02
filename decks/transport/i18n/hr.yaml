@@ -1,0 +1,214 @@
+lang: hr
+pivot: false
+title: Prijevozna sredstva
+cards:
+  transport.bicycle:
+    label: bicikl
+    summary: Cesta · snaga nogu
+    info: |
+      Prvi bicikl, napravljen u Njemačkoj 1817., nije imao pedale: vozači su se odgurivali nogama od tla.
+      Kad okrećeš pedale, lanac prenosi okretanje na stražnji kotač.
+      Biciklu uopće ne treba gorivo, samo tvoje noge.
+  transport.kick_scooter:
+    label: romobil
+    summary: Cesta · snaga noge
+    info: |
+      Na romobilu se vozi stojeći i odguruje se jednom nogom.
+      Da se zaustaviš, nogom pritisneš kočnicu iznad stražnjeg kotača.
+      Djeca se voze na domaćim drvenim romobilima već više od 100 godina.
+  transport.motorbike:
+    label: motocikl
+    summary: Cesta · motor
+    info: |
+      Prvi motocikl napravljen je u Njemačkoj 1885. i bio je uglavnom od drveta.
+      Da bi prošao zavoj, vozač nagne cijeli motocikl u stranu.
+      Vozači uvijek nose kacigu da im zaštiti glavu.
+  transport.bus:
+    label: autobus
+    summary: Cesta · javni prijevoz
+    info: |
+      Riječ „autobus“ dolazi od latinske riječi „omnibus“, što znači „za sve“.
+      Jedan autobus može prevesti onoliko ljudi koliko i desetci automobila, pa su ulice manje zakrčene.
+      Neki dugački autobusi savijaju se u sredini, pa mogu skrenuti i u uskim zavojima.
+  transport.double_decker_bus:
+    label: autobus na kat
+    summary: Cesta · dva kata
+    info: |
+      Autobus na kat ima dva kata sjedala, jedan iznad drugoga.
+      U Londonu se novi autobusi na kat moraju moći jako nagnuti u stranu, a da se ne prevrnu.
+      Najljepši je pogled s prednjeg sjedala na gornjem katu.
+  transport.fire_engine:
+    label: vatrogasno vozilo
+    summary: Cesta · hitna služba
+    info: |
+      Vatrogasno vozilo nosi vlastiti spremnik vode i pumpu koja je štrca kroz duga crijeva.
+      Kad se spremnik isprazni, može crpiti vodu iz hidranta ili čak iz jezerca.
+      Njegove duge ljestve pomažu vatrogascima da dođu do visokih prozora.
+  transport.ambulance:
+    label: hitna pomoć
+    summary: Cesta · hitna služba
+    info: |
+      Vozilo hitne pomoći brzo vozi bolesne i ozlijeđene ljude u bolnicu.
+      Iznutra je kao malena bolnica, s nosilima, kisikom i lijekovima.
+      Na mnogim vozilima hitne pomoći natpis je na poklopcu motora napisan zrcalno, da ga vozači mogu pročitati u retrovizoru.
+  transport.police_car:
+    label: policijski automobil
+    summary: Cesta · hitna služba
+    info: |
+      Policijski automobil ima rotirajuća svjetla i glasnu sirenu, da drugi vozači znaju da se moraju skloniti.
+      Policajci patroliraju i na motociklima, biciklima, konjima i čamcima.
+      Kad si u nevolji, nazoveš policiju u pomoć.
+  transport.tractor:
+    label: traktor
+    summary: Farma · vučna snaga
+    info: |
+      Traktor ima goleme stražnje kotače s dubokim šarama, pa se dobro drži na mekanim, blatnim poljima.
+      Vuče plugove, prikolice i mnoge druge poljoprivredne strojeve.
+      Češki traktori Zetor proizvode se u Brnu od 1946.
+  transport.lorry:
+    label: kamion
+    summary: Cesta · roba
+    info: |
+      Veliki kamion ima dva dijela: kabinu s motorom sprijeda i dugu prikolicu iza.
+      U Europi takav kamion smije biti dug do 16,5 metara, dulje od gradskog autobusa.
+      Kamioni dovoze hranu i robu u gotovo svaku trgovinu.
+  transport.auto_rickshaw:
+    label: tuk-tuk
+    summary: Cesta · tri kotača
+    info: |
+      Tuk-tuk je mali taksi s tri kotača, vrlo čest u Indiji i na Tajlandu.
+      Ime je dobio po zvuku „tuk-tuk-tuk“ svoga motora.
+      Riječ „rikša“ dolazi iz japanskoga i znači „kola koja vuče čovjek“.
+  transport.horse_carriage:
+    label: kočija
+    summary: Cesta · konjska snaga
+    info: |
+      Prije automobila ljudi su putovali kočijama koje su vukli konji.
+      Prve automobile čak su zvali „kočije bez konja“.
+      Snaga motora i danas se mjeri u „konjskim snagama“, a taj su izraz smislili da bi usporedili parne strojeve s konjima.
+  transport.snowmobile:
+    label: motorne sanjke
+    summary: Snijeg · gusjenica i skije
+    info: |
+      Motorne sanjke upravljaju se dvjema skijama sprijeda, a gura ih gumena gusjenica straga.
+      Široka gusjenica raspoređuje njihovu težinu, pa ne propadaju u dubok snijeg.
+      Gorski spašavatelji zimi koriste motorne sanjke da brzo stignu do ljudi.
+  transport.tram:
+    label: tramvaj
+    summary: Tračnice · grad
+    info: |
+      Tramvaj vozi po tračnicama položenima u ulici, a struju dobiva iz žice iznad sebe.
+      Prva električna tramvajska pruga otvorena je u Berlinu 1881.
+      Prije toga tramvaje su vukli konji.
+  transport.steam_locomotive:
+    label: parna lokomotiva
+    summary: Tračnice · snaga pare
+    info: |
+      Parna lokomotiva loži ugljen da zagrije vodu, a para gura klipove koji okreću njezine kotače.
+      Najbrža parna lokomotiva svih vremena, Mallard, postigla je 1938. brzinu od 203 kilometra na sat.
+      Njezini bijeli oblačići zapravo su para, a ne dim.
+  transport.high_speed_train:
+    label: brzi vlak
+    summary: Tračnice · jako brz
+    info: |
+      Brzi vlakovi voze putnike brzinom od oko 300 kilometara na sat.
+      Prva pruga za brze vlakove otvorena je u Japanu 1964.
+      Dugi nos jednog japanskog vlaka oblikovan je poput kljuna vodomara, da bude tiši kad ulazi u tunele.
+  transport.metro_train:
+    label: metro
+    summary: Tračnice · pod zemljom
+    info: |
+      Metro vozi kroz tunele ispod grada, pa nikad ne zapne u prometnoj gužvi.
+      Prva podzemna željeznica na svijetu otvorena je u Londonu 1863.
+      Praški metro vozi od 1974.
+  transport.cable_car:
+    label: žičara
+    summary: Zrak · uže
+    info: |
+      Kabina žičare visi na debelom čeličnom užetu visoko iznad tla.
+      Kabina nema motor: veliki motor u postaji vuče uže.
+      Žičare se penju na planine koje su prestrme za cestu.
+  transport.aeroplane:
+    label: avion
+    summary: Zrak · krila i mlazni motori
+    info: |
+      Veliki putnički avion leti na visini od oko 10 kilometara, više od vrha Mount Everesta.
+      Braća Wright izvela su prvi let motornim zrakoplovom 1903., a trajao je samo 12 sekundi.
+      Krila su mu zakrivljena tako da ga zrak koji struji pokraj njih podiže uvis.
+  transport.helicopter:
+    label: helikopter
+    summary: Zrak · rotor
+    info: |
+      Helikopter može poletjeti ravno uvis, lebdjeti na jednom mjestu, pa čak i letjeti unatrag.
+      Mali rotor na repu sprječava da se trup vrti ukrug.
+      Leonardo da Vinci nacrtao je leteći stroj s vijkom prije više od 500 godina.
+  transport.hot_air_balloon:
+    label: balon na vrući zrak
+    summary: Zrak · vrući zrak
+    info: |
+      Vrući zrak lakši je od hladnoga, pa se balon pun vrućeg zraka diže uvis.
+      Prvi putnici 1783. bili su ovca, patka i pijetao.
+      Balonom se ne može upravljati, ide kamo ga vjetar odnese.
+  transport.airship:
+    label: zračni brod
+    summary: Zrak · lakši od zraka
+    info: |
+      Zračni brod lebdi jer je napunjen plinom koji je lakši od zraka.
+      Slavni zračni brod Hindenburg bio je dug 245 metara, više nego dvostruko dulji od nogometnog igrališta.
+      Današnji zračni brodovi koriste helij, plin koji se ne može zapaliti.
+  transport.glider:
+    label: zrakoplov jedrilica
+    summary: Zrak · bez motora
+    info: |
+      Jedrilica uopće nema motor.
+      U nebo je povuče avion ili vitlo, a onda jedri na toplom zraku koji se diže, kao ptica koja kruži.
+      Njezina vrlo duga i tanka krila pomažu joj da daleko jedri, a da ne izgubi mnogo visine.
+  transport.dog_sled:
+    label: pseće saonice
+    summary: Snijeg · pseća snaga
+    info: |
+      Pseće saonice klize po snijegu na dvjema tankim sanicama, a vuče ih zaprega pasa, na primjer haskija.
+      Vodeći psi sprijeda slušaju povike vozača i biraju put.
+      Godine 1925. pseće zaprege prenijele su lijek preko zaleđene Aljaske i spasile bolesnu djecu iz grada Nomea.
+  transport.ferry:
+    label: trajekt
+    summary: Voda · automobili i ljudi
+    info: |
+      Trajekt prevozi ljude, a često i automobile i kamione, preko rijeke, jezera ili mora.
+      Automobili se dovezu ravno na veliku palubu u brodu.
+      U Pragu su mali trajekti dio javnog prijevoza i prelaze rijeku Vltavu.
+  transport.sailing_boat:
+    label: jedrilica
+    summary: Voda · snaga vjetra
+    info: |
+      Jedrilicu gura vjetar koji puše u njezino jedro.
+      Ne može ploviti ravno protiv vjetra, pa u tom smjeru plovi cik-cak.
+      Jedro radi pomalo kao krilo aviona postavljeno uspravno.
+  transport.canoe:
+    label: kanu
+    summary: Voda · veslo
+    info: |
+      Kanu je otvoreni čamac koji se pokreće veslom s jednom lopaticom.
+      Najstariji čamac ikad pronađen je kanu izdubljen iz debla prije otprilike 10.000 godina.
+      Kajak izgleda slično, ali je odozgo zatvoren, a veslo mu ima dvije lopatice.
+  transport.monorail:
+    label: jednotračnica
+    summary: Tračnice · jedna greda
+    info: |
+      Jednotračnica vozi po jednoj jedinoj gredi umjesto po dvije tračnice, obično visoko iznad ulice.
+      Jednotračnica u Wuppertalu u Njemačkoj visi ispod svoje grede i vozi od 1901.
+      Mnoge jednotračnice voze na gumenim kotačima, pa su tiše od običnih vlakova.
+  transport.seaplane:
+    label: hidroavion
+    summary: Zrak i voda · plovci
+    info: |
+      Hidroavion umjesto kotača ima plovke, pa polijeće s vode i slijeće na vodu.
+      Prvi hidroavion poletio je u Francuskoj 1910.
+      Ondje gdje ima mnogo jezera ili otoka hidroavioni služe kao leteći taksiji.
+  transport.cargo_ship:
+    label: teretni brod
+    summary: Voda · roba
+    info: |
+      Najveći kontejnerski brodovi dugi su oko 400 metara, dulje nego što je Eiffelov toranj visok.
+      Metalni kontejneri svi su iste veličine, pa stanu i na kamione i na vlakove.
+      Mnoge stvari u našim trgovinama dio su puta prešle brodom.

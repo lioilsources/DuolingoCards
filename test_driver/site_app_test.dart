@@ -119,17 +119,17 @@ Future<void> main() async {
       await driver.tap(find.byTooltip(t('store')));
       await driver.waitFor(find.byType('DeckCoverStrip'));
       // The caption announces the new decks: bring them into view.
-      await driver.scrollUntilVisible(
-        find.byType('ListView'),
-        find.text(t('dinos')),
-        dyScroll: -250,
-      );
-      await driver.scroll(
-        find.byType('ListView'),
-        0,
-        -320,
-        const Duration(milliseconds: 300),
-      );
+      // The lazy list may not have built the tile yet: step down until the
+      // app finds it, then centre it.
+      for (var i = 0; i < 20; i++) {
+        if (await driver.requestData('show:${t('dinos')}') == 'ok') break;
+        await driver.scroll(
+          find.byType('ListView'),
+          0,
+          -600,
+          const Duration(milliseconds: 200),
+        );
+      }
       await shot('shop');
 
       // Language pair: the "learning" menu open over a free deck's detail.
