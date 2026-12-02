@@ -3,9 +3,14 @@
   "version": 1,
   "tier": 1,
   "styles": [
-    "photo"
+    "photo",
+    "crayon"
   ],
   "styleAvailability": {
+    "crayon": {
+      "bundled": true,
+      "cdn": true
+    },
     "photo": {
       "bundled": true,
       "cdn": true
