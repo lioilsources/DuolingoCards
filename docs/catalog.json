@@ -146,6 +146,56 @@
       "unlocks": [
         "weather"
       ]
+    },
+    {
+      "code": "deck.space",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.space",
+        "google": "com.ol1n.duolingocards.deck.space"
+      },
+      "unlocks": [
+        "space"
+      ]
+    },
+    {
+      "code": "deck.toys",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.toys",
+        "google": "com.ol1n.duolingocards.deck.toys"
+      },
+      "unlocks": [
+        "toys"
+      ]
+    },
+    {
+      "code": "deck.transport",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.transport",
+        "google": "com.ol1n.duolingocards.deck.transport"
+      },
+      "unlocks": [
+        "transport"
+      ]
+    },
+    {
+      "code": "deck.musical-instruments",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.musical_instruments",
+        "google": "com.ol1n.duolingocards.deck.musical_instruments"
+      },
+      "unlocks": [
+        "musical-instruments"
+      ]
+    },
+    {
+      "code": "deck.ships",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.ships",
+        "google": "com.ol1n.duolingocards.deck.ships"
+      },
+      "unlocks": [
+        "ships"
+      ]
     }
   ],
   "decks": [
@@ -852,6 +902,50 @@
       }
     },
     {
+      "slug": "musical-instruments",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "linocut"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الآلات الموسيقية",
+        "bg": "Музикални инструменти",
+        "cs": "Hudební nástroje",
+        "da": "Musikinstrumenter",
+        "de": "Musikinstrumente",
+        "el": "Μουσικά όργανα",
+        "en": "Musical Instruments",
+        "es-419": "Instrumentos musicales",
+        "fr": "Les instruments de musique",
+        "he": "כלי נגינה",
+        "hi": "वाद्ययंत्र",
+        "hr": "Glazbeni instrumenti",
+        "id": "Alat Musik",
+        "it": "Gli strumenti musicali",
+        "ja": "楽器",
+        "ko": "악기",
+        "nb": "Musikkinstrumenter",
+        "nl": "Muziekinstrumenten",
+        "pl": "Instrumenty muzyczne",
+        "pt-BR": "Instrumentos musicais",
+        "ro": "Instrumente muzicale",
+        "ru": "Музыкальные инструменты",
+        "sk": "Hudobné nástroje",
+        "sl": "Glasbila",
+        "sr": "Музички инструменти",
+        "sv": "Musikinstrument",
+        "tr": "Müzik Aletleri",
+        "uk": "Музичні інструменти",
+        "vi": "Nhạc cụ",
+        "zh-CN": "乐器"
+      }
+    },
+    {
       "slug": "numbers-1-10",
       "version": 1,
       "tier": 0,
@@ -893,6 +987,182 @@
         "uk": "Числа 1–50",
         "vi": "Các số từ 1 đến 50",
         "zh-CN": "数字1–50"
+      }
+    },
+    {
+      "slug": "ships",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "etching"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "السفن والقوارب",
+        "bg": "Кораби и лодки",
+        "cs": "Lodě a čluny",
+        "da": "Skibe og både",
+        "de": "Schiffe und Boote",
+        "el": "Πλοία και βάρκες",
+        "en": "Ships and Boats",
+        "es-419": "Barcos y botes",
+        "fr": "Navires et bateaux",
+        "he": "ספינות וסירות",
+        "hi": "जहाज़ और नावें",
+        "hr": "Brodovi i čamci",
+        "id": "Kapal dan Perahu",
+        "it": "Navi e barche",
+        "ja": "船とボート",
+        "ko": "배와 보트",
+        "nb": "Skip og båter",
+        "nl": "Schepen en boten",
+        "pl": "Statki i łodzie",
+        "pt-BR": "Navios e barcos",
+        "ro": "Nave și bărci",
+        "ru": "Корабли и лодки",
+        "sk": "Lode a člny",
+        "sl": "Ladje in čolni",
+        "sr": "Бродови и чамци",
+        "sv": "Skepp och båtar",
+        "tr": "Gemiler ve Tekneler",
+        "uk": "Кораблі та човни",
+        "vi": "Tàu và thuyền",
+        "zh-CN": "大船和小船"
+      }
+    },
+    {
+      "slug": "space",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "moebius"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الفضاء",
+        "bg": "Космос",
+        "cs": "Vesmír",
+        "da": "Rummet",
+        "de": "Weltraum",
+        "el": "Διάστημα",
+        "en": "Space",
+        "es-419": "El espacio",
+        "fr": "L'espace",
+        "he": "החלל",
+        "hi": "अंतरिक्ष",
+        "hr": "Svemir",
+        "id": "Luar Angkasa",
+        "it": "Lo spazio",
+        "ja": "宇宙",
+        "ko": "우주",
+        "nb": "Verdensrommet",
+        "nl": "De ruimte",
+        "pl": "Kosmos",
+        "pt-BR": "Espaço",
+        "ro": "Spațiul cosmic",
+        "ru": "Космос",
+        "sk": "Vesmír",
+        "sl": "Vesolje",
+        "sr": "Свемир",
+        "sv": "Rymden",
+        "tr": "Uzay",
+        "uk": "Космос",
+        "vi": "Vũ trụ",
+        "zh-CN": "太空"
+      }
+    },
+    {
+      "slug": "toys",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "crayon"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الألعاب",
+        "bg": "Играчки",
+        "cs": "Hračky",
+        "da": "Legetøj",
+        "de": "Spielzeug",
+        "el": "Παιχνίδια",
+        "en": "Toys",
+        "es-419": "Juguetes",
+        "fr": "Les jouets",
+        "he": "צעצועים",
+        "hi": "खिलौने",
+        "hr": "Igračke",
+        "id": "Mainan",
+        "it": "I giocattoli",
+        "ja": "おもちゃ",
+        "ko": "장난감",
+        "nb": "Leker",
+        "nl": "Speelgoed",
+        "pl": "Zabawki",
+        "pt-BR": "Brinquedos",
+        "ro": "Jucării",
+        "ru": "Игрушки",
+        "sk": "Hračky",
+        "sl": "Igrače",
+        "sr": "Играчке",
+        "sv": "Leksaker",
+        "tr": "Oyuncaklar",
+        "uk": "Іграшки",
+        "vi": "Đồ chơi",
+        "zh-CN": "玩具"
+      }
+    },
+    {
+      "slug": "transport",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "crayon"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "وسائل النقل",
+        "bg": "Превозни средства",
+        "cs": "Doprava",
+        "da": "Transportmidler",
+        "de": "Verkehrsmittel",
+        "el": "Μέσα μεταφοράς",
+        "en": "Transport",
+        "es-419": "Transportes",
+        "fr": "Les transports",
+        "he": "כלי תחבורה",
+        "hi": "यातायात के साधन",
+        "hr": "Prijevozna sredstva",
+        "id": "Transportasi",
+        "it": "I mezzi di trasporto",
+        "ja": "乗り物",
+        "ko": "탈것",
+        "nb": "Transport",
+        "nl": "Vervoer",
+        "pl": "Środki transportu",
+        "pt-BR": "Meios de transporte",
+        "ro": "Mijloace de transport",
+        "ru": "Транспорт",
+        "sk": "Doprava",
+        "sl": "Prevozna sredstva",
+        "sr": "Превозна средства",
+        "sv": "Transportmedel",
+        "tr": "Taşıtlar",
+        "uk": "Транспорт",
+        "vi": "Phương tiện giao thông",
+        "zh-CN": "交通工具"
       }
     },
     {
