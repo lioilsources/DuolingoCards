@@ -10,6 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:duolingo_cards/l10n/app_localizations.dart';
 import 'package:duolingo_cards/main.dart';
+import 'package:duolingo_cards/models/card_style.dart';
 import 'package:duolingo_cards/services/deck_download_service.dart';
 import 'package:duolingo_cards/services/entitlement_service.dart';
 import 'package:duolingo_cards/services/iap_service.dart';
@@ -30,6 +31,14 @@ const _home = [
   ('numbers-1-10', 'de', 'ink'),
   ('geo-flags', 'fr', 'flag'),
 ];
+
+/// A per-deck promo video (`VIDEO_DECK=cars-iconic`) puts that deck first on
+/// home, in [_videoStyle], so the walk can open and study it.
+const _videoDeck = String.fromEnvironment('VIDEO_DECK');
+const _videoStyle = String.fromEnvironment(
+  'VIDEO_STYLE',
+  defaultValue: 'photo',
+);
 
 /// The card the study shots show. The study screen draws at random, and the
 /// draw once landed on the deck's darkest picture.
@@ -101,6 +110,20 @@ Future<String> _handle(String? message) async {
       duration: const Duration(milliseconds: 400),
     );
     return 'ok';
+  }
+  // One deck's title and its offerable styles with their labels, for the
+  // per-deck promo videos.
+  if (message != null && message.startsWith('deck:')) {
+    final locale = PlatformDispatcher.instance.locale;
+    final l10n = lookupAppLocalizations(locale);
+    final deck = await LanguageDeckService.instance.load(message.substring(5));
+    return jsonEncode({
+      'title': deck.title(locale.languageCode),
+      'next': l10n.next,
+      'styles': {
+        for (final s in deck.offerableStyles) s: CardStyle.labelOf(s, l10n),
+      },
+    });
   }
   switch (message) {
     // Everything the host needs to find widgets by their visible text.
@@ -283,7 +306,11 @@ class _DriverStore implements PurchaseBackend {
     final decks = skus.where((s) => s.contains('.deck.')).toList()..sort();
     for (final sku in [
       ...decks.take(ownedDecks),
-      ...decks.where((d) => ownedSlugs.any((slug) => d.endsWith('.$slug'))),
+      ...decks.where(
+        (d) => ownedSlugs.any(
+          (slug) => d.endsWith('.${slug.replaceAll('-', '_')}'),
+        ),
+      ),
     ]) {
       if (_owned.add(sku)) onProductOwned?.call(sku, restored: true);
     }
@@ -317,7 +344,13 @@ Future<void> main() async {
   final ent = EntitlementService();
   await ent.initialize();
   final l1 = PlatformDispatcher.instance.locale.languageCode;
-  for (final (slug, l2, style) in _home) {
+  final home = _videoDeck.isEmpty
+      ? _home
+      : [
+          (_videoDeck, 'es', _videoStyle),
+          ..._home.where((h) => h.$1 != _videoDeck),
+        ];
+  for (final (slug, l2, style) in home) {
     await DeckDownloadService.instance.downloadDeck(slug, style);
     // Never a deck that teaches a language from itself.
     await ent.activate(slug, l1, l2 == l1 ? 'fr' : l2, style, tier: 0);

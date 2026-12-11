@@ -5,7 +5,9 @@ import 'package:flutter_driver/flutter_driver.dart';
 
 /// Host side of the store videos (Prompts/06-VIDEO_HANDOFF.md): one take of
 /// home → studying the dinosaurs deck → the store, where the new decks show
-/// their styles. `simctl recordVideo` runs for the whole walk into
+/// their styles. With `VIDEO_DECK=<slug>` (and the same `--dart-define`) it is
+/// instead one deck's promo walk: home → studying that deck → its store
+/// detail, switching through its styles and cards. `simctl recordVideo` runs for the whole walk into
 /// `$VIDEO_OUT` (a .mov); ffmpeg cuts it into the store formats afterwards.
 Future<void> main() async {
   final out = Platform.environment['VIDEO_OUT'] ?? 'build/video/raw.mov';
@@ -61,6 +63,56 @@ Future<void> main() async {
       out,
     ]);
     await hold(1.5);
+
+    final videoDeck = Platform.environment['VIDEO_DECK'] ?? '';
+    if (videoDeck.isNotEmpty) {
+      final d = jsonDecode(await driver.requestData('deck:$videoDeck')) as Map;
+      final title = d['title'] as String;
+      final styles = (d['styles'] as Map).cast<String, String>();
+      final home = Platform.environment['VIDEO_STYLE'] ?? 'photo';
+      await driver.runUnsynchronized(() async {
+        // The deck is first on home: no scroll, so the opening shot holds still.
+        await hold(1.5);
+        await tap(title);
+        await driver.waitFor(find.byType('LanguageDeckStudyScreen'));
+        await hold(1.8);
+        for (final dir in [
+          'right',
+          'right',
+          'left',
+          'right',
+          'right',
+          'right',
+        ]) {
+          await driver.requestData('swipe:$dir');
+          await hold(1.4);
+        }
+        await back();
+        await hold(1);
+        await driver.tap(find.byTooltip(t('store')));
+        await driver.waitFor(find.byType('DeckCoverStrip'));
+        await hold(1.2);
+        // Search instead of scrolling the whole list: shorter, and it shows
+        // the search.
+        await driver.tap(find.byType('TextField'));
+        await hold(0.4);
+        await driver.enterText(title);
+        await hold(1.5);
+        await tap(title);
+        await hold(2);
+        final others = styles.keys.where((s) => s != home).toList();
+        for (final s in others) {
+          await tap(styles[s]!);
+          await hold(2.5);
+        }
+        for (var i = 0; i < (others.isEmpty ? 3 : 2); i++) {
+          await tap(d['next'] as String);
+          await hold(1.8);
+        }
+        await hold(1);
+      });
+      return;
+    }
 
     await driver.runUnsynchronized(() async {
       await hold(2.5); // home, then down to the new dinosaurs deck
