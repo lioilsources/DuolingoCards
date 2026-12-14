@@ -1,0 +1,214 @@
+lang: da
+pivot: false
+title: Rummet
+cards:
+  space.sun:
+    label: Solen
+    summary: Stjerne · midten af solsystemet
+    info: |
+      Solen er en stjerne, en kæmpe kugle af glødende varm gas.
+      Den er så stor, at 109 jordkloder kunne ligge side om side tværs over den.
+      Dens lys er omkring 8 minutter om at nå frem til os.
+  space.mercury:
+    label: Merkur
+    summary: Planet · tættest på Solen
+    info: |
+      Merkur er den mindste planet, kun en lille smule større end vores måne.
+      Den kommer rundt om Solen på bare 88 dage, hurtigere end nogen anden planet.
+      Den har næsten ingen luft, så dens dage er brændende varme og dens nætter iskolde.
+  space.venus:
+    label: Venus
+    summary: Planet · den varmeste
+    info: |
+      Venus er den varmeste planet, selvom Merkur er tættere på Solen.
+      Dens tykke skyer holder på varmen som en dyne, så der er varmt nok til at smelte bly.
+      Den drejer så langsomt rundt, at en dag dér varer længere end hele dens år.
+  space.earth:
+    label: Jorden
+    summary: Planet · vores hjem
+    info: |
+      Jorden er den eneste planet, vi kender, hvor der lever noget.
+      Omkring syv tiendedele af den er dækket af vand, så set fra rummet ser den blå ud.
+      Den er et år om at komme én gang rundt om Solen og en dag om at dreje én gang rundt om sig selv.
+  space.mars:
+    label: Mars
+    summary: Planet · den røde
+    info: |
+      Mars er rød, fordi dens støv er fuld af rust.
+      Den har solsystemets største vulkan, Olympus Mons, som er omkring to en halv gange så høj som Mount Everest.
+      Mars har to små måner, Phobos og Deimos.
+  space.jupiter:
+    label: Jupiter
+    summary: Planet · den største
+    info: |
+      Jupiter er den største planet: Der kunne være mere end 1.300 jordkloder inden i den.
+      Den består mest af gas, så man kunne ikke stå på den.
+      Dens Store Røde Plet er en storm, der er bredere end hele Jorden, og som har raset i hundredvis af år.
+  space.saturn:
+    label: Saturn
+    summary: Planet · den med ringene
+    info: |
+      Saturns ringe består af milliarder af klumper af is og sten.
+      Nogle klumper er så små som sandkorn, andre så store som et hus.
+      Saturn er så let, at den ville flyde i vand, hvis der fandtes et badekar, der var stort nok.
+  space.uranus:
+    label: Uranus
+    summary: Planet · iskæmpe
+    info: |
+      Uranus drejer rundt liggende på siden, som en bold, der triller rundt om Solen.
+      Den var den første planet, der blev fundet med et teleskop, i 1781.
+      En gas, der hedder metan, giver den dens lyse blågrønne farve.
+  space.neptune:
+    label: Neptun
+    summary: Planet · længst væk fra Solen
+    info: |
+      Neptun er den planet, der ligger længst væk fra Solen.
+      Den har solsystemets hurtigste vinde, hurtigere end 2.000 kilometer i timen.
+      Én tur rundt om Solen tager 165 af vores år.
+  space.moon:
+    label: Månen
+    summary: Jordens måne · naturlig satellit
+    info: |
+      Månen er det eneste sted uden for Jorden, hvor mennesker har gået: 12 astronauter mellem 1969 og 1972.
+      Der er ingen vind på Månen, så deres fodspor er der stadig.
+      Månen vender altid den samme side mod os.
+  space.pluto:
+    label: Pluto
+    summary: Dværgplanet · langt væk og iskold
+    info: |
+      Pluto blev tidligere kaldt den niende planet, men siden 2006 har den været en dværgplanet.
+      Den er mindre end vores måne og meget, meget kold.
+      I 2015 fløj en rumsonde forbi den og fandt en stor lys slette formet som et hjerte.
+  space.comet:
+    label: komet
+    summary: Iskold gæst · lysende hale
+    info: |
+      En komet er en klump af is og støv, ligesom en beskidt snebold.
+      Når den kommer tæt på Solen, bliver isen til gas og danner en lang lysende hale.
+      Halen peger altid væk fra Solen.
+  space.asteroid:
+    label: asteroide
+    summary: Rumsten · klippestykke til overs
+    info: |
+      Asteroider er klippestykker, der blev tilovers, dengang planeterne blev dannet.
+      De fleste af dem kredser om Solen i et bælte mellem Mars og Jupiter.
+      En stor asteroide, der ramte Jorden for omkring 66 millioner år siden, var med til at udrydde dinosaurerne.
+  space.shooting_star:
+    label: stjerneskud
+    summary: Meteor · brændende rumstøv
+    info: |
+      Et stjerneskud er slet ikke en stjerne.
+      Det er et bitte lille stykke rumstøv, ofte ikke større end et sandkorn, der brænder op højt oppe i luften.
+      Hver august kan man se masser af dem i en meteorsværm, der hedder Perseiderne.
+  space.meteorite:
+    label: meteorit
+    summary: Rumsten · faldet ned på Jorden
+    info: |
+      En meteorit er et stykke rumsten, der er faldet helt ned på jorden.
+      Den største, der nogensinde er fundet, ligger i Namibia og vejer omkring 60 tons, så den er aldrig blevet flyttet.
+      I 1959 blev Příbram-meteoritten i Tjekkiet som den første fotograferet så godt under sit fald, at forskere kunne regne ud, hvor i rummet den kom fra.
+  space.galaxy:
+    label: galakse
+    summary: Kæmpestor stjernefamilie · milliarder af stjerner
+    info: |
+      En galakse er en kæmpestor familie af milliarder af stjerner, der holdes sammen af tyngdekraften.
+      Vi bor i en spiralgalakse, der hedder Mælkevejen.
+      Andromedagalaksen er det fjerneste, man kan se udet teleskop.
+  space.nebula:
+    label: tåge
+    summary: Sky af gas og støv · her bliver stjerner født
+    info: |
+      En tåge er en kæmpestor sky af gas og støv ude i rummet.
+      Inde i den bliver nye stjerner født, når gassen klumper sig sammen.
+      Oriontågen kan man se udet teleskop som en sløret plet under Orions bælte.
+  space.black_hole:
+    label: sort hul
+    summary: Stærkeste tyngdekraft · ikke engang lys slipper ud
+    info: |
+      Et sort hul trækker så hårdt, at intet kan slippe væk fra det, ikke engang lys.
+      Mange sorte huller opstår, når en kæmpestjerne løber tør for brændstof og falder sammen.
+      Det første rigtige billede af et sort hul blev vist i 2019.
+  space.star_cluster:
+    label: stjernehob
+    summary: Gruppe af stjerner · født sammen
+    info: |
+      En stjernehob er en stor gruppe stjerner, der er født sammen af den samme sky.
+      Plejaderne, også kaldet Syvstjernen, er en stjernehob, man kan se udet teleskop.
+      Dens stjerner er unge: De blev født, mens der stadig levede dinosaurer på Jorden.
+  space.solar_eclipse:
+    label: solformørkelse
+    summary: Månen dækker Solen · dagen bliver mørk
+    info: |
+      Ved en solformørkelse glider Månen ind foran Solen og skjuler den.
+      Solen er omkring 400 gange bredere end Månen, men også omkring 400 gange længere væk, så de ser lige store ud.
+      Kig aldrig på Solen uden særlige solformørkelsesbriller.
+  space.aurora:
+    label: nordlys
+    summary: Polarlys · lysende himmel
+    info: |
+      Nordlys opstår, når bittesmå partikler fra Solen brager ind i luften højt over Jorden og får den til at lyse.
+      Den grønne farve kommer fra ilt.
+      Polarlys ses mest i nærheden af Nordpolen og Sydpolen.
+  space.rocket:
+    label: raket
+    summary: Løfteraket · flyver ud i rummet
+    info: |
+      For at blive i kredsløb om Jorden skal en raket op på omkring 28.000 kilometer i timen.
+      Der er ingen luft i rummet, så en raket har sin egen ilt med til at brænde sit brændstof af.
+      De fleste raketter er bygget af dele, der kaldes trin, og som falder af, når deres brændstof er brugt op.
+  space.astronaut:
+    label: astronaut
+    summary: Rumrejsende · i rumdragt
+    info: |
+      En rumdragt er som et bitte lille rumskib: Den giver astronauten luft, holder den rette temperatur og beskytter astronauten.
+      Det gyldne visir på hjelmen skærmer for det skarpe sollys.
+      Det første menneske i rummet var Jurij Gagarin i 1961, og den første tjekke var Vladimír Remek i 1978.
+  space.space_station:
+    label: rumstation
+    summary: Hjem i kredsløb · laboratorium
+    info: |
+      En rumstation er et hjem og et laboratorium, hvor astronauter bor i flere måneder.
+      Den Internationale Rumstation er omtrent lige så stor som en fodboldbane.
+      Den kredser så hurtigt om Jorden, at besætningen ser omkring 16 solopgange hver dag.
+  space.satellite:
+    label: satellit
+    summary: Maskine i kredsløb · hjælper os på Jorden
+    info: |
+      En satellit kredser om Jorden og hjælper med tv, kort på telefonen og vejrudsigter.
+      Den første, Sputnik 1, blev sendt op i 1957 og kunne kun sende et bippende signal.
+      I dag kredser tusindvis af satellitter om vores planet.
+  space.space_telescope:
+    label: rumteleskop
+    summary: Øje i rummet · ser langt væk
+    info: |
+      Oven over luften ser et teleskop stjernerne skarpere end et teleskop på jorden.
+      James Webb-rumteleskopet har et spejl, der er 6,5 meter bredt og består af 18 guldbelagte stykker.
+      Dets solskjold er omtrent lige så stort som en tennisbane.
+  space.mars_rover:
+    label: marsrover
+    summary: Robotopdagelsesrejsende · kører på Mars
+    info: |
+      En marsrover er en robotbil, der udforsker Mars og undersøger dens sten.
+      Beskeder fra Jorden er flere minutter om at nå frem til den, så den kan selv styre uden om klipper.
+      De største rovere er omtrent lige så store som en bil og har seks hjul.
+  space.lunar_lander:
+    label: månelandingsfartøj
+    summary: Fartøj til månelanding · fløj astronauterne ned
+    info: |
+      Et månelandingsfartøj fløj to astronauter ned til Månen, mens den tredje ventede i kredsløb.
+      Der var ingen sæder: Astronauterne stod op, mens de styrede det.
+      Da de fløj igen, blev den nederste halvdel stående på Månen og fungerede som affyringsrampe.
+  space.space_shuttle:
+    label: rumfærge
+    summary: Rumfly · fløj fra 1981 til 2011
+    info: |
+      Rumfærgen lettede som en raket og landede som et svævefly, uden at motorerne kørte.
+      Den fløj 135 missioner mellem 1981 og 2011.
+      Den hjalp med at bygge Den Internationale Rumstation og bragte Hubble-rumteleskopet ud i rummet.
+  space.observatory:
+    label: observatorium
+    summary: Bygning til at se på stjerner · stort teleskop
+    info: |
+      Et observatorium er en bygning med et stort teleskop, som man ser på stjernerne med.
+      Dens kuppel drejer rundt og åbner en sprække, så teleskopet kan pege mod alle steder på himlen.
+      De største står på høje bjerge, over skyerne og langt fra byernes lys.

@@ -1,219 +1,354 @@
 lang: es-419
 pivot: false
-title: Verdura
+title: Verduras
 cards:
-  veg.artichoke:
-    label: articho
-    summary: Hierbas altas verdes comestibles; solo consumimos los botones florales.
-    info: '{"hint":"hierba grande verde similar al alcachofa","info":"El artichoke o alcachafruta es en realidad un brote de una planta con púas grandes y puntiagudas del género Cynara cardunculus .\nSe come el corazón inferior y las bases carnosas de sus hojas exteriores. \nSu aroma da sabores distintivos por lo que marcas como Cinzano y Cynar contienen extracto concentrado de esta hierbaza\. \nEs rico en inulino", "label": "alcachofera"}'
-  veg.arugula:
-    label: roquet
-    summary: Hoja verde oscura con gusto fuerte e intenso utilizado principalmente para hacer ensaladas.
-    info: La roqueta o eruco negro proviene del Mediterráneo y tiene un sabor picante debido al glucósido sinerético que contiene una sustancia llamada gluconasulfita. Es muy usada en la cocina italiana como base de ensaladas y también es común añadirla cruda encima de pizzas después de hornearlas.
-  veg.asparagus:
-    label: espárrago
-    summary: Vástagos tiernos de primavera; verdura delicada estacional.
-    info: El espárrago blanco crece sin luz solar y es más suave que el verde.
-  veg.bamboo_shoot:
-    label: brotes de bambú
-    summary: Brote joven del bambú utilizado como ingrediente básico en cocina asiatca.
-    info: Los brotes de bambú son jóvenes brotes recolectados poco después del crecimiento inicial y forman la base fundamental en las cocinas china, japonesa y tailandesa. Los frescos contienen cianuro por lo que deben ser hervidos antes de consumirse mientras los conservas ya no presentan riesgo.
-  veg.beet:
-    label: remolacha
-    summary: Hortaliza tuberculosa con raíces moradas.
-    info: La remolacha roja contiene betalaina y betacianida que son fuertes colorantes naturales de tonos violetas-rojos. Es rica en nitratos orgánicos los cuales mejoran el rendimiento deportivo e incluso reducen la presión arterial.
-  veg.bok_choy:
-    label: pa-kchoi
-    summary: Hortaliza asiática con tallos blancos y hojas oscuras.
-    info: El pak choi o bok choy es una hortaliza originaria de China y se utiliza comúnmente en la cocina china, japonesa y tailandesa. Es rico en vitaminas C, K, A así como calcio.
-  veg.broccoli:
-    label: brócoli
-    summary: Verdura verde con una cabeza de flores densa en un tallo grueso.
-    info: El brócoli es una hortaliza verde perteneciente a la familia de las cruciferas. Es especialmente rica en vitaminas C y K, así como antioxidantes; proviene de Italia.
-  veg.cabbage:
-    label: col
-    summary: Verdura redonda con hojas apretadas que se utiliza para hacer chucrut.
-    info: La coliflor es una hortaliza antigua cultivada en Europa durante miles de años y rique en vitaminas como la A, B-complejo, C y minerales.
   veg.carrot:
-    label: zанdía
-    summary: Verdura raíz de sabor dulce y color naranja.
-    info: La zanahoria común es una planta biénna que se cultiva por su jugoso raíz naranja. Es rica en beta-caroteno (provitamina A) y fibra.
-  veg.cauliflower:
-    label: '"coliflor"'
-    summary: Cabeza blanda formada por flores blancas compactadas.
-    info: '{"info":"El coliflor es un tipo de repollo que pertenece al grupo Brassica y tiene una cabeza blanca densa compuesta por muchos pequeños capullos florales no abiertos."}'
-  veg.celeriac:
-    label: apio rastrero
-    summary: Raíz carnosa del apio utilizada como base para sopas.
-    info: El apio rastrero es una variedad de apio cultivada por su raíz grande y blanca con forma nudosa.
-  veg.celery:
-    label: rábano morado
-    summary: Hortaliza crujiente verde con aroma fuerte.
-    info: El apio picante o rábano morado es originario del Mediterráneo y forma parte de la base clásica en cocina francesa conocida como 'mirepoix', junto con las cebollas y el perejil. Se dice que consumir esta hortaliza requiere más calorías para digerirla que proporcionarla aunque esto no ha sido comprobado científicamente.
-  veg.chard:
-    label: betabell
-    summary: Verdura verde colorida con tallos múltiples.
-    info: El mangoldt o betabel cíclo es una variedad de la remolacha beta vulgaris con tallos verdes, rojos, amarillos u híbridos multicolores que recuerdan un arco iris en miniatura dentro del suelo. Es rico en vitaminas como el complejo B y minerales tales como hierro y magnesio.
-  veg.chickpeas:
-    label: garbanzo
-    summary: Lentejas redondas marrón claro usadas comúnmente.
-    info: El garbanzo es una lenteja popular en Oriente Medio e India y se utiliza como base para el humus (pasta de garbanzos) y los fufú o croquetas hechas con esta harina molida.
-  veg.chili:
-    label: chili
-    summary: Picante pepino rojo o verde usado como base para cocina fuerte.
-    info: El chile picante rojo o verde es una variedad muy ardiente de la especie Capsicum annuum y otras relacionadas. La capsaicina causa el sabor picante del chile y su intensidad se mide en unidades de escala Scoville (ejemplo jalapeño tiene entre 2 500–8 000 puntos). Su función evolutiva consiste principalmente en repeler mamíferos pero no aves que ayudan con la dispersión de las plantas.
-  veg.corn:
-    label: maíz
-    summary: Verdura amarilla con filas de granos jugosos en la espiga.
-    info: El maíz alto proviene de América Central y es hoy uno de los cultivos más cultivados. Los granos contienen carbohidratos, proteínas y vitaminas del grupo B.
-  veg.cucumber:
-    label: calabacín
-    summary: Verdura verde larga con pulpa refrescante y jugosa.
-    info: El calabacín es una hortaliza tropical de la familia de las cucurbitáceas. Contiene un 95 % de agua, es refrescante y popular en ensaladas o como snack.
-  veg.eggplant:
-    label: berenjena
-    summary: Vegetal oval con coloración morada oscuro utilizado fundamentalmente para preparar platos mediterraneos.
-    info: El lilek o Solanum melongena proviene de la India y ha sido cultivado durante miles de años. En Italia es conocido como 'melanzana', en Francia como 'aubergine' y en Estados Unidos comúnmente llamada berenjena. Contiene naringenina un potente antioxidante presente principalmente en su piel oscura.
-  veg.endive:
-    label: escarola
-    summary: Hojas blancuzcas con cierto grado de picancia usadas frecuentemente dentro de mezclas verdes.
-    info: La escarola o achicoria es una hortaliza con un gusto amargo característico que pertenece al género de la cicuta silvestre y puede ser cultivada en condiciones oscuras para obtener su color blanco brillante como el 'achicore' francés u holandés llamado witloof. Su sabor agrio proviene principalmente por ácidos intibinosos cuya intensidad disminuye cuando esta planta pasa por procesos culinarios conocidos comúnmente bajo el nombre de blanching.
-  veg.fennel:
-    label: hinojo
-    summary: Planta aromática muy usada tanto por su olor característico como por el uso culinario.
-    info: El hinojo (Anethum graveolens o Foeniculun vulgare), tiene un aroma y sabor dulce de anís debido al compuesto químico anétolo que contiene en sus partes comestibles como la base blanca con forma similar a una cabeza de coliflor llamada 'bulbo', los tallos verdes huecos y las hojas finas parecidas a plumas.
-  veg.garlic:
-    label: ajo
-    summary: Bulbo blanco picante con aroma intenso, base del sabor de muchos platos.
-    info: El ajo ha sido utilizado en la cocina durante miles de años como especia y remedio medicinal. Contiene alicina, una sustancia que posee propiedades antibacterianas y antiinflamatorias.
-  veg.ginger:
-    label: jengibre
-    summary: Raíz marrón con textura nudosa usada como especia.
-    info: El jengibre es una raíz de planta originaria del Asia tropical que contiene gingeral, la sustancia responsable por el picor y las propiedades anti-inflamatorias. Los estudios demuestran eficacia en náuseas e indigestión.
-  veg.green_beans:
-    label: Vainas de frijoles
-    summary: Largas y delgadas vainas verde amarillentas que contienen granos no maduros.
-    info: '{"info":"Las vainas de frijoles verdes (\"string beans\")."'
-  veg.kale:
-    label: col cresta
-    summary: Verdura con forma ondulada de tono azulado intenso.
-    info: La col crespa morada es una verdura muy nutritiva de color verde oscuro y textura arrugada.
-  veg.kohlrabi:
-    label: rabanito
-    summary: Hortaliza similar a la col pero con forma redonda.
-    info: |-
-      {"hint":"bulbo azul-verde en tallos; el tallo de la familia del repollo (Brassica oleracea)","info":"Los kalepimienta (Brassica oleracea convarietas gongylodes), también conocidos como coliflor tipo rábano chino, son una hortaliza relacionada con las coles y pertenece al mismo género que los brócolis y flores de col china.
-      Se consumen tanto sus tubérculos gruesos sobre un pedúnculo central como sus hojas verdes perennes.
-      Tienen un gusto dulce-crujiente suave;
-      están disponibles crudos o cocinados según sea necesario para preparar platos diversos."}
-  veg.leek:
-    label: puerco
-    summary: Vegetal dulce parecido a los bulbos usados para sopas.
-    info: El puerco es un vegetal de la familia del ajo y el ají que crece en forma similar al bulbo. Es una planta originaria de Europa oriental con propiedades medicinales similares a las del ajo.
-  veg.lentils:
-    label: guisantes
-    summary: Pequeñas semillas planas usadas principalmente para su alto contenido proteico.
-    info: El guisante de soja (lens esculentus), también conocido como lentilla común, se cultiva desde hace más de diez mil años y actualmente sigue siendo una fuente importante en la alimentación humana.
-  veg.lettuce:
-    label: lechuga
-    summary: Verdura cruda con textura frágil usada comúnmente para ensaldas.
-    info: La lechuga cabeza de ciervo se ha cultivado desde la antigüedad en Egipto y contiene más del 95% agua por lo que es una hortaliza baja en calorías. Existen muchas variedades como Iceberg, Romain, Lollo, Butterhead y Oak Leaf.
-  veg.lotus_root:
-    label: Tallo de loto
-    summary: Corte longitudinal del tallo de una raíz hueca usada comúnmente en cocina asiatique.
-    info: El tallo subterráneo de la planta Nelumbo nucifera revela en su corte transversal un patrón simétrico con agujeros característicos y es fundamental para las cocinas china, japonesa e india por sus vitaminas como el ácido ascórbico o potasio que contiene.
-  veg.mushroom:
-    label: hongo
-    summary: Hongo de color claro-marrón con forma de copa utilizado en cocina.
-    info: El champiñón dos esporas es el hongo cultivado más extendido del mundo. Rico en proteínas, vitaminas B y minerales; se usa en una infinidad de platos.
-  veg.okra:
-    label: oca
-    summary: Fruto verde con nervios que tiene una consistencia viscosa; ingrediente base para el guisado llamado 'gumbo'.
-    info: El oca (Abelmoschus manihot), también conocida como quiña de quina en algunas regiones latinoamericanas y por su nombre científico Abelmoschus esculenta, proviene del África tropical.
-  veg.onion:
-    label: cebolla
-    summary: Vegetal picante y en capas para sazonar comidas.
-    info: La cebolla común es una de las hortalizas más cultivadas del mundo. Se usa como condimento en todo el planeta; contiene flavonoides con efectos antibacterianos.
-  veg.parsley:
-    label: eneldo
-    summary: Hierba verde brillante utilizada tanto como decoración de comidas como ingrediente aromático.
-    info: El eneldo (Petroselinum crispum) es ampliamente utilizado como especia y adorno para platos. Contiene más vitamina C que las naranjas por peso. Existe una variedad lisa (plana) y otra arrugada; los chefs prefieren la plana debido a su sabor más intenso.
-  veg.parsnip:
-    label: PASTÍNACO
-    summary: Raíz blanca cremosa usada como alimento básico en Europa medieval.
-    info: El pastínaco es una hortaliza de raíz relacionada con la zanahoria y tiene un sabor dulce y nuecesco que se intensifica después del frío.
-  veg.peas:
-    label: Guisante
-    summary: Pequeñas bolitas verdes dentro del capullo simbolizan delicadeza primaveral.
-    info: El guisante es una legumbre cultivada desde la antigüedad y fue estudiado por Gregor Mendel en sus experimentos sobre herencia entre los años de 1856 y 1863. Los guisantes morados también llamados 'guisantes nieve' son comidos enteramente con su vaina, mientras que el tipo dulce tiene un sabor más azucarado.
-  veg.pepper:
-    label: pimentón
-    summary: Verdura colorida brillante con sabor dulce o picante.
-    info: El pimentón anual existe en variedades dulces y picantes. El pimentón rojo tiene el mayor contenido de vitamina C de todos los tipos de hortalizas.
+    label: zanahoria
+    summary: Raíz larga y anaranjada de sabor dulce
+    info: |
+      La zanahoria es la raíz de la planta y crece bajo tierra.
+      Sobre la tierra solo se asoma la parte verde de las hojas.
+      Las zanahorias se pueden comer crudas y crujientes, o cocidas y suaves.
   veg.potato:
     label: papa
-    summary: Tubérculo subterráneo con almidón que forma la base de muchos platillos en todo el mundo.
-    info: La papa proviene de los Andes en Sudamérica y es una de las culturas más importantes del mundo. Es una fuente de carbohidratos, vitamina C y potasio.
-  veg.pumpkin:
-    label: '"calabaza"'
-    summary: '{"summary":"Calabaza grande amarilla redonda usada comúnmente para decoraciones navideñas y recetas típicas de la temporada"}'
-    info: '{"info":"La calabaza proviene de América y es rica en betacaroteno así como vitaminas A y C. La tradición irlandesa del Halloween o jack-o’lantern se originó allá hace mucho tiempo. Las semillas también son una buena fuente natural de zinc, magnesio y proteínas vegetales."}'
-  veg.radish:
-    label: rábano
-    summary: Pequeña verdura crujiente colorada usada comúnmente para apetito y primaveral.
-    info: La rábanos es una hortaliza rastrera de rápido crecimiento. El pequeño rábano del huerto suele ser rojo mientras que el gran rábano de invierno tiende a ser blanco como en el caso del dái kuai o daikón japonés. Contiene glucósidos con propiedades antisépticas y bactericidas.
-  veg.spinach:
-    label: Espinaca
-    summary: Verdura verde oscura rica en hierro.
-    info: El espinaco proviene de la antigua Pérsia medieval y está rico en vitaminas como las K, A, C, ácido fólico e hierro. Desde los años treinta Popeye el marinero lo promocionaba como un alimento saludable para niños.
-  veg.spring_onion:
-    label: cebollita
-    summary: Cebolleta tierna con parte blanca inferior y tallos verdes usadas como aderezo para ensaladas.
-    info: La cebolla de primavera también llamada hierba lila o verdeo es recolectada antes del maduramiento completo y tiene una textura más fina que la tradicional con menor picor en el paladar.
-  veg.squash:
-    label: Calabacín
-    summary: Verdura fundamental para cocina de otoño e invierno.
-    info: |-
-      {"hint":"calabaza de invierno con forma variada","info":"La calabaza de invierno incluye variedades como la buttercup, el pastelito, la deliciosa y la kabocha.
-      Forman una cáscara dura que protege durante meses;
-      pueden almacenarse enteras todo el invierno.
-      Son ricas en vitaminas A, C y complejo B.
-      Tienen un papel importante en las comidas nativas americanas dentro del sistema 'tres hermanas' maíz-frijoles-calabazas.'}
-  veg.swede:
-    label: colraud
-    summary: Raíz anaranjada dulce usada comúnmente en sopas tradicionales escoceses.
-    info: La colrauda o nabo rojo es un cruce entre repollo y remolacha que crece bajo tierra como una raíz redonda de color morado amarillento grande con textura firme pero jugosa cuando está cocida.
-  veg.sweet_potato:
-    label: batat
-    summary: Raíz tuberosa amarilla que es un pariente poco convencional de las patatas originario de los climas cálidos.
-    info: |-
-      La batata dulce proviene de América del Sur y no está relacionada con la papa desde el punto de vista botanicalo;
-      es rica en betacaroteno, vitaminas A y C así como fibra alimentaria;
-      sus colores anaranjados se deben al contenido elevado de betacaroteno;
-  veg.taro:
-    label: taro
-    summary: Hlíz tropical con manchas moradas y rica en almidón.
-    info: '{"hint":"gélido","lang":null,"cards":[{"id":587642346,'
+    summary: Tubérculo café que crece bajo tierra
+    info: |
+      Las papas crecen bajo tierra, escondidas debajo de la planta de papa, llena de hojas.
+      Se cocinan para hacer papas fritas, puré y muchos otros platillos.
+      Son originarias de Sudamérica.
+  veg.broccoli:
+    label: brócoli
+    summary: Verdura verde que parece un arbolito
+    info: |
+      El brócoli parece un arbolito verde.
+      La parte que comemos son muchísimos botoncitos de flor que todavía no se abren.
+      Es pariente cercano del repollo y de la coliflor.
   veg.tomato:
     label: tomate
-    summary: Fruto rojo y redondo utilizado como verdura.
-    info: El tomate es botánicamente un fruto (baya), pero en la cocina se usa como una verdura. Proviene de América del Sur y contiene licopeno y vitamina C.
+    summary: Fruto rojo y jugoso que se come como verdura
+    info: |
+      Los tomates crecen en plantas que necesitan mucho sol.
+      Están llenos de semillas, por eso los expertos en plantas dicen que son frutos, pero los cocinamos y comemos como verduras.
+      El kétchup se hace con tomates.
+  veg.onion:
+    label: cebolla
+    summary: Bulbo redondo hecho de muchas capas
+    info: |
+      La cebolla está hecha de muchas capas delgadas, una dentro de otra.
+      Cuando la cortas, te hace llorar.
+      Les da sabor a las sopas, las salsas y muchos otros platillos.
+  veg.cucumber:
+    label: pepino
+    summary: Verdura larga y verde, fresca y jugosa
+    info: |
+      Los pepinos crecen en una planta que trepa o se arrastra por el suelo.
+      Son casi pura agua, así que saben frescos.
+      Los pepinos pequeños muchas veces se ponen en vinagre, en frascos.
+  veg.corn:
+    label: maíz
+    summary: Granos amarillos en hileras sobre una mazorca
+    info: |
+      El maíz crece en plantas altas, y sus granos están acomodados en hileras ordenadas sobre la mazorca.
+      La mazorca está envuelta en unas hojas verdes que la cubren.
+      Las palomitas se hacen con un tipo de maíz cuyos granos revientan cuando se calientan.
+  veg.pepper:
+    label: pimiento
+    summary: Verdura brillante y crujiente de colores vivos
+    info: |
+      Los pimientos pueden ser rojos, amarillos, anaranjados o verdes.
+      Por dentro son huecos y tienen semillitas blancas.
+      Saben dulces y crujientes; no pican como el chile.
+  veg.mushroom:
+    label: champiñón
+    summary: Hongo blanco y pequeño con sombrero redondo
+    info: |
+      El champiñón no es una planta, sino un hongo.
+      Crece a partir de esporas diminutas en vez de semillas y no necesita la luz del sol.
+      Nunca comas un hongo que encuentres afuera, a menos que un adulto que sepa de hongos diga que no hay peligro.
+  veg.garlic:
+    label: ajo
+    summary: Bulbo blanco hecho de dientes pequeños
+    info: |
+      Una cabeza de ajo está formada por muchos pedacitos llamados dientes.
+      Tiene un olor y un sabor fuertes.
+      Basta con un poquito de ajo para darle sabor a todo un platillo.
+  veg.spinach:
+    label: espinaca
+    summary: Hojas verde oscuro que se ablandan al cocinarlas
+    info: |
+      La espinaca es una planta de la que comemos sus hojas verde oscuro.
+      Las hojas se pueden poner en una ensalada o cocinar hasta que se ablanden.
+      Al cocinarla, una montaña de espinacas se encoge hasta quedar en un montoncito.
+  veg.lettuce:
+    label: lechuga
+    summary: Hojas verdes y crujientes para la ensalada
+    info: |
+      La lechuga crece como una cabeza redonda de hojas verdes y suaves.
+      Normalmente se come cruda, en ensaladas y sándwiches.
+      Crece rápido y es fácil de cultivar en un huerto.
+  veg.cabbage:
+    label: repollo
+    summary: Cabeza redonda de hojas muy apretadas
+    info: |
+      El repollo es una bola grande y pesada de hojas bien apretadas unas con otras.
+      Puede ser verde, blanco o morado.
+      El chucrut se hace con repollo.
+  veg.cauliflower:
+    label: coliflor
+    summary: Cabeza blanca hecha de botoncitos de flor
+    info: |
+      La cabeza blanca de la coliflor está formada por muchísimos botoncitos de flor.
+      Unas hojas verdes la envuelven y la mantienen blanca.
+      Es pariente cercana del brócoli.
+  veg.eggplant:
+    label: berenjena
+    summary: Verdura morada oscura y brillante
+    info: |
+      Las berenjenas tienen la cáscara morada oscura y brillante y la pulpa clara y suave.
+      Casi siempre se comen cocinadas, por ejemplo en la musaca.
+      En Estados Unidos se llaman eggplant, «planta de huevo», porque algunas variedades son pequeñas, blancas y con forma de huevo.
+  veg.zucchini:
+    label: calabacín
+    summary: Calabaza de verano larga y verde
+    info: |
+      El calabacín es un tipo de calabaza que se cosecha cuando todavía es pequeña.
+      Crece rápido en verano, en una planta grande de flores amarillas.
+      En muchos países también se le llama zucchini.
+  veg.pumpkin:
+    label: calabaza
+    summary: Calabaza grande, redonda y anaranjada
+    info: |
+      Las calabazas crecen en plantas largas que se arrastran por el suelo y maduran en otoño.
+      Algunas crecen tanto que no se pueden levantar.
+      En Halloween, la gente les talla caras.
+  veg.squash:
+    label: calabaza butternut
+    summary: Calabaza con forma de pera y pulpa anaranjada
+    info: |
+      La calabaza butternut tiene forma de pera grande y una cáscara lisa y clara.
+      Por dentro, su pulpa es anaranjada y dulce, con las semillas en la parte redonda.
+      Con ella se hace una sopa espesa y cremosa.
+  veg.beet:
+    label: remolacha
+    summary: Raíz de color rojo oscuro
+    info: |
+      La remolacha es una raíz redonda que crece bajo tierra.
+      Es de un rojo tan intenso que su jugo te mancha los dedos.
+      Muchas veces se come cocida o en vinagre, en ensaladas.
+  veg.radish:
+    label: rábano
+    summary: Raíz roja y pequeña de sabor picosito
+    info: |
+      Los rábanos son pequeños y redondos, rojos por fuera y blancos por dentro.
+      Son crujientes y pican un poquito.
+      Crecen muy rápido, por eso muchas veces son la primera verdura que siembran los niños.
   veg.turnip:
-    label: Nabos
-    summary: Raíz redonda blanca-violeta que se cultivaba tradicionalmente en centroeuropa
-    info: |-
-      La nabo es una hortaliza de raíz similar al rábanos y está relacionada con la col china
-      Fue un ingrediente básico en Europa antes del arribo de las papas desde América Latina
-      Contiene vitaminas como el ácido ascórbico o vitamina C así como calcio y fibra dietética
-  veg.watercress:
-    label: Acelga de Agua
-    summary: Pequeña planta verde oscura con aroma fuerte proveniente de cursos hídricos.
-    info: La acelga de agua o nastúrcio oficial (Nasturtium officinale) crece en arroyos fríos y manantiales. Tiene un sabor picante debido al glucósido isotiocianato llamado sinigrino. Es rica en vitaminas C, K y betacaroteño.
+    label: nabo
+    summary: Raíz blanca y redonda con la parte de arriba morada
+    info: |
+      El nabo es una raíz redonda, blanca abajo y muchas veces morada arriba.
+      Crece rápido cuando hace fresco.
+      Se cocina en sopas y guisos.
+  veg.celery:
+    label: apio
+    summary: Tallos verdes, largos y crujientes
+    info: |
+      Del apio comemos los tallos, largos y crujientes.
+      Está lleno de agua y tiene un sabor fresco y fuerte.
+      Se come crudo, para picar, o cocinado en sopas.
+  veg.leek:
+    label: puerro
+    summary: Pariente largo de la cebolla, blanco y verde
+    info: |
+      El puerro es pariente de la cebolla, pero es largo y derecho.
+      La parte de abajo es blanca y las hojas son verdes.
+      Tiene un sabor suave y se usa mucho en sopas.
+  veg.asparagus:
+    label: espárrago
+    summary: Brotes verdes y tiernos que se comen en primavera
+    info: |
+      Los espárragos son brotes tiernos que salen derechitos de la tierra.
+      Se cortan en primavera, antes de que se conviertan en plantas altas y plumosas.
+      Hay espárragos verdes y también blancos, que crecen escondidos de la luz.
+  veg.artichoke:
+    label: alcachofa
+    summary: Botón de flor verde con escamas gruesas
+    info: |
+      La alcachofa es un botón de flor grande que se corta antes de que se abra.
+      Comemos la base blanda de sus escamas y el corazón tierno.
+      Si la dejaran florecer, se abriría en una flor morada parecida a un cardo.
+  veg.peas:
+    label: arvejas
+    summary: Bolitas verdes dentro de una vaina
+    info: |
+      Las arvejas crecen dentro de vainas verdes, en una planta trepadora.
+      Cada vaina guarda una fila de semillas verdes y redondas.
+      Las arvejas frescas, recién sacadas de la vaina, saben dulces.
+  veg.green_beans:
+    label: ejotes
+    summary: Vainas verdes, largas y delgadas
+    info: |
+      Los ejotes son vainas de frijol que se cosechan cuando todavía están tiernas.
+      Nos comemos toda la vaina junto con los frijolitos que tiene adentro.
+      Crecen en plantas tupidas o trepadoras.
+  veg.lentils:
+    label: lentejas
+    summary: Semillas pequeñas, planas y redondas
+    info: |
+      Las lentejas son semillas pequeñas y planas que crecen en vainas.
+      Pueden ser verdes, cafés, rojas o amarillas.
+      Se cocinan en sopas y guisos.
+  veg.chickpeas:
+    label: garbanzos
+    summary: Semillas beige y redondas con bultitos
+    info: |
+      Los garbanzos son semillas redondas de color beige que crecen en vainas.
+      El hummus se hace con garbanzos machacados.
+      El falafel también se hace con ellos.
+  veg.sweet_potato:
+    label: camote
+    summary: Tubérculo anaranjado de sabor dulce
+    info: |
+      Los camotes crecen bajo tierra, igual que las papas.
+      Por dentro casi siempre son anaranjados y saben dulces.
+      Aunque se parecen, no son parientes cercanos de la papa.
   veg.yam:
     label: ñame
-    summary: Raíz amilácea tropical grande muy similar con el batato.
-    info: El yambe o ñame es una raíz almidonada de las regiones tropicales de África, Asia y el Caribe que pertenece a la especie Dioscorea. Se diferencia del batata en que tiene menos jugo, más almidón y no está tan dulce como esta última planta. Puede pesar hasta unos setenta kilogramos.
-  veg.zucchini:
-    label: calabaza italiana
-    summary: Verdura verde tipo verano muy versátil ideal tanto para cocinar como hornear.
-    info: La calabacita o zapallo italiano es una variedad de Cucúrbitas que se cosecha antes de madurar completamente y mide entre 7 y 25 centímetros en longitud. Es originaria del México antiguo pero fue introducida con éxito por Italia al continente europeo donde ha ganado gran aceptación culinaria.
+    summary: Tubérculo grande y harinoso de cáscara café y áspera
+    info: |
+      Los ñames son tubérculos grandes de cáscara café y áspera que crecen en países cálidos.
+      Son un alimento muy importante en África occidental.
+      Hay que cocinarlos antes de comerlos.
+  veg.ginger:
+    label: jengibre
+    summary: Raíz nudosa de sabor picante
+    info: |
+      La parte nudosa del jengibre crece bajo tierra.
+      Tiene un sabor picante y fuerte.
+      Se usa para cocinar, en té y en galletas de jengibre.
+  veg.parsley:
+    label: perejil
+    summary: Hierba verde y fresca de hojas rizadas
+    info: |
+      El perejil es una hierba de hojas verde brillante, que pueden ser lisas o rizadas.
+      Se pica y se espolvorea sobre la comida.
+      Crece bien en un huerto o en una maceta junto a la ventana.
+  veg.chili:
+    label: chile
+    summary: Pimiento pequeño, rojo o verde, que pica
+    info: |
+      Los chiles son pimientos pequeños que pican.
+      El picor viene sobre todo de las venas claras y de las semillas que tienen adentro.
+      Nunca te frotes los ojos después de tocar un chile.
+  veg.spring_onion:
+    label: cebollín
+    summary: Cebolla delgada con la punta blanca y hojas verdes
+    info: |
+      El cebollín es una cebolla joven con una puntita blanca y hojas verdes y largas.
+      Se pueden comer las dos partes.
+      Tiene un sabor suave y muchas veces se come crudo o en ensaladas.
+  veg.kale:
+    label: kale
+    summary: Hojas verde oscuro con los bordes rizados
+    info: |
+      El kale tiene hojas duras de color verde oscuro con los bordes muy rizados.
+      Es pariente del repollo.
+      Puede quedarse en el huerto todo el invierno, y después de una helada sabe más dulce.
+  veg.chard:
+    label: acelga
+    summary: Hojas grandes sobre tallos de colores vivos
+    info: |
+      La acelga tiene hojas verdes y grandes sobre tallos gruesos.
+      Los tallos pueden ser blancos, amarillos, rosados o rojos.
+      Es pariente cercana de la remolacha.
+  veg.endive:
+    label: endivia
+    summary: Cabeza pálida y cerrada de hojas amargas
+    info: |
+      Esta endivia crece como una cabeza pálida y apretada con forma de torpedo.
+      Se cultiva en la oscuridad, y así sus hojas se mantienen pálidas.
+      Sabe un poco amarga y se come en ensaladas.
+  veg.watercress:
+    label: berro
+    summary: Hojitas verdes de sabor picante
+    info: |
+      El berro crece en agua limpia que corre, como la de los arroyos.
+      Sus hojitas redondas tienen un sabor picante.
+      Se come crudo en ensaladas y sándwiches.
+  veg.arugula:
+    label: rúcula
+    summary: Hojas para ensalada de sabor picante
+    info: |
+      La rúcula tiene hojas largas y dentadas de sabor picante.
+      Se come cruda en ensaladas y muchas veces se le pone a la pizza.
+      En algunos países también se le llama arúgula.
+  veg.bok_choy:
+    label: bok choy
+    summary: Verdura de hoja china con tallos blancos
+    info: |
+      El bok choy tiene tallos blancos y gruesos y hojas verde oscuro.
+      Viene de China y es pariente del repollo.
+      Se cocina rápido, por ejemplo salteado en un wok.
+  veg.kohlrabi:
+    label: colirrábano
+    summary: Bola verde y redonda con hojas encima
+    info: |
+      La bola redonda del colirrábano es un tallo grueso que crece justo encima de la tierra.
+      Es pariente del repollo.
+      Es crujiente y jugoso, y se puede comer crudo.
+  veg.celeriac:
+    label: apio nabo
+    summary: Raíz redonda y nudosa de una planta de apio
+    info: |
+      El apio nabo es la raíz grande y nudosa de un tipo de apio.
+      Por fuera se ve áspero, pero por dentro es de un blanco cremoso.
+      Se usa en sopas y ensaladas.
+  veg.parsnip:
+    label: chirivía
+    summary: Raíz blanca cremosa con forma de zanahoria
+    info: |
+      La chirivía parece una zanahoria pálida.
+      Sabe dulce, sobre todo después de las primeras heladas.
+      Normalmente se hornea o se cocina en sopas.
+  veg.swede:
+    label: rutabaga
+    summary: Raíz grande y redonda, morada y amarilla
+    info: |
+      La rutabaga es una raíz grande y redonda, de cáscara morada y amarilla y pulpa amarilla.
+      Crece bien en lugares fríos.
+      Casi siempre se cocina y se hace puré.
+  veg.fennel:
+    label: hinojo
+    summary: Bulbo blanco con hojas verdes como plumas
+    info: |
+      El hinojo tiene un bulbo blanco y unas hojas verdes, suaves y plumosas.
+      Sabe un poco a regaliz.
+      Se puede comer crudo en ensaladas o cocinado.
+  veg.okra:
+    label: okra
+    summary: Vaina verde y larga con aristas
+    info: |
+      La okra es una vaina verde y larga con aristas a lo largo de los costados.
+      Cuando la cortas, por dentro está un poco babosa.
+      Se usa en guisos, por ejemplo en el gumbo.
+  veg.lotus_root:
+    label: raíz de loto
+    summary: Tallo que crece bajo el agua y tiene agujeros por dentro
+    info: |
+      La raíz de loto es el tallo grueso de la planta de loto, que crece en el lodo de los estanques.
+      Cuando la rebanas, se ve un dibujo muy bonito de agujeros.
+      Es crujiente y se come en la cocina asiática.
+  veg.bamboo_shoot:
+    label: brotes de bambú
+    summary: Brotes jóvenes de la planta de bambú
+    info: |
+      Los brotes de bambú son retoños jóvenes de bambú que se desentierran en cuanto salen de la tierra.
+      Hay que cocinarlos antes de comerlos.
+      Son muy populares en la cocina china y japonesa.
+  veg.taro:
+    label: taro
+    summary: Raíz café y harinosa de cáscara peluda
+    info: |
+      El taro es una raíz redonda y harinosa de cáscara café y peluda.
+      Crece en lugares cálidos y húmedos, y su pulpa puede ser blanca o con puntitos morados.
+      Siempre hay que cocinarlo, porque el taro crudo irrita la boca.

@@ -1,0 +1,285 @@
+# space - 30 things in space and the machines we send there, for kids 4-10.
+# Every planet brief spells out its own colour, bands, rings and surface and puts
+# it whole on a black starfield, so eight round balls do not come out alike.
+# Spacecraft and astronauts are generic types: no flags, agency logos, mission
+# patches or lettering, and the astronaut's face stays hidden behind a gold visor.
+# Facts are current: eight planets, Pluto is a dwarf planet.
+slug: space
+version: 1
+tier: 1
+brief_attrs: ["(astronomy photography:1.3)", "(entire subject in frame:1.2)", "(scientifically accurate:1.2)", "(highly detailed:1.1)"]
+styles:
+  - photo
+  - moebius
+default_style: photo
+
+cards:
+  - key: space.sun
+    hint: the Sun, the star at the centre of our solar system
+    image: space.sun.png
+    brief:
+      subject: the Sun as a blazing sphere
+      attrs: [glowing yellow-orange surface with fine granulation, bright looping solar prominences on the edge, a few dark sunspots, whole sphere in frame]
+      setting: [black space background, faint stars]
+      avoid: [text, planets, people]
+
+  - key: space.mercury
+    hint: Mercury, the smallest planet and the one closest to the Sun
+    image: space.mercury.png
+    brief:
+      subject: planet Mercury
+      attrs: [small dark grey-brown rocky ball, covered in overlapping craters, bright rays around some craters, no clouds, no seas, half in harsh sunlight and half in shadow, whole planet in frame]
+      setting: [black starfield background, bright glare of the nearby Sun at one edge]
+      avoid: [text, rings, other planets, people]
+
+  - key: space.venus
+    hint: Venus, the hot planet wrapped in thick yellowish clouds
+    image: space.venus.png
+    brief:
+      subject: planet Venus
+      attrs: [smooth pale yellow-cream sphere, thick featureless cloud cover, soft faint swirls in the clouds, no visible surface, whole planet in frame]
+      setting: [black starfield background]
+      avoid: [text, rings, craters, other planets, people]
+
+  - key: space.earth
+    hint: Earth, our home planet seen from space
+    image: space.earth.png
+    brief:
+      subject: planet Earth seen from space
+      attrs: [deep blue oceans, green and brown continents, white swirling clouds, white polar ice cap, thin glowing blue atmosphere at the edge, whole planet in frame]
+      setting: [black starfield background]
+      avoid: [text, rings, the Moon, people]
+
+  - key: space.mars
+    hint: Mars, the red planet
+    image: space.mars.png
+    brief:
+      subject: planet Mars
+      attrs: [rusty red-orange dusty sphere, darker red markings, a long canyon scar across the middle, small white polar ice cap, very thin pinkish haze at the edge, whole planet in frame]
+      setting: [black starfield background]
+      avoid: [text, rings, other planets, people]
+
+  - key: space.jupiter
+    hint: Jupiter, the biggest planet, with stripes and a giant red storm
+    image: space.jupiter.png
+    brief:
+      subject: planet Jupiter
+      attrs: [huge gas giant, horizontal bands of cream, tan, orange and brown, swirling cloud belts, large oval reddish Great Red Spot storm in the southern half, whole planet in frame]
+      setting: [black starfield background]
+      avoid: [text, rings, moons, people]
+
+  - key: space.saturn
+    hint: Saturn, the planet with big bright rings
+    image: space.saturn.png
+    brief:
+      subject: planet Saturn with its rings
+      attrs: [pale golden-yellow banded gas giant, very wide bright flat ring system tilted towards the viewer, dark gap in the rings, ring shadow on the planet, whole planet and rings in frame]
+      setting: [black starfield background]
+      avoid: [text, moons, other planets, people]
+
+  - key: space.uranus
+    hint: Uranus, the pale blue-green ice giant that spins on its side
+    image: space.uranus.png
+    brief:
+      subject: planet Uranus
+      attrs: [smooth pale cyan blue-green sphere, almost no bands, very thin faint dark rings standing upright around it, planet tilted on its side, whole planet in frame]
+      setting: [black starfield background]
+      avoid: [text, wide bright rings, other planets, people]
+
+  - key: space.neptune
+    hint: Neptune, the deep blue windy planet farthest from the Sun
+    image: space.neptune.png
+    brief:
+      subject: planet Neptune
+      attrs: [deep vivid azure-blue sphere, a dark oval storm spot, thin bright white streaky clouds, faint darker blue bands, whole planet in frame]
+      setting: [black starfield background]
+      avoid: [text, rings, other planets, people]
+
+  - key: space.moon
+    hint: the Moon, Earth's natural satellite, seen full
+    image: space.moon.png
+    brief:
+      subject: the full Moon
+      attrs: [bright light grey round disc, dark grey smooth patches of lunar seas, bright craters with light rays, fully lit face, whole Moon in frame]
+      setting: [black starfield background]
+      avoid: [text, Earth, people, spacecraft]
+
+  - key: space.pluto
+    hint: Pluto, the small icy dwarf planet with a pale heart shape
+    image: space.pluto.png
+    brief:
+      subject: dwarf planet Pluto
+      attrs: [small icy sphere, beige and pale reddish-brown surface, large bright creamy white heart-shaped plain, darker reddish band along the equator, whole dwarf planet in frame]
+      setting: [black starfield background, very distant tiny Sun as a bright star]
+      avoid: [text, rings, people]
+
+  - key: space.comet
+    hint: comet, an icy body with a glowing head and a long tail
+    image: space.comet.png
+    brief:
+      subject: bright comet
+      attrs: [small glowing white head, long curved fan-shaped white dust tail, thin straight faint blue gas tail, tails streaming to one side]
+      setting: [deep blue night sky full of stars, dark silhouette of hills at the bottom]
+      avoid: [text, people, buildings]
+
+  - key: space.asteroid
+    hint: asteroid, a big lumpy space rock (not a meteorite on the ground)
+    image: space.asteroid.png
+    brief:
+      subject: lumpy rocky asteroid floating in space
+      attrs: [irregular potato-shaped body, dark grey cratered surface, boulders and dust, harsh side lighting with deep shadows, whole asteroid in frame]
+      setting: [black starfield background]
+      avoid: [text, planets, spacecraft, people]
+
+  - key: space.shooting_star
+    hint: shooting star, the bright streak of a meteor burning up in the sky
+    image: space.shooting_star.png
+    brief:
+      subject: shooting star streaking across the night sky
+      attrs: [single bright thin streak of light with a glowing tip, slightly green-white glow, long exposure night sky photograph]
+      setting: [dark starry sky, silhouette of a pine forest and meadow at the bottom]
+      avoid: [text, people, airplanes, buildings]
+
+  - key: space.meteorite
+    hint: meteorite, a space rock that fell and landed on the ground
+    image: space.meteorite.png
+    brief:
+      subject: iron meteorite lying on the ground
+      attrs: [dark brown-black heavy metallic rock, smooth thumbprint-like dimples on the surface, thin dark melted crust, shiny metal where one edge is cut, whole rock in frame, close-up]
+      setting: [pale desert sand, small pebbles, bright daylight]
+      avoid: [text, people, tools]
+
+  - key: space.galaxy
+    hint: galaxy, a huge spiral of billions of stars (like our Milky Way)
+    image: space.galaxy.png
+    brief:
+      subject: spiral galaxy seen face-on
+      attrs: [bright yellowish glowing core, sweeping blue-white spiral arms, dark dust lanes, pink star-forming spots in the arms, whole galaxy in frame]
+      setting: [black deep space background, tiny distant galaxies]
+      avoid: [text, planets, people]
+
+  - key: space.nebula
+    hint: nebula, a giant colourful cloud of gas and dust where stars are born
+    image: space.nebula.png
+    brief:
+      subject: colourful emission nebula
+      attrs: [tall dark dusty pillars of gas, glowing clouds of orange, gold, pink and teal, bright young stars shining through, wispy edges]
+      setting: [deep space, scattered stars]
+      avoid: [text, planets, spiral shape, people]
+
+  - key: space.black_hole
+    hint: black hole, shown as an artist's picture with a glowing ring of hot gas
+    image: space.black_hole.png
+    brief:
+      subject: artist's view of a black hole
+      attrs: [perfectly black round centre, bright glowing orange and yellow ring of swirling hot gas around it, ring bent over the top and under the bottom by gravity, thin bright light ring at the edge of the black centre, whole black hole in frame]
+      setting: [black starfield background]
+      avoid: [text, planets, people]
+
+  - key: space.star_cluster
+    hint: star cluster, a close group of bright young stars like the Pleiades
+    image: space.star_cluster.png
+    brief:
+      subject: open star cluster like the Pleiades
+      attrs: [handful of large brilliant blue-white stars with soft sparkle spikes, wispy pale blue haze around the stars, many faint small stars around]
+      setting: [black night sky]
+      avoid: [text, planets, spiral shape, landscape, people]
+
+  - key: space.solar_eclipse
+    hint: total solar eclipse, when the Moon covers the Sun completely
+    image: space.solar_eclipse.png
+    brief:
+      subject: total solar eclipse in the sky
+      attrs: [perfectly black round disc of the Moon, glowing pearly white corona streaming out around it, tiny pink prominences at the rim, a few bright stars visible]
+      setting: [dark blue twilight sky, orange glow on the horizon, silhouette of low hills]
+      avoid: [text, people, buildings]
+
+  - key: space.aurora
+    hint: aurora (northern lights), glowing curtains of light in the night sky
+    image: space.aurora.png
+    brief:
+      subject: northern lights in the night sky
+      attrs: [huge glowing bright green rippling curtains of light, purple-pink fringes at the top, reflections, stars shining through]
+      setting: [snowy spruce forest, frozen lake reflecting the lights, night]
+      avoid: [text, people, buildings]
+
+  - key: space.rocket
+    hint: space rocket lifting off from the launch pad
+    image: space.rocket.png
+    brief:
+      subject: tall slender white multi-stage space rocket lifting off
+      attrs: [pointed nose cone, long smooth white body, bright orange-white flame from the engines at the bottom, huge billowing white clouds of smoke, steel launch tower beside it, whole rocket in frame]
+      setting: [launch pad by the sea, clear blue sky]
+      avoid: [text, flags, logos, lettering, people]
+
+  - key: space.astronaut
+    hint: astronaut in a white spacesuit, floating in space (a generic person, face hidden)
+    image: space.astronaut.png
+    brief:
+      subject: astronaut in a bulky white spacesuit floating in space
+      attrs: [round helmet with a reflective gold visor fully hiding the face, white backpack life-support unit, thick gloves and boots, safety tether, whole body in frame]
+      setting: [black space, curved blue Earth below]
+      avoid: [text, flags, logos, mission patches, visible face, other people]
+
+  - key: space.space_station
+    hint: space station, a big crewed lab orbiting Earth
+    image: space.space_station.png
+    brief:
+      subject: large modular space station orbiting Earth
+      attrs: [long central metal truss, many big flat dark blue-gold solar panel wings, white cylindrical modules joined together, silver radiators, whole station in frame]
+      setting: [black space, curved blue Earth with clouds below]
+      avoid: [text, flags, logos, lettering, people]
+
+  - key: space.satellite
+    hint: artificial satellite orbiting Earth (communications type, not a station or telescope)
+    image: space.satellite.png
+    brief:
+      subject: small communications satellite in orbit
+      attrs: [compact box-shaped body wrapped in shiny crinkled gold foil, two long flat blue solar panel wings, large round white dish antenna, small antennas, whole satellite in frame]
+      setting: [black space, edge of blue Earth below]
+      avoid: [text, flags, logos, lettering, people]
+
+  - key: space.space_telescope
+    hint: space telescope with a big golden honeycomb mirror (like James Webb)
+    image: space.space_telescope.png
+    brief:
+      subject: space telescope with a huge golden mirror
+      attrs: [large honeycomb mirror made of hexagonal gold-coated segments, small secondary mirror held on thin struts in front, mounted above a wide flat layered silver-purple kite-shaped sunshield, whole telescope in frame]
+      setting: [black starfield background]
+      avoid: [text, flags, logos, lettering, Earth, people]
+
+  - key: space.mars_rover
+    hint: Mars rover, a robot car driving on Mars
+    image: space.mars_rover.png
+    brief:
+      subject: six-wheeled robotic rover on Mars
+      attrs: [car-sized white and grey body, six large metal wheels on rocker suspension, tall mast with a camera head, robotic arm at the front, whole rover in frame, three-quarter view]
+      setting: [rusty red rocky Martian desert, dusty butterscotch sky]
+      avoid: [text, flags, logos, lettering, people]
+
+  - key: space.lunar_lander
+    hint: lunar lander, the spidery spacecraft that landed astronauts on the Moon
+    image: space.lunar_lander.png
+    brief:
+      subject: lunar landing module standing on the Moon
+      attrs: [lower stage wrapped in crinkled gold foil, four thin spindly landing legs with round footpads, angular grey and silver upper cabin with triangular windows, small ladder on one leg, whole lander in frame]
+      setting: [grey dusty lunar surface with small craters, black sky]
+      avoid: [text, flags, logos, lettering, people, Earth]
+
+  - key: space.space_shuttle
+    hint: space shuttle, the winged spaceplane that landed on a runway
+    image: space.space_shuttle.png
+    brief:
+      subject: winged space shuttle orbiter landing on a runway
+      attrs: [white delta-winged spaceplane, black heat-shield tiles on the nose and belly, tall tail fin, landing gear down, white drag parachute behind, whole shuttle in frame, side view]
+      setting: [long desert runway, flat dry lakebed, clear blue sky]
+      avoid: [text, flags, logos, lettering, people, fuel tank]
+
+  - key: space.observatory
+    hint: observatory, a domed building with a big telescope for watching the stars
+    image: space.observatory.png
+    brief:
+      subject: astronomical observatory building
+      attrs: [round white building with a big silver dome, dome slit open with a telescope pointing out, whole building in frame]
+      setting: [mountain top above the clouds, starry night sky, Milky Way overhead]
+      avoid: [text, logos, people, cars]

@@ -1,204 +1,353 @@
 lang: sv
 pivot: false
-title: ""
+title: Kroppens delar
 cards:
-  body.ankle:
-    label: ""
-    summary: ""
-    info: ""
-  body.arm:
-    label: ""
-    summary: ""
-    info: ""
-  body.back:
-    label: ""
-    summary: ""
-    info: ""
-  body.belly_button:
-    label: ""
-    summary: ""
-    info: ""
-  body.bone:
-    label: ""
-    summary: ""
-    info: ""
-  body.brain:
-    label: ""
-    summary: ""
-    info: ""
-  body.calf:
-    label: ""
-    summary: ""
-    info: ""
-  body.cheek:
-    label: ""
-    summary: ""
-    info: ""
-  body.chest:
-    label: ""
-    summary: ""
-    info: ""
-  body.chin:
-    label: ""
-    summary: ""
-    info: ""
-  body.ear:
-    label: ""
-    summary: ""
-    info: ""
-  body.elbow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eye:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyebrow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyelash:
-    label: ""
-    summary: ""
-    info: ""
-  body.finger:
-    label: ""
-    summary: ""
-    info: ""
-  body.foot:
-    label: ""
-    summary: ""
-    info: ""
-  body.forehead:
-    label: ""
-    summary: ""
-    info: ""
-  body.hair:
-    label: ""
-    summary: ""
-    info: ""
-  body.hand:
-    label: ""
-    summary: ""
-    info: ""
   body.head:
-    label: ""
-    summary: ""
-    info: ""
-  body.heart:
-    label: ""
-    summary: ""
-    info: ""
-  body.heel:
-    label: ""
-    summary: ""
-    info: ""
-  body.hip:
-    label: ""
-    summary: ""
-    info: ""
-  body.jaw:
-    label: ""
-    summary: ""
-    info: ""
-  body.kidney:
-    label: ""
-    summary: ""
-    info: ""
-  body.knee:
-    label: ""
-    summary: ""
-    info: ""
-  body.leg:
-    label: ""
-    summary: ""
-    info: ""
-  body.lip:
-    label: ""
-    summary: ""
-    info: ""
-  body.liver:
-    label: ""
-    summary: ""
-    info: ""
-  body.lung:
-    label: ""
-    summary: ""
-    info: ""
-  body.mouth:
-    label: ""
-    summary: ""
-    info: ""
-  body.muscle:
-    label: ""
-    summary: ""
-    info: ""
-  body.nail:
-    label: ""
-    summary: ""
-    info: ""
-  body.neck:
-    label: ""
-    summary: ""
-    info: ""
+    label: huvud
+    summary: Hjärnan finns inne i huvudet.
+    info: |
+      I huvudet sitter hjärnan, och på framsidan har du ansiktet.
+      Du nickar med huvudet för att säga ja och skakar på det för att säga nej.
+      När du cyklar eller åker sparkcykel skyddar hjälmen ditt huvud.
+  body.hand:
+    label: hand
+    summary: Vi håller i saker med händerna.
+    info: |
+      Varje hand har fyra fingrar och en tumme.
+      Med händerna kan du hålla i saker, rita, bygga och vinka hej.
+      Tvätta händerna med tvål innan du äter och efter att du har gått på toaletten.
+  body.foot:
+    label: fot
+    summary: Vi står på fötterna.
+    info: |
+      Fötterna bär hela kroppen när du står, går och hoppar.
+      Varje fot har fem tår längst fram och en häl längst bak.
+      Barns fötter växer fort, så de behöver ofta större skor.
+  body.eye:
+    label: öga
+    summary: Vi ser med ögonen.
+    info: |
+      Med ögonen ser du färger, former och rörelser.
+      Den svarta pricken i mitten heter pupill, och den blir större i mörker och mindre i starkt ljus.
+      Titta aldrig rakt in i solen, för det kan skada ögonen.
+  body.ear:
+    label: öra
+    summary: Vi hör med öronen.
+    info: |
+      Öronen fångar upp ljud och skickar dem vidare till hjärnan.
+      Längst in i varje öra finns en pytteliten del som hjälper dig att hålla balansen.
+      Väldigt höga ljud kan skada hörseln, så håll för öronen när det är för högt.
   body.nose:
-    label: ""
-    summary: ""
-    info: ""
-  body.palm:
-    label: ""
-    summary: ""
-    info: ""
+    label: näsa
+    summary: Vi känner lukter med näsan.
+    info: |
+      Du andas och känner lukter genom näsan.
+      Små hårstrån och klibbigt slem inuti fångar upp damm och bakterier.
+      Luktsinnet hjälper dig också att känna smak, och därför smakar maten mindre när du är förkyld.
+  body.mouth:
+    label: mun
+    summary: Vi äter och pratar med munnen.
+    info: |
+      Du använder munnen för att äta, dricka, prata, sjunga och le.
+      Inuti den finns tänderna och tungan.
+      Saliven, eller spottet, gör maten mjuk så att den är lätt att svälja.
+  body.heart:
+    label: hjärta
+    summary: Hjärtat pumpar runt blodet i kroppen.
+    info: |
+      Hjärtat är en stark muskel, ungefär lika stor som din knutna hand, och sitter i bröstkorgen.
+      Det slår hela tiden, dag och natt, och pumpar runt blodet i hela kroppen.
+      När du springer eller hoppar slår det fortare.
+  body.arm:
+    label: arm
+    summary: Vi lyfter och bär saker med armarna.
+    info: |
+      Varje arm går från axeln till handen, med armbågen i mitten.
+      Med armarna lyfter, bär, kastar och kramar du.
+      När du klättrar och leker blir armmusklerna starkare.
+  body.leg:
+    label: ben
+    summary: Vi går och springer på benen.
+    info: |
+      Benen bär dig när du går, springer, hoppar och går i trappor.
+      Varje ben har ett lår, ett knä, en vad och en fot.
+      Du böjer benen i knäna och i höfterna.
+  body.knee:
+    label: knä
+    summary: Med knät kan vi böja benet.
+    info: |
+      Knät är leden mitt på benet.
+      Tack vare knät kan du böja benet för att sitta, stå på knä, hoppa och cykla.
+      Knäskydd skyddar det när du åker skridskor, rullskridskor eller sparkcykel.
+  body.elbow:
+    label: armbåge
+    summary: Med armbågen kan vi böja armen.
+    info: |
+      Armbågen är leden mitt på armen.
+      Tack vare den kan du böja armen för att äta, borsta tänderna och kasta en boll.
+      Om du slår i änkestöten på baksidan av armbågen pirrar det i armen.
   body.shoulder:
-    label: ""
-    summary: ""
-    info: ""
-  body.skin:
-    label: ""
-    summary: ""
-    info: ""
-  body.spine:
-    label: ""
-    summary: ""
-    info: ""
+    label: axel
+    summary: Armen sitter fast i kroppen vid axeln.
+    info: |
+      Axeln är där armen sitter fast i kroppen.
+      Med axeln kan du svänga armen runt i en stor cirkel, längre än med någon annan led.
+      En ryggsäck bär du på axlarna.
+  body.neck:
+    label: hals
+    summary: Halsen håller upp huvudet.
+    info: |
+      Halsen håller upp huvudet och gör att du kan vrida det, nicka och titta upp.
+      Inuti halsen går luften ner till lungorna och maten ner till magen.
+      En giraff har lika många halskotor som du: sju.
+  body.chest:
+    label: bröstkorg
+    summary: Hjärtat och lungorna finns i bröstkorgen.
+    info: |
+      Bröstkorgen är framsidan av kroppen mellan halsen och magen.
+      Inuti den skyddar revbenen hjärtat och lungorna.
+      När du andas in djupt blir bröstkorgen större.
+  body.back:
+    label: rygg
+    summary: Vi bär skolväskan på ryggen.
+    info: |
+      Ryggen är hela baksidan av kroppen, från nacken ner till rumpan.
+      Mitt i den löper ryggraden.
+      Det är bra för ryggen att bära väskan på båda axlarna och att sitta rak.
   body.stomach:
-    label: ""
-    summary: ""
-    info: ""
-  body.temple:
-    label: ""
-    summary: ""
-    info: ""
-  body.thigh:
-    label: ""
-    summary: ""
-    info: ""
-  body.throat:
-    label: ""
-    summary: ""
-    info: ""
+    label: mage
+    summary: Magen kurrar när vi är hungriga.
+    info: |
+      Magen är den mjuka framsidan av kroppen nedanför bröstkorgen.
+      Inne i den bryts maten ner så att kroppen kan använda den.
+      När du är hungrig kan det kurra i magen.
+  body.hip:
+    label: höft
+    summary: Höfterna sitter strax nedanför midjan.
+    info: |
+      Höfterna sitter på sidorna av kroppen, där benen sitter fast.
+      Höftlederna gör att du kan gå, springa, sparka och sätta dig.
+      När du sätter händerna i sidan vilar de strax nedanför midjan.
+  body.finger:
+    label: finger
+    summary: Vi pekar med ett finger.
+    info: |
+      Varje hand har en tumme och fyra fingrar: pekfingret, långfingret, ringfingret och lillfingret.
+      Med fingrarna pekar, skriver och räknar du och plockar upp små saker.
+      Fingertopparna är väldigt bra på att känna.
   body.thumb:
-    label: ""
-    summary: ""
-    info: ""
+    label: tumme
+    summary: Tummen upp betyder bra jobbat!
+    info: |
+      Tummen är det korta, tjocka fingret på sidan av handen.
+      Den kan nudda alla de andra fingrarna, och det hjälper dig att hålla i en penna eller en sked.
+      Tummen upp betyder ”bra jobbat” eller ”okej”.
   body.toe:
-    label: ""
-    summary: ""
-    info: ""
-  body.tongue:
-    label: ""
-    summary: ""
-    info: ""
-  body.tooth:
-    label: ""
-    summary: ""
-    info: ""
-  body.vein:
-    label: ""
-    summary: ""
-    info: ""
+    label: tå
+    summary: Vi har fem tår på varje fot.
+    info: |
+      Varje fot har fem tår, och stortån är den största.
+      Tårna hjälper dig att hålla balansen när du står och går.
+      Du kan vicka på dem, men de är inte lika bra på att greppa som fingrarna.
   body.wrist:
-    label: ""
-    summary: ""
-    info: ""
+    label: handled
+    summary: Vi har klockan på handleden.
+    info: |
+      Handleden förbinder handen med armen.
+      Den gör att handen kan böjas, vridas och vinka.
+      Många har en klocka på handleden.
+  body.ankle:
+    label: fotled
+    summary: Fotleden förbinder foten med benet.
+    info: |
+      Fotleden förbinder foten med benet.
+      Den gör att foten kan sträckas, böjas och vridas, så att du kan gå på ojämn mark.
+      Om du stukar foten kan fotleden svullna och göra ont.
+  body.heel:
+    label: häl
+    summary: Hälen sitter längst bak på foten.
+    info: |
+      Hälen är den runda bakre delen av foten.
+      När du går är det oftast hälen som nuddar marken först.
+      Precis ovanför den sitter en stark sena som heter hälsenan.
+  body.palm:
+    label: handflata
+    summary: Vi klappar med handflatorna.
+    info: |
+      Handflatan är insidan av handen.
+      Linjerna och vecken i den hjälper handen att böjas och greppa.
+      Med handflatorna klappar du händerna, ger en high five och vinkar.
+  body.forehead:
+    label: panna
+    summary: Pannan sitter ovanför ögonbrynen.
+    info: |
+      Pannan är den del av ansiktet som sitter ovanför ögonbrynen och nedanför håret.
+      När du tänker hårt eller är orolig får den rynkor.
+      En vuxen kan känna på din panna för att se om du har feber.
+  body.chin:
+    label: haka
+    summary: Hakan sitter under munnen.
+    info: |
+      Hakan är nedersta delen av ansiktet, under underläppen.
+      Den är framsidan av underkäken.
+      När du tänker kanske du stöder hakan mot handen.
+  body.cheek:
+    label: kind
+    summary: Kinderna blir rosa när vi fryser.
+    info: |
+      Kinderna är de mjuka sidorna av ansiktet nedanför ögonen.
+      När du ler blir de runda, och när du fryser eller är blyg kan de bli rosa.
+      Du kan blåsa upp dem med luft som en ballong.
+  body.tongue:
+    label: tunga
+    summary: Vi känner smak med tungan.
+    info: |
+      Tungan är en stark muskel i munnen.
+      Den känner smaken av sött, salt, surt och beskt, och den hjälper dig att prata och svälja.
+      Den är täckt av små knottror där smaklökarna sitter.
+  body.tooth:
+    label: tand
+    summary: Vi biter och tuggar med tänderna.
+    info: |
+      Med tänderna biter och tuggar du maten.
+      Barn har 20 mjölktänder, som faller ut och ersätts av permanenta tänder.
+      Borsta tänderna två gånger om dagen så håller de sig friska.
+  body.lip:
+    label: läppar
+    summary: Vi ler med läpparna.
+    info: |
+      Läpparna är munnens mjuka, rosa kanter.
+      De hjälper dig att prata, äta, vissla och le, och med dem ger du pussar.
+      När det är kallt och blåsigt kan de bli torra och spruckna.
+  body.eyebrow:
+    label: ögonbryn
+    summary: Ögonbrynen sitter ovanför ögonen.
+    info: |
+      Ögonbrynen är raderna av hårstrån ovanför ögonen.
+      De hjälper till att hindra svett och regn från att rinna in i ögonen.
+      De visar också känslor: de åker upp när du blir förvånad och ner när du är arg.
+  body.hair:
+    label: hår
+    summary: Håret växer på huvudet.
+    info: |
+      Hår växer på huvudet och på det mesta av kroppen, men inte i handflatorna eller under fötterna.
+      Det håller huvudet varmt och skyddar det mot solen.
+      Håret slutar aldrig växa, och därför klipper vi oss.
+  body.nail:
+    label: nagel
+    summary: Naglarna växer på fingrar och tår.
+    info: |
+      Naglar är hårda skydd längst ut på fingrarna och tårna.
+      De skyddar fingertopparna och hjälper dig att klia dig och plocka upp saker.
+      De växer hela tiden, så de måste klippas, och fingernaglarna växer fortare än tånaglarna.
+  body.brain:
+    label: hjärna
+    summary: Vi tänker med hjärnan.
+    info: |
+      Hjärnan sitter inne i huvudet, skyddad av skallen.
+      Den styr allt du gör: när du tänker, rör dig, känner och kommer ihåg.
+      Till och med när du sover fortsätter den att arbeta.
+  body.lung:
+    label: lungor
+    summary: Vi andas med lungorna.
+    info: |
+      Du har två lungor i bröstkorgen, en på var sida om hjärtat.
+      När du andas in fylls de med luft och tar upp syre, som kroppen behöver.
+      När du andas ut trycker de ut den förbrukade luften.
+  body.liver:
+    label: lever
+    summary: Levern hjälper oss att smälta maten.
+    info: |
+      Levern är ett stort, rödbrunt organ på höger sida av magen, under revbenen.
+      Den hjälper till att smälta maten och rensar bort skadliga ämnen ur blodet.
+      Den är det största organet inuti kroppen.
+  body.kidney:
+    label: njure
+    summary: Njurarna renar blodet.
+    info: |
+      Du har två bönformade njurar, åt ryggen till, strax nedanför revbenen.
+      De renar blodet och gör om avfall och överflödigt vatten till kiss.
+      Om du dricker tillräckligt med vatten fungerar de bra.
+  body.spine:
+    label: ryggrad
+    summary: Ryggraden håller ryggen rak.
+    info: |
+      Ryggraden är en lång pelare av små ben som kallas kotor, och den löper mitt i ryggen.
+      Den håller dig upprätt och gör att du kan böja och vrida dig.
+      Den skyddar också ryggmärgen, som för meddelanden mellan hjärnan och kroppen.
+  body.bone:
+    label: skelettben
+    summary: Benen håller upp kroppen.
+    info: |
+      Ben är hårda och starka, och tillsammans bildar de skelettet.
+      En vuxen har 206 ben.
+      Mjölk, ost och massor av spring hjälper till att hålla benen starka.
+  body.muscle:
+    label: muskel
+    summary: Musklerna hjälper oss att röra oss.
+    info: |
+      Musklerna drar i skelettet så att du kan röra dig.
+      Du har mer än 600 muskler i kroppen.
+      Träning och lek gör musklerna starkare.
+  body.skin:
+    label: hud
+    summary: Huden täcker hela kroppen.
+    info: |
+      Huden täcker hela kroppen och är kroppens största organ.
+      Den stänger ute bakterier och vatten och gör att du känner beröring, värme och kyla.
+      Solkräm skyddar den mot solbränna.
+  body.throat:
+    label: strupe
+    summary: Maten åker ner genom strupen när vi sväljer.
+    info: |
+      Strupen är gången inne i halsen, bakom munnen.
+      Mat och dryck åker ner genom den till magen, och luft åker ner genom den till lungorna.
+      När du är förkyld kan det göra ont i halsen.
+  body.calf:
+    label: vad
+    summary: Vaden är baksidan av underbenet.
+    info: |
+      Vaden är den mjuka, muskulösa baksidan av benet, nedanför knät.
+      Vadmusklerna lyfter hälen, så att du kan gå, hoppa och stå på tå.
+  body.thigh:
+    label: lår
+    summary: Låret är benets övre del.
+    info: |
+      Låret är den övre delen av benet, mellan höften och knät.
+      Inuti det sitter lårbenet, det längsta benet i kroppen.
+      De starka lårmusklerna hjälper dig att sparka boll, klättra och trampa på cykeln.
+  body.belly_button:
+    label: navel
+    summary: Naveln sitter mitt på magen.
+    info: |
+      Naveln är den lilla gropen eller knappen mitt på magen.
+      Innan du föddes satt du ihop med din mamma genom en sträng där, som gav dig näring.
+      När du hade fötts klipptes strängen av, och naveln är det som blev kvar.
+  body.temple:
+    label: tinning
+    summary: Tinningarna sitter på sidorna av huvudet.
+    info: |
+      Tinningarna är de platta delarna på var sida om huvudet, mellan ögonen och öronen.
+      När du tuggar kan du känna en muskel som rör sig under tinningen.
+      Benet där är tunt, och det är ännu ett skäl att ha hjälm.
+  body.jaw:
+    label: käke
+    summary: Käken rör sig när vi tuggar.
+    info: |
+      Käkarna är de ben som tänderna sitter i.
+      Underkäken är det enda benet i huvudet som kan röra sig.
+      Den rör sig upp, ner och från sida till sida när du tuggar och pratar.
+  body.eyelash:
+    label: ögonfrans
+    summary: Ögonfransarna skyddar ögonen.
+    info: |
+      Ögonfransarna är de korta, böjda hårstråna längs kanten av ögonlocken.
+      De hjälper till att hålla damm, sand och små insekter borta från ögonen.
+      När något kommer nära ögat blinkar ögonlocken igen för att skydda det.
+  body.vein:
+    label: ven
+    summary: Venerna för blodet tillbaka till hjärtat.
+    info: |
+      Venerna är rör som för blodet tillbaka till hjärtat.
+      På handleden eller på insidan av armbågen kan du ofta se dem som tunna blå linjer under huden.
+      Blodet i dem är egentligen mörkrött; det ser bara blått ut genom huden.

@@ -1,213 +1,354 @@
 lang: pt-BR
 pivot: false
-title: Clima
+title: O tempo
 cards:
-  weather.aurora:
-    label: auroras
-    summary: Fenômeno natural causado pelo vento solar que se manifesta em forma de cores brilhantes no céu.
-    info: A Aurora Boreal ou Austral ocorre quando partículas carregadas do sol interagem com a atmosfera terrestre criando faixas e espirais de luzes verdes, roxas e vermelhas no céu noturno. É mais visível nas regiões polares como Noruega, Islândia, Canadá e Antarctica. Os nativos americanos consideravam essas luces os espíritos dançantes dos antepassados.
-  weather.avalanche:
-    label: avalancha
-    summary: Massa de gelo e neve descendo rapidamente pelo lado da serra.
-    info: Avalanche é o movimento rápido de uma massa de neve por um declive montanhoso. As avalanches mais perigosas são do tipo 'poção', que atingem velocidades superiores a 300 km/h e matam em média 150 pessoas na Europa todos os anos.
-  weather.blizzard:
-    label: nevasca
-    summary: Tempestade severa com chuva abundante de neve e vento intenso resultando em praticamente ausência total de visão.
-    info: Uma nevasca é um fenômeno de neve forte que combina intensa queda de neve e ventos fortes. Causam visibilidade quase zero ('blow out') e grandes acumulações de neve. Historicamente, tempestades de neve causaram milhares de mortes; por exemplo, o Blizzard do ano de 1888 nos EUA enterrado Nova Iorque sob até 130 centímetros de neve.
-  weather.breezy:
-    label: brisa
-    summary: Brisa refrescante que traz conforto num dia quente.
-    info: Brisa é um vento moderado com velocidade de 6 a 11 km/h (grau Beaufort 3–4). Causa movimento nas folhas e cabelos soltos ou em objetos leve. Fisiologicamente reduz sensação térmica evaporando suor.
-  weather.clear:
-    label: ensolarado
-    summary: céu totalmente claro sem nenhum tipo de nuvem.
-    info: Clima ensolarado é uma condição meteorológica com menos de 1/8 da cobertura do céu por nuvens. Permite o máximo irradiação solar e os melhores observações astronômicas. À noite sob clima limpo há mais radiação térmica resultando em quedas rápidas nas temperaturas.
-  weather.cloudy:
-    label: nublado
-    summary: Céu coberto com nuvens densas e sem sol direto.
-    info: Nuvens são visíveis aglomerados de pequenas gotículas d'água ou cristais de gelo. Mais de 60% do céu da Terra está sempre coberto por nuvens.
-  weather.cold:
-    label: inverno
-    summary: Frio intenso com temperaturas muito baixas.
-    info: O frio extremo ocorre quando o ar ártico invade latitudes temperadas e pode causar hipotermia se sua temperatura corporal cair abaixo de 35°C.
-  weather.dew:
-    label: orvalho
-    summary: Gotinhas de água que se condensaram nos objetos à noite.
-    info: A rosa é formada quando o ar condensa em superfícies frias durante noites calmas e os vapores de água são depositados como gotículas sobre esses locais após esfriarem abaixo do ponto de orvalho. É uma fonte importante para plantas e animais nas regiões secos; por exemplo, pastoreiros da região desértica dos Andes coletam essa umidade pela manhã com redes.
-  weather.drizzle:
-    label: névio
-    summary: Chuva extremamente leve em minúsculas partículas.
-    info: O névo é uma precipitação com gotas muito pequenas de menos de 0,5mm. Não surge dos cúmulos-nimbo convectivos mas da camada baixa e estratificada das nuvens. É típico do clima oceanicamente influenciado como na Grã Bretanha ou no noroeste francês.
-  weather.drought:
-    label: seca
-    summary: Falta prolongada de precipitação que causa falta de água.
-    info: Secura é uma situação climática caracterizada por um déficit prolongado de chuvas e pode resultar em perdas agrícolas, escassez d'água e incêndios florestais.
-  weather.dust_storm:
-    label: tempestade de poeira
-    summary: Um muro de poeira movido por fortes ventos em regiões secas.
-    info: Uma tempestade de poeira ocorre quando um vento forte levanta partículas finas da terra para o ar. Na África Setentrional, esse fenômeno é chamado de Harmatã. O pó saariano viaja regularmente pelo Atlântico e chega até América; pesquisas mostram seu impacto sobre a Floresta Amazônica.
-  weather.flood:
-    label: enchente
-    summary: Transbordamento da água do curso normal para áreas tipicamente secas.
-    info: Uma enchente ocorre com chuvas excessivas, degelo de neve ou falha em diques. Enchantes são os eventos naturais mais custosos no mundo. Na República Tcheca, as enchentes dos anos 1997 e 2002 causaram danos bilionários e várias mortes.
-  weather.foggy:
-    label: neblina
-    summary: Neblina densa no nível do solo reduzindo a visibilidade.
-    info: A neblina é um tipo de nuvem formada por gotículas d'água que se encontra ao nível do chão. Ela ocorre em altos níveis de umidade e reduz a visibilidade para menos de 1 quilômetro.
-  weather.freezing:
-    label: gelo
-    summary: Temperatura baixa que congela líquidos.
-    info: O gelo ocorre em temperaturas abaixo de 0°C quando água é transformada em gelo e pode causar acidentes no trânsito por causa do escarcha. Biologicamente ameaça plantas com congelamento severo.
-  weather.frost_flowers:
-    label: flores de gelo
-    summary: Belos cristais de gelo formando-se sobre superfícies frias.
-    info: Flores de gelo são formações cristalinas criadas pelo congelamento da umidade em superfícies extremamente frias no mar ártico. Eles formam padrões intrincados e têm uma beleza visual impressionante que os torna objetos populares para fotografia naturalista.
-  weather.frosty:
-    label: geada
-    summary: Formações de geada superficial que cobrem plantas e o chão.
-    info: Geada ocorre quando a temperatura da superfície cai abaixo do ponto de congelamento e umidade no ar cristaliza-se. Formam padrões bonitos em folhas, vidros e solo. Diferente do gelo comum formado pela condensação da néctar frio.
-  weather.gloomy:
-    label: chuvisco
-    summary: Clima escuro e carregado com uma atmosfera deprimente.
-    info: O clima sombrio é caracterizado por nuvens baixas e escuras, luz apagada e uma atmosfera fria ou com chuva. Associa-se à melancolia e ao outono.
-  weather.hailing:
-    label: granizo
-    summary: Precipitações feitas com partículas congeladas que podem prejudicar culturas agrícolas.
-    info: Granizo é um tipo de precipitação formada por grãos de gelo criados em nuvens tempestuosas. Os granulhos se desenvolvem quando gotículas d'água passam repetidas vezes pelas partes fria e quente da nuvem. Eles podem atingir diâmetros superiores a 10 centímetros causando danos sérios à colheita, veículos e telhados.
-  weather.haze:
-    label: névoa
-    summary: Redução temporária dos níveis normais de oxigênio no sangue.
-    info: Neblina é uma redução da visibilidade causada por partículas finas de poeira ou fumaça na atmosfera e pode ser originária do tráfego rodoviário intenso em grandes cidades como São Paulo.
-  weather.heat_lightning:
-    label: raios térmicos
-    summary: Faísca visível à distancia sem som audível.
-    info: Raio de calor são faiscamentos da tempestade distante cujo trovão não pode ser ouvido por causa da grande distância. O nome é enganoso pois eles não representam um tipo específico causado pelo calor. Apenas raios dentro dos primeiros dezesseis quilômetros podem ser ouvidos como trovões enquanto os mais longes permanecem silenciosos.
-  weather.heat_shimmer:
-    label: '''Miragem'''
-    summary: Distorção visual do ar acima das superfícies muitoquentes gerando uma ilusão.
-    info: O fenômeno de 'falsa poça' é causado pela refração da luz no ar quente ascendente sobre superfícies como o pavimento ou desertos. O ar mais rarefeito faz com que os raios luminosos curvassem e criem ilusões ópticas parecidas com lagos falsos em estradas aquecidas ('miragem'). A fata Morgã também pode ocorrer por inversão térmica.
-  weather.heatwave:
-    label: onda de calor
-    summary: Período prolongado com temperatura excessivamente alta que representa uma ameaça à saúde.
-    info: Uma onda de calor é um período prolongado e intenso acima das temperaturas sazonais típicas. A onda europeia de calor em 2003 resultou na morte prematura de mais de 70 mil pessoas. É especialmente perigosa para idosos, crianças e doentes crônicos.
-  weather.hot:
-    label: calor
-    summary: Calor excessivo que causa desconforto térmico e riscos para saúde.
-    info: O calor extremo é um fenômeno climático com temperaturas significativamente acima da média sazonal e pode causar insolação em combinação com alta humidade, colocando uma ameaça à vida. Na República Tcheca, durante ondas de calor intensas foram ultrapassados os 38°C. O aquecimento global aumenta tanto a frequência quanto a intensidade dessas condições.
-  weather.humid:
-    label: umidade
-    summary: Ar com alto teor de vapor d’agua causando calor úmido
-    info: |-
-      Umidade mede o conteúdo de vapor d'água no ar
-      Uma umidade relativa de 100% significa que o ar está saturado e ao ultrapassar esse limite ocorre condensação da água
-      Alta umidade aumenta sensação térmica porque suor não evapora
-  weather.hurricane:
-    label: furacão
-    summary: Ciclone tropical poderoso com ventos superiores à velocidade de 120km/h.
-    info: Um furacão é um ciclone tropical no Oceano Atlântico e Pacífico Oriental com ventos acima de 120 km/h. Também chamado tyfum (Pacífico Ocidental) ou ciclone (Oceano Índico). A energia do furacão equivale às décadas das armas atômicas por dia.
-  weather.ice_storm:
-    label: tempestade de gelo
-    summary: Chuva congelante recobre tudo com um fino revestimento claro feito apenas pelo próprio tipo particular deste fenômeno meteorológico.
-    info: Uma tempestade de gelo ocorre quando o ar quente acima da camada fria provoca chuva que congela imediatamente ao tocar superfícies mais frias. Como resultado disso, galhos e fios ficam cobertos por uma espessa camada transparente de gelo; isso pode sobrecarregar redes elétricas causando apagões em larga escala.
-  weather.icy:
-    label: gelo
-    summary: Perigoso gelo nas superfícies causando escorregões.
-    info: Gelada ocorre pelo congelamento das gotas da chuva ou derretimento do gelo em superfícies frias.
-  weather.lightning:
-    label: relâmpago
-    summary: Descarga estática entre o céu ou dentro das próprias nuvens.
-    info: Relâmpago é um forte descarrego elétrico que ocorre quando diferenças de carga em uma nuvem atingirem valores críticos. A velocidade do relâmpago corresponde aproximadamente à terça parte da velocidade da luz e cerca de cem centelhas caem na Terra por segundo.
-  weather.misty:
-    label: névoa leve
-    summary: Baixa visibilidade causada por uma fina bruma ou débil névoa.
-    info: Condições nubladas ocorrem quando há condensação de vapor d'água na camada inferior da atmosfera. Diferente do forte névoa densa, ela limita visibilidade mas não abaixo de 1 quilômetro; frequentemente forma-se sobre rios e lagos em noites frias.
-  weather.monsoon:
-    label: monção
-    summary: Inversão estacional dos ventos que traz uma época intensiva de chuva.
-    info: O monção é um fenômeno climático causado pela inversão sazonal dos ventos entre os oceanos e a terra firme. O monção indiano-paquistanês traz da ordem de 70% até 90% das chuvas anuais no período que vai de junho a setembro. Cerca de 700 milhões de pessoas dependem desse evento para suas atividades agrícolas.
-  weather.muggy:
-    label: calor úmido
-    summary: Ar quente e muito úmido causam sensação desconfortável semelhante à sufocamento.
-    info: Calor úmido ocorre quando há uma combinação de alta temperatura e elevada umidade relativa do ar. A grande quantidade de humidade impede que o suor evapore facilmente, dificultando assim a capacidade natural do corpo para se resfriar.
-  weather.overcast:
-    label: Nublado
-    summary: O céu está completamente preenchido por nuvens cinzentas sem visibilidade direta ao Sol.
-    info: |-
-      Cobertura de nuvens ocorre com 7/8 ou 8/8 de coberturas nas nuvens
-      A luz é difusa e não forma sombras.
-      Na depressão sazonal relacionada à falta de sol (DSF), o déficit solar desempenha um papel fundamental na condição clínica do paciente.
-  weather.partly_cloudy:
-    label: meio ensolarado
-    summary: Coberto parcialmente por nuvens; alternância entre sol e sombra.
-    info: Meio ensolarado é uma situação climática com de 3 até 5 oitavos da cobertura do céu em nuvens. É um dos tipos mais prazerosos para atividades ao ar livre e contém cumulos que aparecem principalmente nas partes quentes do dia.
-  weather.rainbow:
-    label: arco-íris
-    summary: Arco colorido no céu após a chuva quando o sol brilha.
-    info: O arco-íris surge pela refração e reflexão da luz solar nas gotas de água. Ele contém sete cores – vermelha, laranja, amarela, verde, azul, anil e violeta.
-  weather.rainy:
-    label: chuva
-    summary: Gotas de água caem como chuva dos nuvens.
-    info: A chuva forma-se pela condensação do vapor d'água nas nuvens. É essencial para encher rios, lagos e reservas de água potável; uma chuva média cai com velocidade de 9 m/s.
-  weather.sandstorm:
-    label: tempestade de areia
-    summary: Barreira feita por partículas finas movidas pelo vento nas regiões desérticas.
-    info: Uma tempestade de poeira ocorre quando um vento forte levanta uma quantidade enorme de pó e areia no ar. O habú é o tipo específico dessa tempestade nos sertões do Saara e da Península Árabe; pode enterrar vilas inteiras ou causar problemas pulmonares em seres humanos.
-  weather.shower:
-    label: chuva torrencial
-    summary: Chuva forte e breve proveniente da névoa acumulo-nímbo.
-    info: A chuva torrencial é uma precipitação curta e intensa de nuvens convectivas como cúmulos ou nimbo-cúmus. Ela ocorre rapidamente e dura minutos até horas. É típica do verão quando o aquecimento solar causa convecções que formam os núcleos das tempestades à tarde.
-  weather.sleet:
-    label: chuva gelada
-    summary: Mistura entre chuva e neve
-    info: |-
-      Chuva gelada ocorre quando flocos de névoa passam por uma camada quente do ar e derretendo parcialmente
-      Ela forma um filme fino sobre superfícies com gelo,
-      é perigosa para o trânsito.
-  weather.slush:
-    label: nevada molhada
-    summary: Gelo parcialmente fundido misturado com água na superfície em dias frios.
-    info: Neve derretida forma-se quando a temperatura sobe ligeiramente acima do ponto de congelamento e o gelo começa a derreter. É muito escorregadia e perigosa tanto para pedestres quanto para condutores. Nas estradas causa hidroplanagem e reduz a tração dos pneus.
-  weather.snowy:
-    label: neve
-    summary: Gotas de água no céu congelam e caem como flocos brancos.
-    info: A neve forma-se quando gotículas d'água nas nuvens congelam em cristais de gelo - flocos. Cada flocinho de neve tem uma forma simétrica única.
-  weather.stormy:
-    label: tempestade
-    summary: Clima dramático com relâmpagos, trovões e chuva forte.
-    info: Uma tempestade ocorre em nuvens cumulonimbos altas. O raio é uma descarga elétrica; o trovão é um som causado pelo rápido aquecimento do ar ao redor do raio.
   weather.sunny:
     label: ensolarado
-    summary: Céu claro com sol brilhante, sem nuvens.
-    info: O tempo ensolarado ocorre quando não há nuvens bloqueando os raios do Sol. O Sol fornece luz e calor essenciais para a vida na Terra.
-  weather.sunrise:
-    label: amanhecer
-    summary: O amanhecer marca quando o sol surge acima do horizonte para iniciar um novo dia.
-    info: Amanhecer é o momento astronômico em que o disco solar ultrapassa o horizonte. Sua coloração (laranja ou rosa) ocorre devido ao espalhamento da luz por Rayleigh. Nas regiões polares esse fenômeno acontece apenas durante uma temporada específica chamada dia e noite polar.
-  weather.sunset:
-    label: Pôr do Sol
-    summary: É o instante final do dia onde observamos o astro rei sumir atrás das montanhas ou mar.
-    info: O pôr do oceano é um momento diário em que o sol desaparece abaixo da linha de horizonte. A paleta colorida (laranja, vermelha e roxa) ocorre por causa da dispersão da luz solar no ar. Os mais belos pores-do-sol acontecem após erupções vulcanológicas quando partículas suspensas amplificam esses tons.
-  weather.thunderstorm:
-    label: tempestade
-    summary: Fenômeno meteorológico intenso caracterizado pelo uso simultâneo de trovão, chuva forte e vento.
-    info: Tempestades ocorrem em cumulonimbos, nuvens imensas que atingem mais de 10 km de altura no céu. O raio é uma descarga eletrostática causada pela diferença potencial entre partes da tempestade ou com o solo – um relâmpago aquece rapidamente os arredores até cerca de 30 mil graus Celsius num instante muito curto. A trovoa resulta do som produzido quando esse ar quente se expande repentinamente.
-  weather.tornado:
-    label: tornado
-    summary: Coluna giratória arruinadora estendendo-se desde nuvem até terra.
-    info: Um tornado é um tubo de ar que gira rapidamente formado por uma tempestade e toca o solo terrestre. A velocidade do vento pode ultrapassar os quinhentos quilômetros por hora. Ocorrem com mais frequência na 'Trilha dos Tornados' nos Estados Unidos (como Kansas, Oklahoma e Texas). Na República Checa também ocorrem tornados mas são raros; no verão de 2021 atingiu forte intensidade parte da região sul da Moldávia.
-  weather.typhoon:
-    label: typhoon
-    summary: Ciclone tropical no pacífico nordeste com vento acima dos 120km/h.
-    info: Um typhoon é o nome dado para um furacão nas Filipinas, China e Japão região ao redor delas. As Filipinas são atingidas em média por cerca de 20 tempestades anualmente. O Typhoon Nina causou uma enchente na China que resultou mais do que 229 mil mortos.
-  weather.waterspout:
-    label: funil
-    summary: Redemoinho que liga o mar ao céu.
-    info: Um funil de água é um redemoinho formado sobre uma superfície d'água e pode surgir tanto durante tempestades quanto em dias ensolarados com nuvens cumuliformes. Pode sugar pequenos animais ou até mesmo pessoas para dentro do ar quente giratório.
-  weather.whiteout:
-    label: '''Branco total'''
-    summary: Condição meteorológica polar onde a cobertura白雪 impede qualquer contraste visual.
-    info: O fenômeno de 'white out' ocorre quando uma tempestade de neve e sua refletância faz com que o céu e os terrenos fundam-se em um único campo branco contínuo; isso resulta na completa perda da visibilidade e pode causar desorientação grave.
+    summary: Sol brilhante e céu azul
+    info: |
+      Num dia ensolarado, o sol brilha e há poucas nuvens ou nenhuma.
+      O protetor solar e um boné protegem a sua pele das queimaduras de sol.
+      Nunca olhe direto para o sol, porque isso pode machucar os seus olhos.
+  weather.rainy:
+    label: chuvoso
+    summary: Gotas de água caindo das nuvens
+    info: |
+      A chuva cai quando as gotinhas minúsculas de uma nuvem se juntam e ficam pesadas demais para flutuar.
+      As plantas e os animais precisam de chuva para viver.
+      Num dia chuvoso, galochas e um guarda-chuva mantêm você sequinho.
+  weather.snowy:
+    label: com neve
+    summary: Flocos de neve brancos caindo do céu
+    info: |
+      Neva quando faz tanto frio nas nuvens que a água congela e vira cristais de gelo.
+      Todo floco de neve tem seis pontas ou seis lados.
+      A neve fresquinha é ótima para fazer um boneco de neve.
+  weather.cloudy:
+    label: nublado
+    summary: Muitas nuvens no céu
+    info: |
+      As nuvens são feitas de gotinhas de água ou pedacinhos de gelo flutuando no ar.
+      Num dia nublado, elas cobrem boa parte do céu e de vez em quando escondem o sol.
+      Nuvens brancas e fofinhas geralmente querem dizer tempo seco, e as cinza-escuras podem trazer chuva.
   weather.windy:
     label: ventoso
-    summary: Movimento forte de ar que curva árvores e carrega folhas.
-    info: O vento surge por um aquecimento desigual da superfície terrestre, o que causa o movimento do ar das áreas de alta pressão para as áreas de baixa pressão.
+    summary: Ar em movimento tão forte que dobra as árvores
+    info: |
+      O vento é ar em movimento.
+      Você não consegue vê-lo, mas consegue ver as árvores se dobrando e as folhas voando.
+      Um dia de vento é bom para soltar pipa.
+  weather.foggy:
+    label: nevoeiro
+    summary: Uma nuvem grossa lá embaixo, no chão
+    info: |
+      O nevoeiro é uma nuvem que fica bem em cima do chão.
+      Num nevoeiro forte, só dá para ver um pouquinho à frente.
+      Os carros acendem o farol de neblina para que os outros os vejam.
+  weather.stormy:
+    label: tempestuoso
+    summary: Nuvens escuras, vento forte e chuva pesada
+    info: |
+      O tempo tempestuoso traz nuvens escuras, vento forte e chuva pesada.
+      Muitas vezes vêm junto trovões e relâmpagos.
+      Durante uma tempestade, o mais seguro é ficar dentro de casa.
+  weather.rainbow:
+    label: arco-íris
+    summary: Arco colorido no céu depois da chuva
+    info: |
+      O arco-íris aparece quando a luz do sol atravessa as gotas de chuva.
+      As gotas separam a luz branca em cores, do vermelho por fora ao violeta por dentro.
+      Para ver um, você precisa ficar com o sol atrás de você e a chuva na sua frente.
+  weather.hailing:
+    label: granizo
+    summary: Bolinhas de gelo caindo de uma nuvem de tempestade
+    info: |
+      O granizo são bolinhas de gelo que crescem dentro de grandes nuvens de tempestade.
+      Ele geralmente cai durante as tempestades de verão.
+      Pedras de granizo grandes podem estragar carros, telhados e plantações.
+  weather.thunderstorm:
+    label: trovoada
+    summary: Tempestade com trovões, raios e chuva pesada
+    info: |
+      A trovoada nasce de uma nuvem enorme e muito alta.
+      O trovão é o barulho que o raio faz.
+      Quando você ouvir um trovão, é hora de entrar em casa.
+  weather.lightning:
+    label: raio
+    summary: Clarão de eletricidade no céu
+    info: |
+      O raio é uma faísca gigante de eletricidade entre uma nuvem e o chão, ou entre duas nuvens.
+      Por um instante, ele fica mais quente que a superfície do Sol.
+      Conte os segundos entre o clarão e o trovão: cada três segundos querem dizer mais ou menos um quilômetro de distância.
+  weather.frosty:
+    label: geada
+    summary: Cristais de gelo brancos na grama de manhã
+    info: |
+      A geada se forma nas noites frias e sem nuvens, quando a temperatura cai abaixo de 0 °C.
+      A água do ar congela e vira cristaizinhos brancos na grama, nas folhas e nos carros.
+      Normalmente ela derrete assim que o sol da manhã esquenta as coisas.
+  weather.icy:
+    label: com gelo
+    summary: Gelo nas ruas e calçadas, muito escorregadio
+    info: |
+      Quando está com gelo, as ruas e as calçadas ficam cobertas por uma camada fina de gelo.
+      O gelo é muito escorregadio, então as pessoas andam devagar e os carros vão com cuidado.
+      Jogam areia ou sal nas ruas para deixá-las mais seguras.
+  weather.humid:
+    label: úmido
+    summary: Ar quente cheio de vapor de água
+    info: |
+      O ar úmido tem muito vapor de água, que a gente não vê.
+      Quando o tempo está úmido, o suor não seca fácil, e você se sente grudento.
+      As florestas tropicais são úmidas o ano inteiro.
+  weather.hot:
+    label: quente
+    summary: Temperatura muito alta e sol forte
+    info: |
+      Num dia quente, o sol é forte e o ar parece quente até na sombra.
+      Beba bastante água e use um boné.
+      Tente ficar na sombra perto do meio-dia, quando o sol está mais forte.
+  weather.cold:
+    label: frio
+    summary: Temperatura baixa que faz tremer
+    info: |
+      Quando está frio, dá para ver a sua respiração como uma nuvenzinha.
+      É que o ar quentinho e úmido que você solta vira gotinhas minúsculas no ar frio.
+      Casaco, gorro, cachecol e luvas mantêm você aquecido.
+  weather.tornado:
+    label: tornado
+    summary: Coluna de ar girando, da nuvem até o chão
+    info: |
+      O tornado é uma coluna de ar que gira muito rápido e desce de uma nuvem de tempestade até o chão.
+      Os ventos dele são os mais fortes de todas as tempestades da Terra.
+      A maioria dos tornados acontece nos Estados Unidos.
+  weather.hurricane:
+    label: furacão
+    summary: Tempestade enorme e giratória que nasce num oceano quente
+    info: |
+      O furacão é uma tempestade enorme que gira e se forma sobre mares quentes.
+      No meio dele tem um lugar calmo e sem nuvens chamado olho.
+      Os ventos dele sopram a 119 km/h ou mais e podem derrubar árvores e casas.
+  weather.blizzard:
+    label: nevasca
+    summary: Tempestade de neve com vento forte e gelado
+    info: |
+      A nevasca é uma tempestade de neve com vento muito forte.
+      A neve voando faz com que quase não dê para ver nada.
+      Durante uma nevasca, o mais seguro é ficar dentro de casa.
+  weather.heatwave:
+    label: onda de calor
+    summary: Muitos dias muito quentes seguidos
+    info: |
+      Onda de calor é um período em que fica muito mais quente que o normal durante vários dias.
+      Ela cansa as pessoas, os animais e as plantas.
+      Beba bastante água e fuja do sol do meio-dia.
+  weather.drought:
+    label: seca
+    summary: Muito tempo sem chuva
+    info: |
+      A seca acontece quando fica muito, muito tempo sem chover.
+      A terra seca e racha, e as plantas murcham.
+      Os rios e os lagos diminuem, e pode faltar água para as plantações.
+  weather.flood:
+    label: enchente
+    summary: Água cobrindo terra que normalmente fica seca
+    info: |
+      A enchente acontece quando a água cobre uma terra que normalmente fica seca.
+      Ela pode vir depois de uma chuva muito forte ou quando muita neve derrete de uma vez.
+      Nunca ande nem brinque na água de uma enchente, porque ela pode ser funda e correr rápido.
+  weather.sandstorm:
+    label: tempestade de areia
+    summary: Vento forte do deserto cheio de areia
+    info: |
+      Numa tempestade de areia, o vento forte levanta a areia do deserto e a leva junto.
+      A areia pinica a pele e entra nos olhos.
+      Os camelos têm cílios compridos e conseguem fechar as narinas para a areia não entrar.
+  weather.partly_cloudy:
+    label: parcialmente nublado
+    summary: Algumas nuvens e um pouco de sol
+    info: |
+      Quando está parcialmente nublado, há nuvens no céu, mas também pedaços de azul.
+      O sol fica se escondendo atrás das nuvens e aparecendo de novo.
+      É um tipo de tempo muito comum.
+  weather.overcast:
+    label: encoberto
+    summary: Céu todo coberto de nuvens cinzentas
+    info: |
+      Quando o céu está encoberto, nuvens cinzentas cobrem o céu inteiro.
+      Não dá para ver o sol de jeito nenhum.
+      Pode ser que ainda não esteja chovendo, mas o dia fica sem graça.
+  weather.sleet:
+    label: chuva com neve
+    summary: Chuva e neve caindo juntas
+    info: |
+      A chuva com neve é uma mistura de chuva com neve meio derretida.
+      Ela cai quando o ar está mais ou menos a 0 °C.
+      Ela é molhada e fria e deixa tudo cheio de lama de neve.
+  weather.drizzle:
+    label: garoa
+    summary: Chuva bem fraquinha de gotas minúsculas
+    info: |
+      A garoa é uma chuva bem fraquinha, de gotas minúsculas.
+      As gotas são tão pequenas que parecem flutuar em vez de cair.
+      A garoa pode durar horas e, aos poucos, deixar a sua roupa encharcada.
+  weather.shower:
+    label: pancada de chuva
+    summary: Chuva curta e repentina
+    info: |
+      A pancada de chuva começa de repente e para bem rápido.
+      Ela cai de uma única nuvem grande que passa por cima.
+      Depois, muitas vezes o sol volta a aparecer, e talvez você veja um arco-íris.
+  weather.sunrise:
+    label: nascer do sol
+    summary: O sol surgindo de manhã
+    info: |
+      No nascer do sol, o sol aparece no horizonte e o dia começa.
+      Ele nasce no leste.
+      No verão o sol nasce cedo, e no inverno ele nasce tarde.
+  weather.sunset:
+    label: pôr do sol
+    summary: O sol se pondo à tarde
+    info: |
+      No pôr do sol, o sol desce abaixo do horizonte e o dia termina.
+      Ele se põe no oeste.
+      O céu muitas vezes fica laranja, rosa e vermelho.
+  weather.aurora:
+    label: aurora boreal
+    summary: Luzes coloridas brilhando no céu à noite
+    info: |
+      A aurora boreal são cortinas de luz brilhando no céu à noite, muitas vezes verdes.
+      Ela aparece quando partículas minúsculas que vêm do Sol batem no ar bem lá no alto, acima da Terra.
+      O melhor lugar para vê-la é o extremo norte, por exemplo a Noruega, a Islândia ou o Canadá.
+  weather.misty:
+    label: névoa
+    summary: Nevoeiro fino que deixa tudo com aparência suave
+    info: |
+      A névoa é como o nevoeiro, só que mais fina.
+      Na névoa você ainda consegue ver coisas a mais de um quilômetro, e no nevoeiro não.
+      Ela muitas vezes fica nos vales e em cima dos rios bem cedinho.
+  weather.freezing:
+    label: abaixo de zero
+    summary: Temperatura abaixo de 0 °C
+    info: |
+      Tempo abaixo de zero quer dizer que a temperatura está abaixo de 0 °C.
+      A água vira gelo, as poças congelam e pingentes de gelo ficam pendurados nos telhados.
+      Agasalhe-se bem, principalmente os dedos das mãos e dos pés e as orelhas.
+  weather.muggy:
+    label: abafado
+    summary: Ar quente, úmido e grudento
+    info: |
+      O tempo abafado é quente e úmido ao mesmo tempo.
+      O ar parece pesado, e você fica suado e cansado.
+      Muitas vezes fica abafado logo antes de uma tempestade de verão.
+  weather.breezy:
+    label: brisa
+    summary: Vento suave e gostoso
+    info: |
+      A brisa é um vento suave.
+      Ela faz as folhas farfalharem e mexe um pouquinho o seu cabelo.
+      Num dia quente, uma brisa é fresquinha e uma delícia.
+  weather.gloomy:
+    label: tempo fechado
+    summary: Céu cinza-escuro e pouca luz
+    info: |
+      Quando o tempo está fechado, nuvens cinza-escuras ficam baixas e há pouca luz.
+      Pode parecer escuro até ao meio-dia.
+      É um bom dia para ler um livro e tomar uma bebida quentinha.
+  weather.clear:
+    label: céu limpo
+    summary: Céu sem nenhuma nuvem
+    info: |
+      Um céu limpo não tem nenhuma nuvem.
+      De dia ele é azul-vivo, e à noite dá para ver um monte de estrelas.
+      As noites de céu limpo muitas vezes são mais frias, porque não há nuvens para segurar o calor.
+  weather.dew:
+    label: orvalho
+    summary: Gotinhas de água na grama de manhã
+    info: |
+      O orvalho são gotinhas de água que aparecem durante a noite na grama e nas folhas.
+      Não é chuva: ele vem do vapor de água do ar que encosta no chão frio.
+      Se você andar pela grama bem cedinho, o seu sapato fica molhado.
+  weather.avalanche:
+    label: avalanche
+    summary: Neve descendo a montanha em disparada
+    info: |
+      A avalanche acontece quando uma quantidade enorme de neve escorrega de repente montanha abaixo.
+      Ela desce muito rápido e é muito perigosa.
+      Os esquiadores e os alpinistas checam os avisos antes de ir para as montanhas.
+  weather.typhoon:
+    label: tufão
+    summary: Tempestade enorme e giratória da Ásia
+    info: |
+      O tufão é o mesmo tipo de tempestade que o furacão, mas se forma no noroeste do oceano Pacífico.
+      Ele pode levar vento muito forte e chuva pesada a lugares como o Japão, as Filipinas e a China.
+      Assim como o furacão, ele tem um olho calmo no meio.
+  weather.monsoon:
+    label: monção
+    summary: Estação de chuvas fortes no sul da Ásia
+    info: |
+      A monção é um vento que muda de direção conforme a estação do ano.
+      No verão, ela traz uma longa estação de chuvas para países como a Índia.
+      Os agricultores de lá precisam da chuva da monção para plantar arroz.
+  weather.dust_storm:
+    label: tempestade de poeira
+    summary: Vento carregando uma nuvem enorme de poeira
+    info: |
+      Numa tempestade de poeira, o vento forte levanta a poeira fina das terras secas bem alto no ar.
+      A poeira pode cobrir o céu e deixar a luz laranja ou marrom.
+      Ela acontece em lugares secos onde a terra não tem plantas para segurá-la.
+  weather.haze:
+    label: bruma
+    summary: Ar leitoso que deixa as coisas distantes embaçadas
+    info: |
+      A bruma é feita de partículas minúsculas de poeira, fumaça ou poluição flutuando no ar.
+      Ela deixa o céu leitoso e as coisas distantes embaçadas.
+      Ela é comum sobre as cidades grandes em dias quentes e sem vento.
+  weather.frost_flowers:
+    label: flores de gelo
+    summary: Desenhos de gelo numa janela fria
+    info: |
+      As flores de gelo são desenhos de gelo que parecem samambaias ou penas.
+      Elas se formam numa janela muito fria quando o vapor de água congela no vidro.
+      Elas derretem assim que o cômodo esquenta.
+  weather.ice_storm:
+    label: tempestade de gelo
+    summary: Chuva congelante que cobre tudo de gelo
+    info: |
+      Numa tempestade de gelo, a chuva congela assim que encosta no chão frio.
+      Árvores, carros e fios de luz ficam cobertos por uma camada grossa de gelo transparente.
+      O gelo é tão pesado que os galhos podem quebrar.
+  weather.heat_lightning:
+    label: relâmpago distante
+    summary: Clarões ao longe sem nenhum trovão
+    info: |
+      Os relâmpagos distantes, também chamados de relâmpagos de calor, são clarões de uma tempestade que está muito longe.
+      A tempestade está tão longe que não dá para ouvir o trovão.
+      Eles aparecem muito nas noites quentes de verão.
+  weather.waterspout:
+    label: tromba-d'água
+    summary: Coluna de ar girando sobre a água
+    info: |
+      A tromba-d'água é como um tornado, só que sobre o mar ou um lago.
+      Ela é uma coluna de ar que gira e desce de uma nuvem até a água.
+      Os barcos devem ficar bem longe dela.
+  weather.whiteout:
+    label: brancura total
+    summary: Neve tão densa que tudo parece branco
+    info: |
+      Na brancura total, a neve e as nuvens deixam tudo completamente branco.
+      Não dá para saber onde o chão termina e onde o céu começa.
+      É fácil se perder, então as pessoas esperam até passar.
+  weather.heat_shimmer:
+    label: miragem
+    summary: Ar tremulando em cima de uma estrada quente
+    info: |
+      Num dia quente, o ar logo acima do chão fica muito quente.
+      O ar quente entorta a luz, então as coisas atrás dele parecem tremer.
+      Uma estrada quente pode até parecer coberta de água.
+  weather.slush:
+    label: neve derretida
+    summary: Neve molhada e meio derretida
+    info: |
+      A neve derretida é neve que começou a derreter.
+      Ela é molhada, cinzenta e mole, e espirra quando os carros passam por cima.
+      Ela encharca o sapato, então o melhor é usar galochas.

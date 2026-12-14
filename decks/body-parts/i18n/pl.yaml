@@ -1,204 +1,354 @@
 lang: pl
 pivot: false
-title: ""
+title: Części ciała
 cards:
-  body.ankle:
-    label: ""
-    summary: ""
-    info: ""
-  body.arm:
-    label: ""
-    summary: ""
-    info: ""
-  body.back:
-    label: ""
-    summary: ""
-    info: ""
-  body.belly_button:
-    label: ""
-    summary: ""
-    info: ""
-  body.bone:
-    label: ""
-    summary: ""
-    info: ""
-  body.brain:
-    label: ""
-    summary: ""
-    info: ""
-  body.calf:
-    label: ""
-    summary: ""
-    info: ""
-  body.cheek:
-    label: ""
-    summary: ""
-    info: ""
-  body.chest:
-    label: ""
-    summary: ""
-    info: ""
-  body.chin:
-    label: ""
-    summary: ""
-    info: ""
-  body.ear:
-    label: ""
-    summary: ""
-    info: ""
-  body.elbow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eye:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyebrow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyelash:
-    label: ""
-    summary: ""
-    info: ""
-  body.finger:
-    label: ""
-    summary: ""
-    info: ""
-  body.foot:
-    label: ""
-    summary: ""
-    info: ""
-  body.forehead:
-    label: ""
-    summary: ""
-    info: ""
-  body.hair:
-    label: ""
-    summary: ""
-    info: ""
-  body.hand:
-    label: ""
-    summary: ""
-    info: ""
   body.head:
-    label: ""
-    summary: ""
-    info: ""
-  body.heart:
-    label: ""
-    summary: ""
-    info: ""
-  body.heel:
-    label: ""
-    summary: ""
-    info: ""
-  body.hip:
-    label: ""
-    summary: ""
-    info: ""
-  body.jaw:
-    label: ""
-    summary: ""
-    info: ""
-  body.kidney:
-    label: ""
-    summary: ""
-    info: ""
-  body.knee:
-    label: ""
-    summary: ""
-    info: ""
-  body.leg:
-    label: ""
-    summary: ""
-    info: ""
-  body.lip:
-    label: ""
-    summary: ""
-    info: ""
-  body.liver:
-    label: ""
-    summary: ""
-    info: ""
-  body.lung:
-    label: ""
-    summary: ""
-    info: ""
-  body.mouth:
-    label: ""
-    summary: ""
-    info: ""
-  body.muscle:
-    label: ""
-    summary: ""
-    info: ""
-  body.nail:
-    label: ""
-    summary: ""
-    info: ""
-  body.neck:
-    label: ""
-    summary: ""
-    info: ""
+    label: głowa
+    summary: W głowie mamy mózg.
+    info: |
+      W głowie mieści się mózg, a z przodu głowy jest twarz.
+      Kiwasz głową, kiedy mówisz „tak”, i kręcisz nią, kiedy mówisz „nie”.
+      Kiedy jeździsz na rowerze albo hulajnodze, kask chroni twoją głowę.
+  body.hand:
+    label: dłoń
+    summary: Dłońmi trzymamy różne rzeczy.
+    info: |
+      Każda dłoń ma cztery palce i kciuk.
+      Dłońmi możesz trzymać, rysować, budować i machać na powitanie.
+      Myj ręce mydłem przed jedzeniem i po wyjściu z toalety.
+  body.foot:
+    label: stopa
+    summary: Stoimy na stopach.
+    info: |
+      Kiedy stoisz, chodzisz i skaczesz, stopy dźwigają całe twoje ciało.
+      Każda stopa ma z przodu pięć palców, a z tyłu piętę.
+      Stopy dzieci szybko rosną, dlatego często potrzebują większych butów.
+  body.eye:
+    label: oko
+    summary: Oczami widzimy.
+    info: |
+      Oczy pozwalają ci widzieć kolory, kształty i ruch.
+      Czarna kropka pośrodku, czyli źrenica, w ciemności się powiększa, a w jasnym świetle zmniejsza.
+      Nigdy nie patrz prosto w słońce, bo może to uszkodzić oczy.
+  body.ear:
+    label: ucho
+    summary: Uszami słyszymy.
+    info: |
+      Uszy łapią dźwięki i przesyłają je do mózgu.
+      Głęboko w każdym uchu jest malutka część, która pomaga ci utrzymać równowagę.
+      Bardzo głośny hałas może uszkodzić słuch, więc zatykaj uszy, kiedy jest za głośno.
   body.nose:
-    label: ""
-    summary: ""
-    info: ""
-  body.palm:
-    label: ""
-    summary: ""
-    info: ""
+    label: nos
+    summary: Nosem czujemy zapachy.
+    info: |
+      Przez nos oddychasz i czujesz zapachy.
+      Malutkie włoski i lepki śluz w środku zatrzymują kurz i zarazki.
+      Węch pomaga ci też czuć smak jedzenia, dlatego przy katarze jedzenie jest mniej smaczne.
+  body.mouth:
+    label: usta
+    summary: Ustami jemy i mówimy.
+    info: |
+      Ustami jesz, pijesz, mówisz, śpiewasz i się uśmiechasz.
+      W środku są zęby i język.
+      Ślina zmiękcza jedzenie, żeby łatwo było je połknąć.
+  body.heart:
+    label: serce
+    summary: Serce pompuje krew po całym ciele.
+    info: |
+      Serce to silny mięsień mniej więcej wielkości twojej pięści, który znajduje się w klatce piersiowej.
+      Bije cały czas, w dzień i w nocy, i pompuje krew po całym ciele.
+      Kiedy biegasz albo skaczesz, bije szybciej.
+  body.arm:
+    label: ręka
+    summary: Rękami podnosimy i nosimy różne rzeczy.
+    info: |
+      Każda ręka biegnie od ramienia do dłoni, a pośrodku ma łokieć.
+      Rękami podnosisz, nosisz, rzucasz i przytulasz.
+      Wspinanie się i zabawa wzmacniają mięśnie rąk.
+  body.leg:
+    label: noga
+    summary: Na nogach chodzimy i biegamy.
+    info: |
+      Nogi niosą cię, kiedy chodzisz, biegasz, skaczesz i wchodzisz po schodach.
+      Każda noga ma udo, kolano, łydkę i stopę.
+      Nogi zginasz w kolanach i w biodrach.
+  body.knee:
+    label: kolano
+    summary: Dzięki kolanu noga się zgina.
+    info: |
+      Kolano to staw w połowie nogi.
+      Dzięki niemu zginasz nogę, kiedy siadasz, klękasz, skaczesz i jeździsz na rowerze.
+      Ochraniacze chronią kolana, kiedy jeździsz na rolkach albo hulajnodze.
+  body.elbow:
+    label: łokieć
+    summary: Dzięki łokciowi ręka się zgina.
+    info: |
+      Łokieć to staw w połowie ręki.
+      Dzięki niemu zginasz rękę, kiedy jesz, myjesz zęby i rzucasz piłkę.
+      Kiedy uderzysz się w łokieć w odpowiednim miejscu, mrowi cię cała ręka.
   body.shoulder:
-    label: ""
-    summary: ""
-    info: ""
-  body.skin:
-    label: ""
-    summary: ""
-    info: ""
-  body.spine:
-    label: ""
-    summary: ""
-    info: ""
+    label: ramię
+    summary: W ramieniu ręka łączy się z ciałem.
+    info: |
+      Ramię to miejsce, w którym ręka łączy się z ciałem.
+      Pozwala ci zatoczyć ręką duże koło, większe niż jakikolwiek inny staw.
+      Plecak nosisz na ramionach.
+  body.neck:
+    label: szyja
+    summary: Szyja podtrzymuje głowę.
+    info: |
+      Szyja podtrzymuje głowę i pozwala ci nią obracać, kiwać i patrzeć w górę.
+      W środku szyi powietrze płynie do płuc, a jedzenie do żołądka.
+      Żyrafa ma w szyi tyle samo kręgów co ty: siedem.
+  body.chest:
+    label: klatka piersiowa
+    summary: W klatce piersiowej są serce i płuca.
+    info: |
+      Klatka piersiowa to przód ciała między szyją a brzuchem.
+      W środku żebra chronią serce i płuca.
+      Kiedy robisz głęboki wdech, klatka piersiowa się powiększa.
+  body.back:
+    label: plecy
+    summary: Na plecach nosimy tornister.
+    info: |
+      Plecy to cała tylna strona ciała, od szyi aż do pupy.
+      Przez ich środek biegnie kręgosłup.
+      Plecom służy, kiedy nosisz tornister na obu ramionach i siedzisz prosto.
   body.stomach:
-    label: ""
-    summary: ""
-    info: ""
-  body.temple:
-    label: ""
-    summary: ""
-    info: ""
-  body.thigh:
-    label: ""
-    summary: ""
-    info: ""
-  body.throat:
-    label: ""
-    summary: ""
-    info: ""
+    label: brzuch
+    summary: Kiedy jesteśmy głodni, burczy nam w brzuchu.
+    info: |
+      Brzuch to miękka przednia część ciała pod klatką piersiową.
+      W środku jedzenie jest rozkładane tak, żeby ciało mogło z niego korzystać.
+      Kiedy jesteś głodny, może ci burczeć w brzuchu.
+  body.hip:
+    label: biodro
+    summary: Biodra są tuż pod talią.
+    info: |
+      Biodra są po bokach ciała, tam, gdzie łączą się z nim nogi.
+      Stawy biodrowe pozwalają ci chodzić, biegać, kopać i siadać.
+      Kiedy opierasz ręce na biodrach, leżą tuż pod talią.
+  body.finger:
+    label: palec
+    summary: Palcem coś pokazujemy.
+    info: |
+      Każda dłoń ma kciuk i cztery palce: wskazujący, środkowy, serdeczny i mały.
+      Palcami pokazujesz, piszesz, liczysz i podnosisz małe rzeczy.
+      Opuszki palców bardzo dobrze czują dotyk.
   body.thumb:
-    label: ""
-    summary: ""
-    info: ""
+    label: kciuk
+    summary: Kciuk w górę znaczy „super”!
+    info: |
+      Kciuk to krótki, gruby palec z boku dłoni.
+      Dosięga wszystkich innych palców, dzięki czemu możesz trzymać ołówek albo łyżkę.
+      Kciuk w górę znaczy „super” albo „w porządku”.
   body.toe:
-    label: ""
-    summary: ""
-    info: ""
-  body.tongue:
-    label: ""
-    summary: ""
-    info: ""
-  body.tooth:
-    label: ""
-    summary: ""
-    info: ""
-  body.vein:
-    label: ""
-    summary: ""
-    info: ""
+    label: palec u nogi
+    summary: Na każdej stopie mamy pięć palców.
+    info: |
+      Każda stopa ma pięć palców, a duży palec jest z nich największy.
+      Palce u nóg pomagają ci utrzymać równowagę, kiedy stoisz i chodzisz.
+      Możesz nimi poruszać, ale nie chwytają tak dobrze jak palce u rąk.
   body.wrist:
-    label: ""
-    summary: ""
-    info: ""
+    label: nadgarstek
+    summary: Na nadgarstku nosimy zegarek.
+    info: |
+      Nadgarstek łączy dłoń z ręką.
+      Dzięki niemu dłoń się zgina, obraca i macha.
+      Wiele osób nosi na nadgarstku zegarek.
+  body.ankle:
+    label: kostka
+    summary: Kostka łączy stopę z nogą.
+    info: |
+      Kostka łączy stopę z nogą.
+      Dzięki niej stopa się wyciąga, zgina i obraca, więc możesz chodzić po nierównym terenie.
+      Kiedy skręcisz kostkę, może spuchnąć i boleć.
+  body.heel:
+    label: pięta
+    summary: Pięta jest z tyłu stopy.
+    info: |
+      Pięta to okrągła tylna część stopy.
+      Kiedy idziesz, zwykle to pięta pierwsza dotyka ziemi.
+      Tuż nad nią jest mocne pasmo zwane ścięgnem Achillesa.
+  body.palm:
+    label: wnętrze dłoni
+    summary: Klaszczemy wnętrzem dłoni.
+    info: |
+      Wnętrze dłoni to wewnętrzna strona ręki.
+      Linie i bruzdy pomagają dłoni się zginać i chwytać.
+      Wnętrzem dłoni klaszczesz, przybijasz piątkę i machasz.
+  body.forehead:
+    label: czoło
+    summary: Czoło jest nad brwiami.
+    info: |
+      Czoło to część twarzy nad brwiami i pod włosami.
+      Kiedy mocno myślisz albo się martwisz, marszczy się.
+      Dorosły może dotknąć twojego czoła, żeby sprawdzić, czy masz gorączkę.
+  body.chin:
+    label: broda
+    summary: Broda jest pod ustami.
+    info: |
+      Broda to dolna część twarzy, pod dolną wargą.
+      To przód dolnej szczęki.
+      Kiedy myślisz, możesz oprzeć brodę na dłoni.
+  body.cheek:
+    label: policzek
+    summary: Kiedy jest nam zimno, policzki nam różowieją.
+    info: |
+      Policzki to miękkie boki twarzy pod oczami.
+      Kiedy się uśmiechasz, robią się okrągłe, a kiedy jest ci zimno albo się wstydzisz, mogą się zaróżowić.
+      Możesz je nadmuchać powietrzem jak balonik.
+  body.tongue:
+    label: język
+    summary: Językiem czujemy smak jedzenia.
+    info: |
+      Język to silny mięsień w ustach.
+      Czuje smak słodki, słony, kwaśny i gorzki, a do tego pomaga ci mówić i połykać.
+      Pokrywają go malutkie wypustki, w których są kubki smakowe.
+  body.tooth:
+    label: ząb
+    summary: Zębami gryziemy i żujemy.
+    info: |
+      Zęby gryzą i żują jedzenie.
+      Dzieci mają 20 zębów mlecznych, które wypadają, a na ich miejsce wyrastają stałe.
+      Myj zęby dwa razy dziennie, żeby były zdrowe.
+  body.lip:
+    label: wargi
+    summary: Wargami się uśmiechamy.
+    info: |
+      Wargi to miękkie, różowe brzegi ust.
+      Pomagają ci mówić, jeść, gwizdać i się uśmiechać, a także dawać buziaki.
+      Kiedy jest zimno i wietrznie, mogą się wysuszyć i popękać.
+  body.eyebrow:
+    label: brew
+    summary: Brwi są nad oczami.
+    info: |
+      Brwi to pasma włosków nad oczami.
+      Pomagają zatrzymać pot i deszcz, żeby nie spływały do oczu.
+      Pokazują też uczucia: unoszą się, kiedy się dziwisz, i opadają, kiedy się złościsz.
+  body.hair:
+    label: włosy
+    summary: Na głowie rosną nam włosy.
+    info: |
+      Włosy rosną na głowie i na większej części ciała, ale nie na wnętrzu dłoni ani na podeszwach stóp.
+      Ogrzewają głowę i chronią ją przed słońcem.
+      Włosy rosną przez cały czas, dlatego chodzimy do fryzjera.
+  body.nail:
+    label: paznokieć
+    summary: Paznokcie rosną na palcach rąk i nóg.
+    info: |
+      Paznokcie to twarde osłonki na końcach palców rąk i nóg.
+      Chronią opuszki palców i pomagają drapać i podnosić rzeczy.
+      Ciągle rosną, więc trzeba je obcinać, a paznokcie u rąk rosną szybciej niż u nóg.
+  body.brain:
+    label: mózg
+    summary: Mózgiem myślimy.
+    info: |
+      Mózg jest w głowie i chroni go czaszka.
+      Kieruje wszystkim, co robisz: myśleniem, ruchem, czuciem i zapamiętywaniem.
+      Pracuje nawet wtedy, kiedy śpisz.
+  body.lung:
+    label: płuca
+    summary: Płucami oddychamy.
+    info: |
+      W klatce piersiowej masz dwa płuca, po jednym z każdej strony serca.
+      Kiedy robisz wdech, wypełniają się powietrzem i pobierają tlen, którego potrzebuje twoje ciało.
+      Kiedy robisz wydech, wypychają zużyte powietrze.
+  body.liver:
+    label: wątroba
+    summary: Wątroba pomaga trawić jedzenie.
+    info: |
+      Wątroba to duży, czerwonobrązowy narząd po prawej stronie brzucha, pod żebrami.
+      Pomaga trawić jedzenie i oczyszcza krew ze szkodliwych substancji.
+      To największy narząd wewnątrz ciała.
+  body.kidney:
+    label: nerka
+    summary: Nerki oczyszczają krew.
+    info: |
+      Masz dwie nerki w kształcie fasolki, bliżej pleców, tuż pod żebrami.
+      Oczyszczają krew, a z odpadów i nadmiaru wody robią siusiu.
+      Kiedy pijesz dość wody, lepiej im się pracuje.
+  body.spine:
+    label: kręgosłup
+    summary: Kręgosłup trzyma nasze plecy prosto.
+    info: |
+      Kręgosłup to długa kolumna małych kości zwanych kręgami, która biegnie środkiem pleców.
+      Utrzymuje cię w pozycji wyprostowanej i pozwala ci się schylać i obracać.
+      Chroni też rdzeń kręgowy, który przenosi wiadomości między mózgiem a ciałem.
+  body.bone:
+    label: kość
+    summary: Kości podtrzymują nasze ciało.
+    info: |
+      Kości są twarde i mocne, a wszystkie razem tworzą szkielet.
+      Dorosły człowiek ma 206 kości.
+      Mleko, ser i dużo biegania pomagają utrzymać mocne kości.
+  body.muscle:
+    label: mięsień
+    summary: Mięśnie pomagają nam się ruszać.
+    info: |
+      Mięśnie ciągną kości i dzięki temu się ruszasz.
+      W twoim ciele jest ponad 600 mięśni.
+      Ruch i zabawa wzmacniają mięśnie.
+  body.skin:
+    label: skóra
+    summary: Skóra pokrywa całe nasze ciało.
+    info: |
+      Skóra pokrywa całe ciało i jest jego największym narządem.
+      Nie wpuszcza zarazków ani wody i pozwala ci czuć dotyk, ciepło i zimno.
+      Krem z filtrem chroni ją przed oparzeniem słonecznym.
+  body.throat:
+    label: gardło
+    summary: Przez gardło połykamy jedzenie.
+    info: |
+      Gardło to przejście w szyi, za ustami.
+      Jedzenie i picie spływają nim do żołądka, a powietrze płynie nim do płuc.
+      Kiedy masz przeziębienie, gardło może cię boleć.
+  body.calf:
+    label: łydka
+    summary: Łydka to tylna część nogi pod kolanem.
+    info: |
+      Łydka to miękka, umięśniona tylna część nogi pod kolanem.
+      Jej mięśnie unoszą piętę, więc możesz chodzić, skakać i stawać na palcach.
+      Kiedy dużo biegasz, łydki stają się silniejsze.
+  body.thigh:
+    label: udo
+    summary: Udo to górna część nogi.
+    info: |
+      Udo to górna część nogi, między biodrem a kolanem.
+      W środku jest kość udowa, najdłuższa kość w twoim ciele.
+      Silne mięśnie uda pomagają ci kopać piłkę, wspinać się i pedałować na rowerze.
+  body.belly_button:
+    label: pępek
+    summary: Pępek jest na środku brzucha.
+    info: |
+      Pępek to mały dołek albo wypukłość na środku brzucha.
+      Zanim się urodziłeś, w tym miejscu łączyła cię z mamą pępowina, która przynosiła ci pokarm.
+      Po porodzie pępowinę przecięto, a pępek to to, co po niej zostało.
+  body.temple:
+    label: skroń
+    summary: Skronie są po bokach głowy.
+    info: |
+      Skronie to płaskie miejsca po obu stronach głowy, między oczami a uszami.
+      Kiedy żujesz, czujesz pod skronią ruszający się mięsień.
+      Kość jest tam cienka, a to jeszcze jeden powód, żeby nosić kask.
+  body.jaw:
+    label: szczęka
+    summary: Szczęka rusza się, kiedy żujemy.
+    info: |
+      Szczęki to kości, w których tkwią zęby.
+      Dolna szczęka to jedyna kość w głowie, która może się ruszać.
+      Kiedy żujesz i mówisz, porusza się w górę, w dół i na boki.
+  body.eyelash:
+    label: rzęsa
+    summary: Rzęsy chronią nasze oczy.
+    info: |
+      Rzęsy to krótkie, zakręcone włoski na brzegach powiek.
+      Pomagają chronić oczy przed kurzem, piaskiem i malutkimi owadami.
+      Kiedy coś zbliża się do oka, powieki mrugają i je zamykają.
+  body.vein:
+    label: żyła
+    summary: Żyły prowadzą krew z powrotem do serca.
+    info: |
+      Żyły to rurki, które prowadzą krew z powrotem do serca.
+      Na nadgarstku albo w zgięciu łokcia często widać je pod skórą jako cienkie niebieskie kreski.
+      Krew w nich jest naprawdę ciemnoczerwona, a niebieska wydaje się tylko przez skórę.

@@ -1,207 +1,313 @@
 lang: fr
 pivot: false
-title: Nombres de 1 à 10
+title: Nombres de 1 à 50
 cards:
-  num.eight:
-    label: huit
-    summary: Le nombre 8, une pieuvre a huit bras.
-    info: Huit est égal à 2³ (deux puissance trois). Une huit retournée (∞) représente le symbole de l'infini ; en culture chinoise, le chiffre huit est considéré comme le plus chanceux de tous.
-  num.eighteen:
-    label: dix-huit
-    summary: 'Numéro cardinale : dix-huit ; ordinal : dix-huitième.'
-    info: Le nombre 18 est un entier naturel qui suit le chiffre 17 et précède le chiffre 19 dans la numération décimale.
-  num.eleven:
-    label: Onze
-    summary: Numéro onze ou encore onzième
-    info: 'Le nombre 11 est un entier naturel qui suit immédiatement le chiffre dix et précède douze dans la numération arabe décimale ; il s''écrit en lettres romaines comme ''XI''. En tant que ordinalité numérique, on l''appelle «onzième». Dans notre système de base dezimalni, ce peut être représenté par une somme simple : 1+10.'
-  num.fifteen:
-    label: quinze
-    summary: 'Numéro cardinale : quinze ; ordinal : quinzième.'
-    info: Le nombre 15 est un entier naturel qui suit immédiatement le chiffre 14 et précède directement celui de 16 dans la numération arabe décimale.
-  num.fifty:
-    label: cinquante
-    summary: 'Numéro cardinale : Cinquante ; Numéro ordonné : Cinquantième ; Écriture latine : L'
-    info: Le nombre 50 est un entier naturel qui suit immédiatement le chiffre 49 et précède directement celui de 51 dans la numération décimale. En notation romaine il s'écrit 'L'. Son ordinal correspondant en français est « cinquantième ».
-  num.five:
-    label: cinq
-    summary: Le nombre 5, c’est autant de doigts que nous avons à la main.
-    info: Cinq est à la base du système numérique décimal, car les humains ont cinq doigts sur chaque main. La planète Vénus dessine dans le ciel une étoile à cinq branches.
-  num.forty:
-    label: quarante
-    summary: 'Numéro quarante ; ordinal : quatrième-dizaine ; en lettres romaines : XL.'
-    info: Le nombre 40 est un entier naturel qui suit immédiatement le chiffre 39 et précède directement celui de 41 dans la numération décimale.
-  num.forty_eight:
-    label: quarante-huit
-    summary: 'Numéro cardinale : quarante-huit ; ordinal : Quarantième huitième ; en lettres romaines : XLVIII.'
-    info: Le nombre 48 est un entier naturel qui suit immédiatement le chiffre 47 et précède directement celui de 49 dans la numération décimale.
-  num.forty_five:
-    label: quarante-cinq
-    summary: 'Numéro cardinale : quarante-cinq ; ordinal : Quarantième cinquième ; en lettres romaines : XLV.'
-    info: Le nombre 45 est un entier naturel qui suit le chiffre 44 et précède le chiffre 46 dans la numération décimale.
-  num.forty_four:
-    label: quarante-quatre
-    summary: 'Numéro cardinale : quarante-quatre ; ordinal : Quarantième quatrième.'
-    info: Le nombre 44 est un entier naturel qui suit le chiffre 43 et précède le chiffre 45 dans la numération décimale.
-  num.forty_nine:
-    label: quarante-neuf
-    summary: 'Numéro cardinale : quarante-neuf ; ordinal : quarantième neuvième ; en lettres romaines : XLIX.'
-    info: Le nombre 49 est un entier naturel qui suit immédiatement le chiffre 48 et précède directement celui de 50 dans la numération décimale.
-  num.forty_one:
-    label: quarante-et-un
-    summary: 'Numéro cardinale : quarante-et-un ; ordinal : Quarantième premier.'
-    info: Le nombre 41 est un entier naturel qui suit le chiffre 40 et précède celui de 42 dans la numération décimale.
-  num.forty_seven:
-    label: quarante-sept
-    summary: 'Numéro cardinale : quarante-sept ; ordinal : Quarantième septième ; en lettres romaines : XLVII.'
-    info: Le nombre 47 est un entier naturel qui suit le chiffre 46 et précède le numéro 48.
-  num.forty_six:
-    label: quarante-six
-    summary: 'Numéro cardinale : quarante-six ; ordinal : Quarantième sixième.'
-    info: Le nombre 46 est un entier naturel qui suit le chiffre 45 et précède le chiffre 47 dans la numération décimale.
-  num.forty_three:
-    label: quarante-trois
-    summary: Numéro cardinale 43 ; ordinal quarantième troisième.
-    info: 'Le nombre 43 est un entier naturel qui suit le chiffre 42 et précède celui de 44 dans la numération décimale. En lettres romaines il s''écrit : XLIII.'
-  num.forty_two:
-    label: quarante-deux
-    summary: 'Numéro cardinale quarante-deux ; ordinal : Quarantième deuxième.'
-    info: Le nombre 42 est un entier naturel qui suit immédiatement le chiffre 41 et précède directement celui de 43 dans la numération arabe décimale.
-  num.four:
-    label: quatre
-    summary: Le nombre 4, un carré a quatre côtés.
-    info: Quatre est le carré de deux – résultat de 2 × 2. Dans les cultures japonaise et chinoise, il est considéré comme un chiffre malchanceux (sa prononciation ressemble à celle du mot « mort »).
-  num.fourteen:
-    label: quatorze
-    summary: 'Numéro cardinale : quatorze ; ordinal : quatorzième.'
-    info: Le nombre 14 est un entier naturel qui suit le chiffre 13 et précède le chiffre 15 dans la numération décimale.
-  num.nine:
-    label: neuf
-    summary: Le nombre 9, dernier chiffre à un seul chiffre.
-    info: 'Neuf est le plus grand chiffre unique. Propriété remarquable : tout nombre multiplié par neuf donne une somme de ses chiffres toujours divisible par neuf.'
-  num.nineteen:
-    label: dix-neuf
-    summary: 'Numéro cardinale : dix-neuf ; ordinal : neuvième-dizaine ; en lettres romaines : XIX.'
-    info: Le nombre 19 est un entier naturel qui suit le chiffre 18 et précède le chiffre 20 dans la numération décimale.
   num.one:
     label: un
-    summary: Le nombre 1, premier nombre naturel.
-    info: 'Un est le plus petit nombre naturel. Tout nombre multiplié par un reste inchangé ; c''est pourquoi on l''appelle « élément neutre de la multiplication ». '
-  num.seven:
-    label: sept
-    summary: Le nombre 7, autant de couleurs que l'arc-en-ciel.
-    info: Sept est considéré comme un chiffre chanceux dans beaucoup de cultures. L'arc-en-ciel compte sept couleurs, la semaine comporte sept jours et il existe sept continents.
-  num.seventeen:
-    label: dix-sept
-    summary: 'Numéro cardinale dix-sept ; ordinal : seizième ; romain : XVI.'
-    info: Le nombre 17 est un entier naturel qui suit le chiffre 16 et précède celui de 18 dans la numération arabe décimale.
-  num.six:
-    label: six
-    summary: Le nombre 6, les alvéoles des abeilles sont hexagonales.
-    info: Six est un « nombre parfait » – la somme de tous ses diviseurs (1 + 2 + 3 = 6). Les formes hexagonales constituent le moyen le plus économique pour carreler une surface.
-  num.sixteen:
-    label: seize
-    summary: 'Numéro cardinale seize ; ordinal : seizième.'
-    info: Le nombre 16 est un entier naturel qui suit le chiffre 15 et précède celui de 17 dans la numération arabe décimale.
-  num.ten:
-    label: dix
-    summary: Le nombre 10, base de notre système numérique décimal.
-    info: Dix est à la base du système décimal car les humains ont au total dix doigts sur leurs mains. Dix est une mesure naturelle pour compter depuis l'antiquité.
-  num.thirteen:
-    label: treize
-    summary: 'Numéro cardinaux : treize ; ordinal : troisième ; romain : XIII.'
-    info: Le nombre 13 est un entier naturel qui suit le chiffre 12 et précède le chiffre 14 dans la numération arabe décimale.
-  num.thirty:
-    label: Trente
-    summary: 'Numéro cardinale : Trente ; ordinal : Trentième.'
-    info: Le nombre trente est un entier naturel qui suit vingt-neuf et précède trente-et-un dans la numération décimale. En chiffres romains il s'écrit comme 'XXX'. Sa forme ordinaux est « trentième ».
-  num.thirty_eight:
-    label: Trente-huit
-    summary: 'Numéro cardinale : Trente-huit ; ordinal : trente huitième.'
-    info: Le nombre 38 est un entier naturel qui suit immédiatement le chiffre 37 et précède directement celui de 39 dans la numération décimale.
-  num.thirty_five:
-    label: Trente-cinq
-    summary: 'Numéro cardinale : Trente-Cinq ; Ordinal : Treizième Cinquième'
-    info: Le nombre 35 est un entier naturel qui suit immédiatement le chiffre 34 et précède directement celui de 36 dans la numération décimale.
-  num.thirty_four:
-    label: trente-quatre
-    summary: 'Numéro cardinale : trente-quatre ; ordinal : Trente-et-quatrième.'
-    info: Le nombre 34 est un entier naturel qui suit immédiatement le chiffre 33 et précède directement celui de 35 dans la numération décimale.
-  num.thirty_nine:
-    label: Trente-neuf
-    summary: 'Numéro cardinale : Trente-neuf ; ordinal : trentième neuvième ; en lettres romaines : XXXIX.'
-    info: Le nombre 39 est un entier naturel qui suit le chiffre 38 et précède celui de 40 dans la numération arabe décimale.
-  num.thirty_one:
-    label: Trente-et-un
-    summary: 'Numéro cardinale : Trente-et-Un ; Numéro ordinal : Treizième premier ; En lettres romaines : XX XI.'
-    info: Le nombre 31 est un entier naturel qui suit immédiatement le chiffre 30 et précède directement celui de 32 dans la numération décimale.
-  num.thirty_seven:
-    label: Trente-sept
-    summary: 'Numéro cardinale : Trente-sept ; ordinal : trente-septime'
-    info: Le nombre 37 est un entier naturel qui suit immédiatement le chiffre 36 et précède directement celui de 38 dans la numération arabe décimale.
-  num.thirty_six:
-    label: Trente-Six
-    summary: 'Numéro cardinale : Trente-sept ; ordinal : trentième septième.'
-    info: Le nombre 36 est un entier naturel qui suit immédiatement le chiffre 35 et précède directement celui de 37 dans la numération décimale.
-  num.thirty_three:
-    label: trente-trois
-    summary: 'Numéro cardinale : trente-trois ; ordinal : trentième troisième.'
-    info: Le nombre 33 est un entier naturel qui suit le chiffre 32 et précède le chiffre 34 dans la numération décimale.
-  num.thirty_two:
-    label: Trente-deux
-    summary: 'Numéro cardinale : Trente-deux ; ordinal : trente-second'
-    info: Le nombre 32 est un entier naturel qui suit immédiatement le chiffre 31 et précède directement celui de 33 dans la numération décimale.
-  num.three:
-    label: trois
-    summary: Le nombre 3, premier nombre premier impair.
-    info: Le chiffre trois est considéré comme un nombre magique dans de nombreuses cultures – il existe des contes sur les trois souhaits, le triangle possède trois côtés et la journée se divise en trois parties.
-  num.twelve:
-    label: Douze
-    summary: 'Numéro douze ; ordinal : dodécimo ; romain : XII.'
-    info: Le nombre 12 est un entier naturel qui suit immédiatement le chiffre 11 et précède directement celui de 13 dans la numération décimale.
-  num.twenty:
-    label: vingt
-    summary: 'Numéro de base : VINGT ; ordinal : VINGTIÈME.'
-    info: Le nombre vingt est un entier naturel qui suit seize et précède vingt-et-un dans la numération cardinale en français.
-  num.twenty_eight:
-    label: vingt-huit
-    summary: 'Numéro cardinale : vingt-huit ; ordinal : vingtième huitième.'
-    info: Le nombre 28 est un entier naturel qui suit le chiffre 27 et précède celui de 29 dans la numération décimale. En lettres romaines il s'écrit comme XXVIII.
-  num.twenty_five:
-    label: vingt-cinq
-    summary: 'Numéro cardinale : vingt-cinq ; ordinal : vingtième premier ou vingt-et-unième selon les conventions locales.'
-    info: Le nombre 25 est un entier naturel qui suit immédiatement le chiffre 24 et précède directement celui de 26 dans la numération décimale.
-  num.twenty_four:
-    label: vingt-quatre
-    summary: 'Numéro cardinale vingt-quatre ; ordinal : vingtième quatrième.'
-    info: Le nombre 24 est un entier naturel qui suit immédiatement le chiffre 23 et précède directement celui de 25 dans la numération décimale.
-  num.twenty_nine:
-    label: vingt-neuf
-    summary: 'Numéro cardinale : vingt-neuf ; ordinal : vingtième neuvième.'
-    info: Le nombre 29 est un entier naturel qui suit immédiatement le chiffre 28 et précède directement celui de 30 dans la numération décimale.
-  num.twenty_one:
-    label: vingt et un
-    summary: 'Numéro cardinale 21 ; ordinal : vingtième-premier / vingt-etunième ; roman numerique : XXI.'
-    info: |-
-      Le nombre 21 est un entier naturel qui suit le chiffre 20 et précède celui de 22.
-      En numération romaine : XXI ; en ordinaux français : vingt-et-unième ou vingtième premier selon les contextes.
-      Dans la base décimale il s'écrit comme étant égal à l’addition d’un plus vingt.
-  num.twenty_seven:
-    label: vingt-sept
-    summary: 'Numéro cardinale : vingt-sept ; ordinal : vingtième septième.'
-    info: Le nombre 27 est un entier naturel qui suit immédiatement le chiffre 26 et précède directement celui de 28 dans la numération décimale.
-  num.twenty_six:
-    label: vingt-six
-    summary: 'Numéro cardinale : vingt-six ; ordinal : vingtième sixième.'
-    info: Le nombre 26 est un entier naturel qui suit immédiatement le chiffre 25 et précède directement celui de 27 dans la numération décimale.
-  num.twenty_three:
-    label: vingt-trois
-    summary: 'Numéro cardinale : vingt-trois ; ordinal : vingtième troisième.'
-    info: Le nombre 23 est un entier naturel qui suit le chiffre 22 et précède le chiffre 24 dans la numération décimale.
-  num.twenty_two:
-    label: vingt-deux
-    summary: 'Numéro cardinale : vingt-deux ; ordinal : vingtième deuxième.'
-    info: Le nombre 22 est un entier naturel qui suit immédiatement le chiffre 21 et précède directement celui de 23 dans la numération décimale.
+    summary: Le nombre 1 · en chiffres romains I
+    info: |
+      Un est le premier nombre quand on compte.
+      Tu as un nez et une bouche.
+      Un monocycle n'a qu'une seule roue.
   num.two:
     label: deux
-    summary: Le nombre 2, seul nombre premier pair.
-    info: Deux est le seul nombre premier pair et la base du système binaire, sur lequel fonctionnent tous les ordinateurs.
+    summary: Le nombre 2 · en chiffres romains II
+    info: |
+      Deux, c'est un et encore un.
+      Tu as deux yeux, deux oreilles et deux mains.
+      Un vélo a deux roues.
+  num.three:
+    label: trois
+    summary: Le nombre 3 · en chiffres romains III
+    info: |
+      Un triangle a trois côtés et trois coins.
+      Un tricycle a trois roues.
+      Les feux de circulation ont trois couleurs : rouge, orange et vert.
+  num.four:
+    label: quatre
+    summary: Le nombre 4 · en chiffres romains IV
+    info: |
+      Un carré a quatre côtés et quatre coins.
+      Les chiens, les chats et les chevaux marchent sur quatre pattes.
+      Une année compte quatre saisons.
+  num.five:
+    label: cinq
+    summary: Le nombre 5 · en chiffres romains V
+    info: |
+      Tu as cinq doigts à chaque main et cinq orteils à chaque pied.
+      La plupart des étoiles de mer ont cinq bras.
+  num.six:
+    label: six
+    summary: Le nombre 6 · en chiffres romains VI
+    info: |
+      Un insecte a six pattes.
+      Un dé a six faces.
+      Chaque alvéole d'un rayon de miel a six côtés.
+  num.seven:
+    label: sept
+    summary: Le nombre 7 · en chiffres romains VII
+    info: |
+      Une semaine compte sept jours.
+      On compte en général sept couleurs dans l'arc-en-ciel.
+  num.eight:
+    label: huit
+    summary: Le nombre 8 · en chiffres romains VIII
+    info: |
+      La pieuvre a huit bras, et l'araignée a huit pattes.
+      Huit, c'est deux fois quatre, ou quatre fois deux.
+  num.nine:
+    label: neuf
+    summary: Le nombre 9 · en chiffres romains IX
+    info: |
+      Neuf est le plus grand nombre qui s'écrit avec un seul chiffre.
+      Après neuf vient dix, qui a besoin de deux chiffres.
+      Trois rangées de trois font neuf.
+  num.ten:
+    label: dix
+    summary: Le nombre 10 · en chiffres romains X
+    info: |
+      Tu as dix doigts et dix orteils.
+      Dix est le premier nombre à deux chiffres : un 1 et un 0.
+  num.eleven:
+    label: onze
+    summary: Le nombre 11 · en chiffres romains XI
+    info: |
+      Onze, c'est dix et encore un.
+      Une équipe de football a onze joueurs sur le terrain.
+      En chiffres, on l'écrit avec deux 1 côte à côte.
+  num.twelve:
+    label: douze
+    summary: Le nombre 12 · en chiffres romains XII
+    info: |
+      Une année compte douze mois.
+      Le cadran d'une horloge montre les nombres de 1 à 12.
+      Douze choses ensemble, ça s'appelle une douzaine.
+  num.thirteen:
+    label: treize
+    summary: Le nombre 13 · en chiffres romains XIII
+    info: |
+      Treize, c'est dix et trois.
+      C'est un nombre impair : on ne peut donc pas partager treize bonbons de façon égale entre deux enfants.
+  num.fourteen:
+    label: quatorze
+    summary: Le nombre 14 · en chiffres romains XIV
+    info: |
+      Quatorze, c'est deux fois sept : deux semaines comptent donc quatorze jours.
+      Pourtant, pour parler de deux semaines, on dit souvent « quinze jours ».
+  num.fifteen:
+    label: quinze
+    summary: Le nombre 15 · en chiffres romains XV
+    info: |
+      Quinze, c'est dix et cinq.
+      Un quart d'heure dure quinze minutes.
+  num.sixteen:
+    label: seize
+    summary: Le nombre 16 · en chiffres romains XVI
+    info: |
+      Seize, c'est quatre fois quatre : quatre rangées de quatre font seize.
+      C'est aussi huit et huit.
+  num.seventeen:
+    label: dix-sept
+    summary: Le nombre 17 · en chiffres romains XVII
+    info: |
+      Dix-sept, c'est dix et sept.
+      On ne peut pas partager dix-sept objets en groupes égaux, sauf en groupes de un : c'est pour cela qu'on l'appelle un nombre premier.
+  num.eighteen:
+    label: dix-huit
+    summary: Le nombre 18 · en chiffres romains XVIII
+    info: |
+      Dix-huit, c'est deux fois neuf, ou trois fois six.
+      Dans beaucoup de pays, on devient adulte à dix-huit ans.
+  num.nineteen:
+    label: dix-neuf
+    summary: Le nombre 19 · en chiffres romains XIX
+    info: |
+      Dix-neuf, c'est dix et neuf.
+      C'est un de moins que vingt.
+      Comme dix-sept, c'est un nombre premier.
+  num.twenty:
+    label: vingt
+    summary: Le nombre 20 · en chiffres romains XX
+    info: |
+      Vingt, c'est deux fois dix.
+      Tes doigts et tes orteils réunis font vingt.
+  num.twenty_one:
+    label: vingt et un
+    summary: Le nombre 21 · en chiffres romains XXI
+    info: |
+      Vingt et un, c'est vingt et un de plus.
+      Trois semaines comptent vingt et un jours.
+  num.twenty_two:
+    label: vingt-deux
+    summary: Le nombre 22 · en chiffres romains XXII
+    info: |
+      Vingt-deux, c'est deux fois onze, comme les joueurs de deux équipes de football réunis sur le terrain.
+      En chiffres, on l'écrit avec deux 2.
+  num.twenty_three:
+    label: vingt-trois
+    summary: Le nombre 23 · en chiffres romains XXIII
+    info: |
+      Vingt-trois, c'est vingt et trois.
+      C'est un nombre impair et un nombre premier.
+  num.twenty_four:
+    label: vingt-quatre
+    summary: Le nombre 24 · en chiffres romains XXIV
+    info: |
+      Une journée dure vingt-quatre heures.
+      Vingt-quatre, c'est deux douzaines.
+  num.twenty_five:
+    label: vingt-cinq
+    summary: Le nombre 25 · en chiffres romains XXV
+    info: |
+      Vingt-cinq, c'est cinq fois cinq.
+      Quatre fois vingt-cinq font cent.
+  num.twenty_six:
+    label: vingt-six
+    summary: Le nombre 26 · en chiffres romains XXVI
+    info: |
+      L'alphabet anglais compte vingt-six lettres.
+      Vingt-six, c'est deux fois treize.
+  num.twenty_seven:
+    label: vingt-sept
+    summary: Le nombre 27 · en chiffres romains XXVII
+    info: |
+      Vingt-sept, c'est trois fois neuf.
+      Avec vingt-sept petits cubes, on peut construire un grand cube de trois de large, trois de profondeur et trois de haut.
+  num.twenty_eight:
+    label: vingt-huit
+    summary: Le nombre 28 · en chiffres romains XXVIII
+    info: |
+      Quatre semaines comptent vingt-huit jours.
+      En général, février a vingt-huit jours.
+  num.twenty_nine:
+    label: vingt-neuf
+    summary: Le nombre 29 · en chiffres romains XXIX
+    info: |
+      Les années bissextiles, février a vingt-neuf jours.
+      Vingt-neuf est un nombre premier.
+  num.thirty:
+    label: trente
+    summary: Le nombre 30 · en chiffres romains XXX
+    info: |
+      Trente, c'est trois fois dix.
+      Avril, juin, septembre et novembre ont chacun trente jours.
+      Une demi-heure dure trente minutes.
+  num.thirty_one:
+    label: trente et un
+    summary: Le nombre 31 · en chiffres romains XXXI
+    info: |
+      Trente et un, c'est le plus grand nombre de jours qu'un mois peut avoir.
+      Janvier, mars, mai, juillet, août, octobre et décembre ont tous trente et un jours.
+  num.thirty_two:
+    label: trente-deux
+    summary: Le nombre 32 · en chiffres romains XXXII
+    info: |
+      Pars de un et double-le cinq fois : 2, 4, 8, 16, 32.
+      Un adulte peut avoir jusqu'à trente-deux dents.
+  num.thirty_three:
+    label: trente-trois
+    summary: Le nombre 33 · en chiffres romains XXXIII
+    info: |
+      Trente-trois, c'est trois fois onze.
+      En chiffres, on l'écrit avec deux 3.
+  num.thirty_four:
+    label: trente-quatre
+    summary: Le nombre 34 · en chiffres romains XXXIV
+    info: |
+      Trente-quatre, c'est trente et quatre.
+      C'est un nombre pair : on peut donc le partager en deux groupes égaux de dix-sept.
+  num.thirty_five:
+    label: trente-cinq
+    summary: Le nombre 35 · en chiffres romains XXXV
+    info: |
+      Trente-cinq, c'est cinq fois sept : cinq semaines comptent donc trente-cinq jours.
+      C'est aussi sept fois cinq.
+  num.thirty_six:
+    label: trente-six
+    summary: Le nombre 36 · en chiffres romains XXXVI
+    info: |
+      Trente-six, c'est six fois six : six rangées de six.
+      C'est aussi trois douzaines.
+  num.thirty_seven:
+    label: trente-sept
+    summary: Le nombre 37 · en chiffres romains XXXVII
+    info: |
+      Trente-sept, c'est trente et sept, et c'est un nombre premier.
+      La température du corps d'une personne en bonne santé est d'environ 37 °C.
+  num.thirty_eight:
+    label: trente-huit
+    summary: Le nombre 38 · en chiffres romains XXXVIII
+    info: |
+      Trente-huit, c'est deux fois dix-neuf.
+      Si ta température atteint 38 °C, tu as de la fièvre.
+  num.thirty_nine:
+    label: trente-neuf
+    summary: Le nombre 39 · en chiffres romains XXXIX
+    info: |
+      Trente-neuf, c'est trois fois treize.
+      C'est un de moins que quarante.
+  num.forty:
+    label: quarante
+    summary: Le nombre 40 · en chiffres romains XL
+    info: |
+      Quarante, c'est quatre fois dix, ou deux fois vingt.
+      En anglais, quarante se dit « forty », et les lettres de ce mot sont rangées dans l'ordre alphabétique.
+  num.forty_one:
+    label: quarante et un
+    summary: Le nombre 41 · en chiffres romains XLI
+    info: |
+      Quarante et un, c'est quarante et un de plus.
+      C'est un nombre premier.
+  num.forty_two:
+    label: quarante-deux
+    summary: Le nombre 42 · en chiffres romains XLII
+    info: |
+      Quarante-deux, c'est six fois sept : six semaines comptent donc quarante-deux jours.
+  num.forty_three:
+    label: quarante-trois
+    summary: Le nombre 43 · en chiffres romains XLIII
+    info: |
+      Quarante-trois, c'est quarante et trois.
+      C'est un nombre impair et un nombre premier.
+  num.forty_four:
+    label: quarante-quatre
+    summary: Le nombre 44 · en chiffres romains XLIV
+    info: |
+      Quarante-quatre, c'est quatre fois onze.
+      En chiffres, on l'écrit avec deux 4.
+  num.forty_five:
+    label: quarante-cinq
+    summary: Le nombre 45 · en chiffres romains XLV
+    info: |
+      Quarante-cinq minutes, c'est trois quarts d'heure.
+      Quarante-cinq, c'est cinq fois neuf.
+  num.forty_six:
+    label: quarante-six
+    summary: Le nombre 46 · en chiffres romains XLVI
+    info: |
+      Quarante-six, c'est quarante et six.
+      C'est un nombre pair : deux fois vingt-trois.
+  num.forty_seven:
+    label: quarante-sept
+    summary: Le nombre 47 · en chiffres romains XLVII
+    info: |
+      Quarante-sept, c'est quarante et sept.
+      C'est un nombre premier : on ne peut donc pas le partager en groupes égaux de plus de un.
+  num.forty_eight:
+    label: quarante-huit
+    summary: Le nombre 48 · en chiffres romains XLVIII
+    info: |
+      Quarante-huit, c'est quatre douzaines.
+      Deux jours comptent quarante-huit heures.
+  num.forty_nine:
+    label: quarante-neuf
+    summary: Le nombre 49 · en chiffres romains XLIX
+    info: |
+      Quarante-neuf, c'est sept fois sept : sept rangées de sept.
+      Sept semaines comptent quarante-neuf jours.
+  num.fifty:
+    label: cinquante
+    summary: Le nombre 50 · en chiffres romains L
+    info: |
+      Cinquante, c'est cinq fois dix, ou la moitié de cent.
+      Le drapeau des États-Unis a cinquante étoiles.

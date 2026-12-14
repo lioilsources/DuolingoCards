@@ -2,203 +2,353 @@ lang: es-419
 pivot: false
 title: Partes del cuerpo
 cards:
-  body.ankle:
-    label: tobillo
-    summary: Articulación entre el pie y la pantorrilla; articulación más frecuentemente lesionada.
-    info: El tobillo es un hueso que conecta la pierna con el pie y está formado por tres estructuras óseas diferentes. Permite mover el pie hacia arriba y abajo así como movimientos laterales menores. Un torcimiento del tobillo o distorsión es una lesión deportiva muy común.
-  body.arm:
-    label: brazo
-    summary: Extremidad superior desde el hombro hasta la muñeca.
-    info: 'El brazo es la extremidad superior formada por tres segmentos: el húmero del codo y antebrazo con radio y cúbita que se unen en una articulación de rodilla; contiene más de treinta músculos, huesos y tendones para permitir movimiento.'
-  body.back:
-    label: espaldas
-    summary: Parte trasera del tronco que alberga gran cantidad muscular.
-    info: La espalda es la parte posterior del cuerpo desde el cuello hasta las caderas y contiene una columna vertebral de unos trescientos treinta vértebras rodeadas por músculos dorsales. El dolor en la zona lumbar o dorsal puede ser uno de los motivos más comunes para ausentarse del trabajo.
-  body.belly_button:
-    label: Ombligo
-    summary: La herida central abdominal causada por el corte postparto del cordón umbilical.
-    info: '{"hint":"la pequeña depresión o prominencia en el centro del vientre","info":{"label":"ombligo","summary":"Cicatriz ubicada al medio de la barriga tras cortar el cordón umbilical.","info": "El ombligo es una cicatriz que marca donde se conectó el feto con su madre mediante el cordón umbilical para recibir nutrientes\r\\nSu forma puede ser hundida u saliente dependiendo cómo saneció después del parto\r\\nAlberga comunidades microbianas únicas y estudios han identificado bacterias distintivas allí\r\\nEn muchas culturas tiene significado simbólico y espiritual."}}'
-  body.bone:
-    label: hueso
-    summary: Tejido conjuntivo denso formando estructura corporal interna; órgano vivo conteniendo médula.
-    info: El hueso es un tejido duro compuesto por células óseas y sales minerales como calcio y fósforo. El cuerpo humano tiene 206 huesos en la edad adulta mientras que los bebés nacen con más de 300 debido al proceso natural donde muchos huesos fusionan entre sí durante el crecimiento. La médula ósea produce glóbulos rojos, blancos así como plaquetas.
-  body.brain:
-    label: cerebro
-    summary: Centro de control del cuerpo; estructura biológica más compleja del universo.
-    info: El cerebro humano pesa aproximadamente 1,4 kilogramos y contiene más de 86 mil millones de neuronas. Está dividido en dos hemisferios; el izquierdo controla la parte derecha del cuerpo y al revés. Aunque solo representa un 2% del peso corporal total, consume el 20 por ciento de toda la energía del cuerpo.
-  body.calf:
-    label: pantorrilla
-    summary: Parte trasera del pie debajo de la rodilla.
-    info: La pantorrilla es el músculo principal de la parte posterior del muslo inferior entre la rodilla y el tobillo que permite pararse sobre las puntas de los pies y saltar con impulso desde atrás; además juega un rol clave en el retorno venoso hacia el corazón.
-  body.cheek:
-    label: mejilla
-    summary: Región carnosa ubicada lateralemente sobre cada lado del rostro humano.
-    info: La cara contiene la región lateral del rostro y está formada por huesos faciales como el zigomático junto con depósitos de grasa subcutánea que dan forma al contorno facial redondo típico en bebés. El rubor o sonrojo es una respuesta involuntaria causado por cambios emocionales tales como vergüenza u excitación sexual debido principalmente a dilatación capilar inducida neurológicamente.
-  body.chest:
-    label: tórax
-    summary: Parte anterior del cuerpo donde están ubicados los órganos importantes tales como corazón y pulmones.
-    info: El tórax es la parte frontal del cuerpo que está limitada por las costillas, el esternón y la columna vertebral. Protege órganos vitales como corazón e pulmones. El cajón torácico contiene doce parejas de costillas, un hueso en forma de pez llamado esternón y una región específica de la espina dorsal.
-  body.chin:
-    label: barbilla
-    summary: Parte inferior del rostro bajo los labios.
-    info: La barbilla es la parte más baja del rostro formada por el hueso mandibular inferior. En humanos una prominente barbilla o 'mentón' es característica única en el reino animal que otros simios no poseen. Aún existe debate científico sobre las razones evolutivas de tener un mentón.
-  body.ear:
-    label: oído
-    summary: Órgano sensorial para la audición en el lado de la cabeza.
-    info: El oído capta las ondas sonoras y las transmite como señales nerviosas al cerebro. También contiene el sistema vestibular encargado del equilibrio.
-  body.elbow:
-    label: codo
-    summary: Articula el brazo con la mano.
-    info: El codo es un hueso en la parte externa de la articulación entre el brazo y la muñeca que permite doblar o extender el brazo así como girarlo hacia arriba o abajo. Una curiosidad interesante sobre este hueso es que no tiene terminaciones sensoriales por lo cual al golpear ciertos puntos del mismo se puede sentir hormigueo.
-  body.eye:
-    label: ojo
-    summary: Órgano sensorial para la visión con una córnea de color.
-    info: El ojo humano puede distinguir aproximadamente 10 millones de matices de color. La retina contiene bastones (para ver en condiciones de poca luz) y conos (para el reconocimiento del color).
-  body.eyebrow:
-    label: ceja
-    summary: Tira de cabello encima de cada ojo que es fundamental en las expresiones faciales.
-    info: Las cejas son una tira de pelo sobre el párpado superior del ojo. Son clave para la comunicación no verbal y permiten expresar un amplio rango de emociones con su movimiento. Funcionalmente protegen los ojos contra sudor y lluvia.
-  body.eyelash:
-    label: ceja
-    summary: Fila de pelo curvos alrededor del borde exterior de la palpebra protectora.
-    info: Las pestañas son pequeños pelos curvados que crecen en los bordes de las pálidas del ojo y sirven para proteger el globo ocular contra polvo, sudor u otros cuerpos extraños. Un adulto tiene entre 100 y 150 cejas superiores por párpado superior y entre 50 y 75 en cada uno inferior. Las pestanas tardan aproximadamente cuatro semanas hasta un mes completo antes de regenerarse completamente.
-  body.finger:
-    label: dedo
-    summary: Uno de los cinco dedos por mano.
-    info: 'Un dedo de la mano es uno de los cinco que componen cada una; el pulgar tiene dos falanges y los demás tienen tres. Tenemos siempre diez dedos en total: las combinaciones precisas del movimiento permiten actividades como tocar instrumentos musicales o escribir con herramientas. Las huellas digitales son únicas para cada persona.'
-  body.foot:
-    label: pie
-    summary: Parte inferior del pie sobre la cual nos apoyamos y caminamos.
-    info: El pie soporta el peso completo del cuerpo y permite la marcha bípeda. Tiene 26 huesos, 33 articulaciones y más de 100 músculos, tendones y ligamentos.
-  body.forehead:
-    label: frente
-    summary: Parte frontal del cráneo sobre las cejas; área para mostrar emoción.
-    info: La frente es la parte frontal del cráneo ubicada encima de las cejas y debajo de la línea capilar. Es una de las áreas más visibles al expresar emociones; arrugar la frente expresa preocupación.
-  body.hair:
-    label: cabellos
-    summary: Fibras que nacen sobre el cuero cabelludo.
-    info: El cabello está compuesto por fibras de queratina que crecen desde los folículos pilosos en la cabeza. Una persona promedio tiene alrededor de cien mil pelos encima del cuero cabelludo y pierde entre cincuenta y cien diariamente. Crecen aproximadamente un centímetro y veinticinco décimas cada mes.
-  body.hand:
-    label: mano
-    summary: Parte del brazo terminada en cinco dedos.
-    info: La mano humana es una herramienta excepcionalmente hábil con un pulgar capaz de oposición. Permite movimientos finos como escribir, dibujar o coser.
   body.head:
     label: cabeza
-    summary: Parte superior del cuerpo donde se encuentra el cerebro y los sentidos.
-    info: La cabeza contiene el cerebro, los ojos, las orejas, la nariz y la boca. El cerebro en la cabeza es el centro de control del cuerpo completo y procesa todas las sensaciones sensoriales.
-  body.heart:
-    label: corazón
-    summary: Órgano muscular que bombea sangre constantemente por todo el cuerpo.
-    info: El corazón es un músculo hueco del tamaño de un puño que late aproximadamente 70 veces por minuto. A lo largo de toda la vida, bombeará sangre una distancia equivalente a tres vueltas alrededor de la Tierra.
-  body.heel:
-    label: talón
-    summary: Parte posterior e inferior del pie que sostiene todo el cuerpo cuando se esta parado.
-    info: El talón es el hueso más grande del pie y soporta la mayor parte del peso corporal al estar de pie. El hueso calcáneo está conectado con el tendón de Aquiles.
-  body.hip:
-    label: muslos
-    summary: Región lateral del cuerpo humano entre cadera e ingles.
-    info: El muslo es la región alrededor de la articulación del hueso femoral con el músculo aductor mayor y los ligamentos que conectan estas estructuras anatómicamente.
-  body.jaw:
-    label: Mandíbula
-    summary: Hueso inferior facial que facilita las funciones de comer y comunicarse.
-    info: La mandíbula es el único hueso móvil del cráneo y permite la función de masticar, tragar e incluso hablar. La ATM o articulación temporomaxilar representa una conexión compleja dentro del cuerpo; problemas como dolores pueden surgir debido al bruxismo u otras condiciones inflamatorias.
-  body.kidney:
-    label: riñón
-    summary: Órgano emparejado encargado de filtrar la sangre y generar orina.
-    info: Los riñones son órganos en forma de haba ubicados en la parte posterior del abdomen y forman un par. Filtran más de 180 litros de sangre al día produciendo entre uno y dos litros de orina diariamente; contienen millones de unidades filtrantes llamadas nefronas que ayudan con este proceso.
-  body.knee:
-    label: rodilla
-    summary: Articulación principal que conecta muslo con pantorrilla.
-    info: La rodilla es el mayor y uno de los más complejos articulaciones del cuerpo humano. Está compuesta por la rótula, meniscos, ligamentos cruzados y colaterales. Esta diseñada para soportar el peso corporal al caminar o correr.
-  body.leg:
-    label: pierna
-    summary: Extremidad inferior desde las caderas hasta tobillos.
-    info: La pierna forma parte de la extremidad inferior y está compuesta por el muslo, pantorrilla y pie. Está adaptada para caminar bípedamente e incluye los músculos más fuertes del cuerpo como el cuadriceps femoral. El fémur es el hueso más largo y resistente en todo el organismo.
-  body.lip:
-    label: labio
-    summary: Uno de las dos partes carnosas que forman el contorno exterior de la cavidad bucal.
-    info: El labio es uno de los dos tejidos musculares que delimitan la boca y está lleno de terminaciones nerviosas lo cual hace que sea muy sensible. Su color se debe al sangrado en ellos por eso un tono azulado puede indicar una falta de oxigenación adecuada.
-  body.liver:
-    label: Hígado
-    summary: Órgano interior mayor del cuerpo humano que actúa también cómo una fábrica biológica.
-    info: El hígado es el órgano interno más grande del cuerpo y pesa alrededor de un kilo y medio. Realiza más de quinientas funciones como la purificación de sangre, producción de bilis e síntesis proteica además de almacenar glucógeno. Es capaz por completo de recuperarse desde los restos tejidos.
-  body.lung:
-    label: pulmón
-    summary: Órgano par que recibe oxígeno desde el aire.
-    info: Los pulmones son órganos en la cavidad torácica formados por millones de saculillos pulmonares llamados alvéolos. La superficie total del área superficial de los alvéolos es aproximadamente igual a una cancha grande o unos setenta metros cuadrados.
-  body.mouth:
-    label: boca
-    summary: Abertura en la cara utilizada para comer, beber y hablar.
-    info: 'La boca inicia el proceso digestivo: los dientes mastican y las glándulas salivales descomponen los alimentos. También es la herramienta principal del habla y la comunicación.'
-  body.muscle:
-    label: Músculo
-    summary: Tejido contráctil responsable del movimiento en el organismo.
-    info: El músculo es un tejido capaz de contraerse y permitir el movimiento del cuerpo. El cuerpo humano tiene más de 600 músculos que constituyen aproximadamente el 40% del peso corporal total. Los tipos principales son los musculares estriados o esqueléticos (controlables voluntariamente), lisos (en órganos internos como intestinos e iris) y cardíaco.
-  body.nail:
-    label: Uña
-    summary: Placa dura compuesta por queratina localizada al final de cada dedo.
-    info: Las uñas son placas duras de queratina en la punta de los dedos y pies que protegen las puntas sensibles del cuerpo e incrementan el agarre para objetos pequeños.
-  body.neck:
-    label: cuello
-    summary: Parte conectando la cabeza con el cuerpo; tiene vasos muy importantes.
-    info: El cuello es la región entre el cráneo y el torso que contiene siete vértebras cervicales. Por él pasan estructuras vitales como arterias, faringe, traquea e médula espinal. Contiene músculos que permiten girar o inclinar la cabeza.
+    summary: Nuestro cerebro está dentro de la cabeza.
+    info: |
+      Dentro de tu cabeza está el cerebro, y al frente está tu cara.
+      Mueves la cabeza de arriba abajo para decir que sí y de lado a lado para decir que no.
+      Cuando andas en bicicleta o en patineta, el casco te protege la cabeza.
+  body.hand:
+    label: mano
+    summary: Agarramos las cosas con las manos.
+    info: |
+      Cada mano tiene cuatro dedos y un pulgar.
+      Con las manos puedes agarrar, dibujar, construir y saludar.
+      Lávate las manos con jabón antes de comer y después de ir al baño.
+  body.foot:
+    label: pie
+    summary: Nos paramos sobre los pies.
+    info: |
+      Tus pies cargan todo tu cuerpo cuando te paras, caminas y saltas.
+      Cada pie tiene cinco dedos adelante y un talón atrás.
+      Los pies de los niños crecen rápido, por eso muchas veces necesitan zapatos más grandes.
+  body.eye:
+    label: ojo
+    summary: Vemos con los ojos.
+    info: |
+      Tus ojos te permiten ver colores, formas y movimientos.
+      El puntito negro del centro, que se llama pupila, se agranda en la oscuridad y se achica con la luz fuerte.
+      Nunca mires directamente al sol, porque te puede lastimar los ojos.
+  body.ear:
+    label: oreja
+    summary: Oímos con los oídos.
+    info: |
+      Tus orejas atrapan los sonidos y tus oídos los mandan al cerebro.
+      Muy adentro de cada oído hay una parte diminuta que te ayuda a mantener el equilibrio.
+      Un ruido muy fuerte puede dañar tu oído, así que tápate las orejas cuando haya demasiado ruido.
   body.nose:
     label: nariz
-    summary: Órgano del olfato y respiración en el centro de la cara.
-    info: El nariz filtra, calienta y humedece el aire inhalado. Puede distinguir más de un billón de olores diferentes y está estrechamente relacionado con la memoria y las emociones.
-  body.palm:
-    label: palma
-    summary: Superficie interna plana del cuerpo que contiene muchos receptores sensoriales.
-    info: La palma es la superficie interior de la mano entre los dedos y el muñón. Contiene una red muy densa de receptores táctiles como las glándulas Meisner.
+    summary: Olemos con la nariz.
+    info: |
+      Respiras y hueles por la nariz.
+      Unos pelitos diminutos y el moco pegajoso que hay adentro atrapan el polvo y los microbios.
+      El olfato también te ayuda a saborear la comida; por eso, cuando tienes un resfriado, la comida sabe a menos.
+  body.mouth:
+    label: boca
+    summary: Comemos y hablamos con la boca.
+    info: |
+      Usas la boca para comer, beber, hablar, cantar y sonreír.
+      Adentro están tus dientes y tu lengua.
+      La saliva ablanda la comida para que sea fácil tragarla.
+  body.heart:
+    label: corazón
+    summary: El corazón bombea la sangre por todo el cuerpo.
+    info: |
+      Tu corazón es un músculo fuerte, más o menos del tamaño de tu puño, que está dentro del pecho.
+      Late todo el tiempo, de día y de noche, y bombea la sangre por todo tu cuerpo.
+      Cuando corres o saltas, late más rápido.
+  body.arm:
+    label: brazo
+    summary: Levantamos y cargamos cosas con los brazos.
+    info: |
+      Cada brazo va del hombro a la mano, con el codo en medio.
+      Con los brazos levantas, cargas, lanzas y abrazas.
+      Trepar y jugar hacen más fuertes los músculos de tus brazos.
+  body.leg:
+    label: pierna
+    summary: Caminamos y corremos con las piernas.
+    info: |
+      Tus piernas te llevan cuando caminas, corres, saltas y subes las escaleras.
+      Cada pierna tiene muslo, rodilla, pantorrilla y pie.
+      Doblas las piernas en las rodillas y en las caderas.
+  body.knee:
+    label: rodilla
+    summary: La rodilla permite que la pierna se doble.
+    info: |
+      La rodilla es la articulación que está a la mitad de la pierna.
+      Te permite doblar la pierna para sentarte, arrodillarte, saltar y andar en bicicleta.
+      Las rodilleras la protegen cuando patinas o andas en patineta.
+  body.elbow:
+    label: codo
+    summary: El codo permite que el brazo se doble.
+    info: |
+      El codo es la articulación que está a la mitad del brazo.
+      Te permite doblar el brazo para comer, lavarte los dientes y lanzar una pelota.
+      Si te pegas en el codo justo en el lugar indicado, sientes un cosquilleo en todo el brazo.
   body.shoulder:
-    label: húmero
-    summary: Articulación conectiva entre el torso humano y sus extremidades superiores dotadas de amplia movilidad.
-    info: El hombro es un hueso con la mayor amplitud de movimiento entre todos los articulaciones del cuerpo y está formado por una cabeza ósea en el brazo que se inserta dentro de una cavidad ubicada en la parte superior de las escápulas; debido al diseño anatómico flexible su estabilidad puede ser comprometida fácilmente causando luxación.
-  body.skin:
-    label: piel
-    summary: Órgano corporal mayor; protege, regula temperatura y permite sensibilidad táctil.
-    info: La piel es el órgano más grande del cuerpo humano y cubre un área aproximada de 2 metros cuadrados. Cumple funciones como protección contra la infección, radiación ultravioleta, regulación térmica, tacto e síntesis de vitaminas D. La renovación celular en su capa exterior dura alrededor de dos o cuatro semanas.
-  body.spine:
-    label: columna
-    summary: Columna formada por treinta tres huesos llamados vértebras cuya función primordial consiste en sostener nuestro peso corporal mientras también se encarga de mantener segura nuestra médula espina.
-    info: La columna vertebral es un conjunto de 33 vértebras que conectan el cráneo con la pelvis y protegen la médula espinal al tiempo que actúan como soporte principal del cuerpo. Entre las vértebras hay discos intervertebrales funcionando como amortiguadores para los impactos recibidos por todo el cuerpo durante actividades diarias o deportivas.
+    label: hombro
+    summary: El brazo se une al cuerpo en el hombro.
+    info: |
+      El hombro es donde el brazo se une al cuerpo.
+      Te permite girar el brazo en un círculo grande, más que cualquier otra articulación.
+      La mochila se carga sobre los hombros.
+  body.neck:
+    label: cuello
+    summary: El cuello sostiene la cabeza.
+    info: |
+      Tu cuello sostiene la cabeza y te permite girarla, asentir y mirar hacia arriba.
+      Por dentro, el aire baja a los pulmones y la comida baja al estómago.
+      La jirafa tiene la misma cantidad de huesos en el cuello que tú: siete.
+  body.chest:
+    label: pecho
+    summary: El corazón y los pulmones están dentro del pecho.
+    info: |
+      El pecho es la parte de adelante del cuerpo, entre el cuello y la panza.
+      Adentro, las costillas protegen el corazón y los pulmones.
+      Cuando respiras hondo, el pecho se hace más grande.
+  body.back:
+    label: espalda
+    summary: Cargamos la mochila en la espalda.
+    info: |
+      La espalda es toda la parte de atrás del cuerpo, desde el cuello hasta el trasero.
+      Por el centro le baja la columna.
+      Llevar la mochila sobre los dos hombros y sentarte derecho le hacen bien a tu espalda.
   body.stomach:
-    label: Vientre
-    summary: Parte anterior del cuerpo debajo de los costados.
-    info: El vientre es la parte frontal del torso entre el pecho y las caderas. Contiene órganos digestivos como estómago, intestinos, hígado, pancreás e bazo.
-  body.temple:
-    label: Temporo
-    summary: Zona suave ubicada lateralmente encima del hueso zigomático.
-    info: El templo es la región en los lados de la cabeza sobre el hueso zigomático y delante de la oreja. Anatómicamente corresponde al área más blanda del cráneo llamada parte escamosa del hueso temporal; esta zona resulta vulnerable ante impactos físicos.
-  body.thigh:
-    label: muslo
-    summary: Parte inferior entre cadera y rodilla con mayor masa muscular.
-    info: La parte de la pierna entre el muslo y la rodilla contiene los músculos más fuertes del cuerpo como cuádriceps femoral e isquiáticos. El fémur es hueso más largo y resistente en todo el organismo.
-  body.throat:
-    label: Garganta
-    summary: Cavidad conectando boca con esófago e intestino.
-    info: La garganta es una cavidad detrás de la nariz y los labios que sirve como paso para el aire y los alimentos. Contiene las amígdalas como parte del sistema inmunológico. El reflejo faríngeo impide inhalar cuerpos extraños.
+    label: panza
+    summary: Cuando tenemos hambre, nos ruge la panza.
+    info: |
+      La panza es la parte blanda de adelante del cuerpo, debajo del pecho.
+      Adentro están el estómago y los intestinos, donde la comida se deshace para que el cuerpo la pueda aprovechar.
+      Cuando tienes hambre, puede que te ruja la panza.
+  body.hip:
+    label: cadera
+    summary: La cadera está justo debajo de la cintura.
+    info: |
+      Las caderas están a los lados del cuerpo, donde se unen las piernas.
+      Las articulaciones de la cadera te permiten caminar, correr, patear y sentarte.
+      Cuando pones las manos en las caderas, te quedan apoyadas justo debajo de la cintura.
+  body.finger:
+    label: dedo
+    summary: Señalamos con un dedo.
+    info: |
+      Cada mano tiene un pulgar y cuatro dedos más: el índice, el medio, el anular y el meñique.
+      Usas los dedos para señalar, escribir, contar y levantar cosas pequeñas.
+      Las yemas de los dedos sienten muy bien lo que tocan.
   body.thumb:
-    label: Pulgar
-    summary: Dedo ancho y robusto en la mano cuya capacidad de moverse hacia las otras falanges facilita el agarre.
-    info: El pulgar es un dedo corto y grueso de la mano capaz de oposición (tocar los otros dedos). El movimiento de oposición del pulgar es una adaptación clave que permite al ser humano manejar herramientas con precisión. Este rasgo surgió durante la evolución humana e interviene en el uso universalmente reconocido como 'dedo medio' para expresar desaprobación.
+    label: pulgar
+    summary: ¡El pulgar arriba quiere decir «bien hecho»!
+    info: |
+      El pulgar es el dedo corto y grueso que está al costado de la mano.
+      Puede tocar a todos los demás dedos, y eso te ayuda a agarrar un lápiz o una cuchara.
+      El pulgar arriba quiere decir «bien hecho» o «está bien».
   body.toe:
     label: dedo del pie
-    summary: Uno de los cinco dedos en el pie; el pulgar sostiene gran parte del peso durante la marcha.
-    info: El dedo del pie es uno de los cinco dedos en el pie. El pulgar del pie o hallux desempeña un papel fundamental para mantener el equilibrio y realizar empujes al caminar ya que soporta la mayor parte del peso corporal.
-  body.tongue:
-    label: lengua
-    summary: Órgano múscular en la boca que permite degustar alimentos e hablar.
-    info: 'La lengua es un órgano musculoso cubierto de papilas gustativas (más de 10 000). Permite percibir cinco sabores básicos: dulce, salado, ácido, amargo y umami. Es clave para la articulación del habla y ayuda en el tragar.'
-  body.tooth:
-    label: diente
-    summary: Estructura dura dentro de las encías para masticar alimentos.
-    info: Un diente es una estructura blanda formada por esmalte (el tejido más duro del cuerpo humano), dentina y la cámara pulpar interior que contiene el nervio dental. Un adulto tiene en total treinta dos dientes permanentes. El esmalte no puede regenerarse si se pierde o daña lo cual hace fundamental prevenir su deterioro mediante buenas prácticas de higiene oral.
-  body.vein:
-    label: Vena
-    summary: Conducto transportador de sangre desoxigenado al órgano central del cuerpo.
-    info: Una vena es un tipo de vasos sangre que llevan la sangre hacia el corazón. A diferencia de las arterias, tienen válvulas para evitar que la sangre fluya en dirección contraria. El color azulado aparente de las venas en muñecas y brazo es solo una ilusión óptica causada por cómo interactúa con luz piel e tejidos circundantes; realmente su contenido interno es rojo oscuro.
+    summary: Tenemos cinco dedos en cada pie.
+    info: |
+      Cada pie tiene cinco dedos, y el dedo gordo es el más grande.
+      Los dedos de los pies te ayudan a mantener el equilibrio cuando te paras y caminas.
+      Los puedes mover, pero no agarran tan bien como los dedos de las manos.
   body.wrist:
     label: muñeca
-    summary: Articulación entre la mano y el brazo inferior clave para movimientos finos.
-    info: La muñeca es la zona que conecta la mano con el antebrazo y está formada por ocho huesos pequeños llamados carpales. Permite mover la mano en cuatro direcciones distintas así como realizar giros. El túnel carpal (un canal estrecho ubicado dentro de esta región) puede causar síndrome del túnel carpiano cuando se sobrecarga.
+    summary: Usamos el reloj en la muñeca.
+    info: |
+      La muñeca une la mano con el brazo.
+      Permite que la mano se doble, gire y salude.
+      Mucha gente usa un reloj en la muñeca.
+  body.ankle:
+    label: tobillo
+    summary: El tobillo une el pie con la pierna.
+    info: |
+      El tobillo une el pie con la pierna.
+      Permite que el pie apunte, se doble y gire, así que puedes caminar por un suelo disparejo.
+      Si te tuerces el tobillo, se te puede hinchar y doler.
+  body.heel:
+    label: talón
+    summary: El talón está en la parte de atrás del pie.
+    info: |
+      El talón es la parte redonda de atrás del pie.
+      Cuando caminas, normalmente el talón es lo primero que toca el suelo.
+      Justo arriba hay un cordón fuerte que se llama tendón de Aquiles.
+  body.palm:
+    label: palma
+    summary: Aplaudimos con las palmas.
+    info: |
+      La palma es la parte de adentro de la mano.
+      Sus líneas y pliegues ayudan a que la mano se doble y agarre.
+      Con las palmas aplaudes, chocas los cinco y saludas.
+  body.forehead:
+    label: frente
+    summary: La frente está arriba de las cejas.
+    info: |
+      La frente es la parte de la cara que está arriba de las cejas y debajo del pelo.
+      Cuando piensas mucho o estás preocupado, se te arruga.
+      Un adulto puede tocarte la frente para ver si tienes fiebre.
+  body.chin:
+    label: barbilla
+    summary: La barbilla está debajo de la boca.
+    info: |
+      La barbilla es la parte de abajo de la cara, debajo del labio inferior.
+      Es el frente de la mandíbula de abajo.
+      Cuando estás pensando, a lo mejor apoyas la barbilla en la mano.
+  body.cheek:
+    label: mejilla
+    summary: Las mejillas se ponen rosadas cuando tenemos frío.
+    info: |
+      Las mejillas son los lados blanditos de la cara, debajo de los ojos.
+      Cuando sonríes se ponen redondas, y cuando tienes frío o te da pena se pueden poner rosadas.
+      Las puedes inflar de aire como un globo.
+  body.tongue:
+    label: lengua
+    summary: Saboreamos la comida con la lengua.
+    info: |
+      La lengua es un músculo fuerte que está dentro de la boca.
+      Siente los sabores dulce, salado, ácido y amargo, y te ayuda a hablar y a tragar.
+      Está cubierta de bolitas diminutas donde están las papilas gustativas.
+  body.tooth:
+    label: diente
+    summary: Mordemos y masticamos con los dientes.
+    info: |
+      Los dientes muerden y mastican la comida.
+      Los niños tienen 20 dientes de leche, que se caen y son reemplazados por los dientes de adulto.
+      Lávate los dientes dos veces al día para mantenerlos sanos.
+  body.lip:
+    label: labios
+    summary: Sonreímos con los labios.
+    info: |
+      Los labios son los bordes suaves y rosados de la boca.
+      Te ayudan a hablar, comer, silbar y sonreír, y con ellos das besos.
+      Cuando hace frío y viento, se pueden resecar y agrietar.
+  body.eyebrow:
+    label: ceja
+    summary: Las cejas están arriba de los ojos.
+    info: |
+      Las cejas son las líneas de pelo que tienes arriba de los ojos.
+      Ayudan a que el sudor y la lluvia no te escurran a los ojos.
+      También muestran lo que sientes: se levantan cuando te sorprendes y se bajan cuando te enojas.
+  body.hair:
+    label: cabello
+    summary: El cabello crece en la cabeza.
+    info: |
+      El pelo crece en tu cabeza y en casi todo tu cuerpo, pero no en las palmas de las manos ni en las plantas de los pies.
+      El cabello te mantiene caliente la cabeza y la protege del sol.
+      El pelo nunca deja de crecer, por eso nos lo cortamos.
+  body.nail:
+    label: uña
+    summary: Las uñas crecen en los dedos de las manos y de los pies.
+    info: |
+      Las uñas son cubiertas duras en la punta de los dedos de las manos y de los pies.
+      Protegen las yemas de los dedos y te ayudan a rascarte y a levantar cosas.
+      No dejan de crecer, así que hay que cortarlas, y las de las manos crecen más rápido que las de los pies.
+  body.brain:
+    label: cerebro
+    summary: Pensamos con el cerebro.
+    info: |
+      Tu cerebro está dentro de la cabeza, protegido por el cráneo.
+      Controla todo lo que haces: pensar, moverte, sentir y recordar.
+      Sigue trabajando incluso mientras duermes.
+  body.lung:
+    label: pulmones
+    summary: Respiramos con los pulmones.
+    info: |
+      Tienes dos pulmones en el pecho, uno a cada lado del corazón.
+      Cuando inhalas, se llenan de aire y toman oxígeno, que tu cuerpo necesita.
+      Cuando exhalas, sacan el aire ya usado.
+  body.liver:
+    label: hígado
+    summary: El hígado nos ayuda a digerir la comida.
+    info: |
+      El hígado es un órgano grande, de color café rojizo, que está del lado derecho de la panza, debajo de las costillas.
+      Te ayuda a digerir la comida y limpia tu sangre de cosas dañinas.
+      Es el órgano más grande que tienes dentro del cuerpo.
+  body.kidney:
+    label: riñón
+    summary: Los riñones limpian nuestra sangre.
+    info: |
+      Tienes dos riñones con forma de frijol, hacia la espalda, justo debajo de las costillas.
+      Limpian tu sangre y convierten los desechos y el agua que sobra en pipí.
+      Tomar suficiente agua les ayuda a funcionar bien.
+  body.spine:
+    label: columna
+    summary: La columna mantiene derecha la espalda.
+    info: |
+      La columna es una fila larga de huesitos llamados vértebras que baja por el centro de la espalda.
+      Te mantiene derecho y te permite agacharte y girar.
+      También protege la médula espinal, que lleva los mensajes entre el cerebro y el cuerpo.
+  body.bone:
+    label: hueso
+    summary: Los huesos sostienen nuestro cuerpo.
+    info: |
+      Los huesos son duros y fuertes, y todos juntos forman tu esqueleto.
+      Un adulto tiene 206 huesos.
+      La leche, el queso y correr mucho ayudan a mantener fuertes los huesos.
+  body.muscle:
+    label: músculo
+    summary: Los músculos nos ayudan a movernos.
+    info: |
+      Los músculos jalan los huesos para que te muevas.
+      Tienes más de 600 músculos en el cuerpo.
+      El ejercicio y el juego hacen más fuertes tus músculos.
+  body.skin:
+    label: piel
+    summary: La piel cubre todo nuestro cuerpo.
+    info: |
+      La piel cubre todo tu cuerpo y es su órgano más grande.
+      No deja entrar los microbios ni el agua, y te permite sentir el tacto, el calor y el frío.
+      El protector solar la cuida de las quemaduras de sol.
+  body.throat:
+    label: garganta
+    summary: Tragamos la comida por la garganta.
+    info: |
+      La garganta es el conducto que está dentro del cuello, detrás de la boca.
+      Por ahí baja la comida y la bebida al estómago, y el aire a los pulmones.
+      Cuando tienes un resfriado, te puede doler la garganta.
+  body.calf:
+    label: pantorrilla
+    summary: La pantorrilla es la parte de atrás de la pierna, debajo de la rodilla.
+    info: |
+      La pantorrilla es la parte blanda y musculosa de atrás de la pierna, debajo de la rodilla.
+      Sus músculos levantan el talón, así que puedes caminar, saltar y pararte de puntitas.
+      Cuando corres mucho, las pantorrillas se hacen más fuertes.
+  body.thigh:
+    label: muslo
+    summary: El muslo es la parte de arriba de la pierna.
+    info: |
+      El muslo es la parte de arriba de la pierna, entre la cadera y la rodilla.
+      Adentro está el fémur, el hueso más largo de tu cuerpo.
+      Sus músculos fuertes te ayudan a patear una pelota, trepar y pedalear en la bicicleta.
+  body.belly_button:
+    label: ombligo
+    summary: El ombligo está en medio de la panza.
+    info: |
+      El ombligo es el hoyito o la bolita que tienes en medio de la panza.
+      Antes de que nacieras, ahí había un cordón que te unía a tu mamá y te llevaba alimento.
+      Cuando naciste, cortaron el cordón, y el ombligo es lo que quedó.
+  body.temple:
+    label: sien
+    summary: Las sienes están a los lados de la cabeza.
+    info: |
+      Las sienes son las partes planas a cada lado de la cabeza, entre los ojos y las orejas.
+      Cuando masticas, puedes sentir un músculo que se mueve debajo de la sien.
+      Ahí el hueso es delgado, y esa es una razón más para usar casco.
+  body.jaw:
+    label: mandíbula
+    summary: La mandíbula se mueve cuando masticamos.
+    info: |
+      Las mandíbulas son los huesos que sostienen los dientes.
+      La mandíbula de abajo es el único hueso de la cabeza que se puede mover.
+      Se mueve hacia arriba, hacia abajo y de lado a lado cuando masticas y hablas.
+  body.eyelash:
+    label: pestaña
+    summary: Las pestañas protegen nuestros ojos.
+    info: |
+      Las pestañas son los pelitos cortos y curvos que hay en el borde de los párpados.
+      Ayudan a que no te entren a los ojos el polvo, la arena ni los insectos diminutos.
+      Cuando algo se acerca a tu ojo, los párpados se cierran en un parpadeo para protegerlo.
+  body.vein:
+    label: vena
+    summary: Las venas llevan la sangre de regreso al corazón.
+    info: |
+      Las venas son tubitos que llevan la sangre de regreso al corazón.
+      En la muñeca o en la parte de adentro del codo muchas veces las puedes ver como líneas azules y delgadas debajo de la piel.
+      En realidad, la sangre que llevan es rojo oscuro; solo se ve azul a través de la piel.

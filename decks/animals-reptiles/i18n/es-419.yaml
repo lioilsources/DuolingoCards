@@ -2,208 +2,353 @@ lang: es-419
 pivot: false
 title: Reptiles y anfibios
 cards:
-  reptile.agama:
-    label: agama
-    summary: Lagarta rocosa tropical que usa sus vivaces tonalidades para comunicación visual.
-    info: '{"info":"Las agamas son una familia numerosa de lagartijas originarias de África y partes de Asia con más de trescientos tipos diferentes. Los machos tienen colores llamativos como cabeza anaranjada o cuerpo azulado para mostrar su jerarquía social. Cambian el color según la temperatura del ambiente - se oscurecen cuando hace frío y clarian al calentarse."}'
-  reptile.alligator:
-    label: caimán
-    summary: Un gran reptil similar al coccodrilo con un hocico cuadrado que vive en Estados Unidos.
-    info: El caimán americano es uno de los dos especies vivas de caimanes; el otro es el más pequeño caimán chino. Se diferencia de las cocodrilos por su hocico ancho y redondo así como porque no se ven sus dientes cuando tiene la boca cerrada.
-  reptile.anaconda:
-    label: Anacondra
-    summary: Serpiente acuática muy grande originaria de América tropical sur.
-    info: '{"hint":"serpiente más pesada del mundo y semiacuática","info":{"label":"anaconda","summary":"La serpiente más pesada que vive en las ciénagas de la selva amazónica","definition":{}}}'
-  reptile.anole:
-    label: Anólis
-    summary: Pequeña lagarta americana capaz de cambiar colores; los machos poseen prominentes pliegues.
-    info: El Anolis es un género de pequeñas lagartijas originarias de América con más de 400 especies diferentes. Los machos tienen una bolsa en el cuello llamada dewlap que utilizan para comunicarse y atrapar hembras. El anolis verde puede cambiar su coloración entre verde y café dependiendo del clima o sus estados emocionales.
-  reptile.axolotl:
-    label: axóloto
-    summary: Anfibio acuático nativo del sureste de Asia conocido por sus características juveniles permanentes.
-    info: El axólotl es un anfibio acuático originario de México que muestra una característica llamada neotonía; esto significa que conserva rasgos infantiles durante toda su vida, incluyendo branquias externas visibles en la cabeza y el cuello.
-  reptile.basilisk:
-    label: basilisco
-    summary: iguana americana capaz de caminar por un breve período sobre la superficie del agua.
-    info: '{"info":"El basilisco decorado es capaz de correr sobre la superficie del agua gracias al surco en sus dedos con pelos que atrapan aire bajo el agua y puede recorrer así más o menos veinte metros antes de sumergirse; los machos tienen una cresta distintiva tanto encima como detrás","label":"basilisco","summary":"Iguana americana capaz de caminar por un breve periodo sobre la superficie del agua."}'
-  reptile.boa_constrictor:
-    label: boa real
-    summary: Gran culebra sudamericana que estrangula la presa enrollándose sobre ella.
-    info: La boa real es un gran serpiente no venenosa de Sudamérica que mata a sus presas envolviéndolas y apretando fuerte cada vez más al exhalar para evitar su respiración.
-  reptile.box_turtle:
-    label: Tortuga box
-    summary: Pequeña tortuga terrestre con capacidad total para encerrarse bajo su propio casco.
-    info: '{"info":"La tortuga de caja es una tortuga terrestre originaria del norte de América que puede cerrar completamente la capa superior móvil de su carapaça para protegerse dentro de ella. Viven en bosques y praderas como animales individuales sin necesidad de compañía social o grupal. Pueden vivir más allá de los 100 años pero normalmente alcanzan entre las edades de cuarenta hasta sesenta años en el entorno natural donde habitan. En Estados Unidos está considerada especie protegida por lo cual muchos estados prohíben recolectar ejemplares directamente desde sus hábitats naturales."}'
-  reptile.caecilian:
-    label: '"caecilo"'
-    summary: Anfibio acuático-tropical sin piernas similar al gusano.
-    info: '{"info":"El caecilio es un anfibio sin patas de la orden Gymnopiones que vive oculto en suelos tropicales y está poco estudiado."}'
-  reptile.caiman:
-    label: caimán
-    summary: Un reptil similar al cocodrilo o al iguanodonte pero pequeño.
-    info: El caimán de río es el cROCODILIANO más común en Sudamérica. Es menor que los cocodrilos reales y puede crecer hasta unos dos metros ochenta centímetros. Vive en ríos tropicales, lagos e inundaciones desde México hasta Argentina.
-  reptile.chameleon:
-    label: camaleón
-    summary: Reptil arborícola que cambia de color y tiene ojos móviles.
-    info: El camaleón emite cambios de color no para camuflarse, sino para comunicarse y regular su temperatura corporal. Sus ojos pueden moverse independientemente uno del otro.
-  reptile.cobra:
-    label: Cobija
-    summary: Serpiente venenosa con característica capuchona que muestra en actitud defensiva.
-    info: La cobija es un serpiente venenosa de la familia elápido conocida por su capacidad para expandir una piel bajo la cabeza formando como si fuera capucha cuando se encuentra amenazada.
-  reptile.crocodile:
-    label: cocodrilo
-    summary: Reptil antiguo que vive cerca de ríos y pantanos.
-    info: El cocodrilo del Nilo es uno de los reptiles más grandes del mundo. Vive en África y caza desde el agua. Tiene la mandíbula más fuerte de todos los animales vivos.
-  reptile.flying_dragon:
-    label: dragon volante
-    summary: pequeno reptil del sudeste Asiatico que puede planear con su pelle tendida en costillae prolongate
-    info: '{"hint":"lagarto que se desplaza usando membranas extendidas de costillas","info":{"label":"dragón volador","summary":"Pequeño lagartijo sureños asiático capaz de planear gracias a una piel estirada sobre sus costillas alargadas\nPlanea entre árbol y árbol para conseguir territorio o escapar de depredadores\nEl macho tiene un collar amarillo muy llamativo\nNo vuela activamente agitando las alas solo planea"}'
-  reptile.frilled_lizard:
-    label: agama con collar
-    summary: Reptil que abre dramáticamente su cola y corre sobre dos patas.
-    info: El agamón collar es un reptil de Australia cuyo colar o dobladillo cutáneo alrededor del cuello puede expandirse cuando el animal siente peligro como una forma defensiva y advertencia para depredadores potenciales.
-  reptile.frog:
-    label: rana
-    summary: Anfibio verde saltador con ojos rojos.
-    info: La rana de ojo rojo es una rana anuro tropical de América Latina. Vive en las copas de los árboles, vuela gracias a membranas entre sus dedos y es activa durante la noche.
-  reptile.gecko:
-    label: géko
-    summary: Pequeño lagarto capaz de escalar superficies verticales.
-    info: El géko leopardo es un reptil popular en terrarios. Se mantiene sobre rocas y paredes gracias a millones de pelusas microscópicas en sus patas, no por pegamento.
-  reptile.gharial:
-    label: gharia
-    summary: Animal semiacuático carnívoro con boca larga y fina especialmente diseñada para atrapar animales pequeños como pececillos.
-    info: '{"hint":"reptil similar al cocodril que se alimenta de peces y tiene un hocico muy largo y estrecho (Crocodylus palustris)","info":"El gharial es una especie endémica del norte de la India con el hocico característicamente largo y angosto adaptado para cazar peces\nLos machos tienen crestas en punta de su hocico llamadas ''garra''\nEstá críticamente amenazada; vive solo en ríos del nordeste indio y Nepal\nPertenece entre los más antiguos reptiles similares al caimán y fue ampliamente distribuido por casi toda Asia","label":"gharial","summary":"Reptil acuático especializado en pescar gracias a sus mandíbulas extremadamente afiladas."}'
-  reptile.gila_monster:
-    label: gila monster
-    summary: Lagarto pesado con escamas moteadas que vive en el sudoeste americano.
-    info: El helodermo gila es una de las pocas lagartijas venenosas del mundo y tiene un patrón marron-naranja en su piel para advertir peligro. Introduce el veneno por surcos dentales no huecas como los serpientes.
-  reptile.glass_lizard:
-    label: cecilia
-    summary: Lagarta sin piernas pero no es realmente un reptil acelérico ya que posee ojos cubiertos por parpados.
-    info: El cecilia común es una lagartija sin patas que vive en toda Europa y puede confundirse fácilmente con serpiente. A diferencia de las serpentinas tiene párpados móviles y orejillas visibles. Puede desprender su cola como medida defensiva (autoamputación), la cual luego crece nuevamente.
-  reptile.hawksbill_turtle:
-    label: '"caretta común"'
-    summary: Tortuga marina con pico estrecho que está criticamente amenazada.
-    info: '{"info":"La caretta común es una tortuga marina críticamente amenazada de la especie Eretmochelys. Su caparrosa fue históricamente fuente de colas de tortugas y el comercio ilegal casi la extinguió. Se alimenta exclusivamente de setas y organismos en arrecifes coralinos. Ayuda mantener los corales sanos al eliminar las algas."}'
-  reptile.horned_lizard:
-    label: iguana cornuda
-    summary: Reptil espinoso plano originario de América del Norte con cuernos sobre la cabeza.
-    info: '{"hint":"reptil espinoso plano con proyecciones similares a cuernos en la cabeza","info":"La iguanita cornuda vive en las desiertas regiones del sudoeste de Estados Unidos y México.\nCuando se encuentra amenazada puede expulsar sangre desde sus ojos hasta un metro como mecanismo defensivo.\nSe mueve lentamente dependiendo principalmente del camuflaje para protegerse.\nEstá bajo peligro por los insecticidas que matan su principal alimento, las hormigas."}'
-  reptile.iguana:
-    label: iguanas verdes
-    summary: Lagarto verde de tamaño considerable originario de regiones cálidas americanas dotado de una cola dentada.
-    info: '{"hint":"lagarto herbívoro grande con una cresta espinosa (iguana iguana)","info":"El lagartijo verde es un gran reptil herbívoro de América tropical que puede llegar a medir hasta dos metros\. Tiene un tercer ojo en la coronilla sensible a los cambios luminosos\.(Parietal eye is sensitive to light changes) Es social y su jerarquía dominante se manifiesta mediante empujones con el hocico y colores corporales distintivos\. Está amenazado principalmente por pérdida del hábitat natural; cuando está cautivo muestra comportamiento hostil típico de adultos","label":"iguanas verdes","summary":"Gran lagarta verde de las Américas tropicales con una espina dorsal."}'
-  reptile.king_snake:
-    label: serpiente real
-    summary: Serpiente americana sin veneno con resistencia ante el veneno de la víbora cascabelear.
-    info: La serpiente real es una culebra no venenosa de América capaz de consumir otras cobras tóxicas como las víboras cascabel y contra su veneno tiene inmunidad. Su coloración en rayas negrasy blancas se parece al coral venenoso que finge para protegerse del peligro. Es un importante controlador natural de poblaciones de ratones, aves e insectos reptantes.
-  reptile.komodo_dragon:
-    label: dragón comodoreño
-    summary: La mayor lagarta现存 del planeta proveniente del archipiélago Indonesio.
-    info: El dragón de Comodoro es la mayor lagartija现存 en el mundo alcanzando más de tres metros y pesando hasta setenta kilogramos o incluso más. Históricamente se creía que mataba con bacterias presente en su saliva pero realmente tiene glándulas venenosas. Caza ciervos cerdos e inclusive búfalos.
-  reptile.leatherback_turtle:
-    label: carey
-    summary: Tortuga marina más grande que posee escamas blandas en vez de caparrosas.
-    info: La tortuga carey es la más grande del mundo y puede alcanzar una longitud de más de 2 metros con un peso superior a los 700 kilogramos. En lugar de tener caparrosas duras tiene piel reforzada por pequeños huesitos llamados osteodermis. Migran enormes distancias sobre océanos; ya ha sido registrada migraciones superiores a las 16 mil millas náuticas.
-  reptile.lizard:
-    label: lagarto
-    summary: Reptil de cuatro patas con escamas común en zonas cálidas.
-    info: La iguana verde es un lagarto grande originario de América Central y del Sur. Se alimenta de plantas, es un excelente escalador y puede regenerar la parte cortada de su cola.
-  reptile.mamba:
-    label: mamba
-    summary: Serpiént rápido muy venenoso originario de Africa.
-    info: '{"hint":"rápido y altamente venenoso serpiente arborícola africana (Dendroaspis)","info":"La Mamba negra es una de las serpientes más rápidas y venenosas del mundo.\nPuede alcanzar velocidades superiores a los 20 km/h en tierra firme e incluso escalar árboles con habilidad.\nSu veneno neurológico puede causar la muerte dentro de horas si no se administra antídoto adecuado.\nEl nombre ''negra'' proviene del color negro que tiene el interior de su boca, no por el tono generalmente gris u oliva de su cuerpo","label":"mamba","summary":"Serpiente rápida muy venenosa originaria de África."}'
-  reptile.matamata:
-    label: matamata
-    summary: Tortuga sudamericana que se parece mucho al follaje.
-    info: El matamata es una de las tortugas dulceacuícolas más extrañas del sureste de América del Sur. Su caparazón y cabeza imitan perfectamente un hoja podrida o ramita caída, lo cual representa un camuflaje excepcional. No atrapa su presa con dientes; en lugar de eso abre sus grandes bocas para tragar agua junto con la comida e immediatamente cierra.
-  reptile.monitor_lizard:
-    label: monitor
-    summary: Gran reptil carnívoro activo con lengua partida.
-    info: El varano es una gran lagartija del género Varanus con lengua dividida que sirve como órgano olfativo. El monitor de Komodo es la mayor iguana现存 en el mundo (longitud superior a los tres metros). Los monitores son inteligentes y científicos han observado su uso herramientas simples.
-  reptile.mud_turtle:
-    label: tortuga blanqueada
-    summary: Pequeña tortuga dulceacuícola de tierra y agua originaria de las Américas.
-    info: Las tortugas blanqueadas son pequeñas y miden aproximadamente unos quince centímetros; habitan en América del Norte y Central. Cuando están amenazadas liberan un fuerte olor por glándulas odorantes que poseen. Pueden sobrevivir al verano árido enterrándose en el lodo e hibernando.
-  reptile.mudskipper:
-    label: perióftalo
-    summary: Pez capaz de caminar en tierra firme gracias a sus grandes aletas.
-    info: El Periophthalmus es un tipo de gobio que pasa gran parte de su vida fuera del agua y puede moverse por el lodo usando sus prominentes aletas pectorales como patines. Respira mediante la piel húmeda e incluso tiene capacidad para trepar sobre las raíces de los árboles de marisma.
-  reptile.newt:
-    label: Salamandra terrestre
-    summary: Pequeña rana sin patas que vive tanto en aguas dulces como tierra firme.
-    info: '{"hint":"pequeño siren psicofilo con cola plana","info":{"label":"sirena común europea","definition":">La sirena grande es la más grande de las sirenas en Europa central y puede crecer hasta una longitud superior a los 15 centímetros\.\nDurante el período reproductivo, el macho muestra un cuerpo distintivo parecido al del camaleón\.\nEn República Checa están protegidas todas las especies por ley\.\nPasan el invierno bajo raices de árboles u otros refugios fuera del agua."}}'
-  reptile.poison_dart_frog:
-    label: ranita
-    summary: pequena ranita luminosa con toxicas americanotropical .
-    info: |-
-      {"hint":"rana pequeña de color brillante y altamente tóxica (dendrobátidos)","info":"La rana es una pequeñaja perteneciente al grupo dendróbatoidea que vive en los bosques tropicales del centro y suramérica.
-      su llamativo colorido (rojo, azul, amarillo), sirve como advertencia sobre su veneno (aposomatismo);
-      algunos tipos son los más peligrosos vertebrados del mundo;
-      y las tribus indias usaban el veneno para sus flechas",
-       "label": "Ranita","summary": "Pequeña ranita luminosa con toxinas tropical americano."}
-  reptile.python:
-    label: pitón
-    summary: Serpiente grande no venenosa que mata sus víctimas ahogándolas.
-    info: Las pitones son las serpientes más largas del mundo y algunas pueden alcanzar una longitud de hasta siete metros o incluso más. Matan su presa mediante estrangulamiento en lugar de veneno al apretarla por el cuello y cuerpo. Tienen sensores térmicos que les permiten detectar animales calurosos como la fauna silvestre aún cuando estén oscuro.
-  reptile.rattlesnake:
-    label: Víbora
-    summary: Serpiente venenosa con colita vibradora como advertencia
-    info: '{"hint":"víbora venenosa con cola que hace sonido característico del género Crotalus","info":"La víbora es una serpiente venenosa de la familia de las viboras y tiene un órgano vibrador en el extremo de su cuerpo para alertar cuando se siente amenazada\nEl órgano está compuesto por segmentos córneos huecos que producen este efectivo aviso acústico al agitarlos rápidamente\nTambién posee sensores térmicos llamados fosetas loreales capaces detectar presas cálidas incluso sin luz visible\nUn mordisco requiere atención médica urgente debido a sus toxinas peligrosas"}'
-  reptile.salamander:
-    label: salamandra
-    summary: Anfibio con piel brillante y cola larga.
-    info: La salamandra manchada es un anfibio protegido de Europa Central que tiene manchas amarillo-negras. Libera sustancias tóxicas por la piel y vive en bosques húmedos.
-  reptile.sea_snake:
-    label: víbora marina
-    summary: Serpiente con cola paletuda adaptada perfectamente a vivir bajo agua.
-    info: '{"hint":"serpiente venenosa de cola plana adaptada para la vida marítima","info":"La víbora marina es un reptil perteneciente a la familia Hydrophiidae que está completamente adaptado al estilo de vida en el océano\nTiene una cola ancha y paletuda adecuada para nadar\nSu veneno tiene efectos neurológicos y múltiples veces más potente que el del cobra pero las serpientes son muy pacíficas\nRespiran aire por lo tanto deben salir regularmente hacia la superficie"}'
-  reptile.skink:
-    label: escink
-    summary: Lagarto con brillantes escamas suaves y cortas piernas.
-    info: Los escinks son una gran familia de lagartos con más de mil quinientas especies y están caracterizados por tener escalas lisas cíclicas. Algunas especies tienen las patas muy reducidas o completamente ausentes. El escink azulaustraliano muestra un lengua claramente azul como señal para advertirles los depredadores.
   reptile.snake:
     label: serpiente
-    summary: Reptil alargado sin patas con cuerpo largo y flexible.
-    info: Las serpientes son reptiles con cuerpos alargados y sin extremidades. Existen más de 3 700 especies; cazan usando el sentido del olfato (órgano Jacobson) y algunas son venenosas.
-  reptile.snapping_turtle:
-    label: tortuga terrestre
-    summary: Tortuga grande y agresiva del río americano con mandíbulas poderosas.
-    info: La tortuga de agua dulce común es una gran y agresiva especie norteamericana con un pico fuerte en forma de garfio que puede pesar más de 35 kilogramos e incluso vivir por encima de los cuarenta años.
-  reptile.thorny_devil:
-    label: lagarto Moloch
-    summary: Lagarta con crestas en forma de pinchos que canaliza humedad.
-    info: El moloch espinoso es una pequeña lagartija de Australia cubierta por miles de púas afiladas que tiene la capacidad sorprendente de absorber agua mediante su piel usando surcos capilares entre las espigas para llevar el líquido directamente hacia sus labios y come exclusivamente hormigueros pequeños comiendo hasta dos mil quinientas al día.
-  reptile.toad:
-    label: ranita
-    summary: Anfibio terrícola verrucoso relacionado con ranas.
-    info: '{"hint":"anfibio terrestre verrugoso","info":"La rana torpe común es la más extendida en la República Checa\nLas glándulas parotidianas no cantan moscas; sirven como protección y son una fuente de secreciones venenosas\. Cada año migra en grandes grupos hacia embalses para reproducirse; en el país checo voluntarios ayudan al paso por las carreteras\. Se alimenta con babosas, gusanos e insectos y regula naturalmente plagas del jardín."}'
+    summary: Reptil largo sin patas
+    info: |
+      Las serpientes no tienen patas y se mueven doblando su cuerpo largo.
+      Huelen el aire con su lengua bífida.
+      La pitón verde arborícola de la imagen se enrosca en una rama y espera a su presa.
+  reptile.lizard:
+    label: lagarto
+    summary: Reptil con escamas, cuatro patas y cola
+    info: |
+      Los lagartos son reptiles con piel escamosa, cuatro patas y una cola larga.
+      Muchos lagartos pueden soltar la cola para escapar, y luego les crece una nueva.
+      Hay miles de especies, desde los geckos diminutos hasta el enorme dragón de Komodo.
+  reptile.crocodile:
+    label: cocodrilo
+    summary: Gran reptil de mandíbulas fuertes que vive en los ríos
+    info: |
+      El cocodrilo del Nilo vive en ríos y lagos de África y puede medir más de 5 metros de largo.
+      Tiene una de las mordidas más fuertes de todos los animales.
+      La mamá lleva a sus crías recién nacidas al agua dentro de su boca.
+  reptile.gecko:
+    label: gecko
+    summary: Lagartija pequeña de ojos grandes
+    info: |
+      La mayoría de los geckos tienen almohadillas pegajosas en los dedos que les permiten subir corriendo por las paredes y hasta por el techo.
+      A diferencia de la mayoría de los lagartos, muchos geckos pueden chirriar y chasquear.
+      El gecko leopardo de la imagen es uno de los pocos geckos que no tienen dedos pegajosos.
+  reptile.chameleon:
+    label: camaleón
+    summary: Lagarto de los árboles que cambia de color
+    info: |
+      El camaleón vive en los árboles y se agarra de las ramas con las patas y con su cola enroscada.
+      Sus ojos se mueven por separado, así que puede mirar hacia adelante y hacia atrás al mismo tiempo.
+      El camaleón velado tiene un casco alto en la cabeza.
   reptile.tortoise:
-    label: tortuga terrestre
-    summary: Reptil lento con caparrosa carapa en tierra.
-    info: La tortuga gigante es la mayor tortuga terrestre del mundo. Vive en las islas Galápagos y puede llegar a vivir más de 150 años. Su caparrosa forma parte de su esqueleto.
-  reptile.tree_frog:
-    label: Ranita
-    summary: Pequeña rana arbolada con ventosas para escalar hojas.
-    info: La rana verde es una pequeña ranita perteneciente al grupo Hylidae con ventosas en las puntas de los dedos que permiten trepar por superficies lisas. En la República Checa vive un ejemplar original llamado comúnmente 'ranita'; está protegido por ley y puede cambiar su coloración entre el verde, gris o marrón según temperatura y humedad ambiental.
+    label: tortuga de tierra
+    summary: Reptil terrestre y lento con caparazón abombado
+    info: |
+      Las tortugas gigantes viven en islas como las Galápagos y pueden pesar más de 200 kilos.
+      Comen pasto, hojas y cactus.
+      Algunas tortugas gigantes han vivido más de 150 años.
+  reptile.frog:
+    label: rana
+    summary: Animal de piel lisa que salta y croa
+    info: |
+      Las ranas empiezan su vida como renacuajos en el agua, y las patas les salen después.
+      Atrapan insectos con una lengua larga y pegajosa.
+      La rana toma agua a través de la piel, no por la boca.
+  reptile.salamander:
+    label: salamandra
+    summary: Anfibio de cola larga y piel húmeda
+    info: |
+      La salamandra común es negra con manchas amarillas brillantes que avisan a sus enemigos que es venenosa.
+      Vive en los bosques húmedos de Europa y sale después de la lluvia.
+      Su piel tiene que mantenerse húmeda, por eso de día se esconde debajo de troncos y piedras.
+  reptile.alligator:
+    label: aligátor
+    summary: Gran reptil de hocico ancho y redondeado
+    info: |
+      El aligátor americano vive en pantanos y ríos del sureste de Estados Unidos.
+      Su hocico es ancho y redondeado, mientras que el del cocodrilo es más angosto y puntiagudo.
+      Cuando el aligátor cierra la boca, sus dientes de abajo quedan escondidos, pero los del cocodrilo se siguen viendo.
+  reptile.python:
+    label: pitón
+    summary: Serpiente grande que aprieta a sus presas
+    info: |
+      La pitón birmana del sudeste asiático es una de las serpientes más grandes del mundo.
+      No es venenosa: aprieta a sus presas.
+      Después de una comida grande, puede pasar semanas sin necesitar comer otra vez.
+  reptile.cobra:
+    label: cobra
+    summary: Serpiente venenosa que abre una capucha
+    info: |
+      Cuando una cobra se siente amenazada, se levanta y abre una capucha alrededor del cuello.
+      La cobra india tiene en la parte de atrás de la capucha un dibujo que parece un par de anteojos.
+      Su veneno es muy peligroso, así que es mejor observarla desde lejos.
+  reptile.boa_constrictor:
+    label: boa
+    summary: Serpiente grande de Sudamérica que aprieta a sus presas
+    info: |
+      La boa constrictora vive en Centroamérica y Sudamérica.
+      No es venenosa: se enrolla alrededor de su presa y la aprieta.
+      En lugar de poner huevos, la mamá da a luz crías vivas.
+  reptile.monitor_lizard:
+    label: varano
+    summary: Lagarto grande con lengua bífida
+    info: |
+      Los varanos son lagartos grandes y listos, de cuello largo y cola fuerte.
+      Sacan su lengua bífida, igual que las serpientes, para oler el aire.
+      El varano del Nilo vive cerca de los ríos de África y nada muy bien.
+  reptile.iguana:
+    label: iguana
+    summary: Gran lagarto verde con una cresta de púas
+    info: |
+      La iguana verde vive en árboles cerca del agua en Centroamérica y Sudamérica.
+      Debajo de la barbilla tiene un gran pliegue de piel llamado papada.
+      Encima de la cabeza tiene un «tercer ojo» que percibe la luz y la sombra de las aves rapaces.
   reptile.tuatara:
-    label: Tuatara
-    summary: Fósil viviente originario de Nueva Zelanda.
-    info: El tuatar es uno de los réptiles más antiguos del mundo y su orden ha estado en la Tierra desde tiempos de los dinosaurios.
-  reptile.uromastyx:
-    label: uro
-    summary: Iguana desierta con cola acanalada originaria de África
-    info: El uromastix es una iguana desértica de África del Norte y el Oriente Medio con un característico rabo espinesco que sirva para la defensa.
+    label: tuátara
+    summary: Reptil antiquísimo de Nueva Zelanda
+    info: |
+      El tuátara vive solo en Nueva Zelanda y parece un lagarto, pero pertenece a su propio grupo antiquísimo de reptiles.
+      Sus parientes vivieron en la misma época que los primeros dinosaurios.
+      Puede vivir más de 100 años.
+  reptile.skink:
+    label: eslizón
+    summary: Lagarto liso y brillante de patas cortas
+    info: |
+      Los eslizones son lagartos con escamas lisas y brillantes y patas cortas.
+      El eslizón de lengua azul espanta a sus enemigos mostrando su lengua azul brillante.
+      Muchos eslizones pueden soltar la cola para escapar.
+  reptile.anole:
+    label: anolis
+    summary: Lagartija verde pequeña que cambia de color
+    info: |
+      El anolis verde vive en el sureste de Estados Unidos.
+      Puede cambiar de verde a café, pero no es un camaleón de verdad.
+      El macho presume un pliegue de piel rosado debajo de la garganta.
+  reptile.komodo_dragon:
+    label: dragón de Komodo
+    summary: El lagarto más grande del mundo
+    info: |
+      El dragón de Komodo es el lagarto más grande del mundo y puede medir hasta 3 metros de largo.
+      Vive solamente en unas pocas islas de Indonesia.
+      Su mordida es venenosa, y puede comerse una comida enorme de una sola vez.
+  reptile.caiman:
+    label: caimán
+    summary: Reptil pequeño de Sudamérica parecido al cocodrilo
+    info: |
+      El caimán de anteojos vive en ríos y pantanos de Centroamérica y Sudamérica.
+      Entre los ojos tiene una cresta de hueso que parece el puente de unos anteojos.
+      Es más pequeño que la mayoría de los cocodrilos: normalmente mide unos 2 metros.
+  reptile.gharial:
+    label: gavial
+    summary: Reptil parecido al cocodrilo con hocico largo y delgado
+    info: |
+      El gavial vive en los ríos de la India y Nepal.
+      Su hocico largo y delgado está lleno de dientes afilados, perfectos para atrapar peces.
+      El macho tiene un bulto redondo en la punta del hocico.
+  reptile.horned_lizard:
+    label: lagarto cornudo
+    summary: Lagarto plano y espinoso del desierto
+    info: |
+      El lagarto cornudo de Texas es plano y espinoso y vive en lugares secos de Estados Unidos y México.
+      Come sobre todo hormigas.
+      Cuando está en gran peligro, puede lanzar chorros de sangre por los ojos.
+  reptile.gila_monster:
+    label: monstruo de Gila
+    summary: Lagarto venenoso de piel como cuentas
+    info: |
+      El monstruo de Gila vive en los desiertos del suroeste de Estados Unidos y de México.
+      Es uno de los pocos lagartos venenosos del mundo.
+      Guarda grasa en su cola gruesa y puede hacer solo unas pocas comidas grandes al año.
+  reptile.rattlesnake:
+    label: serpiente de cascabel
+    summary: Serpiente venenosa con un cascabel en la cola
+    info: |
+      La serpiente de cascabel sacude el cascabel de la punta de su cola para avisar: «¡No te acerques!».
+      El cascabel está hecho de anillos sueltos, y cada vez que la serpiente muda de piel se le agrega un anillo nuevo.
+      Unas fosetas en la cara perciben el calor de los animales, incluso en la oscuridad.
   reptile.viper:
     label: víbora
-    summary: Serpiente venenosa con cabeza triangular y cuerpo enrollado
-    info: '{"info":"La víbora común es la única serpiente venenosa que ocurre naturalmente en la República Checa\. Se reconoce por el patrón ondulado en su espalda y sus colas afiladas\/\'
-  reptile.wall_lizard:
-    label: lagartija muro
-    summary: Lagarto rápido y pequeño comúnmente encontrado en piedras cálidas.
-    info: La lagartija muro es una pequeña reptil originaria del sur de Europa y el noroeste de África que en la República Checa vive como especie introducida sobre rocas calientes y paredes. Es rápida e hábil para escapar cuando está amenazada al desprender su cola.
+    summary: Serpiente venenosa con dibujo en zigzag
+    info: |
+      La víbora europea es la única serpiente venenosa en muchas partes de Europa.
+      Tiene una franja oscura en zigzag a lo largo de la espalda.
+      Estas víboras no ponen huevos: dan a luz crías vivas.
+  reptile.tree_frog:
+    label: rana arborícola
+    summary: Rana verde brillante que trepa a los árboles
+    info: |
+      La rana arborícola de ojos rojos vive en las selvas de Centroamérica.
+      De día duerme sobre una hoja con los ojos cerrados y sus colores brillantes escondidos.
+      Si algo la molesta, abre de golpe sus grandes ojos rojos para asustar al enemigo.
+  reptile.poison_dart_frog:
+    label: rana punta de flecha
+    summary: Rana diminuta, de colores brillantes y venenosa
+    info: |
+      Las ranas punta de flecha son ranitas diminutas de las selvas de Centroamérica y Sudamérica.
+      Sus colores brillantes avisan: «¡Soy venenosa!».
+      Algunas personas de Sudamérica ponen su veneno en la punta de los dardos de sus cerbatanas.
+  reptile.axolotl:
+    label: ajolote
+    summary: Salamandra con branquias plumosas
+    info: |
+      El ajolote es un anfibio que conserva sus branquias plumosas y vive en el agua toda la vida.
+      En libertad vive solo en unos pocos lagos y canales cerca de la Ciudad de México.
+      Es famoso porque le vuelven a crecer las partes del cuerpo que pierde.
+  reptile.newt:
+    label: tritón
+    summary: Anfibio pequeño de cola plana
+    info: |
+      El tritón crestado vive en los estanques en primavera y en tierra el resto del año.
+      En primavera, al macho le crece una cresta alta y dentada a lo largo de la espalda.
+      Su panza es anaranjada brillante con manchas negras.
+  reptile.toad:
+    label: sapo
+    summary: Anfibio de piel seca y verrugosa
+    info: |
+      El sapo común tiene la piel seca y llena de verrugas, y camina más de lo que salta.
+      Cada primavera, los sapos regresan al estanque donde nacieron para poner sus huevos.
+      Unas glándulas en su cabeza producen un líquido de sabor horrible que lo protege de sus enemigos.
+  reptile.sea_snake:
+    label: serpiente marina
+    summary: Serpiente venenosa que vive en el mar
+    info: |
+      Las serpientes marinas viven en mares cálidos y nadan con su cola plana, que tiene forma de remo.
+      Respiran aire, así que tienen que subir a la superficie.
+      Casi todas tienen un veneno fuerte, pero son tímidas y rara vez muerden a las personas.
+  reptile.king_snake:
+    label: serpiente rey
+    summary: Serpiente que come otras serpientes
+    info: |
+      La serpiente rey de California es negra o café con franjas blancas o amarillas.
+      No es venenosa: aprieta a sus presas.
+      Come otras serpientes, incluso serpientes de cascabel, porque su veneno no le hace daño.
+  reptile.mamba:
+    label: mamba
+    summary: Serpiente africana rápida y muy venenosa
+    info: |
+      La mamba negra vive en África y es una de las serpientes más rápidas del mundo.
+      Se llama así por el color de su boca por dentro, que es negro.
+      Es muy venenosa, pero normalmente prefiere escapar que pelear.
+  reptile.anaconda:
+    label: anaconda
+    summary: La serpiente más pesada del mundo
+    info: |
+      La anaconda verde es la serpiente más pesada del mundo.
+      Vive en los pantanos y los ríos de Sudamérica.
+      Pasa mucho tiempo en el agua, con solo los ojos y las fosas nasales fuera de la superficie.
+  reptile.glass_lizard:
+    label: lagarto de cristal
+    summary: Lagarto sin patas que parece una serpiente
+    info: |
+      El lagarto de cristal no tiene patas y parece una serpiente, pero es un lagarto.
+      A diferencia de las serpientes, tiene párpados y orificios en los oídos.
+      Su cola se rompe con muchísima facilidad, como el cristal, y de ahí viene su nombre.
+  reptile.frilled_lizard:
+    label: lagarto de gorguera
+    summary: Lagarto que abre un gran collar alrededor del cuello
+    info: |
+      El lagarto de gorguera pasa casi todo el tiempo en los árboles del norte de Australia y de Nueva Guinea.
+      Su collar normalmente está doblado y pegado al cuerpo, como una capa.
+      Cuando lo abre bien y sisea, parece mucho más grande de lo que en realidad es.
+  reptile.basilisk:
+    label: basilisco
+    summary: Lagarto que puede correr sobre el agua
+    info: |
+      El basilisco verde es un lagarto verde brillante de las selvas de Centroamérica.
+      Corre tan rápido en dos patas que puede cruzar a toda velocidad sobre la superficie del agua.
+      Sus dedos largos, con flecos de piel, le ayudan a no hundirse.
+  reptile.uromastyx:
+    label: lagarto de cola espinosa
+    summary: Lagarto del desierto con cola espinosa
+    info: |
+      Los lagartos de cola espinosa viven en desiertos calurosos y rocosos del norte de África y de Oriente Medio.
+      Para defenderse, sacuden su cola gruesa y espinosa como si fuera un garrote.
+      Comen plantas y sacan casi toda el agua que necesitan de su comida.
+  reptile.agama:
+    label: agama
+    summary: Lagarto colorido que vive en las rocas
+    info: |
+      El macho del agama de cabeza roja tiene la cabeza de un rojo anaranjado brillante y el cuerpo azul.
+      Vive en las rocas de África y mueve la cabeza de arriba abajo para presumir.
+      Cuando tiene frío o se asusta, sus colores brillantes se apagan hasta quedar cafés.
+  reptile.mud_turtle:
+    label: tortuga de lodo
+    summary: Tortuga pequeña de estanques y pantanos
+    info: |
+      Las tortugas de lodo son tortugas pequeñas que viven en estanques, pantanos y arroyos lentos de América del Norte y Centroamérica.
+      Caminan por el fondo lodoso más de lo que nadan.
+      Cuando hace seco o frío, se entierran en el lodo y duermen.
+  reptile.box_turtle:
+    label: tortuga de caja
+    summary: Tortuga que se encierra en su caparazón
+    info: |
+      La tortuga de caja del este vive en los bosques del este de Estados Unidos.
+      La parte de abajo de su caparazón tiene una bisagra, así que puede cerrarse por completo, como una caja.
+      Come gusanos, insectos, hongos y moras.
+  reptile.snapping_turtle:
+    label: tortuga mordedora
+    summary: Tortuga grande de mandíbulas poderosas
+    info: |
+      La tortuga mordedora vive en estanques y ríos de América del Norte.
+      Tiene mandíbulas fuertes con un pico afilado, y si la molestan, muerde rapidísimo.
+      No puede meterse por completo en su caparazón, así que se defiende mordiendo.
+  reptile.matamata:
+    label: matamata
+    summary: Tortuga de río muy rara que parece hojas secas
+    info: |
+      La matamata vive en ríos lentos y pantanos de Sudamérica.
+      Su cabeza plana y su caparazón lleno de bultos parecen hojas secas y corteza, así que los peces no la notan.
+      Cuando un pez se acerca, abre mucho la boca y lo succiona.
   reptile.worm_lizard:
-    label: amfibión
-    summary: Reptil acelular subterráneo similar al gusano.
-    info: Los amfisbenios son lagartos sin patas poco estudiados de la familia Amphisbaenia que habitan en África y América tropical. A simple vista parecen gusanos grandes con piel segmentada y ojos reducidos. Pasan toda su vida bajo tierra alimentándose principalmente de hormigas y termitas.
+    label: culebrilla ciega
+    summary: Reptil sin patas que excava como un gusano
+    info: |
+      Las culebrillas ciegas son reptiles que viven bajo tierra y parecen lombrices grandes.
+      Su piel forma anillos, y sus ojos están escondidos debajo de la piel.
+      Pueden avanzar y retroceder por sus túneles igual de bien.
+  reptile.mudskipper:
+    label: saltarín del fango
+    summary: Pez que camina sobre el lodo
+    info: |
+      El saltarín del fango es un pez que pasa mucho tiempo fuera del agua, en las orillas lodosas.
+      Camina con sus fuertes aletas de adelante y también puede saltar.
+      Respira a través de su piel mojada y guarda agua en las branquias, por eso puede quedarse en tierra.
+  reptile.leatherback_turtle:
+    label: tortuga laúd
+    summary: La tortuga más grande del mundo
+    info: |
+      La tortuga laúd es la tortuga más grande del mundo y puede pesar más de media tonelada.
+      Su caparazón no es duro, sino que está cubierto de una piel gruesa, como de cuero.
+      Come sobre todo medusas y cruza océanos enteros nadando.
+  reptile.hawksbill_turtle:
+    label: tortuga carey
+    summary: Tortuga marina con pico como de ave
+    info: |
+      La tortuga carey vive en los arrecifes de coral de los mares cálidos.
+      Su boca puntiaguda parece el pico de un ave y alcanza las grietas del coral.
+      Come sobre todo esponjas de mar y está en gran peligro de extinción.
+  reptile.caecilian:
+    label: cecilia
+    summary: Anfibio sin patas que parece un gusano
+    info: |
+      Las cecilias son anfibios sin patas que parecen lombrices grandes.
+      La mayoría excavan en la tierra húmeda de los países tropicales.
+      Sus ojos son diminutos o están cubiertos de piel, y encuentran comida con unos tentaculitos que tienen en la cabeza.
+  reptile.flying_dragon:
+    label: dragón volador
+    summary: Lagartija pequeña que planea entre los árboles
+    info: |
+      El dragón volador es una lagartija pequeña del sudeste asiático.
+      Abre unos pliegues de piel como alas, sostenidos por sus costillas largas, y planea de árbol en árbol.
+      En realidad no puede volar, pero puede planear distancias largas.
+  reptile.thorny_devil:
+    label: diablo espinoso
+    summary: Lagarto espinoso del desierto australiano
+    info: |
+      El diablo espinoso vive en los desiertos de Australia y está cubierto de púas.
+      Puede beber con solo pararse en arena mojada: unos surcos diminutos en su piel llevan el agua hasta su boca.
+      Come hormigas, miles de ellas en una sola comida.
+  reptile.wall_lizard:
+    label: lagartija de muro
+    summary: Lagartija delgada que toma el sol en los muros de piedra
+    info: |
+      La lagartija de muro vive en gran parte de Europa, en rocas, muros viejos y canteras.
+      Le encanta asolearse y se mete rapidísimo en una grieta cuando hay peligro.
+      Si algo la agarra, puede soltar la cola, y le crece una nueva.

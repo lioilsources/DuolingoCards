@@ -1,211 +1,354 @@
 lang: tr
 pivot: false
-title: Ekonomik Hayvanlar
+title: Çiftlik Hayvanları
 cards:
-  farm.alpaca:
-    label: alpaka
-    summary: İnce yünü için beslenen lamanın küçük soyunu temsil eder.
-    info: Lama'nın küçük bir türü olan Alpaca, yüksek dağlık bölgelerde yetiştirilir. Lifleri dünyadaki en yumuşak doğal liflerden birisidir; sıcak tutar, hipoteylijeniktir ve kürdan daha yumuşaktır.
-  farm.barn_cat:
-    label: eve oturan kedi
-    summary: Tarım amacına yönelik olarak faresini temin etmek için yetiştirilen eve oturan kedi.
-    info: Eve oturmuş bir kedidir ve tarımsal ortamda fareleri ile tilkiyi avlar. Hayvan yemi ve buğday gibi tahıl depolarını kemiricilerden korurlar. Genellikle ev içlerinde yaşayan kedilere göre insanlara daha az sosyalleşmiştir.
-  farm.beehive:
-    label: Bal Arılığı
-    summary: Ahşaptan yapılan bu yapı, medoнос arısına sunulan yapay evdir.
-    info: Bir kovanın tipik olarak 50 bin ila 80 binden fazla bal arısı içerdiği ahşap bir yapının içinde yaşayan ve doğal ağacın boşluğunu yerine geçen bu yapılar yabanıl arıların yaşam alanını değiştiriyor.
-  farm.boar:
-    label: erkek
-    summary: Yabanî ya da evcilleştirilmiş geyik.
-    info: Erkek bir evcil veya yabanıl geyiği olarak yetiştirilen ve sterilize edilmemiş erkektir. Tarım alanlarında üremen için kullanılır; spermi yapay tohumlama amacıyla değerlendirilir. Yabani erkek geyikler güçlü dişleri vardır ve saldırıya karşı savunma yeteneğine sahiptir. Gastronomide eti değerli kabul eden av hayvanıdır.
-  farm.calf:
-    label: tel
-    summary: Büyük baş gülgeninin bebeği.
-    info: Telle süt veren bir boğa ile doğurduğu bebek hayvanıdır ve doğumdan itibaren ya emzirilmesi sona erene kadar veya yaşının en fazla bir yıl olmasına kadardır. Yeni doğan telin annesiyle güçlü bağları vardır çünkü anneye olan refleksif bağlılığı iyidir. Süt üretimi için yetiştirilen telloar kısa sürede ana babasından ayrılır. Telat eti birçok Avrupa mutfağında değerli bir yemektir.
-  farm.carp:
-    label: Balık
-    summary: Bol miktarda tatlı su alanlarında yetişen bir denizaltı çeşididir.
-    info: Orta Avrupa'daki orta çağda özellikle Çek Cumhuriyeti'nde yetiştirilen kaplan balığıdır. Tüm yemeği seven bu tür hızlı büyümekte olup kilosu 30'un üstüne çıkabilmektedir.
-  farm.chicken:
-    label: horoz
-    summary: Yumurta veren tarımsal bir kuş.
-    info: Ev horuzu dünyadaki en yaygın kümes hayvanıdır. Yumurtalarını verir ve eti için yetiştirilir; 25 milyarın üzerinde birey bulunmaktadır.
   farm.cow:
     label: inek
-    summary: Süt veren büyük tarımsal bir hayvan.
-    info: İnekler süt ve et üretimi için çiftliklerde beslenir. Dünya genelinde en önemli besin kaynaklarından biridir; bir inek günde yaklaşık olarak 20–30 litre süt verebilir.
-  farm.deer:
-    label: farmda yetişen geyik
-    summary: Et üretimine yönelik çiftlikte beslenen geyik ya da daman.
-    info: Çek Cumhuriyetinde dağ ve çalı geyikleri hayvan çiftliklerinde et üretimi için yetiştirilmekte olup bu türden elde edilen kırmızı et sağlıklı bir seçenek olarak değerlendiriliyor.
-  farm.donkey:
-    label: Eşek
-    summary: Güvenilir yürüyüşlü kulaklı çalışkan hayvan.
-    info: Ev eşeği Afrika'dan evcilleştirilmiş bir yabani eşek türdür ve yüzyıllardır iş hayvanı olarak kullanılmaktadır. Dayanıklı, güvenilir ve ağır yük taşımada yeteneklidir.
-  farm.duck:
-    label: ördek
-    summary: Yaprak burunlu su kuşu, tarlalarda beslenir.
-    info: Ördek et ve yumurta üretimi için yetiştirilen bir kuştur. Parmakları arasındaki yüzen zarlar sayesinde iyi yüzer ve karakteristik bir ses çıkarır.
-  farm.emu:
-    label: Emü Tarımı
-    summary: Avustralyada emülerin yağı, eti ve derisinden yararlanmak amacıyla yetiştirilmeleridir.
-    info: Australya'da emü, etleri için ve yağları ile cilt bakımında kullanılan derisi için çiftliklerde yetiştirilir. Emü yağı anti-inflamatuar özelliklere sahiptir ve geleneksel ve çağdaş tıpta kullanılır. Emü tarımının Avrupa'ya da yayılması bekleniyor.
-  farm.farm_shrimp:
-    label: farm kenevirgaları
-    summary: Denizin kenarındaki havuzlarda yoğun şekilde yetiştirilen deniz kenevirgasıdır.
-    info: Beyaz Pasifik Kenevirgasi kümeslerde dünyada en çok yetiştirilen kabuklu deniz hayvanıdır. Özellikle Güneydoğu Asya ve Latin Amerikasında bu tarım yapılır. Yoğun kenevirgası养殖ı mangle çalılıklarına zarar verdiği için tartışmalı bir konudur.
-  farm.foal:
-    label: fohsa
-    summary: Yeni doğmuş bir ata denk gelen ifadeyi belirtmektedir.
-    info: Fohsa bir yaşından küçük atın yavrusu demektir. Fohlalar doğduktan birkaç saat sonra ayakta durmaya başlar ve emmeye devam ederler. Vücuduna göre oldukça uzun bacakları vardır ama bu zamanla kısalır. Genellikle eğlenceli ve meraklıdır fakat eğitimleri iki ila üç yaşında başlatılır.
-  farm.freshwater_crayfish:
-    label: saçaklı deniz kabuklu
-    summary: Yem olarak beslenilen tatlısu kabuklusudur.
-    info: Akdeniz sazanı Çek Cumhuriyetinde geçmişte yaygındı ancak bir salgın hastalığından dolayı neredeyse yok olmuştu ayrıca su kirliliği de bu durumu etkilemiştir. Bugün özel yetiştiricilik merkezlerinde yetişir hale gelmiştir.
-  farm.garden_snail:
-    label: balkon kabuğu
-    summary: '''Escargot'' adıyla fransız mutfağında tüketilen tüketime uygun büyük karada yaşayan bir hayvan.'
-    info: Balkon kabuğu (garden helix), Avrupa'nın en büyük karasal yengecini temsil eder. Fransız mutfağında 'escargot' olarak bilinen bir delicilik ürünüdür. Kış mevsiminde örtülecek şekilde deniz kabuğunun içine gider; bu durum hibernasyona yol açar.
-  farm.goat:
-    label: keçi
-    summary: Lezzetli süt veren, boynuzlu tarım hayvanı.
-    info: Yerel keçiler süt, et ve yünü için yetiştirilir. Kurak bölgeler dahil olmak üzere çeşitli bitki örtülerine adapte olabilirler.
-  farm.goat_dairy:
-    label: Süt veren koç
-    summary: Peynir yapımı amacıyla yetiştirilen ve yoğurt üretimi ile ilişkilendirilebilecek şekilde değerlendirildiği bilinen bir hayvan.
-    info: Evde beslenen keçilerin tırmığı bin yıldan fazla süredir evcilleştiriliyor ve en yaygın tarım hayvanlarından biri oluyorlar. Kuzu sütü vitamin açısından çok zengindir ve sığır sütünden daha kolay sindirimlidir; bu yüzden laktoz toleranssızlığı olan insanlara uygundurlar. Taze peynire benzer Chevres veya Fetalar gibi meşhur peynirlere kadar birçok ürün elde edilirken, halloumis de içeride yer alabilirler. Ayrıca dayanıklı oldukları için dağlık arazilerde otlayabilmektedir.
-  farm.goose:
-    label: evcil hüh
-    summary: Et, tüyü ve süzgeçleri için yetiştirilen büyük bir kuş türüdür.
-    info: Domestike hüsne binlerce yıl önce yabanıl hüsnelere dayanmaktadır ve evcilleştirilen hayvanlardan biridir; Roma'daki Capitol Hükümdarları'nın kapısını korumak için kullanılırdılar. Evcil hüsne eti, yumurtaları ile beraber değerlidir ayrıca karaciğeri de prestijli olarak kabul edilmektedir.
-  farm.guinea_fowl:
-    label: papagan
-    summary: Yılanlardan korunmak için yetiştirilen Afrikalı papaga
-    info: Afrika'da çöl bozkırı gibi alanlarda yabanıl olarak yaşayan helmetli papağandaki bir kuş türüdür. Tarım arazilerinde doğal gözetleyici olarak değerlidir çünkü sığırların yakınında olur ve gürültülü sesleri ile yılanları ya da yabancı insanlar tarafından fark edilebilmesini sağlayabilirler. Gri renkte beyaza dalmış tüylere sahiptir ayrıca kırmızılı mavi tonlarında baş kısmı vardır.
-  farm.guinea_pig_farm:
-    label: Guinea Pig
-    summary: Latince Amerika'da beslenen veya bir hayvan olarak tutulan guinea.
-    info: Domestic guineafrogunuz Andorlardan gelir ve İnkalar tarafından binlerce yıl önce et kaynağı olarak evcilştirilmiştir.
-  farm.highland_cattle:
-    label: İrlik İngilizeyi Boğu
-    summary: Kahverengimsi uzun tüylü ve büyük boynuzlu İrlik İngilterek boğıları.
-    info: Scottish Highlands Irlande'nin çayırlı ve soğuk iklimine uyum sağlamış eski bir boğa ırkıdır.
-  farm.horse:
-    label: at
-    summary: At, hem yolculuk hem de iş için kullanılan güçlü bir tarım hayvanıdır.
-    info: Binlerce yıldır ulaşım, tarım ve savaşta vazgeçilmez olan evcil at, günümüzde spor ve eğlence amacıyla da yetiştirilmektedir.
-  farm.lamb:
-    label: kuz
-    summary: Bir yaşında olana dek genç bir keçi; baharı ve macera ruhunun belirtisi.
-    info: Kuzu bir yaşına kadar olan küçük bir keçidir ve genellikle ilk günlerinden itibaren otlarla beslenmeye başlar. Hristiyanlık'ta beraberlik simgesini temsil ederken aynı zamanda İsa'nın Tanrısal Koyunu olarak sembolizasyonu da vardır.
-  farm.llama:
-    label: lame
-    summary: Yünlüsü için yetiştirilen bir alpağa türü.
-    info: Alpaka adlı bu hayvanı İnkalar bin beş yüz yıldan fazladır evcilştiriyorlar ve And Dağları'nda ana yük taşıma memeli olarak kullanılıyorlardı. Alpakalara bedensel kilosunun yüzde otuzunu taşımak yetebiliyor. Yünleri ısıtıcı özelliklerinden dolayı değerli oluyor.
-  farm.mule:
-    label: mezek
-    summary: At ve eşekten elde edilen sterilden güçlü ve dayanklı bir hayvan.
-    info: Hybrid bir atın dişisi ve eşeği ile meydan okuyan adı mezektir; bu iki canlının tersi yönündeki hibritine ise 'mule' denmektedir.
-  farm.mussel:
-    label: slava
-    summary: Deniz tuzlu sularda halatlara tutturularak beslenen yemeli iki kanatlı deniz kabuklusudur.
-    info: Yemeğin bir parçası olan slavka Avrupa'nın Atlantik sahilleri boyunca çiftliklerde yaygın olarak yetiştirilir. Gelgit suyunda halatlar veya halkalar üzerinde yetiştirilmektedir.
-  farm.ostrich:
-    label: et, tüy ve deri üretimi yapan emül
-    summary: Eti, tüyü ve derisinden dolayı beslenmesi amaçlanan emü.
-    info: Emü emekli kuşun en hızlı iki bacaklıdır ve etiyle birlikte tüyleri ile derisi için çiftliklerde yetiştirilir.
-  farm.ox:
-    label: ox
-    summary: Emeksiz sığır geçmişte en önemli tarım çekme hayvanıydı.
-    info: |-
-      Ox, iş yapmak için evcilendirilmiş domesticus bovine'ın emektirici erkektir.
-      Yüzyıllar boyunca dünyanın çoğu yerinde tarımın temel çekme hayvanıdır.
-      Gücünün yanında itaatkar doğası sayesinde ilk dönemlerde atlar kadar çok arazi sürmeye yaramıştır.
-      Modern tarımımda traktörler tarafından değiştirilmiştir fakat gelişmemiş ülkelerde hâlâ kullanılmaya devam edilmektedir.
-  farm.oyster:
-    label: çift kapaklı karides
-    summary: Denizin kenarındaki sularda ipler veya ağlar üzerinde çift kabuğu bir yaratık.
-    info: Çift kabuklu deniz hayvanı olan midye sahil sularında ip ya da kafeslerde yetiştirilir ve olgunlaşması yaklaşık olarak üç ila beş yıl sürer. Midyeler suyu süzerken aynı zamanda okyanusların temizlenmesine yardımcı olurlar.
-  farm.peacock:
-    label: evcilleştirilmiş pağak
-    summary: Pağak erkeği bahçe veya tarım arazilerinde estetik amaçlı yetiştirilen kuştur.
-    info: Mavi pağak Hindistan'dan köken alır ve bin yıldan fazla süredir dekoreatif bir kuş olarak evcil tutulur. Erkek bireyleri (pağıt), dişi bireyi çekmek için yaklaşık yüzden fazla gülüşmeli tüyü açarak etrafa yaydıkları muazzam bir önlük oluştururlar. Pağaçın sesi oldukça yüksek ve keskin olup uzun mesafe taşınabilir.
-  farm.pheasant:
-    label: farm bağırsı
-    summary: Av için çiftliklerde beslenen ve serbest kalacak şekilde dışarıya salınan bu kuşun eti tatlandırıcıdır.
-    info: Çiftliklerde yetiştirilen ve av amaçlı doğaya bırakılan orta büyüklükte bir kuş türüdür.
+    summary: Süt veren büyük çiftlik hayvanı
+    info: |
+      Siyah beyaz Holstein, dünyanın en yaygın süt ineğidir.
+      İnek otu yer, sonra ağzına geri getirip yeniden çiğner; buna geviş getirmek denir.
+      Sütünden tereyağı, peynir ve yoğurt yapılır.
   farm.pig:
-    label: pıras
-    summary: Yumuşak burunlu pembe bir evcil hayvanıdır.
-    info: Pırasa zeki bir tarım hayvanıdır ve et üretimi için beslenir. Tükenmez yemektedir ve karmaşık görevleri hatırlayabilir.
-  farm.pigeon_farm:
-    label: evcil güvercin
-    summary: Et veya yarışımla uçuşmak amacıyla evcil tutulan güvercidir.
-    info: Evde beslenen taş güvercinidir ve onlarla yüzlerce ırk geliştirilmiştir. Squab yani genç bir güvercinden elde edilen et birçok kültürde değerli bir tatlı olarak kabul görmektedir. Yarışma amaçlı güvercirin hızları için yetiştirilmektedir; rekorlu bireyleri saatte 150 kilometreden fazlasını uçabilir hale gelmektedir.
-  farm.piglet:
-    label: sele
-    summary: Sığırlardan yeni doğmuş bebek hayvanlardır.
-    info: Sele evcilik sığırın ilk haftalarında yaşarlar ve çok küçük doğurları hızlı büyürler. Dişiler genellikle bir doğumda on ila iki buçuk arası yavrular verir.
-  farm.pony:
-    label: At
-    summary: Çocukların binmesinde kullanılan kısa boylu tam kanlı at türüdür.
-    info: Poni küçük bir ata yavrusu olup genellikle omuz yüksekliği olarak en fazla 14,2 el uzunluğunu geçmez ve bu yaklaşık 147 santimetre eder.
-  farm.quail:
-    label: japonyalı ceviz kuşu
-    summary: Yumurta ve et üretimine yönelik tarım amaçlı küçük boyutlu bir kuştur.
-    info: Japon ceviz kuşu evcilleştirilmiş bir kuş türüdür ve yumurta ile et üretimi için yoğun şekilde yetiştirilir. Dişi bireyler neredeyse her gün yumurtlar; bu yumurtalar birçok mutfağın delicatessenıdır. Ceviz kuşları hızlıca olgunlaşır ve altı hafta içinde yumurtlamaya başlayabilirler.
-  farm.rabbit:
-    label: tavşan
-    summary: Et için yetiştirilen ya da peliste kullanılan veya dost canlısı olarak tutulan evcilleştirilmiştir.
-    info: Avrupa kavuniğinden Orta Çağ'dan beri beslenen yabanıl tavşanlardandır. Farklı boyutlarla, renkle ve tüy tiplerindeki 50'ye yakın tanınmış ıslah edilmiş soya sahiptirler. Dişi bir dişimane olarak adlandırılır; bu hayvanların doğumu yılda birkaç kez olmak üzere dört ila on arasında bebek verebilmesine olanak sağlar.
-  farm.ram:
-    label: tekerlekcikoyunu
-    summary: Koyuna壮大な螺旋状の角を持つ成体オス。
-    info: Tekerlekçi koyun erkeği evcil bir hayvan türüdür ve büyük boyutta vidalı boynuzları vardır; dişilerin ise küçük ya da hiç boynuzu olmazlar.
-  farm.rooster:
-    label: tavuk
-    summary: Ev yapımı tavuka sahip olmak; Aurora ismini kullanarak sabaha haber verebilmesi.
-    info: '{"hint":"erkek yetişkin tavuk ile renkli bir kamış ve kırlangıç (gallus gallus domestik)","info":"Erkeği evcil piliğin erkesidir ve rengarenk tüyleriyle tanınır, yarasa ve sivrisinekten kaynaklanan timsah dişlerinin olduğu yerdeki çatlaklar nedeniyle de biliniyor\r\nTavuğu gölgelendirmenin amacı topraktaki böcekleri öldürmek için yapılan tarım işlevsel yöntemdir\r\nÇeşitlilikte bulunan bu bitkiyi Çince''deki on iki hayvandan birisi olarak kabul ediyoruz\r\nEski Yunanlıların asklepion''a sunulan kurbanları arasında yeni doğuş sembolü olan bu kuşun varlığı da mevcuttur","label":"tavuk","summary":"Domesticum pilici masculus; aurora adını vererek güneş doğumunu duyuran."}'
-  farm.salmon:
-    label: sazan
-    summary: Denizin derinde yaşayan bu balıklara yumurtlama için derenlere gelmektedir.
-    info: Atlantik sazanı bir anyodromatik balık olup denizde yetişir ancak üremeye döngüsel olarak doğdukları nehirlere geri dönerler. Anayla olan bağlarını manyetik alanlar ile algılama becerisine sahiptirler. Norveç'te ve İskoçya'da yetiştirilen Atlanti sazaların kültürü su ürünleri üretiminin en büyük sektörlerinden biridir.
+    label: domuz
+    summary: Kıvrık kuyruklu, pembe çiftlik hayvanı
+    info: |
+      Domuzlar neredeyse hiç terlemez, bu yüzden serinlemek için çamurda yuvarlanır.
+      Koku alma duyuları çok güçlüdür ve yassı burunlarıyla toprağı eşelerler.
+      Domuzlar zekidir ve kendi adlarını öğrenebilir.
   farm.sheep:
     label: koyun
-    summary: Şapka veren ve süt veren tıknazlı hayvan.
-    info: Koyunlar yün, süt ve et için yetiştirilirler. Sürü içinde yaşarlar ve tarihte evcilleştirilen ilk hayvanlardan biridir.
+    summary: Yünlü çiftlik hayvanı
+    info: |
+      Koyunlar yünü, sütü ve eti için beslenir.
+      Yünleri hiç durmadan uzar, bu yüzden yılda bir kez, genellikle ilkbaharda kırkılır.
+      Koyunlar kendilerini en çok bir arada güvende hisseder, bu yüzden sürüde birbirlerine sokulurlar.
+  farm.chicken:
+    label: tavuk
+    summary: Yumurta yumurtlayan çiftlik kuşu
+    info: |
+      Tavuk, bu kuşun dişisidir; iyi bir tavuk neredeyse her gün bir yumurta yumurtlar.
+      Tavuklar, Güneydoğu Asya'da yaşayan yabani bir kuş olan kırmızı orman tavuğundan gelir.
+      Tavuklar toprağı eşeler; tohum, solucan ve böcek toplar.
+  farm.goat:
+    label: keçi
+    summary: Boynuzlu ve sakallı çiftlik hayvanı
+    info: |
+      Keçiler çok iyi tırmanır ve dik, dar kayaların üstünde durabilir.
+      Meraklıdırlar ve ağaç kabuğu, yaprak dâhil neredeyse her şeyi kemirirler.
+      Gözlerindeki siyah göz bebekleri yuvarlak değil, dikdörtgen biçimindedir.
+  farm.horse:
+    label: at
+    summary: Binmek için büyük, güçlü hayvan
+    info: |
+      İnsanlar binlerce yıldır atlara biniyor ve onları işlerde kullanıyor.
+      Atlar ot ve kuru ot yer, ayakta dururken de kestirebilirler.
+      Atın gözleri başının iki yanındadır, bu yüzden neredeyse çepeçevre görebilir.
+  farm.donkey:
+    label: eşek
+    summary: Uzun kulaklı, çalışkan hayvan
+    info: |
+      Eşekler güçlüdür ve ayakları sağlam basar, bu yüzden dik, kayalık yollarda yük taşıyabilirler.
+      Uzun kulakları iyi duymalarına ve serin kalmalarına yardım eder.
+      Eşeğin yüksek sesli bağırışına anırma denir: "aaa-iii".
+  farm.duck:
+    label: ördek
+    summary: Paytak paytak yürüyen ve yüzen çiftlik kuşu
+    info: |
+      Pekin ördeği gibi beyaz çiftlik ördekleri yabani yeşilbaştan gelir.
+      Tüyleri su geçirmez, perdeli ayakları da kürek çekmek için yapılmıştır.
+      Ördekler paytak yürür, çünkü bacakları gövdelerinin çok arkasındadır.
+  farm.turkey:
+    label: hindi
+    summary: Glu glu diye ses çıkaran büyük çiftlik kuşu
+    info: |
+      Erkek hindi dişileri etkilemek için kuyruğunu yelpaze gibi açar ve glu glu diye öter.
+      Hindiler Kuzey Amerika'dan gelir.
+      ABD'de birçok aile Şükran Günü'nde hindi yer.
+  farm.rabbit:
+    label: tavşan
+    summary: Uzun kulaklı, tüylü hayvan
+    info: |
+      Çiftlikte ve evde beslenen tavşanlar yabani Avrupa tavşanından gelir.
+      Ön dişleri hiç durmadan uzar, bu yüzden kemirecek bol kuru ota ihtiyaçları vardır.
+      Kulakları aşağı sarkan tavşanlara lop tavşanı denir.
+  farm.rooster:
+    label: horoz
+    summary: Öten erkek tavuk
+    info: |
+      Horoz, tavuğun erkeğidir.
+      Burasının kendi yeri olduğunu diğerlerine bildirmek için, çoğu zaman şafakta, yüksek sesle öter.
+      Başında büyük, kırmızı bir ibik, kuyruğunda uzun, parlak tüyler vardır.
+  farm.goose:
+    label: kaz
+    summary: Yüksek sesle bağıran büyük, beyaz çiftlik kuşu
+    info: |
+      Çiftlik kazları yabani boz kazdan gelir.
+      İyi bekçidirler, çünkü bir yabancı gelince yüksek sesle bağırır ve tıslarlar.
+      Yumuşak kuş tüyleri yorgan ve yastık doldurmakta kullanılır.
+  farm.guinea_fowl:
+    label: beç tavuğu
+    summary: Afrika'dan gelen benekli çiftlik kuşu
+    info: |
+      Beç tavukları Afrika'dan gelir; gri tüyleri beyaz beneklerle kaplıdır.
+      Gürültücüdürler ve bir tehlike fark edince yüksek sesle bağırırlar.
+      Çiftçiler onları sever, çünkü keneleri, böcekleri ve başka zararlıları yerler.
+  farm.quail:
+    label: bıldırcın
+    summary: Minicik yumurtaları olan küçük çiftlik kuşu
+    info: |
+      Japon bıldırcınları, yumurtası ve eti için çiftliklerde beslenen küçük kuşlardır.
+      Yumurtaları minicik ve kahverengi beneklerle kaplıdır.
+      Genç bir bıldırcın, daha yaklaşık iki aylıkken yumurtlamaya başlar.
+  farm.llama:
+    label: lama
+    summary: Güney Amerika'dan gelen uzun boyunlu, yünlü hayvan
+    info: |
+      Lamalar Güney Amerika'daki And Dağları'ndan gelir.
+      İnsanlar onları yünü için ve dağ yollarında yük taşımak için besler.
+      Bir lama sinirlendiğinde tükürebilir.
+  farm.alpaca:
+    label: alpaka
+    summary: Lamanın tüylü kuzeni
+    info: |
+      Alpaka lamadan küçüktür ve daha çok yumuşak, sıcak tutan yünü için beslenir.
+      Güney Amerika'daki And Dağları'nın yükseklerinden gelir.
+      Alpakalar sürü hâlinde yaşar ve birbirlerine alçak sesle mırıldanır.
+  farm.yak:
+    label: yak
+    summary: Yüksek dağların uzun tüylü öküzü
+    info: |
+      Yak, Tibet'in ve Himalayalar'ın yüksek, soğuk dağlarında yaşar.
+      Uzun, gür tüyleri onu dondurucu havada sıcak tutar.
+      İnsanlar yakları yük taşımak için kullanır; sütü, eti ve yünü için de besler.
+  farm.ox:
+    label: öküz
+    summary: Saban ve araba çeken güçlü hayvan
+    info: |
+      Öküz, çalışmak için eğitilmiş yetişkin bir erkek sığırdır.
+      Öküzler çoğu zaman tahta bir boyunduruğa birlikte koşulup çift olarak çalışır.
+      Traktörlerden önce çiftliklerdeki ağır işlerin çoğunu öküzler yapardı.
+  farm.mule:
+    label: katır
+    summary: At ile eşeğin melezi
+    info: |
+      Katırın babası eşek, annesi kısraktır.
+      At gibi iri ve güçlüdür, eşek gibi de ayağı sağlam basar.
+      Katırların neredeyse hiç yavrusu olmaz.
+  farm.pony:
+    label: midilli
+    summary: Küçük, gürbüz at
+    info: |
+      Midilli, küçük bir at türüdür.
+      Shetland midillisi İskoçya'nın kuzeyindeki adalardan gelir ve rüzgâra, soğuğa karşı kalın bir postu vardır.
+      Midilliler boylarına göre çok güçlüdür.
+  farm.lamb:
+    label: kuzu
+    summary: Koyun yavrusu
+    info: |
+      Kuzu, koyunun yavrusudur.
+      Doğduktan kısa süre sonra ayağa kalkıp yürüyebilir.
+      Kuzular annelerinin sütünü emer ve birlikte koşup zıplamayı çok sever.
+  farm.piglet:
+    label: domuz yavrusu
+    summary: Domuz yavrusu
+    info: |
+      Bu, bir domuz yavrusudur.
+      Ana domuz bir seferde ondan fazla yavru doğurabilir.
+      Her yavru, annesinin hangi memesinin kendisine ait olduğunu çabucak öğrenir.
+  farm.calf:
+    label: buzağı
+    summary: İnek yavrusu
+    info: |
+      Buzağı, ineğin yavrusudur.
+      Doğduktan sonra yaklaşık bir saat içinde ayağa kalkabilir.
+      Önce yalnızca süt içer, birkaç hafta sonra da ot kemirmeye başlar.
+  farm.foal:
+    label: tay
+    summary: At yavrusu
+    info: |
+      Tay, atın yavrusudur.
+      Doğduktan sonra birkaç saat içinde ayakta durup yürüyebilir.
+      Bacakları o kadar uzundur ki otlara uzanmak için onları iyice açması gerekir.
+  farm.peacock:
+    label: tavus kuşu
+    summary: Kocaman yelpaze gibi kuyruğu olan kuş
+    info: |
+      Tavus kuşları çoğu zaman parklarda ve büyük kır malikânelerinde beslenir.
+      Erkeğin uzun kuyruk tüyleri yazdan sonra dökülür ve her yıl yeniden çıkar.
+      Tavus kuşları geceleri ağaçların yükseklerinde uyur.
+  farm.pheasant:
+    label: sülün
+    summary: Uzun kuyruklu, bakır renkli kuş
+    info: |
+      Birçok sülün çiftliklerde yetiştirilir ve sonra doğaya salınır.
+      Erkeği kırmızı yüzlü, bakır-altın renklidir; dişisi düz kahverengidir.
+      Sülünler zamanlarının çoğunu yerde geçirir ama ürktüklerinde aniden havalanırlar.
+  farm.emu:
+    label: emu
+    summary: Avustralya'da çiftliklerde yetiştirilen uzun boylu kuş
+    info: |
+      Emular Avustralya'da ve başka ülkelerde eti, derisi ve yağı için çiftliklerde yetiştirilir.
+      Emu yumurtaları büyük ve koyu yeşildir.
+      Emular uçamaz ama uzun bacaklarıyla hızlı koşar.
+  farm.ostrich:
+    label: devekuşu
+    summary: Çiftliklerde beslenen kocaman kuş
+    info: |
+      Devekuşları, örneğin Güney Afrika'da, eti, derisi ve tüyleri için çiftliklerde yetiştirilir.
+      Bir devekuşu yumurtası yaklaşık 20 tavuk yumurtası kadar ağırdır.
+      Devekuşlarının her ayağında yalnızca iki parmak vardır.
+  farm.deer:
+    label: alageyik
+    summary: Çiftliklerde beslenen benekli geyik
+    info: |
+      Alageyiğin kızılımsı kahverengi postu beyaz beneklerle kaplıdır.
+      Yalnızca erkeğin boynuzları çıkar; boynuzlar geniş ve yassıdır ve her ilkbaharda dökülür.
+      Alageyikler çiftliklerde ve parklarda beslenir.
+  farm.boar:
+    label: erkek domuz
+    summary: Azı dişleri olan erkek domuz
+    info: |
+      Bu, erkek bir domuzdur.
+      Yetişkin erkek domuzun sürekli uzayan keskin azı dişleri vardır.
+      Çiftçiler yavruların babası olsun diye bir erkek domuz besler.
+  farm.barn_cat:
+    label: kedi
+    summary: Çiftlikte fare yakalayan kedi
+    info: |
+      Birçok çiftlikte ahırlardaki ve samanlıklardaki fareleri yakalamak için kedi beslenir.
+      Çiftlik kedileri hayatlarının çoğunu dışarıda geçirir.
+      Kediler loş ışıkta iyi görür, bu yüzden alacakaranlıkta ve geceleri avlanmayı severler.
   farm.sheepdog:
-    label: Ovçayıcı Köpeği
-    summary: Koyun sürüsünü yönlendirmeyi ve korumayı amaçlayan özel olarak yetiştirilen bir köpektir.
-    info: Border Colli, bir çiftlik üzerinde yavruları yönetmek için göz ve sessiz emirlerle eğitilmiş en popüler köpek ırkıdır. En zeki köpek ırklarından sayılır. Çalışma kapasitesini kalıtım aracılığıyla alırlar ancak bu yetenekleri doğrultarak küçük yaşlardan itibaren antrenmanlarla geliştirilmelidir.
+    label: çoban köpeği
+    summary: Koyun güden köpek
+    info: |
+      Border collie, dünyanın en iyi çoban köpeklerinden biridir.
+      Islıkları ve seslenmeleri dinleyerek koyunları toplar ve çobanın istediği yere götürür.
+      Border collie'ler çok zekidir ve enerji doludur.
+  farm.beehive:
+    label: arı kovanı
+    summary: Bal arıları için tahta ev
+    info: |
+      Arı kovanı, arıcının bal arıları için yaptığı bir evdir.
+      Bir kovanda on binlerce arı ve yalnızca bir kraliçe yaşayabilir.
+      Arılar balı, tahta çerçevelerin içindeki balmumu peteklerde saklar.
   farm.silkworm:
-    label: Morus Böceği
-    summary: Yumurtadan çıkan Morus böcekleri doğal bir şekilde ipek üretilmesini sağlar.
-    info: Morus larvası Çin'de 5000 yıldan fazla süredir iplik üretimi için yetiştirilen Bombyx mori kelebeğinin yumurta hâlindeki evresidir.
-  farm.sow:
-    label: ineği
-    summary: Yetmişken bir horoğun dişi bireyi ve yavruyu doğuran ana.
-    info: Domestic bir horozun yetişkin dişisi olan bir ineğin annesi olarak bilinen hayvanlar yavruları için doğal ortamda bakım sağlarken tarım sektöründe sıklıkla yetiştirilirler.
-  farm.tilapia:
-    label: nil tilapia
-    summary: Sıcak iklimlerde küresel ölçekte yoğun şekilde养殖 edilen tatlı su balığı.
-    info: Nil tilapiası dünyada en yaygın olarak yetiştirilen balıklardan biridir ve her yıl milyonlarca ton üretilmektedir. Aslen Nil Nehri'ndeki Afrika gölleri ile ilişkilendirilmekle beraber günümüzde tüm kıtalarda yetiştirilmekte olup dayanıklı yapısıyla bilinir ayrıca hızlı büyümesiyle tanınır. Yemeğe olan ihtiyacı azdır.
+    label: ipek böceği
+    summary: İpek eğiren tırtıl
+    info: |
+      İpek böceği, ipek güvesinin tırtılıdır ve dut yaprağı yer.
+      Tek ve çok uzun bir ipek ipliğinden koza örer; insanlar bu ipliği çözerek ipek yapar.
+      İpek ilk kez binlerce yıl önce Çin'de yapıldı.
+  farm.garden_snail:
+    label: salyangoz
+    summary: Kabuğunu sırtında taşıyan yavaş hayvan
+    info: |
+      Bağ salyangozu, Avrupa'nın en büyük kara salyangozlarından biridir.
+      Kabuğunu sırtında taşır; hava kuru olduğunda ya da tehlike anında içine saklanır.
+      Fransa'da salyangozlar pişirilip escargot denen bir yemek olarak yenir.
+  farm.freshwater_crayfish:
+    label: kerevit
+    summary: Nehirlerde yaşayan, ıstakoza benzeyen küçük hayvan
+    info: |
+      Kerevit küçük bir ıstakoza benzer ve tatlı suda yaşar.
+      Gündüzleri taşların altına saklanır, geceleri yiyecek aramaya çıkar.
+      Kuyruğunu hızla çırparak suyun içinde geriye doğru fırlayabilir.
   farm.trout:
     label: alabalık
-    summary: Balıkların yetiştirildiği sularda ya da serbest su ortamlarında yaşayan tatlısu lososi.
-    info: |-
-      Arkahevi denizanadır ve Avrupa'ya çiftlik balığı olarak tanıtılmıştır.
-      Akarsu alabalığı ise temiz hızlı akan suların doğal Avrupalı türüdür.
-      İlkleri hem spor amaçlı hem de yemek için değerli birer balık olup ikincisi Çek Cumhuriyeti'nin dağlık bölgelerinde gelenekseldir.
-  farm.turkey:
-    label: Horuz
-    summary: Et üretimi amaçlı beslenen büyük bir evcil hayvan, özellikle Kızartmaya özgü.
-    info: Domestican hindi Meksiko'da Aztekiler tarafından binlerce yıl önce evcilştirilmiştir. Erkek horozun karakteristik bir kulaklısı vardır ve kırlangıç tüyü gibi yastık şeklindeki ekşiğini açabilir. Amerikan Güzelliği'nde geleneksel olarak Kızartma için servis edilen etiyle tanınır; dünyada en çok yetiştirilen ikinci kuş türüdür.
+    summary: Serin, temiz suların benekli balığı
+    info: |
+      Gökkuşağı alabalığının yan tarafında pembe bir şerit ve bir sürü küçük siyah benek vardır.
+      Serin ve temiz sularda yaşar.
+      Balık çiftliklerinde en çok yetiştirilen balıklardan biridir.
+  farm.salmon:
+    label: somon
+    summary: Nehirlerden denize yüzen gümüş renkli balık
+    info: |
+      Atlantik somonu nehirlerde yumurtadan çıkar, büyümek için denize yüzer ve yumurtlamak için kendi nehrine geri döner.
+      Somonlar akıntıya karşı yüzerken şelalelerin üstünden atlayabilir.
+      Bugün insanların yediği somonun çoğu denizdeki çiftliklerden gelir.
+  farm.tilapia:
+    label: tilapya
+    summary: Sıcak ülkelerde yetiştirilen tatlı su balığı
+    info: |
+      Tilapyalar Afrika'dan gelir ve sıcak tatlı sularda yaşar.
+      Hızlı büyür ve çoğunlukla bitki ve alg yerler, bu yüzden yetiştirilmeleri kolaydır.
+      Anne, yumurtalarını ve yavrularını ağzının içinde güvende tutar.
+  farm.carp:
+    label: sazan
+    summary: Göletlerde yetiştirilen büyük balık
+    info: |
+      Sazan, göletlerde ve yavaş akan nehirlerde yaşayan büyük bir balıktır.
+      Ağzının yanındaki küçük bıyıkların yardımıyla çamurlu dipte yiyecek arar.
+      Orta Avrupa'da sazanlar yüzlerce yıldır göletlerde yetiştirilir.
+  farm.farm_shrimp:
+    label: karides
+    summary: Yiyecek için yetiştirilen küçük deniz hayvanı
+    info: |
+      Beyaz bacaklı karidesler, çoğunlukla Asya'da ve Latin Amerika'da, deniz kıyısındaki havuzlarda yetiştirilir.
+      Karidesin on bacağı ve çok uzun duyargaları vardır.
+      Canlı karidesler neredeyse saydamdır, pişince pembeleşirler.
+  farm.oyster:
+    label: istiridye
+    summary: Pürüzlü kabuklu deniz hayvanı
+    info: |
+      İstiridye pürüzlü bir kabuğun içinde yaşar ve kayalara, halatlara ya da başka kabuklara yapışık durur.
+      Deniz suyundaki minicik yiyecek parçalarını süzerek beslenir.
+      İstiridye çiftlikleri denizin temiz kalmasına yardım eder, çünkü istiridyeler her gün çok miktarda su süzer.
+  farm.mussel:
+    label: midye
+    summary: Mavimsi siyah kabuklu deniz hayvanı
+    info: |
+      Mavi midye denizde, kayaların ve halatların üstünde büyük gruplar hâlinde yaşar.
+      Kendi ürettiği sağlam ipliklerle tutunur.
+      Midye üreticileri onları suya sarkıtılmış uzun halatlarda yetiştirir.
+  farm.pigeon_farm:
+    label: güvercin
+    summary: Güvercinlikte beslenen kuş
+    info: |
+      İnsanlar binlerce yıldır güvercinleri yiyecek için, spor için ve mesaj taşımak için besliyor.
+      Güvercinler bir güvercinlikte yaşar ve hep oraya, evlerine geri uçarlar.
+      Yarış güvercinleri yüzlerce kilometre uzaktan evlerinin yolunu bulabilir.
+  farm.guinea_pig_farm:
+    label: kobay
+    summary: And Dağları'ndan gelen küçük kemirgen
+    info: |
+      Kobaylar Güney Amerika'daki And Dağları'ndan gelir.
+      Oradaki insanlar onları binlerce yıldır, daha çok yiyecek olarak besliyor.
+      Gine domuzu da denir ama ne domuzdurlar ne de Gine'den gelirler; kemirgendirler.
   farm.water_buffalo:
-    label: domestik buvol
-    summary: Asya'da pirinç tarlalarında temel çalıșma hayvanıdır.
-    info: Domestic buffalo is a farmed form of water buffalo and an essential livestock animal across Asia. For thousands of years it has plowed rice fields and transported goods.
-  farm.yak:
-    label: Yak
-    summary: Tibet'te sütü, eti ve çekiş gücü ile bilinen büyük tüylü bir memeli.
-    info: Domestic yak, Tibet'in yüksek düzlüklerinde 3000 ila 5500 metre arasında yaşayan bir hayvandır.
+    label: manda
+    summary: Suyu seven büyük Asya çiftlik hayvanı
+    info: |
+      Manda, Asya'dan gelen, suda ve çamurda yatmayı seven büyük, güçlü bir hayvandır.
+      Çiftçiler onu pirinç tarlalarını sürmek için kullanır ve sütü için besler.
+      Bazı mozzarella peynirleri manda sütünden yapılır.
+  farm.goat_dairy:
+    label: süt keçisi
+    summary: Sütü için beslenen keçi
+    info: |
+      Süt keçileri sütleri için beslenir; insanlar bu sütü içer, ondan peynir ve yoğurt yapar.
+      Süt keçisi genellikle günde iki kez sağılır.
+      Keçi yavrularına oğlak denir.
+  farm.highland_cattle:
+    label: İskoç sığırı
+    summary: İskoçya'dan gelen uzun tüylü inek
+    info: |
+      Highland sığırları İskoçya'nın soğuk, rüzgârlı tepelerinden gelir.
+      Uzun, gür postları onları sıcak tutar, gözlerinin üstüne de bir perçem sarkar.
+      Hem erkeklerinin hem dişilerinin uzun boynuzları vardır.
+  farm.ram:
+    label: koç
+    summary: Kıvrık boynuzlu erkek koyun
+    info: |
+      Koç, erkek koyundur ve birçok koçun büyük, kıvrık boynuzları vardır.
+      Sonbaharda koçlar kimin daha güçlü olduğunu görmek için birbirlerine koşup kafa kafaya tokuşur.
+      Kalın kafatasları onları darbelerden korur.
+  farm.sow:
+    label: ana domuz
+    summary: Anne domuz
+    info: |
+      Bu, bir ana domuzdur.
+      Çoğu zaman bir seferde ondan fazla yavru doğurur.
+      Yan yatar ve yavrularını süt emmeye çağırmak için homurdanır.

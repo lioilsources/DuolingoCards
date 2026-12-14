@@ -4,9 +4,9 @@ version: 1
 tier: 1
 brief_attrs: [source_furry, "(feral:1.25)", "(realistic animal anatomy:1.35)", "(detailed fur texture:1.3)", "(natural proportions:1.25)"]
 styles:
-  - photo
   - ink
-default_style: photo
+  - watercolor
+default_style: ink
 
 cards:
   - key: farm.cow
@@ -382,19 +382,19 @@ cards:
     hint: bivalve mollusc farmed on ropes or cages in coastal waters (Ostrea/Crassostrea)
     image: farm.oyster.png
     brief:
-      subject: Pacific oyster
-      attrs: [rough grey shell, on rope or mesh, coastal]
-      setting: [sea bay, ropes in water, overcast coastal]
-      avoid: [text, humans]
+      subject: a single Pacific oyster shell, seafood shellfish
+      attrs: [rough layered grey-white shell, slightly open showing the pearly inside, close-up, nature photography]
+      setting: [wet stones at low tide, coastal]
+      avoid: [text, people, birds]
 
   - key: farm.mussel
     hint: edible bivalve farmed on ropes in sea water (Mytilus edulis)
     image: farm.mussel.png
     brief:
-      subject: blue mussel
-      attrs: [blue-black shells, clustered on rope, marine]
+      subject: cluster of blue mussel shells (Mytilus edulis), seafood shellfish
+      attrs: [glossy blue-black oval bivalve shells, closed shells, hanging on a thick rope, nature photography]
       setting: [sea water, farm rope, coastal setting]
-      avoid: [text, humans]
+      avoid: [text, people]
 
   - key: farm.pigeon_farm
     hint: domestic pigeon kept for meat (squab) or racing (Columbia livia)

@@ -5,7 +5,7 @@
 ## Účel
 Flashcard appka (Flutter) se swipe kartami, prioritním opakováním a obchodem s balíčky
 bez backendu: obsah je v binárce a na GitHub Pages CDN, IAP se ověřuje na zařízení.
-Obsah staví build-time Go nástroj `content` v `quiz-generator/` přes LLM a ComfyUI na SPARKu.
+Obsah staví build-time Go nástroj `content` v `quiz-generator/` přes LLM na SPARKu (texty) a ComfyUI na L40S (obrázky).
 
 ## Build a test
 ```bash
@@ -14,6 +14,8 @@ flutter analyze && flutter test      # gate
 flutter gen-l10n                     # lib/l10n/app_*.arb → app_localizations*.dart
 make screenshots                     # každá obrazovka v každém UI jazyce (booted iOS simulátor) → build/screenshots/
 make site-screenshots                # šest shotů pro olin.now → ../ol1n.now/apps/lexify/screenshots/raw/mobile/ios/
+make store-screenshots               # stejná procházka v 19 UI jazycích, s titulky, rozměry pro App Store + Play → store/listing_screenshots/
+python3 tools/check_listing.py       # fastlane/metadata/<locale>/: limity subtitle, keywords, promo textu
 make site-screenshots-macos          # totéž na Mac buildu → build/site_screenshots_macos/
 
 make build-tool                      # quiz-generator/bin/content (git-ignored)
@@ -24,7 +26,8 @@ make images DECK=… STYLE=photo       # text2img přes ComfyUI
 make restyle DECK=… STYLE=<style>    # img2img restyle z photo base; `make styles` vypíše styly
 make ship DECK=…                     # publish obrázků → build → publish json
 ```
-SPARK adresy: `SPARK_LLM` / `SPARK_IMG` v Makefile, přepsatelné z prostředí (`.env.example`).
+Adresy: `SPARK_LLM` (jen texty) a `IMG_URL` (ComfyUI na L40S přes `ssh -N -L 18188:127.0.0.1:8188 tcloud`) v Makefile, přepsatelné z prostředí (`.env.example`).
+Obrázky se už negenerují na SPARKu. L40S je sdílená: dávka delší než pár minut jde přes frontu qctl (session L40S), ne přímo na tunel. Postup: zkopírovat `decks/` do `/cold/lexify/` a spustit tam linuxový `content`.
 
 ## Mapa
 - `lib/` — appka: `screens/`, `services/` (entitlementy, IAP, TTS, remote catalog), `models/`, `l10n/`, `theme/`.

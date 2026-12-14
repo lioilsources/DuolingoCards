@@ -1,204 +1,354 @@
 lang: nl
 pivot: false
-title: ""
+title: Het weer
 cards:
-  weather.aurora:
-    label: ""
-    summary: ""
-    info: ""
-  weather.avalanche:
-    label: ""
-    summary: ""
-    info: ""
-  weather.blizzard:
-    label: ""
-    summary: ""
-    info: ""
-  weather.breezy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.clear:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cold:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dew:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drizzle:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drought:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dust_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.flood:
-    label: ""
-    summary: ""
-    info: ""
-  weather.foggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.freezing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frost_flowers:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frosty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.gloomy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hailing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.haze:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_shimmer:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heatwave:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hot:
-    label: ""
-    summary: ""
-    info: ""
-  weather.humid:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hurricane:
-    label: ""
-    summary: ""
-    info: ""
-  weather.ice_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.icy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.misty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.monsoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.muggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.overcast:
-    label: ""
-    summary: ""
-    info: ""
-  weather.partly_cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainbow:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sandstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.shower:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sleet:
-    label: ""
-    summary: ""
-    info: ""
-  weather.slush:
-    label: ""
-    summary: ""
-    info: ""
-  weather.snowy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.stormy:
-    label: ""
-    summary: ""
-    info: ""
   weather.sunny:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunrise:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunset:
-    label: ""
-    summary: ""
-    info: ""
-  weather.thunderstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.tornado:
-    label: ""
-    summary: ""
-    info: ""
-  weather.typhoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.waterspout:
-    label: ""
-    summary: ""
-    info: ""
-  weather.whiteout:
-    label: ""
-    summary: ""
-    info: ""
+    label: zonnig
+    summary: Felle zon en een blauwe lucht
+    info: |
+      Op een zonnige dag schijnt de zon en zijn er weinig of geen wolken.
+      Zonnebrandcrème en een hoedje beschermen je huid tegen verbranden.
+      Kijk nooit recht in de zon, want dat kan je ogen beschadigen.
+  weather.rainy:
+    label: regenachtig
+    summary: Waterdruppels die uit de wolken vallen
+    info: |
+      Regen valt als de piepkleine druppeltjes in een wolk samensmelten en te zwaar worden om te blijven zweven.
+      Planten en dieren hebben regen nodig om te leven.
+      Op een regenachtige dag houden laarzen en een paraplu je droog.
+  weather.snowy:
+    label: sneeuw
+    summary: Witte sneeuwvlokken die uit de lucht vallen
+    info: |
+      Het sneeuwt als het in de wolken zo koud is dat water bevriest tot ijskristallen.
+      Elke sneeuwvlok heeft zes armpjes of zes zijden.
+      Verse sneeuw is perfect om een sneeuwpop te maken.
+  weather.cloudy:
+    label: bewolkt
+    summary: Veel wolken in de lucht
+    info: |
+      Wolken bestaan uit piepkleine waterdruppeltjes of ijsdeeltjes die in de lucht zweven.
+      Op een bewolkte dag bedekken ze een groot deel van de lucht en verstoppen ze af en toe de zon.
+      Witte schapenwolkjes betekenen meestal droog weer, terwijl donkergrijze wolken regen kunnen brengen.
   weather.windy:
-    label: ""
-    summary: ""
-    info: ""
+    label: winderig
+    summary: Harde wind die de bomen doet buigen
+    info: |
+      Wind is lucht die beweegt.
+      Je kunt hem niet zien, maar je ziet wel hoe hij bomen laat buigen en bladeren wegblaast.
+      Een winderige dag is ideaal om te vliegeren.
+  weather.foggy:
+    label: mistig
+    summary: Dikke wolk vlak boven de grond
+    info: |
+      Mist is een wolk die vlak op de grond ligt.
+      In dichte mist kun je maar een klein stukje voor je uit kijken.
+      Auto's doen hun mistlampen aan, zodat anderen ze kunnen zien.
+  weather.stormy:
+    label: stormachtig
+    summary: Donkere wolken, harde wind en zware regen
+    info: |
+      Stormachtig weer brengt donkere wolken, harde wind en zware regen.
+      Vaak komen er ook donder en bliksem bij.
+      Tijdens een storm ben je binnen het veiligst.
+  weather.rainbow:
+    label: regenboog
+    summary: Kleurige boog in de lucht na de regen
+    info: |
+      Een regenboog verschijnt als zonlicht door regendruppels schijnt.
+      De druppels splitsen het witte licht in kleuren, van rood aan de buitenkant tot violet aan de binnenkant.
+      Om er een te zien, moet je de zon in je rug hebben en de regen voor je.
+  weather.hailing:
+    label: hagel
+    summary: IJsballetjes die uit een onweerswolk vallen
+    info: |
+      Hagelstenen zijn ijsballetjes die in grote onweerswolken groeien.
+      Ze vallen meestal tijdens zomerse onweersbuien.
+      Grote hagelstenen kunnen auto's, daken en gewassen beschadigen.
+  weather.thunderstorm:
+    label: onweer
+    summary: Storm met donder, bliksem en zware regen
+    info: |
+      Onweer ontstaat in een enorme, torenhoge wolk.
+      Donder is het geluid dat de bliksem maakt.
+      Als je donder hoort, is het tijd om naar binnen te gaan.
+  weather.lightning:
+    label: bliksem
+    summary: Felle flits van elektriciteit in de lucht
+    info: |
+      Bliksem is een reusachtige vonk van elektriciteit tussen een wolk en de grond, of tussen wolken.
+      Heel even is hij heter dan het oppervlak van de zon.
+      Tel de seconden tussen de flits en de donder: elke drie seconden is ongeveer één kilometer.
+  weather.frosty:
+    label: rijp
+    summary: Witte ijskristallen op het gras in de ochtend
+    info: |
+      Rijp ontstaat in koude, heldere nachten als de temperatuur onder 0 °C zakt.
+      Water in de lucht bevriest tot piepkleine witte kristallen op gras, bladeren en auto's.
+      Meestal smelt het zodra de ochtendzon alles opwarmt.
+  weather.icy:
+    label: glad
+    summary: IJs op wegen en paden, heel glibberig
+    info: |
+      Als het glad is, liggen wegen en stoepen onder een dun laagje ijs.
+      Het ijs is spiegelglad, dus mensen lopen voorzichtig en auto's rijden langzaam.
+      Er wordt zand of zout op de wegen gestrooid om ze veiliger te maken.
+  weather.humid:
+    label: vochtig
+    summary: Warme lucht vol waterdamp
+    info: |
+      Vochtige lucht bevat veel onzichtbare waterdamp.
+      Als het vochtig is, droogt zweet niet makkelijk op, en voel je je plakkerig.
+      In regenwouden is het het hele jaar vochtig.
+  weather.hot:
+    label: heet
+    summary: Heel hoge temperatuur en felle zon
+    info: |
+      Op een hete dag is de zon fel en voelt de lucht zelfs in de schaduw warm.
+      Drink veel water en draag een hoedje.
+      Probeer rond het middaguur in de schaduw te blijven, want dan is de zon het sterkst.
+  weather.cold:
+    label: koud
+    summary: Lage temperatuur waar je van gaat rillen
+    info: |
+      Als het koud is, zie je je adem als een klein wolkje.
+      Dat komt doordat de warme, vochtige lucht die je uitademt in de koude lucht verandert in piepkleine druppeltjes.
+      Een jas, muts, sjaal en handschoenen houden je warm.
+  weather.tornado:
+    label: tornado
+    summary: Draaiende luchtkolom van de wolk tot de grond
+    info: |
+      Een tornado is een snel draaiende luchtkolom die van een onweerswolk tot op de grond reikt.
+      Zijn wind is de sterkste van alle stormen op aarde.
+      De meeste tornado's komen voor in de Verenigde Staten.
+  weather.hurricane:
+    label: orkaan
+    summary: Enorme draaiende storm boven een warme oceaan
+    info: |
+      Een orkaan is een enorme, draaiende storm die ontstaat boven warme zeeën.
+      In het midden zit een rustige, heldere plek: het oog.
+      De wind waait met 119 km/u of harder en kan bomen en huizen omverblazen.
+  weather.blizzard:
+    label: sneeuwstorm
+    summary: Sneeuwbui met harde, ijzige wind
+    info: |
+      Een sneeuwstorm is sneeuwval met heel harde wind.
+      Door de rondwaaiende sneeuw zie je bijna helemaal niets meer.
+      Tijdens een sneeuwstorm ben je binnen het veiligst.
+  weather.heatwave:
+    label: hittegolf
+    summary: Veel heel hete dagen achter elkaar
+    info: |
+      Een hittegolf is een periode waarin het een aantal dagen veel warmer blijft dan normaal.
+      Het is zwaar voor mensen, dieren en planten.
+      Drink veel water en blijf uit de middagzon.
+  weather.drought:
+    label: droogte
+    summary: Een lange tijd zonder regen
+    info: |
+      Droogte ontstaat als het heel lang niet regent.
+      De grond droogt uit en barst, en planten verwelken.
+      Rivieren en meren krimpen, en er is misschien niet genoeg water voor de boerderijen.
+  weather.flood:
+    label: overstroming
+    summary: Water op land dat normaal droog is
+    info: |
+      Een overstroming is als water land bedekt dat normaal droog is.
+      Het kan gebeuren na heel zware regen of als er veel sneeuw tegelijk smelt.
+      Loop of speel nooit in overstromingswater, want het kan diep zijn en hard stromen.
+  weather.sandstorm:
+    label: zandstorm
+    summary: Harde woestijnwind vol zand
+    info: |
+      Bij een zandstorm tilt harde wind zand uit de woestijn op en blaast het mee.
+      Het zand prikt op je huid en komt in je ogen.
+      Kamelen hebben lange wimpers en kunnen hun neusgaten dichtdoen om het zand buiten te houden.
+  weather.partly_cloudy:
+    label: half bewolkt
+    summary: Een paar wolken en wat zon
+    info: |
+      Als het half bewolkt is, zijn er wolken in de lucht, maar ook stukken blauw.
+      De zon verstopt zich steeds achter de wolken en komt dan weer tevoorschijn.
+      Het is heel gewoon weer.
+  weather.overcast:
+    label: zwaarbewolkt
+    summary: Lucht helemaal bedekt met grijze wolken
+    info: |
+      Als het zwaarbewolkt is, bedekken grijze wolken de hele lucht.
+      Je ziet de zon helemaal niet.
+      Misschien regent het nog niet, maar de dag ziet er grauw uit.
+  weather.sleet:
+    label: natte sneeuw
+    summary: Regen en sneeuw die tegelijk vallen
+    info: |
+      Natte sneeuw is een mengsel van regen en half gesmolten sneeuw.
+      Het valt als de lucht rond de 0 °C is.
+      Het is nat en koud, en alles wordt er papperig van.
+  weather.drizzle:
+    label: motregen
+    summary: Heel lichte regen in piepkleine druppeltjes
+    info: |
+      Motregen is heel lichte regen van piepkleine druppeltjes.
+      De druppeltjes zijn zo klein dat ze eerder lijken te zweven dan te vallen.
+      Motregen kan urenlang duren en je kleren langzaam doorweken.
+  weather.shower:
+    label: bui
+    summary: Korte plensbui
+    info: |
+      Een bui is regen die plotseling begint en vrij snel weer ophoudt.
+      Hij valt uit één grote wolk die over je heen trekt.
+      Daarna komt de zon vaak weer tevoorschijn, en zie je misschien een regenboog.
+  weather.sunrise:
+    label: zonsopgang
+    summary: De zon die 's ochtends opkomt
+    info: |
+      Bij zonsopgang komt de zon boven de horizon en begint de dag.
+      De zon komt op in het oosten.
+      In de zomer komt de zon vroeg op, en in de winter laat.
+  weather.sunset:
+    label: zonsondergang
+    summary: De zon die 's avonds ondergaat
+    info: |
+      Bij zonsondergang zakt de zon onder de horizon en eindigt de dag.
+      De zon gaat onder in het westen.
+      De lucht kleurt dan vaak oranje, roze en rood.
+  weather.aurora:
+    label: noorderlicht
+    summary: Gloeiende gekleurde lichten aan de nachtelijke hemel
+    info: |
+      Het noorderlicht bestaat uit gloeiende gordijnen van licht aan de nachtelijke hemel, vaak groen.
+      Het verschijnt als piepkleine deeltjes van de zon hoog boven de aarde tegen de lucht botsen.
+      Je ziet het het best in het hoge noorden, bijvoorbeeld in Noorwegen, IJsland of Canada.
+  weather.misty:
+    label: nevelig
+    summary: Dunne mist die alles zacht maakt
+    info: |
+      Nevel is net als mist, maar dunner.
+      In nevel kun je nog dingen zien die meer dan een kilometer ver weg zijn, in mist niet.
+      Vroeg in de ochtend hangt het vaak in dalen en boven rivieren.
+  weather.freezing:
+    label: vriesweer
+    summary: Temperatuur onder 0 °C
+    info: |
+      Bij vriesweer is de temperatuur onder 0 °C.
+      Water wordt ijs, plassen vriezen dicht en aan de daken hangen ijspegels.
+      Kleed je warm aan, vooral je vingers, tenen en oren.
+  weather.muggy:
+    label: benauwd
+    summary: Hete, vochtige, plakkerige lucht
+    info: |
+      Benauwd weer is tegelijk heet en vochtig.
+      De lucht voelt zwaar, en je wordt zweterig en moe.
+      Vlak voor een zomerse onweersbui is het vaak benauwd.
+  weather.breezy:
+    label: bries
+    summary: Lekker zacht windje
+    info: |
+      Een bries is een zacht windje.
+      Hij laat de blaadjes ritselen en beweegt je haar een beetje.
+      Op een warme dag voelt een bries heerlijk koel.
+  weather.gloomy:
+    label: somber
+    summary: Donkergrijze lucht en weinig licht
+    info: |
+      Op een sombere dag hangen donkergrijze wolken laag en is er weinig licht.
+      Het kan zelfs rond het middaguur donker lijken.
+      Het is een goede dag voor een boek en iets warms te drinken.
+  weather.clear:
+    label: heldere lucht
+    summary: Lucht zonder een enkel wolkje
+    info: |
+      Een heldere lucht heeft helemaal geen wolken.
+      Overdag is hij helderblauw, en 's nachts zie je heel veel sterren.
+      Heldere nachten zijn vaak kouder, omdat er geen wolken zijn die de warmte vasthouden.
+  weather.dew:
+    label: dauw
+    summary: Piepkleine waterdruppeltjes op het gras in de ochtend
+    info: |
+      Dauw bestaat uit piepkleine waterdruppeltjes die 's nachts op gras en bladeren verschijnen.
+      Het is geen regen: het komt van waterdamp in de lucht die de koele grond raakt.
+      Als je 's ochtends vroeg door het gras loopt, worden je schoenen nat.
+  weather.avalanche:
+    label: lawine
+    summary: Sneeuw die van een berg naar beneden raast
+    info: |
+      Een lawine ontstaat als een enorme hoeveelheid sneeuw plotseling van een berg naar beneden glijdt.
+      Hij gaat heel snel en is heel gevaarlijk.
+      Skiërs en klimmers kijken naar de waarschuwingen voordat ze de bergen in gaan.
+  weather.typhoon:
+    label: tyfoon
+    summary: Enorme draaiende storm in Azië
+    info: |
+      Een tyfoon is dezelfde soort storm als een orkaan, maar hij ontstaat in het noordwesten van de Grote Oceaan.
+      Hij kan heel harde wind en zware regen brengen naar landen zoals Japan, de Filipijnen en China.
+      Net als een orkaan heeft hij een rustig oog in het midden.
+  weather.monsoon:
+    label: moesson
+    summary: Seizoen met zware regen in Zuid-Azië
+    info: |
+      De moesson is een wind die met de seizoenen van richting verandert.
+      In de zomer brengt hij een lange regentijd naar landen zoals India.
+      De boeren daar hebben de moessonregen nodig om rijst te verbouwen.
+  weather.dust_storm:
+    label: stofstorm
+    summary: Wind die een enorme stofwolk meevoert
+    info: |
+      Bij een stofstorm tilt harde wind fijn stof van droog land hoog de lucht in.
+      Het stof kan de hele lucht bedekken en het licht oranje of bruin kleuren.
+      Het gebeurt op droge plekken waar geen planten zijn die de grond vasthouden.
+  weather.haze:
+    label: heiig
+    summary: Melkachtige lucht waardoor verre dingen wazig lijken
+    info: |
+      Als het heiig is, zweven er piepkleine stofjes, rook of vervuiling in de lucht.
+      De lucht ziet er dan melkachtig uit en dingen in de verte lijken wazig.
+      Het komt vaak voor boven grote steden op hete, windstille dagen.
+  weather.frost_flowers:
+    label: ijsbloemen
+    summary: IJspatronen op een koud raam
+    info: |
+      IJsbloemen zijn ijspatronen die op varens of veren lijken.
+      Ze groeien op een heel koud raam als waterdamp op het glas bevriest.
+      Ze smelten zodra het in de kamer warmer wordt.
+  weather.ice_storm:
+    label: ijzel
+    summary: Bevriezende regen die alles met ijs bedekt
+    info: |
+      Bij ijzel bevriest de regen zodra hij de koude grond raakt.
+      Bomen, auto's en elektriciteitskabels komen onder een dikke laag doorzichtig ijs te zitten.
+      Het ijs is zo zwaar dat takken kunnen afbreken.
+  weather.heat_lightning:
+    label: weerlicht
+    summary: Flitsen in de verte zonder donder
+    info: |
+      Weerlicht is het flitsende licht van een onweersbui die heel ver weg is.
+      Het onweer is zo ver weg dat je de donder niet kunt horen.
+      Je ziet het vaak op warme zomeravonden.
+  weather.waterspout:
+    label: waterhoos
+    summary: Draaiende luchtkolom boven het water
+    info: |
+      Een waterhoos is net als een tornado, maar dan boven zee of een meer.
+      Het is een draaiende luchtkolom die van een wolk tot op het water reikt.
+      Boten moeten er ver uit de buurt blijven.
+  weather.whiteout:
+    label: whiteout
+    summary: Zo veel sneeuw dat alles wit lijkt
+    info: |
+      Bij een whiteout lijkt door sneeuw en wolken alles helemaal wit.
+      Je kunt niet zien waar de grond ophoudt en de lucht begint.
+      Je raakt snel de weg kwijt, dus mensen wachten tot het voorbij is.
+  weather.heat_shimmer:
+    label: trillende lucht
+    summary: Lucht die trilt boven een hete weg
+    info: |
+      Op een hete dag wordt de lucht vlak boven de grond heel heet.
+      Hete lucht buigt het licht af, waardoor dingen erachter lijken te trillen.
+      Een hete weg kan er zelfs uitzien alsof er water op ligt.
+  weather.slush:
+    label: sneeuwprut
+    summary: Natte, half gesmolten sneeuw
+    info: |
+      Sneeuwprut is sneeuw die begonnen is te smelten.
+      Het is nat, grijs en papperig, en het spat op als er auto's doorheen rijden.
+      Je schoenen worden er doornat van, dus laarzen zijn het best.

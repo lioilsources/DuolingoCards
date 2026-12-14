@@ -1,0 +1,214 @@
+lang: sk
+pivot: false
+title: Hudobné nástroje
+cards:
+  instrument.piano:
+    label: klavír
+    summary: Klávesový nástroj · kladivká a struny
+    info: |
+      Keď stlačíš kláves, malé plstené kladivko udrie do struny vnútri klavíra.
+      Koncertné krídlo má viac ako 200 strún a 88 klávesov.
+      Vynašli ho v Taliansku okolo roku 1700 a jeho celý názov, pianoforte, znamená „ticho-nahlas“.
+  instrument.violin:
+    label: husle
+    summary: Sláčikový nástroj · hrá sa sláčikom
+    info: |
+      Husle sú najmenším a najvyššie znejúcim nástrojom svojej rodiny.
+      Sláčik má žíne z konského chvosta, natreté lepkavou kolofóniou, aby dobre chytali struny.
+      Niektoré husle vyrobené v Taliansku asi pred 300 rokmi patria medzi najcennejšie nástroje na svete.
+  instrument.cello:
+    label: violončelo
+    summary: Sláčikový nástroj · hrá sa sláčikom
+    info: |
+      Violončelo je asi také vysoké ako sedemročné dieťa, preto hráč sedí a drží ho medzi kolenami.
+      Kovový bodec dole sa opiera o zem a drží ho pevne na mieste.
+      Jeho celý názov je violoncello, čo po taliansky znamená „malá veľká viola“.
+  instrument.double_bass:
+    label: kontrabas
+    summary: Sláčikový nástroj · najhlbší zo sláčikových
+    info: |
+      Kontrabas je najväčší nástroj z rodiny huslí a je vyšší ako väčšina dospelých.
+      Hráč stojí alebo sedí na vysokej stoličke, aby dosiahol až hore.
+      V džeze sa na struny zvyčajne brnká prstami, namiesto toho, aby sa hralo sláčikom.
+  instrument.acoustic_guitar:
+    label: gitara
+    summary: Strunový nástroj · brnká sa
+    info: |
+      Gitara má zvyčajne šesť strún, na ktoré brnkáš prstami po jednej alebo na všetky naraz.
+      Dutá drevená ozvučnica a okrúhly otvor robia zvuk strún hlasnejším.
+      Keď pritlačíš strunu k jednému z kovových pražcov na krku, tón bude vyšší.
+  instrument.electric_guitar:
+    label: elektrická gitara
+    summary: Strunový nástroj · zapája sa do zosilňovača
+    info: |
+      Elektrická gitara má plné telo, preto bez elektriny hrá veľmi potichu.
+      Malé magnety pod strunami, ktorým sa hovorí snímače, menia chvenie strún na elektrický signál.
+      Kábel vedie signál do zosilňovača, ktorý ho zosilní.
+  instrument.harp:
+    label: harfa
+    summary: Strunový nástroj · brnká sa prstami
+    info: |
+      Koncertná harfa má asi 47 strún a je vyššia ako človek, ktorý na nej hrá.
+      Niektoré struny sú zafarbené na červeno, aby harfista rýchlo našiel správny tón.
+      Harfy patria medzi najstaršie nástroje: ľudia na nich hrali už pred tisíckami rokov v starovekom Egypte.
+  instrument.flute:
+    label: priečna flauta
+    summary: Drevený dychový nástroj · fúka sa ponad otvor
+    info: |
+      Na flautu hráš tak, že fúkaš ponad malý otvor, presne ako keď fúkaš ponad hrdlo fľaše.
+      Zvyčajne je z kovu, ale aj tak patrí do rodiny drevených dychových nástrojov.
+      Najstaršie flauty, aké sa kedy našli, sú z vtáčej kosti a sú staré viac ako 35 000 rokov.
+  instrument.clarinet:
+    label: klarinet
+    summary: Drevený dychový nástroj · jeden plátok
+    info: |
+      Klarinet má na hubici jeden tenký plátok, ktorý sa chveje, keď fúkaš.
+      Zvyčajne je z čierneho dreva a má veľa lesklých klapiek.
+      Klarinet vynašli v Nemecku pred niečo vyše 300 rokmi.
+  instrument.saxophone:
+    label: saxofón
+    summary: Drevený dychový nástroj · z mosadze
+    info: |
+      Saxofón je z mosadze, ale je to drevený dychový nástroj, lebo zvuk vychádza z plátku.
+      Vynašiel ho Belgičan Adolphe Sax a je po ňom aj pomenovaný.
+      Patrí medzi najobľúbenejšie nástroje v džeze.
+  instrument.trumpet:
+    label: trúbka
+    summary: Plechový dychový nástroj · tri ventily
+    info: |
+      Na trúbku hráš tak, že rozochvievaš pery v nátrubku.
+      Má tri ventily; keď ich stlačíš, vzduch ide cez ďalšie rúrky a tón sa zmení.
+      Keby si trúbku rozvinul, jej rúra by bola dlhá takmer jeden a pol metra.
+  instrument.trombone:
+    label: trombón
+    summary: Plechový dychový nástroj · s vysúvacím ťahom
+    info: |
+      Trombón nemá ventily; hráč namiesto toho vysúva a zasúva dlhý ťah.
+      Keď sa ťah vysunie, rúra sa predĺži a tón sa zníži.
+      Ťah sa posúva plynulo, preto trombón dokáže kĺzať z jedného tónu na druhý.
+  instrument.french_horn:
+    label: lesný roh
+    summary: Plechový dychový nástroj · stočený do kruhu
+    info: |
+      Rúra lesného rohu je stočená do kruhu a natiahnutá by mala takmer 4 metre.
+      Jeho široký ozvučník smeruje dozadu a hráč v ňom drží jednu ruku.
+      Pochádza z rohov, na ktoré kedysi trúbili poľovníci, aby sa navzájom privolávali.
+  instrument.tuba:
+    label: tuba
+    summary: Plechový dychový nástroj · najväčšia a najhlbšia
+    info: |
+      Tuba je najväčší a najhlbšie znejúci plechový dychový nástroj.
+      Rúra veľkej tuby môže mať viac ako 5 metrov a je stočená, aby sa dala držať.
+      Jej ozvučník smeruje rovno hore k stropu.
+  instrument.drum_kit:
+    label: bicie
+    summary: Bicí nástroj · jeden bubeník, ruky aj nohy
+    info: |
+      Bicie sú súprava bubnov a činelov, na ktorej hrá jediný bubeník.
+      Bubeník hrá paličkami v oboch rukách a nohami stláča pedále.
+      Na veľký basový bubon vpredu sa hrá nožným pedálom.
+  instrument.timpani:
+    label: tympany
+    summary: Bicí nástroj · bubny, ktoré hrajú tóny
+    info: |
+      Tympany sú veľké bubny s okrúhlymi medenými kotlami, preto sa im hovorí aj kotlové bubny.
+      Na rozdiel od väčšiny bubnov hrajú skutočné tóny.
+      Nožným pedálom hráč napína alebo povoľuje blanu, aby bol tón vyšší alebo nižší.
+  instrument.xylophone:
+    label: xylofón
+    summary: Bicí nástroj · drevené doštičky
+    info: |
+      Xylofón má drevené doštičky, na ktoré sa udiera paličkami.
+      Krátke doštičky hrajú vysoké tóny a dlhé nízke.
+      Jeho názov pochádza z gréčtiny a znamená „zvuk dreva“.
+  instrument.triangle:
+    label: triangel
+    summary: Bicí nástroj · ohnutá oceľová tyč
+    info: |
+      Triangel je oceľová tyč ohnutá do trojuholníka, s jedným rohom nechaným otvoreným.
+      Visí na šnúrke, aby mohol voľne zvoniť, keď doň udrieš kovovou paličkou.
+      Hoci je malý, jeho jasný zvuk počuť ponad celý orchester.
+  instrument.tambourine:
+    label: tamburína
+    summary: Bicí nástroj · trasie sa ňou alebo sa do nej udiera
+    info: |
+      Tamburína je malý okrúhly bubon s kovovými plieškami v obruči.
+      Môžeš ňou potriasť, aby štrngala, alebo do nej udrieť rukou.
+      Ľudia v mnohých krajinách hrajú na podobné bubny už tisíce rokov.
+  instrument.maracas:
+    label: maracas
+    summary: Bicí nástroj · trasie sa nimi
+    info: |
+      Maracas sú hrkálky naplnené semienkami, korálikmi alebo kamienkami.
+      Pochádzajú z Latinskej Ameriky, kde ich najprv vyrábali zo sušených tekvíc.
+      Zvyčajne sa hrá na dvoch naraz, na jednom v každej ruke.
+  instrument.accordion:
+    label: akordeón
+    summary: Jazýčkový nástroj · stláčaný mech
+    info: |
+      Na akordeón sa hrá tak, že stláčaš a rozťahuješ mech, ktorý ženie vzduch cez malé kovové jazýčky.
+      Na jednej strane má klavírne klávesy a na druhej gombíky.
+      Keďže sa stláča, po anglicky sa mu niekedy hovorí squeezebox, teda „stláčacia skrinka“.
+  instrument.bagpipes:
+    label: gajdy
+    summary: Drevený dychový nástroj · vak plný vzduchu
+    info: |
+      Gajdoš fúka vzduch do vaku a stláča ho jednou rukou, aby zvuk neprestal.
+      Dlhé bordúnové píšťaly hrajú stále jeden tón, kým na melodickej píšťale sa hrá melódia.
+      Gajdy sú najznámejšie zo Škótska, ale hrá sa na ne v mnohých krajinách, aj v Česku.
+  instrument.banjo:
+    label: bendžo
+    summary: Strunový nástroj · telo ako bubon
+    info: |
+      Bendžo má okrúhle telo potiahnuté kožou ako bubon, a preto má jasný, zvonivý zvuk.
+      Vzniklo z nástrojov, ktoré vyrábali zotročení Afričania v Amerike.
+      Mnohé bendžá majú päť strún a piata je kratšia ako ostatné.
+  instrument.sitar:
+    label: sitár
+    summary: Strunový nástroj · z Indie
+    info: |
+      Sitár pochádza z Indie a má dlhý krk a okrúhle telo z tekvice.
+      Na niektoré jeho struny sa nikdy nebrnká: znejú samy, keď hrajú ostatné struny.
+      Hráč brnká na struny drôteným trsátkom navlečeným na prste.
+  instrument.djembe:
+    label: džembe
+    summary: Bicí nástroj · zo západnej Afriky
+    info: |
+      Džembe je bubon v tvare čaše zo západnej Afriky, na ktorý sa hrá holými rukami.
+      Jeho telo je vyrezané z jedného kusa dreva a vrch je potiahnutý kozou kožou.
+      Úder do stredu dá hlboký zvuk a úder na okraj ostré plesknutie.
+  instrument.koto:
+    label: koto
+    summary: Strunový nástroj · z Japonska
+    info: |
+      Koto je národný nástroj Japonska a je asi také dlhé, ako je vysoký dospelý človek.
+      Leží na zemi a zvyčajne má 13 strún.
+      Každá struna leží na malej kobylke, ktorú hráč môže posúvať, aby zmenil jej tón.
+  instrument.balalaika:
+    label: balalajka
+    summary: Strunový nástroj · z Ruska
+    info: |
+      Balalajka pochádza z Ruska a má telo v tvare trojuholníka.
+      Má iba tri struny.
+      Balalajky sú v mnohých veľkostiach, od malej, ktorú držíš v rukách, až po obrovskú basovú, ktorá stojí na zemi.
+  instrument.pan_flute:
+    label: Panova flauta
+    summary: Drevený dychový nástroj · rad píšťal
+    info: |
+      Panova flauta je rad rôzne dlhých píšťal zviazaných dokopy.
+      Fúkaš ponad horný okraj píšťaly; dlhé píšťaly hrajú nízke tóny a krátke vysoké.
+      Je pomenovaná podľa Pana, gréckeho boha pastierov, ktorý na nej hrával.
+  instrument.gong:
+    label: gong
+    summary: Bicí nástroj · zavesený kovový kotúč
+    info: |
+      Gong je veľký kovový kotúč, ktorý visí v ráme a udiera sa doň mäkkou paličkou.
+      Gongy pochádzajú z východnej a juhovýchodnej Ázie.
+      Po jednom údere môže veľký gong ešte dlho dunieť.
+  instrument.pipe_organ:
+    label: organ
+    summary: Klávesový nástroj · vzduch cez píšťaly
+    info: |
+      Organ je najväčší hudobný nástroj zo všetkých a zvuk vzniká, keď cez jeho píšťaly prúdi vzduch.
+      Organista hrá rukami na manuáloch a nohami na rade pedálov.
+      Najväčšie organy majú desaťtisíce píšťal a tá najdlhšia môže mať asi 10 metrov.

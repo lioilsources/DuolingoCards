@@ -1,204 +1,354 @@
 lang: sl
 pivot: false
-title: ""
+title: Divje živali
 cards:
-  animal.aardvark:
-    label: ""
-    summary: ""
-    info: ""
-  animal.armadillo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.baboon:
-    label: ""
-    summary: ""
-    info: ""
-  animal.bear:
-    label: ""
-    summary: ""
-    info: ""
-  animal.beaver:
-    label: ""
-    summary: ""
-    info: ""
-  animal.bison:
-    label: ""
-    summary: ""
-    info: ""
-  animal.buffalo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.camel:
-    label: ""
-    summary: ""
-    info: ""
-  animal.capybara:
-    label: ""
-    summary: ""
-    info: ""
-  animal.cheetah:
-    label: ""
-    summary: ""
-    info: ""
-  animal.chimpanzee:
-    label: ""
-    summary: ""
-    info: ""
-  animal.coyote:
-    label: ""
-    summary: ""
-    info: ""
-  animal.deer:
-    label: ""
-    summary: ""
-    info: ""
-  animal.elephant:
-    label: ""
-    summary: ""
-    info: ""
-  animal.fennec_fox:
-    label: ""
-    summary: ""
-    info: ""
-  animal.fox:
-    label: ""
-    summary: ""
-    info: ""
-  animal.gazelle:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giant_anteater:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giant_panda:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giraffe:
-    label: ""
-    summary: ""
-    info: ""
-  animal.gorilla:
-    label: ""
-    summary: ""
-    info: ""
-  animal.hippopotamus:
-    label: ""
-    summary: ""
-    info: ""
-  animal.hyena:
-    label: ""
-    summary: ""
-    info: ""
-  animal.jaguar:
-    label: ""
-    summary: ""
-    info: ""
-  animal.kangaroo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.koala:
-    label: ""
-    summary: ""
-    info: ""
-  animal.leopard:
-    label: ""
-    summary: ""
-    info: ""
   animal.lion:
-    label: ""
-    summary: ""
-    info: ""
-  animal.lynx:
-    label: ""
-    summary: ""
-    info: ""
-  animal.mandrill:
-    label: ""
-    summary: ""
-    info: ""
-  animal.meerkat:
-    label: ""
-    summary: ""
-    info: ""
-  animal.moose:
-    label: ""
-    summary: ""
-    info: ""
-  animal.okapi:
-    label: ""
-    summary: ""
-    info: ""
-  animal.orangutan:
-    label: ""
-    summary: ""
-    info: ""
-  animal.otter:
-    label: ""
-    summary: ""
-    info: ""
-  animal.polar_bear:
-    label: ""
-    summary: ""
-    info: ""
-  animal.porcupine:
-    label: ""
-    summary: ""
-    info: ""
-  animal.raccoon:
-    label: ""
-    summary: ""
-    info: ""
-  animal.reindeer:
-    label: ""
-    summary: ""
-    info: ""
-  animal.rhinoceros:
-    label: ""
-    summary: ""
-    info: ""
-  animal.sloth:
-    label: ""
-    summary: ""
-    info: ""
-  animal.snow_leopard:
-    label: ""
-    summary: ""
-    info: ""
-  animal.tapir:
-    label: ""
-    summary: ""
-    info: ""
-  animal.tiger:
-    label: ""
-    summary: ""
-    info: ""
-  animal.warthog:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wild_boar:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wildebeest:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wolf:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wolverine:
-    label: ""
-    summary: ""
-    info: ""
+    label: lev
+    summary: Afriška savana · mesojedec
+    info: |
+      Levi so edine mačke, ki živijo v skupinah, imenovanih tropi.
+      Samec ima veliko grivo, njegovo rjovenje pa se sliši približno 8 kilometrov daleč.
+      Večino lova opravijo levinje.
+  animal.elephant:
+    label: slon
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Afriški slon je največja žival, ki živi na kopnem.
+      Rilec je njegov nos in zgornja ustnica hkrati, z njim pa diha, voha, pije in pobira stvari.
+      Ogromna ušesa mu pomagajo, da se hladi.
+  animal.giraffe:
+    label: žirafa
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Žirafa je najvišja žival na svetu, visoka do približno 5,5 metra.
+      Njen vrat ima sedem vretenc, prav toliko kot naš, le da je vsako zelo dolgo.
+      Z dolgim temnim jezikom smuka liste s trnatih dreves.
   animal.zebra:
-    label: ""
-    summary: ""
-    info: ""
+    label: zebra
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Zebra je divji konj s črno-belimi progami.
+      Nobeni dve zebri nimata povsem enakih prog.
+      Zebre živijo v čredah in se pogosto pasejo skupaj z gnuji.
+  animal.wolf:
+    label: volk
+    summary: Evropa, Azija, Severna Amerika · mesojedec
+    info: |
+      Volkovi živijo v družinskih skupinah, imenovanih tropi, in lovijo skupaj.
+      Z zavijanjem se sporazumevajo na velike razdalje.
+      Vsi domači psi izvirajo iz volkov, ki so jih ljudje udomačili že davno.
+  animal.bear:
+    label: medved
+    summary: Evropa, Azija, Severna Amerika · vsejedec
+    info: |
+      Rjavi medved je eden največjih kopenskih mesojedcev, a je tudi veliko jagod, korenin in medu.
+      Jeseni poje, kolikor more, nato pa zimo prespi v brlogu.
+      Mladiči se mu rodijo v brlogu sredi zime.
+  animal.tiger:
+    label: tiger
+    summary: Azijski gozdovi · mesojedec
+    info: |
+      Tiger je največja divja mačka na svetu.
+      Proge mu pomagajo, da se skrije v visoki travi, in nobena dva tigra nimata enakih prog.
+      Za razliko od večine mačk imajo tigri radi vodo in dobro plavajo.
+  animal.hippopotamus:
+    label: povodni konj
+    summary: Afriške reke · rastlinojedec
+    info: |
+      Povodni konj vroči dan preživi v rekah in jezerih, ponoči pa pride ven jest travo.
+      Je ogromen in težak, zato namesto da bi plaval, hodi ali poskakuje po dnu.
+      Njegova koža izloča rdečkasto tekočino, ki ga varuje pred soncem.
+  animal.rhinoceros:
+    label: nosorog
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Beli nosorog ima dva roga iz iste snovi, kot so naši lasje in nohti.
+      Čeprav mu pravimo beli, je siv.
+      Slabo vidi, ima pa zelo dober voh in sluh.
+  animal.gorilla:
+    label: gorila
+    summary: Afriški deževni gozdovi · rastlinojedec
+    info: |
+      Gorila je največja človeku podobna opica na svetu.
+      Odraslemu samcu pravimo srebrnohrbtec zaradi srebrnosive dlake na hrbtu.
+      Gorile jedo predvsem liste, stebla in sadeže, vsak večer pa si naredijo novo gnezdo za spanje.
+  animal.chimpanzee:
+    label: šimpanz
+    summary: Afriški deževni gozdovi · vsejedec
+    info: |
+      Šimpanz je naš najbližji živeči živalski sorodnik.
+      Šimpanzi uporabljajo orodje, na primer palčke, s katerimi lovijo termite iz termitnjakov.
+      Živijo v velikih skupinah in se sporazumevajo s klici, izrazi obraza in kretnjami.
+  animal.kangaroo:
+    label: kenguru
+    summary: Avstralija · rastlinojedec
+    info: |
+      Rdeči kenguru je največji kenguru in skače na močnih zadnjih nogah, z dolgim repom pa lovi ravnotežje.
+      Z enim skokom lahko preskoči približno 8 metrov.
+      Mladič kenguruja odrašča v materini vreči.
+  animal.koala:
+    label: koala
+    summary: Avstralija · rastlinojedec
+    info: |
+      Koala živi na evkaliptih v Avstraliji in je skoraj samo njihove liste.
+      Večino dneva prespi, tudi do približno 20 ur.
+      Ni medved, temveč vrečar, njen mladič pa odrašča v vreči.
+  animal.giant_panda:
+    label: panda
+    summary: Gorski gozdovi Kitajske · rastlinojedec
+    info: |
+      Velika panda živi v gorskih gozdovih Kitajske in je skoraj samo bambus.
+      S hranjenjem preživi približno pol vsakega dneva.
+      Novorojena panda je rožnata, slepa in drobcena, veliko manjša od mucka.
+  animal.cheetah:
+    label: gepard
+    summary: Afriška savana · mesojedec
+    info: |
+      Gepard je najhitrejša kopenska žival in lahko kratek čas teče s hitrostjo več kot 100 kilometrov na uro.
+      Črne črte, ki mu kot solze tečejo od oči navzdol, mu pomagajo, da ga sonce ne slepi.
+      Za razliko od levov in tigrov ne zna rjoveti, zna pa presti in čivkati.
+  animal.leopard:
+    label: leopard
+    summary: Afrika in Azija · mesojedec
+    info: |
+      Leopard je spreten plezalec in pogosto počiva na drevesnih vejah.
+      Plen odnese na drevo, da mu ga levi in hijene ne morejo vzeti.
+      Njegove pege so oblikovane kot majhne vrtnice in jim pravimo rozete.
+  animal.jaguar:
+    label: jaguar
+    summary: Srednja in Južna Amerika · mesojedec
+    info: |
+      Jaguar je največja mačka v Ameriki.
+      Njegov ugriz je tako močan, da lahko prebije želvji oklep.
+      Rad ima vodo in pogosto lovi v rekah, kjer ujame celo kajmane.
+  animal.hyena:
+    label: hijena
+    summary: Afriška savana · mesojedec
+    info: |
+      Lisasta hijena živi v velikih skupinah, ki jih vodijo samice.
+      Je spretna lovka, ne le mrhovinarka, z močnimi čeljustmi pa zdrobi tudi kosti.
+      Njeni klici zvenijo kot smeh, zato ji pravijo tudi smejoča se hijena.
+  animal.buffalo:
+    label: bivol
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Afriški bivol živi v velikih čredah na savani.
+      Njegovi ukrivljeni rogovi se stikajo na sredini glave in tvorijo trd ščit.
+      Ko napadejo levi, čreda drži skupaj in brani svoje člane.
+  animal.bison:
+    label: bizon
+    summary: Severnoameriške prerije · rastlinojedec
+    info: |
+      Ameriški bizon je najtežja kopenska žival v Severni Ameriki.
+      Ima kosmato grivo in velik grb na plečih.
+      Nekoč so se po prerijah v ogromnih čredah klatili milijoni bizonov.
+  animal.moose:
+    label: los
+    summary: Severni gozdovi · rastlinojedec
+    info: |
+      Los je največji jelen na svetu.
+      Samec ima ogromno, ploščato rogovje, ki mu vsako zimo odpade in spomladi zraste znova.
+      Dobro plava in v jezerih je vodne rastline.
+  animal.deer:
+    label: jelen
+    summary: Evropski gozdovi · rastlinojedec
+    info: |
+      Navadni jelen je eden največjih jelenov v Evropi.
+      Rogovje imajo samo samci, ki ga vsako leto odvržejo in jim zraste znova.
+      Jeseni jeleni glasno rukajo, da pokažejo, kako močni so.
+  animal.fox:
+    label: lisica
+    summary: Gozdovi, polja in mesta · vsejedec
+    info: |
+      Lisica ima košat rep, ki se ga med spanjem ovije kot odejo.
+      Sliši tako dobro, da zazna miš, ki se premika pod snegom.
+      Živi v gozdovih in na poljih, pa tudi v velikih mestih.
+  animal.raccoon:
+    label: rakun
+    summary: Severna Amerika · vsejedec
+    info: |
+      Rakun ima okoli oči črno masko in progast rep.
+      S sprednjimi tačkami je zelo spreten, zato zna odpreti škatle in celo vrata.
+      Hrano išče ponoči, včasih tudi v smetnjakih.
+  animal.otter:
+    label: vidra
+    summary: Reke in obale · mesojedec
+    info: |
+      Vidre so odlične plavalke z gostim, nepremočljivim kožuhom.
+      Jedo ribe, rake in školjke.
+      Morske vidre spijo plavajoč na hrbtu in se včasih držijo za tačke, da jih tok ne razloči.
+  animal.beaver:
+    label: bober
+    summary: Reke in jezera · rastlinojedec
+    info: |
+      Bober je velik glodavec z močnimi oranžnimi sprednjimi zobmi, ki mu nikoli ne nehajo rasti.
+      Z zobmi podira drevesa, iz vej in blata pa gradi jezove in bivališča, ki jim pravimo bobrišča.
+      Njegov ploščat, luskast rep mu pri plavanju služi kot veslo.
+  animal.meerkat:
+    label: surikata
+    summary: Južna Afrika · žužkojedec
+    info: |
+      Surikate živijo v skupinah v suhih predelih južne Afrike.
+      Medtem ko druge iščejo hrano, ena surikata stoji na zadnjih nogah in straži.
+      Če opazi nevarnost, opozorilno zakliče in vse stečejo v rov.
+  animal.warthog:
+    label: bradavičar
+    summary: Afriška savana · vsejedec
+    info: |
+      Bradavičar je afriški divji prašič z velikimi ukrivljenimi čekani in grbami na obrazu.
+      Ko je travo, pogosto kleči na sprednjih kolenih.
+      Ko teče, drži tanek rep pokonci kot zastavico.
+  animal.wildebeest:
+    label: gnu
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Gnu je velika afriška antilopa.
+      Vsako leto več kot milijon gnujev prepotuje Serengeti v iskanju sveže trave.
+      Mladič lahko stoji in teče že nekaj minut po rojstvu.
+  animal.baboon:
+    label: pavijan
+    summary: Afrika · vsejedec
+    info: |
+      Pavijani so velike opice, ki živijo večinoma na tleh v velikih skupinah, imenovanih tropi.
+      Imajo dolg, pasjemu podoben obraz in ostre zobe.
+      Jedo skoraj vse, od trave in sadja do žuželk.
+  animal.orangutan:
+    label: orangutan
+    summary: Borneo in Sumatra · vsejedec
+    info: |
+      Orangutan je človeku podobna opica z dolgo rdečkasto dlako iz deževnih gozdov Bornea in Sumatre.
+      Skoraj vse življenje preživi na drevesih, roke pa ima veliko daljše od nog.
+      Njegovo ime v malajščini pomeni »človek iz gozda«.
+  animal.camel:
+    label: kamela
+    summary: Puščave · rastlinojedec
+    info: |
+      Ta kamela ima eno grbo in se imenuje dromedar.
+      Grba je polna maščobe, ne vode, in ji daje energijo, kadar je hrane malo.
+      Brez pitja zdrži več dni, dolge trepalnice pa ji varujejo oči pred peskom.
+  animal.polar_bear:
+    label: severni medved
+    summary: Arktika · mesojedec
+    info: |
+      Severni medved je največji kopenski mesojedec in živi na arktičnem morskem ledu.
+      Pod gostim belim kožuhom ima črno kožo, ki mu pomaga vpijati toploto sonca.
+      Lovi tjulnje in je odličen plavalec.
+  animal.reindeer:
+    label: severni jelen
+    summary: Arktična tundra · rastlinojedec
+    info: |
+      Severni jeleni živijo na mrzlem severu, rogovje pa imajo tako samci kot samice.
+      Njihova široka kopita delujejo kot krplje in jim pomagajo kopati po snegu za hrano.
+      V Severni Ameriki jim pravijo karibuji.
+  animal.gazelle:
+    label: gazela
+    summary: Afriška savana · rastlinojedec
+    info: |
+      Thomsonova gazela je majhna, hitra antilopa s črno progo ob boku.
+      Teče lahko približno 80 kilometrov na uro in hitro spremeni smer, da uide gepardu.
+      Kadar ji grozi nevarnost, pogosto na togih nogah poskoči visoko v zrak.
+  animal.lynx:
+    label: ris
+    summary: Evropski in azijski gozdovi · mesojedec
+    info: |
+      Evrazijski ris je največja divja mačka v Evropi.
+      Na ušesih ima črne čopke, rep pa ima kratek in s črno konico.
+      Velike kosmate tace mu pomagajo hoditi po globokem snegu.
+  animal.wolverine:
+    label: rosomah
+    summary: Severni gozdovi · mesojedec
+    info: |
+      Rosomah je videti kot majhen medved, a je največja kopenska žival iz družine kun.
+      Živi v mrzlih severnih gozdovih in gorah.
+      Za svojo velikost je zelo močan in lahko po globokem snegu prepotuje velike razdalje.
+  animal.coyote:
+    label: kojot
+    summary: Severna Amerika · vsejedec
+    info: |
+      Kojot je divji sorodnik psa, ki živi v Severni Ameriki.
+      Manjši je od volka in ima velika koničasta ušesa.
+      Živi lahko v puščavah, gozdovih in celo v velikih mestih, slaven pa je po zavijanju.
+  animal.snow_leopard:
+    label: snežni leopard
+    summary: Gore Srednje Azije · mesojedec
+    info: |
+      Snežni leopard živi visoko v gorah Srednje Azije.
+      Gost, svetlo siv kožuh s temnimi pegami mu pomaga, da se skrije med skalami in snegom.
+      Da se ogreje, se ovije z dolgim, debelim repom.
+  animal.wild_boar:
+    label: divji prašič
+    summary: Evropski in azijski gozdovi · vsejedec
+    info: |
+      Divji prašič je divji prednik domačega prašiča.
+      Z rilcem rije po zemlji in išče korenine, deževnike in želod.
+      Mladiči imajo na kožuhu svetle proge, ki jim pomagajo, da se skrijejo v gozdu.
+  animal.giant_anteater:
+    label: mravljinčar
+    summary: Srednja in Južna Amerika · žužkojedec
+    info: |
+      Veliki mravljinčar nima zob, ima pa zelo dolg, lepljiv jezik.
+      V enem dnevu poliže na tisoče mravelj in termitov.
+      Z močnimi kremplji razbije termitnjake.
+  animal.tapir:
+    label: tapir
+    summary: Gozdovi jugovzhodne Azije · rastlinojedec
+    info: |
+      Malajski tapir je spredaj in zadaj črn, na sredini pa bel, zato ga je ponoči v gozdu težko opaziti.
+      Kratek, gibljiv nos mu služi kot majhen rilec za grabljenje listov.
+      Mladiči tapirja imajo pege in proge, malo podobno lubenici.
+  animal.okapi:
+    label: okapi
+    summary: Deževni gozdovi Konga · rastlinojedec
+    info: |
+      Okapi živi v deževnih gozdovih Konga v Afriki.
+      Na nogah ima proge kot zebra, njegov najbližji sorodnik pa je žirafa.
+      Tako kot žirafa ima dolg jezik, s katerim smuka liste z vej.
+  animal.aardvark:
+    label: termitojed
+    summary: Afrika · žužkojedec
+    info: |
+      Termitojed je afriška žival z dolgim gobcem, velikimi ušesi in močnim repom.
+      Ponoči s kremplji koplje v termitnjake in z dolgim, lepljivim jezikom poliže žuželke.
+      V afrikanščini se imenuje aardvark, kar pomeni »zemeljski prašič«.
+  animal.sloth:
+    label: lenivec
+    summary: Srednja in Južna Amerika · rastlinojedec
+    info: |
+      Lenivec skoraj vse življenje preživi viseč z glavo navzdol na drevesih deževnega gozda.
+      Premika se tako počasi, da mu v kožuhu rastejo drobne zelene alge.
+      Z drevesa spleza le približno enkrat na teden, ko gre na stranišče.
+  animal.capybara:
+    label: kapibara
+    summary: Južna Amerika · rastlinojedec
+    info: |
+      Kapibara je največji glodavec na svetu.
+      Živi ob rekah in jezerih Južne Amerike in odlično plava.
+      Tako mirna je, da ji ptice in druge živali pogosto sedijo na hrbtu.
+  animal.armadillo:
+    label: pasavec
+    summary: Amerika · žužkojedec
+    info: |
+      Pasavca prekrivajo trde koščene ploščice, kot oklep.
+      Z močnimi kremplji koplje za žuželkami.
+      Sapo lahko zadrži več minut in tako prehodi potok po dnu.
+  animal.fennec_fox:
+    label: puščavska lisica
+    summary: Puščava Sahara · vsejedec
+    info: |
+      Puščavska lisica ali fenek je najmanjša lisica na svetu in živi v puščavi Sahari.
+      Ogromna ušesa ji pomagajo slišati žuželke pod peskom in oddajati toploto iz telesa.
+      Kosmati podplati jo varujejo pred vročim peskom.
+  animal.mandrill:
+    label: mandril
+    summary: Deževni gozdovi osrednje Afrike · vsejedec
+    info: |
+      Mandril je največja opica na svetu.
+      Samec ima živo rdeč nos in modra lica, in bolj ko so njegove barve žive, močnejši je.
+      Mandrili živijo v velikih skupinah v deževnih gozdovih osrednje Afrike.
+  animal.porcupine:
+    label: ježevec
+    summary: Afrika in Italija · rastlinojedec
+    info: |
+      Čopasti ježevec je velik glodavec, prekrit z dolgimi, ostrimi bodicami.
+      Kadar mu grozi nevarnost, bodice naježi, z njimi zarožlja in rine ritensko v napadalca.
+      Bodic ne more izstreliti, a mu zlahka izpadejo in se zapičijo v sovražnika.

@@ -1,204 +1,354 @@
 lang: da
 pivot: false
-title: ""
+title: Kroppens dele
 cards:
-  body.ankle:
-    label: ""
-    summary: ""
-    info: ""
-  body.arm:
-    label: ""
-    summary: ""
-    info: ""
-  body.back:
-    label: ""
-    summary: ""
-    info: ""
-  body.belly_button:
-    label: ""
-    summary: ""
-    info: ""
-  body.bone:
-    label: ""
-    summary: ""
-    info: ""
-  body.brain:
-    label: ""
-    summary: ""
-    info: ""
-  body.calf:
-    label: ""
-    summary: ""
-    info: ""
-  body.cheek:
-    label: ""
-    summary: ""
-    info: ""
-  body.chest:
-    label: ""
-    summary: ""
-    info: ""
-  body.chin:
-    label: ""
-    summary: ""
-    info: ""
-  body.ear:
-    label: ""
-    summary: ""
-    info: ""
-  body.elbow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eye:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyebrow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyelash:
-    label: ""
-    summary: ""
-    info: ""
-  body.finger:
-    label: ""
-    summary: ""
-    info: ""
-  body.foot:
-    label: ""
-    summary: ""
-    info: ""
-  body.forehead:
-    label: ""
-    summary: ""
-    info: ""
-  body.hair:
-    label: ""
-    summary: ""
-    info: ""
-  body.hand:
-    label: ""
-    summary: ""
-    info: ""
   body.head:
-    label: ""
-    summary: ""
-    info: ""
-  body.heart:
-    label: ""
-    summary: ""
-    info: ""
-  body.heel:
-    label: ""
-    summary: ""
-    info: ""
-  body.hip:
-    label: ""
-    summary: ""
-    info: ""
-  body.jaw:
-    label: ""
-    summary: ""
-    info: ""
-  body.kidney:
-    label: ""
-    summary: ""
-    info: ""
-  body.knee:
-    label: ""
-    summary: ""
-    info: ""
-  body.leg:
-    label: ""
-    summary: ""
-    info: ""
-  body.lip:
-    label: ""
-    summary: ""
-    info: ""
-  body.liver:
-    label: ""
-    summary: ""
-    info: ""
-  body.lung:
-    label: ""
-    summary: ""
-    info: ""
-  body.mouth:
-    label: ""
-    summary: ""
-    info: ""
-  body.muscle:
-    label: ""
-    summary: ""
-    info: ""
-  body.nail:
-    label: ""
-    summary: ""
-    info: ""
-  body.neck:
-    label: ""
-    summary: ""
-    info: ""
+    label: hoved
+    summary: Vores hjerne sidder inde i hovedet.
+    info: |
+      Hovedet rummer din hjerne, og ansigtet sidder foran på det.
+      Du nikker med hovedet for at sige ja og ryster på det for at sige nej.
+      Når du cykler eller kører på løbehjul, beskytter en hjelm dit hoved.
+  body.hand:
+    label: hånd
+    summary: Vi holder ting med hænderne.
+    info: |
+      Hver hånd har fire fingre og en tommelfinger.
+      Med hænderne kan du holde, tegne, bygge og vinke goddag.
+      Vask hænder med sæbe, før du spiser, og når du har været på toilettet.
+  body.foot:
+    label: fod
+    summary: Vi står på vores fødder.
+    info: |
+      Fødderne bærer hele din krop, når du står, går og hopper.
+      Hver fod har fem tæer forrest og en hæl bagest.
+      Børns fødder vokser hurtigt, så de tit skal have større sko.
+  body.eye:
+    label: øje
+    summary: Vi ser med øjnene.
+    info: |
+      Med øjnene kan du se farver, former og bevægelse.
+      Den sorte prik i midten hedder pupillen; den bliver større i mørke og mindre i skarpt lys.
+      Kig aldrig direkte på solen, for det kan skade dine øjne.
+  body.ear:
+    label: øre
+    summary: Vi hører med ørerne.
+    info: |
+      Ørerne fanger lyde og sender dem videre til hjernen.
+      Dybt inde i hvert øre sidder en lille del, der hjælper dig med at holde balancen.
+      Meget høj larm kan skade din hørelse, så hold dig for ørerne, når det bliver for højt.
   body.nose:
-    label: ""
-    summary: ""
-    info: ""
-  body.palm:
-    label: ""
-    summary: ""
-    info: ""
+    label: næse
+    summary: Vi lugter med næsen.
+    info: |
+      Du trækker vejret og lugter gennem næsen.
+      Små hår og klistret slim inde i den fanger støv og bakterier.
+      Lugtesansen hjælper dig også med at smage maden, og derfor smager maden af mindre, når du er forkølet.
+  body.mouth:
+    label: mund
+    summary: Vi spiser og taler med munden.
+    info: |
+      Du bruger munden til at spise, drikke, tale, synge og smile.
+      Inde i den sidder dine tænder og din tunge.
+      Spyt gør maden blød, så den er nem at synke.
+  body.heart:
+    label: hjerte
+    summary: Hjertet pumper blod rundt i kroppen.
+    info: |
+      Dit hjerte er en stærk muskel på størrelse med din knytnæve, og det sidder inde i brystet.
+      Det slår hele tiden, dag og nat, og pumper blod rundt i hele kroppen.
+      Når du løber eller hopper, slår det hurtigere.
+  body.arm:
+    label: arm
+    summary: Vi løfter og bærer ting med armene.
+    info: |
+      Hver arm går fra skulderen til hånden med albuen i midten.
+      Med armene løfter, bærer og kaster du, og du giver knus.
+      Når du klatrer og leger, bliver musklerne i armene stærkere.
+  body.leg:
+    label: ben
+    summary: Vi går og løber på benene.
+    info: |
+      Benene bærer dig, når du går, løber, hopper og går op ad trapper.
+      Hvert ben har et lår, et knæ, en læg og en fod.
+      Du bøjer benene i knæene og i hofterne.
+  body.knee:
+    label: knæ
+    summary: Knæet gør, at benet kan bøje.
+    info: |
+      Knæet er leddet midt på benet.
+      Det gør, at du kan bøje benet, så du kan sidde, knæle, hoppe og cykle.
+      Knæbeskyttere passer på det, når du står på rulleskøjter eller kører på løbehjul.
+  body.elbow:
+    label: albue
+    summary: Albuen gør, at armen kan bøje.
+    info: |
+      Albuen er leddet midt på armen.
+      Den gør, at du kan bøje armen, så du kan spise, børste tænder og kaste en bold.
+      Slår du snurrebenet bag på albuen, sitrer det i hele armen.
   body.shoulder:
-    label: ""
-    summary: ""
-    info: ""
-  body.skin:
-    label: ""
-    summary: ""
-    info: ""
-  body.spine:
-    label: ""
-    summary: ""
-    info: ""
+    label: skulder
+    summary: Armen sidder fast på kroppen ved skulderen.
+    info: |
+      Skulderen er der, hvor armen sidder fast på kroppen.
+      Den lader dig svinge armen rundt i en stor cirkel, længere rundt end noget andet led.
+      Du bærer en rygsæk på skuldrene.
+  body.neck:
+    label: hals
+    summary: Halsen holder hovedet oppe.
+    info: |
+      Halsen holder hovedet oppe og gør, at du kan dreje det, nikke og kigge op.
+      Inde i den går luften ned til lungerne og maden ned til maven.
+      En giraf har lige så mange halsknogler som dig: syv.
+  body.chest:
+    label: bryst
+    summary: Hjertet og lungerne sidder inde i brystet.
+    info: |
+      Brystet er forsiden af kroppen mellem halsen og maven.
+      Indeni beskytter ribbenene dit hjerte og dine lunger.
+      Når du trækker vejret dybt ind, bliver brystet større.
+  body.back:
+    label: ryg
+    summary: Vi bærer skoletasken på ryggen.
+    info: |
+      Ryggen er hele bagsiden af kroppen, fra nakken og ned til numsen.
+      Rygsøjlen løber ned gennem midten af den.
+      Det er godt for ryggen at bære tasken på begge skuldre og sidde ret op.
   body.stomach:
-    label: ""
-    summary: ""
-    info: ""
-  body.temple:
-    label: ""
-    summary: ""
-    info: ""
-  body.thigh:
-    label: ""
-    summary: ""
-    info: ""
-  body.throat:
-    label: ""
-    summary: ""
-    info: ""
+    label: mave
+    summary: Maven knurrer, når vi er sultne.
+    info: |
+      Maven er den bløde forside af kroppen under brystet.
+      Inde i den bliver maden brudt ned, så kroppen kan bruge den.
+      Når du er sulten, kan det knurre i maven.
+  body.hip:
+    label: hofte
+    summary: Hofterne sidder lige under taljen.
+    info: |
+      Hofterne sidder i siderne af kroppen, der hvor benene sidder fast.
+      Hofteleddene gør, at du kan gå, løbe, sparke og sætte dig ned.
+      Når du sætter hænderne i siden, hviler de lige under taljen.
+  body.finger:
+    label: finger
+    summary: Vi peger med en finger.
+    info: |
+      Hver hånd har en tommelfinger og fire fingre: pegefinger, langfinger, ringfinger og lillefinger.
+      Med fingrene peger, skriver og tæller du, og du samler små ting op.
+      Fingerspidserne er rigtig gode til at mærke.
   body.thumb:
-    label: ""
-    summary: ""
-    info: ""
+    label: tommelfinger
+    summary: Tommelfingeren op betyder godt gået!
+    info: |
+      Tommelfingeren er den korte, tykke finger på siden af hånden.
+      Den kan røre alle de andre fingre, og det hjælper dig med at holde en blyant eller en ske.
+      Tommelfingeren op betyder "godt gået" eller "okay".
   body.toe:
-    label: ""
-    summary: ""
-    info: ""
-  body.tongue:
-    label: ""
-    summary: ""
-    info: ""
-  body.tooth:
-    label: ""
-    summary: ""
-    info: ""
-  body.vein:
-    label: ""
-    summary: ""
-    info: ""
+    label: tå
+    summary: Vi har fem tæer på hver fod.
+    info: |
+      Hver fod har fem tæer, og storetåen er den største.
+      Tæerne hjælper dig med at holde balancen, når du står og går.
+      Du kan vrikke med dem, men de er ikke lige så gode til at gribe som fingrene.
   body.wrist:
-    label: ""
-    summary: ""
-    info: ""
+    label: håndled
+    summary: Vi har et ur om håndleddet.
+    info: |
+      Håndleddet forbinder hånden med armen.
+      Det gør, at hånden kan bøje, dreje og vinke.
+      Mange mennesker går med ur om håndleddet.
+  body.ankle:
+    label: ankel
+    summary: Anklen forbinder foden med benet.
+    info: |
+      Anklen forbinder foden med benet.
+      Den gør, at foden kan strække sig, bøje og dreje, så du kan gå på ujævnt underlag.
+      Hvis du vrider om på anklen, kan den hæve og gøre ondt.
+  body.heel:
+    label: hæl
+    summary: Hælen sidder bagerst på foden.
+    info: |
+      Hælen er den runde bagerste del af foden.
+      Når du går, rører hælen som regel jorden først.
+      Lige over den sidder en stærk sene, der hedder akillessenen.
+  body.palm:
+    label: håndflade
+    summary: Vi klapper med håndfladerne.
+    info: |
+      Håndfladen er indersiden af hånden.
+      Dens linjer og folder hjælper hånden med at bøje og gribe.
+      Du klapper, giver high five og vinker med håndfladerne.
+  body.forehead:
+    label: pande
+    summary: Panden sidder over øjenbrynene.
+    info: |
+      Panden er den del af ansigtet, der er over øjenbrynene og under håret.
+      Når du tænker hårdt eller er bekymret, får den rynker.
+      En voksen kan mærke på din pande for at se, om du har feber.
+  body.chin:
+    label: hage
+    summary: Hagen sidder under munden.
+    info: |
+      Hagen er nederst i ansigtet, under underlæben.
+      Den er forsiden af underkæben.
+      Når du tænker, hviler du måske hagen i hånden.
+  body.cheek:
+    label: kind
+    summary: Kinderne bliver lyserøde, når vi fryser.
+    info: |
+      Kinderne er de bløde sider af ansigtet under øjnene.
+      Når du smiler, bliver de runde, og når du fryser eller er genert, kan de blive lyserøde.
+      Du kan puste dem op med luft som en ballon.
+  body.tongue:
+    label: tunge
+    summary: Vi smager maden med tungen.
+    info: |
+      Tungen er en stærk muskel i munden.
+      Den smager sødt, salt, surt og bittert, og den hjælper dig med at tale og synke.
+      Den er dækket af små knopper, hvor smagsløgene sidder.
+  body.tooth:
+    label: tand
+    summary: Vi bider og tygger med tænderne.
+    info: |
+      Med tænderne bider og tygger du maden.
+      Børn har 20 mælketænder, som falder ud og bliver erstattet af voksentænder.
+      Børst tænder to gange om dagen, så de holder sig sunde.
+  body.lip:
+    label: læber
+    summary: Vi smiler med læberne.
+    info: |
+      Læberne er de bløde, lyserøde kanter af munden.
+      De hjælper dig med at tale, spise, fløjte og smile, og du giver kys med dem.
+      I koldt, blæsende vejr kan de blive tørre og revne.
+  body.eyebrow:
+    label: øjenbryn
+    summary: Øjenbrynene sidder over øjnene.
+    info: |
+      Øjenbrynene er de buer af hår, der sidder over øjnene.
+      De hjælper med at forhindre sved og regn i at løbe ned i øjnene.
+      De viser også følelser: de løfter sig, når du bliver overrasket, og sænker sig, når du er sur.
+  body.hair:
+    label: hår
+    summary: Håret vokser på hovedet.
+    info: |
+      Hår vokser på hovedet og det meste af kroppen, men ikke i håndfladerne eller under fodsålerne.
+      Det holder hovedet varmt og beskytter det mod solen.
+      Håret holder aldrig op med at vokse, og derfor skal vi klippes.
+  body.nail:
+    label: negl
+    summary: Negle vokser på fingre og tæer.
+    info: |
+      Negle er hårde plader yderst på fingrene og tæerne.
+      De beskytter fingerspidserne og hjælper dig med at klø dig og samle ting op.
+      De bliver ved med at vokse, så de skal klippes, og fingerneglene vokser hurtigere end tåneglene.
+  body.brain:
+    label: hjerne
+    summary: Vi tænker med hjernen.
+    info: |
+      Hjernen sidder inde i hovedet, beskyttet af kraniet.
+      Den styrer alt, hvad du gør: tænker, bevæger dig, føler og husker.
+      Selv når du sover, arbejder den videre.
+  body.lung:
+    label: lunger
+    summary: Vi trækker vejret med lungerne.
+    info: |
+      Du har to lunger i brystet, en på hver side af hjertet.
+      Når du ånder ind, fyldes de med luft og optager ilt, som kroppen har brug for.
+      Når du ånder ud, presser de den brugte luft ud.
+  body.liver:
+    label: lever
+    summary: Leveren hjælper os med at fordøje maden.
+    info: |
+      Leveren er et stort, rødbrunt organ i højre side af maven, under ribbenene.
+      Den hjælper dig med at fordøje maden og renser skadelige stoffer ud af blodet.
+      Den er det største organ inde i kroppen.
+  body.kidney:
+    label: nyre
+    summary: Nyrerne renser vores blod.
+    info: |
+      Du har to bønneformede nyrer ind mod ryggen lige under ribbenene.
+      De renser blodet og laver affaldsstoffer og overskydende vand om til tis.
+      Det hjælper dem at arbejde godt, når du drikker nok vand.
+  body.spine:
+    label: rygsøjle
+    summary: Rygsøjlen holder ryggen ret.
+    info: |
+      Rygsøjlen er en lang søjle af små knogler, der hedder ryghvirvler, og den løber ned midt i ryggen.
+      Den holder dig oprejst og gør, at du kan bøje og dreje dig.
+      Den beskytter også rygmarven, som bringer beskeder mellem hjernen og kroppen.
+  body.bone:
+    label: knogle
+    summary: Knoglerne holder kroppen oppe.
+    info: |
+      Knogler er hårde og stærke, og tilsammen udgør de dit skelet.
+      En voksen har 206 knogler.
+      Mælk, ost og masser af leg og løb hjælper med at holde knoglerne stærke.
+  body.muscle:
+    label: muskel
+    summary: Musklerne hjælper os med at bevæge os.
+    info: |
+      Musklerne trækker i knoglerne, så du kan bevæge dig.
+      Du har mere end 600 muskler i kroppen.
+      Motion og leg gør dine muskler stærkere.
+  body.skin:
+    label: hud
+    summary: Huden dækker hele kroppen.
+    info: |
+      Huden dækker hele kroppen og er kroppens største organ.
+      Den holder bakterier og vand ude, og med den kan du mærke berøring, varme og kulde.
+      Solcreme beskytter den mod solskoldning.
+  body.throat:
+    label: svælg
+    summary: Vi synker maden ned gennem svælget.
+    info: |
+      Svælget er passagen inde i halsen, bag munden.
+      Mad og drikke går ned gennem det til maven, og luft går ned gennem det til lungerne.
+      Når du er forkølet, kan du få ondt i halsen.
+  body.calf:
+    label: læg
+    summary: Læggen sidder bag på underbenet.
+    info: |
+      Læggen er den bløde, muskuløse bagside af benet under knæet.
+      Musklerne i den løfter hælen, så du kan gå, hoppe og stå på tæer.
+      Når du løber meget, bliver læggene stærkere.
+  body.thigh:
+    label: lår
+    summary: Låret er den øverste del af benet.
+    info: |
+      Låret er den øverste del af benet, mellem hoften og knæet.
+      Inde i det sidder lårbenet, som er den længste knogle i kroppen.
+      De stærke muskler i låret hjælper dig med at sparke til en bold, klatre og træde i pedalerne.
+  body.belly_button:
+    label: navle
+    summary: Navlen sidder midt på maven.
+    info: |
+      Navlen er den lille fordybning eller bule midt på maven.
+      Før du blev født, var du forbundet med din mor af en snor der, og gennem den fik du næring.
+      Efter fødslen blev navlestrengen klippet over, og navlen er det, der er tilbage.
+  body.temple:
+    label: tinding
+    summary: Tindingerne sidder i siderne af hovedet.
+    info: |
+      Tindingerne er de flade steder på hver side af hovedet, mellem øjnene og ørerne.
+      Når du tygger, kan du mærke en muskel bevæge sig under tindingen.
+      Knoglen er tynd der, og det er endnu en grund til at bruge hjelm.
+  body.jaw:
+    label: kæbe
+    summary: Kæben bevæger sig, når vi tygger.
+    info: |
+      Kæberne er de knogler, som tænderne sidder i.
+      Underkæben er den eneste knogle i hovedet, der kan bevæge sig.
+      Den bevæger sig op og ned og fra side til side, når du tygger og taler.
+  body.eyelash:
+    label: øjenvippe
+    summary: Øjenvipperne beskytter vores øjne.
+    info: |
+      Øjenvipperne er de korte, buede hår på kanten af øjenlågene.
+      De hjælper med at holde støv, sand og små insekter ude af øjnene.
+      Når noget kommer tæt på øjet, blinker øjenlågene i for at beskytte det.
+  body.vein:
+    label: blodåre
+    summary: Venerne fører blodet tilbage til hjertet.
+    info: |
+      Vener er de blodårer, der fører blodet tilbage til hjertet.
+      På håndleddet eller i albuebøjningen kan du tit se dem som tynde blå streger under huden.
+      Blodet i dem er faktisk mørkerødt; det ser kun blåt ud gennem huden.

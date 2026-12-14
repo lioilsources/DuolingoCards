@@ -1,0 +1,214 @@
+lang: vi
+pivot: false
+title: Phương tiện giao thông
+cards:
+  transport.bicycle:
+    label: xe đạp
+    summary: Đường bộ · sức đạp chân
+    info: |
+      Chiếc xe đạp đầu tiên, được làm ở Đức năm 1817, không có bàn đạp: người lái phải dùng chân đẩy xuống mặt đất để đi.
+      Khi bạn đạp, sợi xích truyền chuyển động quay tới bánh sau.
+      Xe đạp hoàn toàn không cần nhiên liệu, chỉ cần đôi chân của bạn.
+  transport.kick_scooter:
+    label: xe trượt scooter
+    summary: Đường bộ · sức chân
+    info: |
+      Bạn đứng trên xe scooter và dùng một chân đẩy cho xe đi.
+      Muốn dừng lại, bạn dùng chân đạp lên phanh ở phía trên bánh sau.
+      Trẻ em đã đi những chiếc xe scooter bằng gỗ tự làm từ hơn 100 năm nay.
+  transport.motorbike:
+    label: xe máy
+    summary: Đường bộ · động cơ
+    info: |
+      Chiếc xe máy đầu tiên được làm ở Đức năm 1885, và phần lớn được làm bằng gỗ.
+      Khi vào khúc cua, người lái nghiêng cả chiếc xe sang một bên.
+      Người đi xe máy luôn đội mũ bảo hiểm để bảo vệ đầu.
+  transport.bus:
+    label: xe buýt
+    summary: Đường bộ · phương tiện công cộng
+    info: |
+      Từ "buýt" bắt nguồn từ chữ La-tinh "omnibus", có nghĩa là "cho mọi người".
+      Một chiếc xe buýt chở được nhiều người bằng hàng chục chiếc ô tô, nên đường phố bớt đông đúc hơn.
+      Một số xe buýt dài có khúc gập ở giữa, nhờ vậy chúng rẽ được qua những góc phố hẹp.
+  transport.double_decker_bus:
+    label: xe buýt hai tầng
+    summary: Đường bộ · hai tầng
+    info: |
+      Xe buýt hai tầng có hai tầng ghế ngồi, tầng này chồng lên tầng kia.
+      Ở Luân Đôn, xe buýt hai tầng mới phải nghiêng sang một bên được thật nhiều mà không bị lật.
+      Chỗ ngắm cảnh đẹp nhất là hàng ghế đầu ở tầng trên.
+  transport.fire_engine:
+    label: xe cứu hỏa
+    summary: Đường bộ · cấp cứu
+    info: |
+      Xe cứu hỏa mang theo bồn nước riêng và một chiếc máy bơm phun nước qua những ống vòi dài.
+      Khi bồn hết nước, nó có thể bơm nước từ trụ cứu hỏa, thậm chí từ một cái ao.
+      Chiếc thang dài giúp lính cứu hỏa lên tới những ô cửa sổ trên cao.
+  transport.ambulance:
+    label: xe cứu thương
+    summary: Đường bộ · cấp cứu
+    info: |
+      Xe cứu thương đưa người ốm và người bị thương đến bệnh viện thật nhanh.
+      Bên trong xe giống như một bệnh viện tí hon, có cáng, bình ô-xy và thuốc men.
+      Trên nhiều xe cứu thương, chữ trên nắp ca-pô được viết ngược, để các tài xế đọc được qua gương chiếu hậu.
+  transport.police_car:
+    label: xe cảnh sát
+    summary: Đường bộ · cấp cứu
+    info: |
+      Xe cảnh sát có đèn nhấp nháy và còi hú thật to, để những người lái xe khác biết mà tránh đường.
+      Cảnh sát còn đi tuần bằng xe máy, xe đạp, ngựa và thuyền.
+      Khi gặp chuyện khẩn cấp, bạn hãy gọi cảnh sát để được giúp đỡ.
+  transport.tractor:
+    label: máy kéo
+    summary: Nông trại · sức kéo
+    info: |
+      Máy kéo có bánh sau rất to với gai lốp sâu, nên bám chắc được trên những cánh đồng mềm và lầy lội.
+      Nó kéo cày, rơ-moóc và nhiều loại máy nông nghiệp khác.
+      Máy kéo Zetor của Séc được sản xuất ở Brno từ năm 1946.
+  transport.lorry:
+    label: xe tải
+    summary: Đường bộ · chở hàng
+    info: |
+      Một chiếc xe tải lớn có hai phần: cabin có động cơ ở phía trước và một rơ-moóc dài phía sau.
+      Ở châu Âu, một chiếc xe tải như vậy có thể dài tới 16,5 mét, dài hơn cả xe buýt thành phố.
+      Xe tải chở thực phẩm và hàng hóa đến gần như mọi cửa hàng.
+  transport.auto_rickshaw:
+    label: xe tuk-tuk
+    summary: Đường bộ · ba bánh
+    info: |
+      Tuk-tuk là một chiếc taxi nhỏ có ba bánh, rất phổ biến ở Ấn Độ và Thái Lan.
+      Nó được đặt tên theo tiếng "tuk-tuk-tuk" của động cơ.
+      Từ "rickshaw" bắt nguồn từ tiếng Nhật và có nghĩa là "chiếc xe do người kéo".
+  transport.horse_carriage:
+    label: xe ngựa
+    summary: Đường bộ · sức ngựa
+    info: |
+      Trước khi có ô tô, người ta đi lại bằng những chiếc xe do ngựa kéo.
+      Những chiếc ô tô đầu tiên thậm chí còn được gọi là "xe ngựa không có ngựa".
+      Sức mạnh của động cơ đến nay vẫn được đo bằng "mã lực", một từ được đặt ra để so sánh máy hơi nước với ngựa.
+  transport.snowmobile:
+    label: xe trượt tuyết
+    summary: Tuyết · bánh xích và ván trượt
+    info: |
+      Xe trượt tuyết đổi hướng nhờ hai tấm ván trượt ở phía trước và được một dải bánh xích cao su phía sau đẩy đi.
+      Dải bánh xích rộng giúp dàn đều trọng lượng, nên xe không bị lún vào tuyết dày.
+      Đội cứu hộ trên núi dùng xe trượt tuyết để đến chỗ mọi người thật nhanh vào mùa đông.
+  transport.tram:
+    label: tàu điện
+    summary: Đường ray · thành phố
+    info: |
+      Tàu điện chạy trên đường ray đặt ngay trên phố và lấy điện từ một sợi dây ở phía trên.
+      Tuyến tàu điện đầu tiên được mở ở Berlin năm 1881.
+      Trước đó, tàu chạy trên phố do ngựa kéo.
+  transport.steam_locomotive:
+    label: đầu máy hơi nước
+    summary: Đường ray · sức hơi nước
+    info: |
+      Đầu máy hơi nước đốt than để đun sôi nước, và hơi nước đẩy các pít-tông làm quay bánh xe.
+      Đầu máy hơi nước nhanh nhất từ trước tới nay, tên là Mallard, đạt 203 ki-lô-mét một giờ vào năm 1938.
+      Những đám mây trắng nó phun ra là hơi nước chứ không phải khói.
+  transport.high_speed_train:
+    label: tàu cao tốc
+    summary: Đường ray · rất nhanh
+    info: |
+      Tàu cao tốc chở hành khách với tốc độ khoảng 300 ki-lô-mét một giờ.
+      Tuyến đường sắt cao tốc đầu tiên được mở ở Nhật Bản năm 1964.
+      Chiếc mũi dài của một đoàn tàu Nhật Bản được làm giống mỏ chim bói cá, để nó chạy vào đường hầm êm hơn.
+  transport.metro_train:
+    label: tàu điện ngầm
+    summary: Đường ray · dưới lòng đất
+    info: |
+      Tàu điện ngầm chạy trong những đường hầm dưới thành phố, nên không bao giờ bị kẹt xe.
+      Tuyến đường sắt ngầm đầu tiên trên thế giới được mở ở Luân Đôn năm 1863.
+      Tàu điện ngầm Praha đã chạy từ năm 1974.
+  transport.cable_car:
+    label: cáp treo
+    summary: Trên không · dây cáp
+    info: |
+      Cáp treo treo trên một sợi cáp thép dày, cao tít phía trên mặt đất.
+      Cabin không có động cơ: một mô-tơ lớn đặt ở nhà ga kéo sợi cáp.
+      Cáp treo leo lên được những ngọn núi quá dốc để làm đường.
+  transport.aeroplane:
+    label: máy bay
+    summary: Trên không · cánh và động cơ phản lực
+    info: |
+      Một chiếc máy bay chở khách lớn bay ở độ cao khoảng 10 ki-lô-mét, cao hơn cả đỉnh Everest.
+      Anh em nhà Wright đã thực hiện chuyến bay có động cơ đầu tiên năm 1903, và nó chỉ kéo dài 12 giây.
+      Cánh máy bay được làm cong để luồng không khí chảy qua nâng máy bay lên.
+  transport.helicopter:
+    label: trực thăng
+    summary: Trên không · cánh quạt
+    info: |
+      Trực thăng có thể cất cánh thẳng lên, đứng yên một chỗ trên không và thậm chí bay lùi.
+      Cánh quạt nhỏ ở đuôi giữ cho thân máy bay không bị xoay tròn.
+      Hơn 500 năm trước, Leonardo da Vinci đã vẽ một cỗ máy bay hình đinh ốc.
+  transport.hot_air_balloon:
+    label: khinh khí cầu
+    summary: Trên không · không khí nóng
+    info: |
+      Không khí nóng nhẹ hơn không khí mát, nên khinh khí cầu chứa đầy không khí nóng sẽ bay lên.
+      Những hành khách đầu tiên vào năm 1783 là một con cừu, một con vịt và một con gà trống.
+      Khinh khí cầu không lái được, gió thổi đi đâu thì nó bay theo đó.
+  transport.airship:
+    label: khí cầu máy
+    summary: Trên không · nhẹ hơn không khí
+    info: |
+      Khí cầu máy bay lơ lửng được vì bên trong chứa đầy một chất khí nhẹ hơn không khí.
+      Chiếc khí cầu nổi tiếng Hindenburg dài 245 mét, dài hơn gấp đôi một sân bóng đá.
+      Khí cầu ngày nay dùng heli, một chất khí không thể bắt lửa.
+  transport.glider:
+    label: tàu lượn
+    summary: Trên không · không có động cơ
+    info: |
+      Tàu lượn hoàn toàn không có động cơ.
+      Nó được một chiếc máy bay hoặc một tời kéo lên trời, rồi cưỡi lên luồng không khí ấm bốc lên, giống như một chú chim đang liệng.
+      Đôi cánh rất dài và mảnh giúp nó lượn được xa mà không mất nhiều độ cao.
+  transport.dog_sled:
+    label: xe chó kéo
+    summary: Tuyết · sức chó kéo
+    info: |
+      Xe chó kéo lướt trên tuyết bằng hai thanh trượt mảnh, do một đàn chó như chó husky kéo.
+      Những con chó dẫn đầu ở phía trước nghe tiếng hô của người lái và chọn đường đi.
+      Năm 1925, các đội chó kéo đã chở thuốc băng qua vùng Alaska băng giá để cứu những em bé bị ốm ở thị trấn Nome.
+  transport.ferry:
+    label: phà
+    summary: Đường thủy · chở xe và người
+    info: |
+      Phà chở người, và thường cả ô tô lẫn xe tải, qua sông, qua hồ hoặc ra biển.
+      Ô tô chạy thẳng lên một boong lớn bên trong con tàu.
+      Ở Praha, những chiếc phà nhỏ là một phần của giao thông công cộng và chở khách qua sông Vltava.
+  transport.sailing_boat:
+    label: thuyền buồm
+    summary: Đường thủy · sức gió
+    info: |
+      Thuyền buồm được gió thổi vào cánh buồm đẩy đi.
+      Nó không thể đi thẳng ngược chiều gió, nên phải đi hình chữ chi để tiến về hướng đó.
+      Cánh buồm hoạt động hơi giống một cánh máy bay dựng đứng.
+  transport.canoe:
+    label: xuồng canoe
+    summary: Đường thủy · mái chèo
+    info: |
+      Xuồng canoe là một chiếc thuyền hở, được chèo bằng mái chèo có một bản chèo.
+      Chiếc thuyền cổ nhất từng được tìm thấy là một chiếc xuồng đục từ thân cây khoảng 10.000 năm trước.
+      Xuồng kayak trông khá giống, nhưng phía trên được che kín và mái chèo của nó có hai bản chèo.
+  transport.monorail:
+    label: tàu một ray
+    summary: Đường ray · một dầm duy nhất
+    info: |
+      Tàu một ray chạy dọc theo một dầm duy nhất thay vì hai đường ray, thường ở trên cao phía trên đường phố.
+      Tàu một ray ở Wuppertal, nước Đức, treo bên dưới dầm của nó và đã chạy từ năm 1901.
+      Nhiều tàu một ray chạy bằng lốp cao su, nên chúng êm hơn những đoàn tàu bình thường.
+  transport.seaplane:
+    label: thủy phi cơ
+    summary: Trên không và dưới nước · phao nổi
+    info: |
+      Thủy phi cơ có phao nổi thay cho bánh xe, nên nó cất cánh và hạ cánh trên mặt nước.
+      Chiếc thủy phi cơ đầu tiên bay ở Pháp năm 1910.
+      Ở những nơi có nhiều hồ hoặc nhiều đảo, thủy phi cơ hoạt động như những chiếc taxi bay.
+  transport.cargo_ship:
+    label: tàu chở hàng
+    summary: Đường thủy · chở hàng
+    info: |
+      Những tàu container lớn nhất dài khoảng 400 mét, dài hơn cả chiều cao của tháp Eiffel.
+      Các container bằng kim loại đều có cùng kích thước, nên chúng cũng vừa với xe tải và tàu hỏa.
+      Nhiều món đồ trong cửa hàng của chúng ta đã đi một phần chặng đường bằng tàu thủy.

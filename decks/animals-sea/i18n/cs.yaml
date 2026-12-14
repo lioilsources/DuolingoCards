@@ -1,456 +1,354 @@
-# Czech — PIVOT language. Author info+summary here, fact-check, then translate
-# into the remaining 19 languages.
 lang: cs
 pivot: false
 title: Mořská zvířata
-
 cards:
   animal.dolphin:
     label: delfín
-    summary: Chytrý mořský savec žijící v hejnech a skákající z vody.
+    summary: Oceány celého světa · savec
     info: |
-      Delfín je mořský savec z čeledi delfínovitých. Je znám vysokou inteligencí,
-      schopností echolokace a hravým chováním – delfíni rádi skáčou z vln lodí
-      a komunikují pomocí pískotů a klikání. Žijí ve skupinách zvaných hejna
-      a jsou blízkými příbuznými velryb.
-
+      Delfín je savec, a proto se vynořuje na hladinu a dýchá vzduch otvorem na temeni hlavy.
+      Ryby hledá tak, že cvaká a poslouchá, jak se mu zvuk vrací zpátky.
+      Delfíni žijí ve skupinách a často vyskakují vysoko z vody.
   animal.shark:
     label: žralok
-    summary: Velká predátorská ryba s ostrými zuby a hydrodynamickým tělem.
+    summary: Pobřežní moře · ryba
     info: |
-      Žralok bílý je největší predátorská ryba na světě a dosahuje délky
-      přes šest metrů. Má schopnost cítit elektrická pole kořisti pomocí
-      Lorenziniho ampulí. Přes svou pověst je útok na člověka velmi vzácný;
-      žraloci jsou klíčoví predátoři oceánského ekosystému.
-
+      Žralok bílý dorůstá délky asi 6 metrů.
+      Má několik řad zubů, a když mu nějaký zub vypadne, na jeho místo se posune nový.
+      Loví tuleně a velké ryby, na lidi útočí jen velmi vzácně.
   animal.whale:
     label: velryba
-    summary: Největší zvíře na Zemi – mořský savec dýchající vzduch.
+    summary: Všechny oceány · savec
     info: |
-      Velryba modrá je největší zvíře, jaké kdy na Zemi žilo; dosahuje délky
-      až 30 metrů a hmotnosti přes 150 tun. Živí se výhradně drobnými
-      korýši zvanými kril, které filtruje přes kosticové desky. Vydává
-      nejhlasitější zvuky ze všech živočichů.
-
+      Plejtvák obrovský, kterému se říká také modrá velryba, je největší zvíře, jaké kdy žilo – měří až asi 30 metrů.
+      Nemá zuby a živí se obrovským množstvím krilu, drobných živočichů podobných krevetám.
+      Když vydechuje, vytryskne mu z hlavy sloup páry a vody vysoký asi 9 metrů.
   animal.octopus:
     label: chobotnice
-    summary: Měkkýš s osmi chapadly, schopný měnit barvu a tvar těla.
+    summary: Mořské dno · měkkýš
     info: |
-      Chobotnice je bezobratlý živočich z třídy hlavonožců. Má tři srdce,
-      modrou krev a dokáže okamžitě měnit barvu i texturu kůže pomocí
-      chromatoforů. Je velmi inteligentní – zvládá otevírat zavřené nádoby
-      a řešit labyrinty.
-
+      Chobotnice má osm chapadel s přísavkami, kterými hmatá, ochutnává a chytá kořist.
+      Nemá žádné kosti, a tak se protáhne i velmi malou škvírou.
+      Má tři srdce a modrou krev a během okamžiku dokáže změnit barvu, aby se schovala.
   animal.seahorse:
     label: mořský koník
-    summary: Drobná ryba plavající ve svislé poloze; samec nosí mláďata.
+    summary: Mělká pobřežní moře · ryba
     info: |
-      Mořský koník je ryba z rodu Hippocampus, která se pohybuje ve svislé
-      poloze pomocí hřbetní ploutve. Zajímavostí je, že mláďata nosí
-      v váčku samec, nikoli samice. Svým ocasem se přidržuje mořské trávy
-      a čeká na průplutí kořisti.
-
+      Mořský koník je ryba, která plave vzpřímeně a stočeným ocasem se drží mořských řas.
+      Vajíčka nosí ve vaku na břiše tatínek, dokud se z nich nevylíhnou mláďata.
+      Plave velmi pomalu, a proto se schovává tak, že změní barvu podle okolí.
   animal.sea_turtle:
     label: mořská želva
-    summary: Velký mořský plaz, který se vrací na plážena kladení vajec.
+    summary: Teplá moře · plaz
     info: |
-      Mořská želva zelená je jeden ze sedmi druhů mořských želv. Samice se
-      každé dva až pět let vrací na pláž, kde se sama vylíhla, aby
-      nakladla vajíčka. Dospělí jedinci jsou býložravci a živí se mořskou
-      trávou a řasami; mláďata jsou všežravci.
-
+      Mořské želvy tráví skoro celý život v moři a na hladinu se vynořují, aby se nadechly.
+      Samice lezou na písečné pláže, kde kladou vejce, často na stejné pláži, na které se samy vylíhly.
+      Na rozdíl od suchozemských želv neumějí schovat hlavu do krunýře.
   animal.crab:
     label: krab
-    summary: Desetinožkový korýš s pancířem a klepety, pohybující se do strany.
+    summary: Mořské pobřeží a dno · korýš
     info: |
-      Krab je korýš z infrařádu Brachyura. Má tvrdý chitinový krunýř,
-      který pravidelně svléká (ekdyze), aby mohl růst. Pohybuje se
-      charakteristicky do boku. Klepeta slouží k obraně, lovu i komunikaci.
-      Žije jak v oceánech, tak ve sladké vodě nebo na souši.
-
+      Krab má deset nohou a první dvě jsou silná klepeta, kterými chytá a louská potravu.
+      Jeho tvrdý krunýř neroste, a tak z něj krab vyleze a naroste mu nový, větší.
+      Většina krabů chodí bokem.
   animal.jellyfish:
     label: medúza
-    summary: Průsvitné mořské zvíře ve tvaru zvonu s jedovými chapadly.
+    summary: Všechny oceány · žahavec
     info: |
-      Medúza je mořský živočich z kmene žahavců bez mozku, srdce ani kostí –
-      tělo tvoří z 95 % voda. Pohybuje se pulzací zvonkovitého těla.
-      Chapadla obsahují žahavé buňky (nematocysty), které paralyzují kořist.
-      Některé druhy jsou téměř nesmrtelné – mohou se vrátit do juvenilního stádia.
-
+      Medúza nemá mozek, srdce ani kosti a její tělo je skoro celé z vody.
+      Nechává se unášet mořem a potravu chytá žahavými chapadly.
+      Některé medúzy člověka bolestivě popálí, proto se jich nikdy nedotýkej, ani mrtvých na pláži.
   animal.lobster:
     label: humr
-    summary: Velký mořský korýš s klepety; vaří se červený ale žije modrozeleně.
+    summary: Skalnaté mořské dno · korýš
     info: |
-      Humr atlantický je velký mořský korýš z čeledi Nephropidae dorůstající délky přes 60 cm.
-      Je za syrova tmavě modrozelený; červeně zbarvit se v ketonu teprve při vaření.
-      Může žít přes 50 let.
-      Je ceněnou mořskou pochoutkou; obchodování s humry je miliardovým odvětvím.
-
+      Humr má tvrdý krunýř a dvě velká klepeta: silnější na drcení a štíhlejší na stříhání.
+      Živý humr je tmavě modrozelený nebo hnědý a červený je, až když se uvaří.
+      Přes den se schovává v dírách mezi kameny a v noci vylézá hledat potravu.
   animal.shrimp:
     label: kreveta
-    summary: Malý mořský korýš, světové populární mořské plody.
+    summary: Moře i řeky · korýš
     info: |
-      Krevety jsou malé mořské nebo sladkovodní korýše s 10 páry noh.
-      Existuje přes 2 000 druhů; jsou druhým nejpopulárnějším mořským plodem na světě.
-      Jsou filtrátory a predátoři; jsou klíčovými články oceánského potravinového řetězce.
-      Mnoho druhů je důležitým zdrojem obživy v tropických pobřežních komunitách.
-
+      Kreveta je malý korýš s dlouhými tykadly a deseti nohama.
+      Když jí hrozí nebezpečí, švihne ocasem a vystřelí pozpátku pryč.
+      Krevety jedí ryby, ptáci i lidé.
   animal.starfish:
     label: hvězdice
-    summary: Pětiramenný mořský živočich schopný regenerovat ztracená ramena.
+    summary: Mořské dno · ostnokožec
     info: |
-      Hvězdice jsou mořské ostnokožce s typicky pěti rameny.
-      Dokáží regenerovat celé ztracené rameno nebo z amputovaného ramene vytvořit nové tělo.
-      Živý se mlži, jejichž ulity rozevírají pomocí přísavek.
-      Existuje přes 1 800 druhů od přílivových zon až po abysální hloubky.
-
+      Většina hvězdic má pět ramen, a když o nějaké přijde, naroste jí nové.
+      Na spodní straně ramen má stovky drobných panožek, které jí pomáhají lézt a přidržet se.
+      Na konci každého ramene má jednoduché oko, které rozezná světlo od tmy.
   animal.sea_urchin:
     label: ježovka
-    summary: Kulatý mořský ostnokožec pokrytý trny na skalnatém dně.
+    summary: Skalnaté mořské dno · ostnokožec
     info: |
-      Ježovka je mořský ostnokožec ze skupiny Echinoidea pokrytý pohyblivými ostny.
-      Mezi ostrny má speciální orgány (pedicellárie) k čistění a lovu.
-      Živí se řasami, houbami a organickými zbytky.
-      Její gonády (uni) jsou ceněnou japonskou delikatesou.
-
+      Ježovka je kulaté zvíře pokryté ostrými ostny, které ji chrání.
+      Pomalu leze po kamenech na drobných panožkách a pěti zuby na spodku těla seškrabává řasy.
+      Šlápnout na ni hodně bolí, proto se na kamenité pláže nosí boty do vody.
   animal.clownfish:
     label: klaun očkatý
-    summary: Oranžová ryba žijící v symbióze s jedovatou mořskou sasankou.
+    summary: Korálové útesy · ryba
     info: |
-      Klaun očkatý žije v mořských sasankách, jejichž jedovaté chapadly by jiné ryby zabil; klaun je imunní díky ochranné sliznici.
-      V symbióze čistí sasanku a odvrhuje predátory; sasanka mu poskytuje ochranu.
-      Všichni klauní se rodí jako samci; dominantní přesně se může stát samicí.
-      Film Hledání Nema z roku 2003 z nich udělal celosvětové celebrity.
-
+      Klaun žije mezi žahavými chapadly mořské sasanky a vrstva slizu na těle ho chrání, aby ho nepopálila.
+      Sasanka klauna chrání a klaun ji na oplátku čistí.
+      Nemo z filmu Hledá se Nemo je klaun očkatý.
   animal.seal:
     label: tuleň
-    summary: Mořský savec odpočívající na skalách a lovící ryby v oceánu.
+    summary: Studená pobřeží · savec
     info: |
-      Tuleň obecný je mořský savec z čeledi Phocidae s aerodinamickým tělem bez ušních boltců.
-      Žije podél pobřeží Atlantiku a Pacifiku a tráví čas jak ve vodě, tak na skalách.
-      Dokáže se potopit do hloubky přes 500 metrů a vydržet pod vodou přes půl hodiny.
-      Je ohrožen znečistěním a lovem.
-
+      Tuleni jsou savci, kteří loví ryby v moři a odpočívají na skalách a plážích.
+      Ve studené vodě je zahřívá silná vrstva tuku pod kůží.
+      Na souši nemohou chodit po ploutvích, a tak se plazí po břiše.
   animal.walrus:
     label: mrož
-    summary: Velký arktický savec se slonovitými kly a vousy.
+    summary: Arktická moře · savec
     info: |
-      Mrož je velký arktický pinnipéd charakteristický enormními slonovinovými kly (rozštiřky) dosahujícími délky přes metr.
-      Kly slouží k výstupu na led, k bojům mezi samci a k hierarchii.
-      Je sociální a halaší v obrovských koloniích.
-      Globální oteplování ohrožuje jeho habitát na arktickém ledu.
-
+      Mrož je obrovské arktické zvíře se dvěma dlouhými kly a štětinatým knírem.
+      Kly mu pomáhají vytáhnout se z vody na led.
+      Citlivými vousy nahmatá na tmavém mořském dně mlže, kterými se živí.
   animal.orca:
     label: kosatka
-    summary: Černobílý vrcholový predátor oceánů, nejvelkořejší z delfínů.
+    summary: Všechny oceány · savec
     info: |
-      Kosatka dravá je největší zástupce čeledi delfínovitých a jeden z nejinteligentnějších živočichů světa.
-      Loví v koordinovaných skupinách (rodech); každý rod má unikátní lovecké techniky.
-      Komunikuje dialekty zvukových signálů odlišných mezi různými rody.
-      V zajetí (SeaWorld) trpí; kampaně za práva zvířat dosáhly omezení chovu.
-
+      Kosatka, které se někdy říká velryba zabiják, je ve skutečnosti největší druh delfína.
+      Kosatky žijí v rodinných skupinách a loví společně ryby, tuleně, a dokonce i velryby.
+      Každá kosatka má trochu jinou černobílou kresbu a vědci je podle ní rozeznávají.
   animal.narwhal:
     label: narval
-    summary: Arktická velryba s spirálovitým rohem připomínající pohádkového jednorožce.
+    summary: Arktická moře · savec
     info: |
-      Narval je malá arktická velryba (délka do 5 metrů) s charakteristickým spirálovitým tusem, který je ve skutečnosti přerostlý levý řezák.
-      Tus může dosáhnout délky přes 3 metry; u samic chybí.
-      Žije ve skupinách v arktickém oceánu.
-      Ve středověku se věřilo, že narvalí tusy jsou jednorožčí rohy s magickými léčivými vlastnostmi.
-
+      Narval je kytovec, který žije v ledových arktických mořích.
+      Jeho dlouhý stočený kel je ve skutečnosti zub, který mu prorůstá horním rtem, a může měřit kolem 3 metrů.
+      Kel mají obvykle jen samci.
   animal.manatee:
-    label: dugong/kapustňák
-    summary: Pomalý mořský herbivor nazývaný mořská kráva.
+    label: kapustňák
+    summary: Teplá pobřeží a řeky · savec
     info: |
-      Kapustňák (manatee) je velký mořský savec živící se výhradně mořskými travami.
-      Žije ve mělkých tropických zálivech, ústích řek a průplavech Karibiku, Floridy a Afriky.
-      Je vážně ohrožen srážkami s motorovými čluny; mnozí mají na kůži jizvy od vrtulí.
-      Še pohybuje pomalu (3–5 km/h) a dýchá každých 3–5 minut.
-
+      Kapustňák je velký, pomalý a mírumilovný savec, který se živí mořskou trávou a vodními rostlinami.
+      Žije v teplé mělké vodě u pobřeží a v řekách.
+      Protože se pase podobně jako kráva, říká se mu mořská kráva.
   animal.sea_lion:
     label: lachtan
-    summary: Ušatý ploutvonožec schopný chodit na ploutvích; hlasité štěkání.
+    summary: Pobřeží Tichého oceánu · savec
     info: |
-      Lachtan kalifornský je nejznámější zástupce ušatých tuleňů (Otariidae).
-      Na rozdíl od tuleňů pravých má vnější ušní boltce a může chodit na čtyřech ploutvích.
-      Je výjimečně inteligentní; v zábavním průmyslu se učí složité triky.
-      V přírodě loví ryby, oliheň a korýše.
-
+      Lachtan umí otočit zadní ploutve dopředu, a proto dokáže na souši chodit, a dokonce i běhat.
+      Má malé ušní boltce, které tuleni nemají.
+      Lachtani jsou hluční a hlasitě štěkají.
   animal.manta_ray:
-    label: rai manta
-    summary: Obrovská gracézní rejnočka filtrující plankton u hladiny oceánu.
+    label: manta
+    summary: Teplé oceány · ryba
     info: |
-      Manta oceánská je největší druh rejnoků s rozpětím ploutví přes 7 metrů a hmotností přes 2 000 kg.
-      Filtruje plankton pomocí žaberních destiček při plavání s otevřenou tlamou.
-      Nemá jedovatý osten; je zcela neškodná pro člověka.
-      Řadí se k nejinteligentnějším rybám; pravděpodobně rozpoznává svůj obraz v zrcadle.
-
+      Manta je obrovská ryba, která klouže vodou a mává ploutvemi jako křídly.
+      Od konce jedné ploutve ke konci druhé může měřit asi 7 metrů.
+      Živí se planktonem, drobnými živočichy, které cedí z vody, a na rozdíl od jiných rejnoků nemá na ocase bodec.
   animal.swordfish:
     label: mečoun
-    summary: Velká dravá pelagická ryba s dlouhým mečovitým zobákem.
+    summary: Otevřený oceán · ryba
     info: |
-      Mečoun velký je velká pelagická ryba z tropických a subtropických oceánů.
-      Jeho plochý mečovitý zobák slouží k omráčení kořisti (ryb a olihnů), nikoli k propichování.
-      Je jednou z nejrychlejších ryb; dosahuje rychlosti přes 100 km/h.
-      Je ceněnou sportovní i gastronomickou rybou.
-
+      Mečoun má dlouhý plochý výběžek na hlavě, který vypadá jako meč.
+      Máchá jím ze strany na stranu, zasahuje jím ryby a pak je sní.
+      Patří k nejrychlejším rybám v moři.
   animal.tuna:
     label: tuňák
-    summary: Rychlá pelagická ryba lovená v obrovském množství pro potravinářský průmysl.
+    summary: Otevřený oceán · ryba
     info: |
-      Tuňák modroploutvý je největší druh tuňáka dorůstající délky přes 3 metry a hmotnosti přes 700 kg.
-      Je endotermní (teplokrevný) a udržuje tělesnou teplotu vyšší než okolní voda.
-      Patří k nejrychlejším rybám oceánu; dosahuje rychlosti přes 70 km/h.
-      Je kriticky ohrožen nadměrným rybolovem; jeden exemplář se na japonském trhu prodá za statisíce dolarů.
-
+      Tuňáci jsou velké a rychlé ryby, které plují otevřeným oceánem ve velkých hejnech.
+      Tuňák obecný může být dlouhý přes 3 metry.
+      Na rozdíl od většiny ryb si dokáže udržet tělo teplejší, než je okolní voda.
   animal.salmon:
     label: losos
-    summary: Velká lososovitá ryba stoupající z moře do řek na tření.
+    summary: Řeky a moře · ryba
     info: |
-      Losos je anadromní ryba; vyrůstá v moři, ale k tření se vrací do svých rodných řek po stovkách kilometrů.
-      Když losos vyplyne, změní barvu z stříbrné na výrazně červenou.
-      Po tření většina lososů (pacifické druhy) uhyne; těla hnijí a živiny se dostávají do přirozeného ekosystému lesa.
-      Je bohatý na omega-3 mastné kyseliny.
-
+      Lososi se líhnou v řekách, dospívají v moři a pak se vracejí zpátky, aby nakladli jikry.
+      Cestou proti proudu přeskakují i vodopády.
+      Řeku, ve které se narodili, najdou podle čichu.
   animal.eel:
-    label: úhoř/murénа
-    summary: Hadovitá ryba pohybující se v trhlinách korálového útesu.
+    label: muréna
+    summary: Korálové útesy · ryba
     info: |
-      Murénа je velká mořská ryba z čeledi Muraenidae skrývající se v trhlinách korálového útesu.
-      Má dvojici čelistí; kromě čelistí ústní má vnitřní čelisti (faringeální) k vtahování kořisti do hrdla.
-      Neútočí aktivně; kousnutí způsobuje zpravidla při provokaci.
-      Úhoř říční (Anguilla anguilla) migruje do Sargasového moře, kde se rozmnožuje a umírá.
-
+      Muréna je dlouhá ryba podobná hadovi, která nemá šupiny.
+      Schovává se v dírách v útesu a ven vystrkuje jen hlavu.
+      Pořád otvírá a zavírá tlamu, ale nevyhrožuje, jen takhle dýchá.
   animal.squid:
-    label: olihně
-    summary: Desetiramenný hlavonožec pohybující se tryskáním vody.
+    label: oliheň
+    summary: Otevřený oceán · měkkýš
     info: |
-      Olihně jsou hlavonožci s 10 rameny (8 chapadel + 2 lovecká lovné chapadla).
-      Pohybují se tryskáním vody a dokáží měnit barvu pomocí chromatoforů.
-      Obří olihně (Architeuthis) s délkou přes 13 metrů jsou největšími bezobratlými na světě.
-      Zanechávají stopy na kůži vorvaňů, s nimiž bojují v hlubinách oceánu.
-
+      Oliheň má osm ramen a dvě delší chapadla, kterými chytá potravu.
+      Plave rychle tak, že ze sebe prudce vystřikuje vodu, podobně jako tryskové letadlo.
+      Když jí hrozí nebezpečí, vypustí oblak inkoustu a uteče.
   animal.nautilus:
-    label: nautilus
-    summary: Starověký hlavonožec v závitnicové ulitě, přeživší od doby dinosaurů.
+    label: loděnka
+    summary: Hluboká tropická moře · měkkýš
     info: |
-      Nautilus je primitivní hlavonožec se spirálně stočenou ulitou, žijící téměř nezměněn přes 400 milionů let.
-      Ulita je rozdělena na komory; nautilus reguluje vztlak plnicím komorami plynem.
-      Na rozdíl od ostatních hlavonožců má jednoduché oči bez čočky (pinhole camera).
-      Je chráněn mezinárodními úmluvami před přelovením.
-
+      Loděnka žije ve stočené ulitě, která je uvnitř rozdělená na mnoho komůrek.
+      Stoupá a klesá tak, že mění množství plynu a vody v komůrkách, podobně jako ponorka.
+      Živočichové jako ona žili v moři už dávno před dinosaury.
   animal.clam:
-    label: mlž obří
-    summary: Největší mlž na světě žijící v tropickém korálových útesech.
+    label: zéva obrovská
+    summary: Korálové útesy · měkkýš
     info: |
-      Mlž obří (Tridacna gigas) je největší mlž na světě dorůstající délky přes metr a hmotnosti přes 200 kg.
-      Žije v symbióze s fotosyntetickými řasami (zooxanthellae) uvnitř pláštěmu.
-      Může žít přes 100 let.
-      Pověst, že lapá potápěče, je mýtus; mlž se zavírá příliš pomalu.
-
+      Zéva obrovská je největší mlž na světě a může být široká přes 1 metr.
+      Žije na korálových útesech, a jakmile se jednou usadí, už se nehne z místa.
+      V jejím barevném měkkém těle žijí drobné řasy, které jí ze slunečního světla vyrábějí potravu.
   animal.oyster:
     label: ústřice
-    summary: Mlž filtrující vodu; zdroj perel a oblíbená delikátesa.
+    summary: Pobřežní vody · měkkýš
     info: |
-      Ústřice jsou mlže filtrující vodu; jedna ústřice vyfiltruje až 200 litrů vody denně.
-      Některé druhy produkují perly, když jim cizí předmět dráždí plášť.
-      Syrové ústřice jsou ceněnou delikatesou; tradičně se jí v měsících s písmenem R.
-      Jejich chov v oceánech je ekologicky šetrný a pomáhá čistit mořskou vodu.
-
+      Ústřice žije mezi dvěma drsnými lasturami, které dokáže pevně zavřít.
+      Živí se tak, že tělem prohání mořskou vodu a cedí z ní drobné kousky potravy.
+      Když se do ní dostane něco malého, může to pomalu obalovat vrstvičkami, až vznikne perla.
   animal.mussel:
     label: slávka
-    summary: Tmavý mlž shlukující se na skalách v přílivu a odlivu.
+    summary: Skalnatá pobřeží · měkkýš
     info: |
-      Slávka jedlá je mlž žijící v přílivových zónách Atlantiku a Tichého oceánu.
-      Přichycuje se na skalách pevnými vlákny (bisus).
-      Filtruje vodu a je indikátorem znečištění oceánů; akumuluje toxiny a těžké kovy.
-      Je ceněnou potravinou; belgické moules-frites jsou světoznámou specialitou.
-
+      Slávky mají tmavé modročerné lastury a žijí ve velkých skupinách na skalách.
+      Drží se pevnými vlákny, takže je vlny neodnesou.
+      Živí se tím, že cedí mořskou vodu, a tím ji pomáhají čistit.
   animal.sea_anemone:
-    label: sasanka mořská
-    summary: Kvědinový mořský živočich s jedovatými chapadly, obývá korálové útesy.
+    label: sasanka
+    summary: Skalnatá pobřeží a útesy · žahavec
     info: |
-      Mořská sasanka je žahavec (Cnidaria) vizuálně připomínající květ připevněný ke skalám.
-      Chapadla mají jedovaté buňky (nematocysty) k paralyzování kořisti.
-      Žije v symbióze s klauni, řasami a kreveti-čistíři.
-      Může žít přes 100 let a je potenciálně nesmrtelná (nikdy neumírá stářím).
-
+      Mořská sasanka vypadá jako květina, ale je to zvíře.
+      Přisaje se ke kameni a žahavými chapadly chytá malé živočichy.
+      Mezi jejími chapadly bezpečně žijí rybky klauni.
   animal.stingray:
     label: rejnok
-    summary: Plochá mořská ryba s ostny na ocasu; odpočívá na písčitém dně.
+    summary: Písčité mořské dno · ryba
     info: |
-      Rejnok je příbuzný žraloka s plochým diskovitým tělem přizpůsobeným k životu u dna.
-      Ohon mnoha druhů je vybaven jedovatým ostnem sloužícím k obraně.
-      Pohybuje se vlněním hrudních ploutví jako mávání křídly.
-      Některé druhy jsou elektrogenní a dokáží omráčit kořist elektrickými výboji.
-
+      Tenhle rejnok se jmenuje trnucha, má ploché tělo a leží na písčitém dně, často napůl zahrabaný.
+      Na ocase má ostrý bodec, kterým se jen brání.
+      Oči má navrchu těla a tlamu vespod.
   animal.hammerhead_shark:
     label: žralok kladivoun
-    summary: Žralok s charakteristicky rozšířenou plochou hlavou ve tvaru T.
+    summary: Teplá pobřežní moře · ryba
     info: |
-      Žralok kladivoun je rod žraloků s bizarně rozšířenou plochou hlavou (cefalofoil).
-      Rozšířená hlava umožňuje lepší detekci kořisti elektrickými orgány (ampule Lorenziniho) a lepší manévrování.
-      Žije v tropických oceánech a loví ryby, rejnoky a chobotnice.
-      Některé druhy jsou ohroženy; jsou loveny pro žraločí ploutve.
-
+      Žralok kladivoun má širokou plochou hlavu ve tvaru kladiva a na každém jejím konci jedno oko.
+      Díky takové hlavě lépe vidí kolem sebe a vycítí i kořist schovanou v písku.
+      Kladivoun velký si nejraději pochutná na rejnocích.
   animal.beluga_whale:
-    label: beluga
-    summary: Malá bílá arktická velryba se zaoblenou hlavou a přátelský výraz.
+    label: běluha
+    summary: Arktická moře · savec
     info: |
-      Beluga (Delphinapterus leucas) je malá bílá velryba arktických a subarktických moří.
-      Její výrazná bulbovitá čelo (melon) slouží k echolokaci.
-      Je jedinou velrybou schopnou pohybovat krkem do stran.
-      Komunikuje rozmanitou paletou zvuků; námořníci ji historicky nazývali mořský kanárek.
-
+      Běluha je malá bílá velryba ze studených arktických moří.
+      Pořád píská a cvaká, a tak jí námořníci říkali mořský kanárek.
+      Na rozdíl od většiny velryb umí otáčet hlavou a měnit tvar svého kulatého čela.
   animal.puffer_fish:
-    label: ryba fugu
-    summary: Ryba nafukující se do ostnaté kuličky; ryba fugu je pochoutkou i jedem.
+    label: čtverzubec
+    summary: Teplá moře · ryba
     info: |
-      Fugu je řada ryb z čeledi Tetraodontidae schopných nafouknutí těla vodou nebo vzduchem do ostnaté kuličky.
-      Obsahuje tetrodotoxin, jeden z nejsilnějších přírodních jedů; jaterní tkáně a gonády jsou smrtelné.
-      V Japonsku je fugu delikatesou; kuchaři musejí mít speciální licenci.
-      Nafukování je obranný mechanismus, nikoli útok.
-
+      Když se čtverzubec lekne, rychle se napije vody a nafoukne se do velké pichlavé koule.
+      Tak je pro většinu dravců moc velký a pichlavý, aby ho spolkli.
+      Většina čtverzubců je navíc velmi jedovatá.
   animal.anglerfish:
-    label: mořský ďábel
-    summary: Hlubinná ryba s bioluminiscenčním návnad ahem na čele.
+    label: ďas
+    summary: Hluboký oceán · ryba
     info: |
-      Mořský ďábel (Lophius) žije v hlubinách oceánu přitémna přes 1 000 metrů.
-      Samice má na čele bioluminiscenční návnad (illicium) k lákání kořisti a samců.
-      Samec je neobyčejně malý; po nalezení samice se přisaje a splyne s ní biologicky.
-      Bioluminiscence pochází z bakterií žijících v symbióze v návnadě.
-
+      Ďas žije hluboko v temném oceánu.
+      Na hlavě má svítící návnadu, která funguje jako rybářský prut a láká malé ryby přímo k jeho obrovské tlamě.
+      Jeho dlouhé ostré zuby míří dovnitř, takže kořist už neuteče.
   animal.sea_cucumber:
     label: sumýš
-    summary: Válcovitý mořský živočich sbírající organické zbytky ze dna.
+    summary: Mořské dno · ostnokožec
     info: |
-      Sumýšové jsou mořské ostnokožce z třídy Holothuroidea žijící na oceánském dně.
-      Filtrují sediment a živí se organickými zbytky.
-      Při ohrožení vyvrhují střeva nebo vodnatou tekutinu, která se ale obnoví.
-      Jsou ceněnou pochoutkou v Asii (trepang) a jsou tradiční složkou čínské kuchyně.
-
+      Sumýš je měkké zvíře podobné okurce nebo buřtu, které pomalu leze po mořském dně.
+      Polyká písek a bahno a tráví z nich kousky potravy, a tím dno čistí.
+      Je příbuzný hvězdic a ježovek.
   animal.sea_slug:
-    label: plakofora/nahožáber
-    summary: Pestrobarevný nahý mořský mlž bez ulity na korálových útesech.
+    label: nahožábrý plž
+    summary: Mořské dno a útesy · měkkýš
     info: |
-      Nahožábrí (Nudibranchia) jsou mořské měkkýše bez ulity žijící na korálových útesech.
-      Mají jedny z nejnápadnějších barev v živočišné říši; slouží jako varování jedovatosti.
-      Některé druhy si přisvojují jedovaté buňky z potravy (korálovcov) a používají je k vlastní obraně.
-      Existuje přes 3 000 druhů v nejrůznějších tvarech a barvách.
-
+      Nahožábrý plž je mořský plž, který nemá ulitu.
+      Pestrými barvami varuje ostatní zvířata, že je nechutný nebo jedovatý.
+      Mnozí mají na zádech měkké chomáčky, kterými dýchají.
   animal.barnacle:
-    label: rak světlonoš
-    summary: Malý korýš přisedle žijící na skalách a lodních trupech.
+    label: svijonožec
+    summary: Skalnatá pobřeží · korýš
     info: |
-      Světlonoši jsou přisedlé korýše z podtřídy Cirripedia; přichytávají se cementovým výměškem na skalách, lodích i velrybách.
-      Živí se filtrací planktonu pomocí nožiček vyčnívajících z ulity.
-      Jejich larvy jsou plovavé; usadí se a přemění se na dospělce přisedlé na celý život.
-      V mořské biologii jsou klíčovými organismy při studiu koloni zace povrchů.
-
+      Svijonožec je korýš, příbuzný krabů, který se hlavou napřed přilepí ke skále, lodi, nebo dokonce k velrybě a zůstane tam celý život.
+      Žije v domečku z tvrdých bílých destiček.
+      Když přijde příliv, destičky otevře a pernatými nožkami si shrnuje potravu do úst.
   animal.sea_otter:
     label: vydra mořská
-    summary: Mořská vydra plovoucí na zádech a pomocí kamenů rozbíjí mušle.
+    summary: Pobřeží severního Pacifiku · savec
     info: |
-      Vydra mořská je mořský savec ze Severní Ameriky s nejhustší srstí ze všech savců (800 000 chlupů na cm²).
-      Používá kameny jako nástroj k rozbíjení ústřic a ježovek položených na hrudi.
-      Spí plovoucí na hladině; drží se navzájem za tlapky, aby ji proud neodnesl.
-      Byla téměř vyhubena pro kožešinu; díky ochranným programům se populace obnovila.
-
+      Vydra mořská plave na zádech a břicho jí slouží jako stůl.
+      Mušle a ježovky rozbíjí tak, že do nich tluče kamenem.
+      Má nejhustší srst ze všech zvířat a ta ji ve studeném moři hřeje.
   animal.dugong:
     label: dugong
-    summary: Tichý mořský herbivor z Indického a Tichého oceánu příbuzný manateji.
+    summary: Indický a Tichý oceán · savec
     info: |
-      Dugong je mořský savec příbuzný kapustňákovi žijící v Indickém a Tichém oceánu.
-      Živí se výhradně mořskými trávami.
-      Je považován za pravděpodobnou inspiraci mořských panen; mořeplavci ho mylně identifikovali jako mořské bytosti.
-      Je vážně ohrožen; populace klesá vlivem ztráty habitátu a srážek s čluny.
-
+      Dugong je mírumilovný mořský savec, příbuzný kapustňáka.
+      Spásá mořskou trávu na dně, a proto se mu také říká mořská kráva.
+      Ocas má rozeklaný jako velryba, kdežto kapustňák má ocas kulatý jako pádlo.
   animal.piranha:
-    label: piráňa
-    summary: Jihoamerická dravá sladkovodní ryba s ostrými zoubky.
+    label: piraňa
+    summary: Řeky Jižní Ameriky · ryba
     info: |
-      Pirána červenobřichá je dravá sladkovodní ryba z Amazonie s ostrými trojúhelníkovými zuby.
-      Její pověst smrtelného predátora je přehnaná; na zdravého koupajícího se člověka útočí vzácně.
-      Loví ve hejnech; silný čich detekuje krev z velké vzdálenosti.
-      Je důležitým článkem říčního ekosystému Amazonie.
-
+      Piraňa Natererova žije v řekách Jižní Ameriky.
+      Má velmi ostré trojúhelníkové zuby, které do sebe zapadají jako nůžky.
+      Piraně plavou v hejnech a jedí ryby, hmyz, semena i mrtvá zvířata, a pro lidi nejsou zdaleka tak nebezpečné, jak se vypráví.
   animal.catfish:
     label: sumec
-    summary: Velká sladkovodní ryba s vousky, skrytá u dna řek.
+    summary: Evropské řeky a jezera · ryba
     info: |
-      Sumec velký je největší sladkovodní ryba Evropy; dosahuje délky přes 2 metry a hmotnosti přes 100 kg.
-      Charakteristické vousky (barbely) slouží jako čichové a hmatové orgány.
-      Žije u dna řek a jezer; je nokturnální predátor.
-      V Česku je sumec ceněnou sportovní rybou.
-
+      Sumec velký je největší sladkovodní ryba v Evropě a může být delší než 2 metry.
+      Dlouhé vousy kolem tlamy mu pomáhají najít potravu v tmavé kalné vodě.
+      Přes den se schovává a loví hlavně v noci.
   animal.carp_river:
-    label: kapr říční
-    summary: Velká zlatohnědá sladkovodní ryba žijící v řekách a rybnících.
+    label: kapr
+    summary: Řeky a rybníky · ryba
     info: |
-      Kapr obecný je původem z Asie a byl introdukován do Evropy již ve středověku.
-      Je všežravec; vyhrabává dno a může zakalovat vodu.
-      Je symbolem českých Vánoc; trhovci ho prodávají živého z kádí.
-      Patří k nejchovanějším rybám světa a existuje přes 100 plemen.
-
+      Kapr je sladkovodní ryba, která žije v pomalých řekách, jezerech a rybnících.
+      Potravu hledá v bahně na dně pomocí dvou párů krátkých vousů u tlamy.
+      V rybnících se chová už stovky let a u nás se tradičně jí na Štědrý den.
   animal.frogfish:
-    label: žabičník
-    summary: Maskovaná záloha na korálových útesech, loví na lákadlo.
+    label: antenovec
+    summary: Tropické útesy · ryba
     info: |
-      Žabičník (Antennarius) je malá mořská ryba z čeledi Antennariidae s mistrovskou kamuflají.
-      Má prsní ploutve tvarované jako chodidla, po nichž se chodí po dně.
-      Na první dorz ální ploutvi má pohyblivou návnadu (illicium) k lákání kořisti.
-      Je schopen pozřít kořist skoro stejně velkou jako samo; polknutí trvá 6 milisekund.
-
+      Antenovec je hrbolatá ryba, která vypadá jako houba nebo kámen.
+      Místo plavání často chodí po útesu po ploutvích.
+      Čeká bez hnutí, a když kolem propluje ryba, bleskově ji spolkne.
   animal.lionfish:
-    label: krutopásek
-    summary: Jedovatá trop ická ryba s dramatickými trnami a pruhovaným zbarvením.
+    label: perutýn
+    summary: Korálové útesy · ryba
     info: |
-      Krutopásek červený je jedovatá mořská ryba z čeledi Scorpaenidae s výraznými červenobílými pruhy a jedovatými trny.
-      Jeho jed způsobuje intenzivní bolest; k životu ohrožující situaci zřídkakdy dochází.
-      Je invazním druhem v Karibiku a Středozemním moři; decimuje tam domácí druhy ryb.
-      Nemá přirozené predátory ve vodách mimo původní habitát.
-
+      Perutýn má dlouhé pruhované ostny, které roztahuje jako lev hřívu.
+      Ostny jsou jedovaté, a tak si na něj ostatní ryby netroufnou.
+      Malé ryby loví tak, že je širokými ploutvemi zažene do kouta.
   animal.clown_triggerfish:
-    label: spoušťovka klaun
-    summary: Výrazně zbarvená tropická ryba s bílými skvrnami a oranžovými rty.
+    label: ostenec
+    summary: Korálové útesy · ryba
     info: |
-      Spoušťovka klaun je velká tropická ryba z čeledi Balistidae s jedním z nejokázalejších zbarvení mezi mořskými rybami.
-      Má silné zuby k drcení tvrdých korálů a mlžů.
-      Název spoušťovka pochází od prvního hřbetního ostnu, který funguje jako pojistka (spoušť), zablokující druhý.
-      Může být agresivní k potápěčům v období hnízdění.
-
+      Tenhle ostenec je černý, na břiše má velké bílé skvrny a kolem tlamy žlutou kresbu.
+      Ostrý trn na hřbetě umí zajistit ve vztyčené poloze, zaklínit se jím ve škvíře a nikdo ho odtud nevytáhne.
+      Silnými zuby rozlouskne kraby i ježovky.
   animal.blue_tang:
-    label: kanic modrý
-    summary: Jasně modrá rybka korálových útesů; hvězda z Hledání Nema.
+    label: bodlok královský
+    summary: Korálové útesy · ryba
     info: |
-      Kanic modrý (Paracanthurus hepatus) je malá mořská ryba s jasně modrým zbarvením a žlutým ocasem z korálových útesů Indo-Pacifiku.
-      Film Hledání Dory (2016) zvýšil zájem o chov, ačkoli je náročná v zajetí.
-      Má ostren na kořeni ocasu (skalpel), od něhož pochází název surgeonfish.
-      Živí se zooplanktonem a fytoplanktonem.
-
+      Bodlok královský je jasně modrá ryba s černou kresbou a žlutým ocasem.
+      U ocasu má trn ostrý jako nůž, kterým se brání.
+      Dory z filmu Hledá se Nemo je bodlok královský.
   animal.horseshoe_crab:
-    label: podkožec
-    summary: Starověký členovtec přežívající 450 milionů let bez větších změn.
+    label: ostrorep
+    summary: Písčitá pobřeží · členovec
     info: |
-      Podkožec (Limulus polyphemus) je přibližně 450 milionů let starý plžovec, přežívající od prvohor bez podstatných změn.
-      Není příbuzný pravým krabům; blíže příbuzný pavoukovcům.
-      Jeho modrá krev obsahuje unikátní látku (koagulogen) používanou k testování bezpečnosti léků a vakcín.
-      Každé jaro se hejno táhne na pláže k páření; je důležitou potravou pro migrující ptáky.
-
+      Ostrorep není krab, mnohem blíž má k pavoukům a štírům.
+      V moři žije téměř beze změny už od doby dávno před dinosaury.
+      Jeho krev je světle modrá.
   animal.giant_squid:
-    label: obří chobotnice
-    summary: Největší bezobratlý živočich světa žijící v hlubokém oceánu.
+    label: krakatice obrovská
+    summary: Hluboký oceán · měkkýš
     info: |
-      Obří olihně (Architeuthis dux) jsou největší bezobratlí na světě dosahující délky přes 13 metrů.
-      Mají největší oči v živočišné říši (průměr přes 25 cm), přizpůsobené temnotě hlubín.
-      Žijí v hloubkách 300 až 1 000 metrů a jsou hlavní potravou vorvaňů.
-      Živá obří olihně na oceánském dně nebyla poprvé nafotografována do roku 2004.
-
+      Krakatice obrovská žije hluboko v temném oceánu a i s chapadly může měřit asi 12 metrů.
+      Oči má velké jako talíře, což jí pomáhá vidět ve tmě.
+      Jejím největším nepřítelem je vorvaň.
   animal.flying_fish:
     label: letoun
-    summary: Tropická ryba klouzající nad hladinou oceánu pomocí prsních ploutví.
+    summary: Teplé oceány · ryba
     info: |
-      Letoun (Exocoetidae) je tropická ryba schopná skákat z vody a klouzat vzduchem.
-      Rozepnuté prsní ploutve fungují jako křídla; ryba může letět až 200 metrů a dosáhnout výšky 1,2 m.
-      Takto uniká predátorům (tuňákům, marlinům, delfínům).
-      Barbados se nazývá "Zemí létajících ryb"; letouni jsou součástí národní kuchyně i kultury.
+      Letoun plave velmi rychle, vyskočí z vody a roztáhne velké ploutve jako křídla.
+      Nad vlnami dokáže plachtit přes 50 metrů a uniknout tak hladovým rybám.
+      Ploutvemi nemává jako pták, jen plachtí.

@@ -2,215 +2,353 @@ lang: pt-BR
 pivot: false
 title: Emoções
 cards:
-  emotion.amazed:
-    label: admiraçāo
-    summary: Forte sentimentō positivo surpreendente quando alguém encontra algō extraordinário.
-    info: Awe é uma emoção intensa causada ao encontrar algo imenso ou impressionante. Reduz o sentimento de importância pessoal e aumenta a sensação de conexão com os outros. Pesquisas mostram que sentir admiração reduz estresse e promove comportamentos pró-sociais.
-  emotion.amused:
-    label: entreter
-    summary: Sensação suave de prazer ao assistir alguma diversão.
-    info: O entretenimento é uma leve emoção positiva causada por algo engraçado ou interessante. Diferente da risada; rir pode ser um resultado do entretenimento, mas nem todo entretenimento resulta em gargalhadas. É uma emoção social compartilhável; coisas parecem mais divertidas quando compartilhamos com outras pessoas.
-  emotion.angry:
-    label: irritado
-    summary: Sentir forte descontentamento ou raiva, estar zangado.
-    info: Raiva é uma emoção que surge como resposta a uma percepção de injustiça ou ameaça. Aumenta a frequência cardíaca e prepara o corpo para a reação "lutar ou fugir".
-  emotion.annoyed:
-    label: ira
-    summary: Sensação leve de irritabilidade causada pelo mesmo tipo de estimulo incômodo.
-    info: Irritação é uma emoção ligeiramente negativa causada por estímulos perturbadores repetidos e frequentemente precede raiva mais intensa. Pode ser provocada pela falta de sono, fome ou sobrecarga mental.
-  emotion.anxious:
-    label: ansiedade
-    summary: Sensação desconfortável causada pela preocupação com situações futuras incertas.
-    info: Ansiedade é uma emoção que antecipa ameaças; um certo nível moderado pode ser benéfico e até melhorar o desempenho.
-  emotion.bored:
-    label: tedioso
-    summary: Sentimento sem interesse nem algo com que se engajar.
-    info: Tédio é um estado emocional negativo causado pela ausência de estímulos ou atividades significativas. Pode levá-lo à busca por experiências nuevas ou ao pensamento criativo e também motiva você do ponto de vista da evolução para buscar oportunidades. Pesquisas mostram que o tédio crônico aumenta os riscos de depressão.
-  emotion.calm:
-    label: calmo
-    summary: Sentir paz interior e bem-estar, estar em calma.
-    info: Calma é um estado de equilíbrio mental e físico. Reduz a frequência cardíaca, aumenta a profundidade da respiração e permite pensamento claro e boa tomada de decisões.
-  emotion.cheerful:
-    label: alegria
-    summary: Estado prazeroso marcado pela animação e otimismo.
-    info: Alegria é um estado emocional positivo caracterizado por uma energia vibrante e boa disposição. Está associada à personalidade extrovertida e ao alto nível de afecto positivo. É contagiosa; estar perto de alguém feliz melhora o humor das pessoas em sua volta.
-  emotion.confident:
-    label: autoconfiança
-    summary: Crença na própria capacidade e valor.
-    info: Confiança em si mesmo é um estado emocional de confiança nas próprias habilidades e julgamento. Postura ereta, contato visual direto e voz calma são expressões dessa característica. Amy Cuddy tornou famosas posturas poderosas como forma de aumentar sua autoconfiança.
-  emotion.confused:
-    label: confusão
-    summary: Sentir incerteza sobre algo que não conseguimos entender.
-    info: A confusão ocorre quando nos falta o contexto ou os conhecimentos necessários para compreender uma situação. É parte natural do aprendizado e pode estimular a busca por respostas através da discordância cognitiva. Na expressão facial, manifesta-se com inclinação de cabeça e franzimento de testa.
-  emotion.content:
-    label: contentez-se
-    summary: Sentir paz interior através das coisas simples.
-    info: |-
-      Satisfação é um estado positivo de emoções calmas sem necessidade de mudança
-      Diferente da felicidade que pode ser mais intensa ou animada,
-      a satisfação traz uma sensação tranquila do bem estar;
-      o budismo considera essa qualidade como santosha sendo essencial para o iluminamento espiritual.
-      Estudos em psicologia mostram também que ter esse tipo de sentimento resulta num maior equilíbrio interno comparado com momentos efervescentes.
-  emotion.curious:
-    label: curiosidade
-    summary: O desejo por novo conhecimento
-    info: Curiosidade é um estado motivacional que impulsiona em busca de informações e experiências novas. Está ligada ao sistema mesolimbico da recompensa com o neurotransmissor dopamine - literalmente traz prazer intelectual. É importante para progresso científico e desenvolvimento pessoal.
-  emotion.delighted:
-    label: alegria extasiada
-    summary: Forte sensação de bem estar diante um evento bom ou imprevisto.
-    info: Alegria extasiada é uma emoção positiva intensa causada por eventos prazerosos ou surpresas. É mais forte que o simples sentimento de felicidade e manifesta-se com maior dinamismo como pulando, gritando rindo.Evolução funcional reforça comportamentos levando aos resultados desejados.
-  emotion.determined:
-    label: determinação
-    summary: Intenção forte para alcançar uma meta apesar das dificuldades.
-    info: Determinação é um estado motivacional e emocional caracterizado por foco no objetivo e persistência. Manifesta-se com mandíbula cerrada, corpo tenso e olhar intensivo. Está estreitamente relacionado ao conceito de 'grit' (de Angela Duckworth), que combina paixão pela meta e perseverança.
-  emotion.disappointed:
-    label: desapontamento
-    summary: Sentimento indesejado causado pela falta da realização das nossas esperanças.
-    info: Desapontamento surge quando os resultados não correspondem às expectativas ou desejos. É mais intenso com uma alta quantidade de emoções e esforço envolvidas. Pesquisas mostraram que as próprias expectativas são fundamentais; baixar suas expectativas resulta em menos decepcionantes.
-  emotion.disgusted:
-    label: nojo
-    summary: Sentimento forte de aversão ao encontrar algo desprazeroso.
-    info: Nojodo é uma emoção básica que protege contra coisas prejudiciais como comida tóxica ou doenças. Sua função evolutiva consiste em afastar o indivíduo da ingestão de alimentos estragados e pode manifestarse por meio do franzir das narinas, língua estendida e expressões faciais características. Também surge diante comportamentos moralmente repugnants funcionando com um mecanismo social regulador.
-  emotion.embarrassed:
-    label: rubor
-    summary: Sensaçāo incômoda de vergonha numa situação social.
-    info: O rubor é uma emoção social que surge quando cremos ter violado normas sociais. Manifesta-se com vermelhidão facial, desvio do olhar e postura encurvada. Tem função social de sinalizar às outras pessoas nosso reconhecimento das regras e disposição para segui-las.
-  emotion.excited:
-    label: entusiasmado
-    summary: Sentir forte entusiasmo e antecipação alegre.
-    info: Entusiasmo é uma emoção positiva intensa associada à expectativa de um evento prazeroso. Aumenta a energia, acelera o coração e estimula o pensamento criativo.
-  emotion.frustrated:
-    label: frustração
-    summary: Sentimento irritado causado pela impossibilidade de alcançar um objetivo.
-    info: A frustação é uma emoção que surge quando nossos objetivos são bloqueados por obstáculos. Pode resultar numa ação construtiva (busca de soluções alternativas), ou num comportamento destrutivo como agressão. A 'Teoria da Frustra-Agressão' foi influente no campo psicológico nos anos 20 do século XX.
-  emotion.grateful:
-    label: gratidão
-    summary: Sensação acolhedora de apreciação pelo bom que possuímos ou recebemos.
-    info: Gratidão é uma emoção positiva que surge quando reconhecemos o bem presente nas nossas vidas.
-  emotion.guilty:
-    label: culpa
-    summary: Sensação dolorosa causada pela violação de princípios pessoais.
-    info: Culpa é uma emoção que surge após cometermos algo considerado errado ou moralmente incorreto. Diferente da vergonha, ela foca no comportamento específico e não na pessoa como um todo; tem também função social ao nos incentivar para pedir desculpas e corrigirmos nossas atitudes, reforçando assim nosso comportamento ético.
   emotion.happy:
     label: feliz
-    summary: Sentir alegria ou prazer, estar de bom humor.
-    info: Felicidade é uma emoção agradável associada à liberação de dopamina e serotonina. Manifesta-se com sorrisos, gestualidade animada e postura corporal aberta.
-  emotion.hopeful:
-    label: esperança
-    summary: Sentimento otimista sobre o futuro.
-    info: Esperança é uma emoção que combina desejo por um futuro melhor e crença na sua acessibilidade. É fator-chave de resiliência diante das situações difíceis. Pesquisas mostram que pacientes com maior esperança recuperam-se mais rapidamente.
-  emotion.hopeless:
-    label: desespero
-    summary: Sentimento de que o futuro nada bom trará.
-    info: Desespero é um estado emocional negativo caracterizado pela convicção de que uma situação não pode melhorar. É um traço fundamental da depressão e fator do risco para o suicídio. O modelo cognitivo-t erápico desenvolvido por Aaron Beck identificou desespero como crença central.
-  emotion.inspired:
-    label: inspiração
-    summary: Excitamento criativo que impulsiona para atividade criativa.
-    info: Inspiração é um estado emocional caracterizado por uma motivação repentina e excitação criativa. Geralmente está associada com uma experiência reveladora ou contato com uma obra excepcional ou pessoa. Neurocientificamente ativa o córtex pré-frontal e os circuitos de recompensa.
-  emotion.irritated:
-    label: irritável forte
-    summary: Estado caracterizado pela resposta exagerada diante de situações triviais.
-    info: Irritabilidade é um estado de alta reatividade emocional em que até pequenos estímulos provocam fortes respostas negativas. Pode indicar fadiga, falta de sono ou acúmulo crônico de stress. Mulheres durante a adolescência, gravidez e climatério podem experimentar irritação causada por mudanças hormonais.
-  emotion.jealous:
-    label: ciúmes
-    summary: Emoção negativa resultante do confrontamento com outras pessoas.
-    info: Ciúmes é uma emoção que surge quando percebemos que outra pessoa possui algo que gostaríamos de ter também. Diferente da ciúme propriamente dita, o sentimento de inveja refere-se às vantagens alheias e não ao medo por relações próprias ameaçadas; pode servir como motivação para melhor desempenho ou causar ressentimentos profundos.
-  emotion.joyful:
-    label: alegria
-    summary: Felicidade intensa com entusiasmo excessivo.
-    info: Alegria é uma emoção positiva intensa que transborda felicidade e está associada à motivação interna e ao estado de fluxo segundo Csikszentmihalyi.
-  emotion.lonely:
-    label: solidão
-    summary: Sensação dolorosa causada pela falta de contato com outras pessoas.
-    info: Solidão é uma sensação subjetiva de isolamento independente do número real de pessoas ao redor. É um forte previsor de problemas à saúde e pode reduzir o tempo de vida quando crônica. O cérebro responde às feridas sociais da mesma forma que aos danos físicos.
-  emotion.loving:
-    label: amor
-    summary: Sentimento forte de carinho e conexão com outra pessoa.
-    info: 'O amor é uma emoção complexa que combina afeto, cuidado, confiança e intimidade. Neuroquimicamente está associada à oxitocina, dopamina e serotonina. Helen Fisherman diferencia três sistemas: desejo sexual, o amor romântico e um vínculo mais profundo.'
-  emotion.melancholy:
-    label: tristeza contemplativa
-    summary: Trata-se de uma forma específica de luto combinada com meditações profundas.
-    info: A melancolia é uma emoção pensativa que combina tristeza e reflexão com certa doçura. Deriva da palavra grega para bile negra ('mela choles'), sendo antigos médicos associavam isso ao excesso dessa substância no corpo humano.
-  emotion.miserable:
-    label: sofrer
-    summary: Extrema mágoa e aflição; o pior grau da tristeza.
-    info: Sofrimento é um estado emocional intensamente negativo caracterizado por profunda desagradabilidade e dor. Pode ser causado pela dor física, ferimentos emocionais ou perda. O sofrimento crônico pode indicar depressão.
-  emotion.nervous:
-    label: ansiedade
-    summary: Leve tensão antes algum acontecimento
-    info: |-
-      A ansiedade é um estado leve de apreensão tipicamente associado à antecipação de uma evento importante.
-      Fisiologicamente manifesta-se com aumento da atividade do sistema nervoso simpático: batimentos cardíacos acelerados e suor
-      Ansiedades moderadas melhoram o desempenho enquanto que muito fortes prejudicam-no.
-  emotion.nostalgic:
-    label: saudade
-    summary: Sentimento melancólico por algo no passado.
-    info: A nostalgia é uma emoção cheia de doçura e amargor ao mesmo tempo; lembrar o passado pode ser prazeroso mas também doloroso. A palavra vem da combinação das palavras gregas 'nostos' que significa retorno para casa e 'algos', significando dor.
-  emotion.optimistic:
-    label: otimismo
-    summary: Tendência para esperar bons resultados e ver aspectos positivos.
-    info: O otimismo é um estilo cognitivo e emocional caracterizado por expectativas de resultados positivos. Martin Seligmann (psicologia positiva) identificou como fator-chave da resiliência. Otimosistas vivem mais tempo, são mais saudáveis e têm maior sucesso.
-  emotion.overwhelmed:
-    label: overload
-    summary: Sensação causada pela sobrecarga excessiva simultânea.
-    info: Overload ocorre quando os requisitos ultrapassam nossos recursos de lidar com situações. Manifesta-se por falhas cognitivas (incapacidade de pensar claramente), explosões emocionais ou congelamento. Um certo nível de overload é gerenciável; o overload crônico pode resultar em queima profissional.
-  emotion.peaceful:
-    label: calma
-    summary: Profundo sentimento interno de paz.
-    info: Calm é um estado positivo de ausência de estresse e perturbação. É o objetivo das práticas meditativas como atenção plena e meditações Zen. Ativa o sistema nervoso parasimpático reduzindo frequência cardíaca e pressão arterial.
-  emotion.pessimistic:
-    label: pessimismo
-    summary: Tendência natural ou adquirida que faz você sempre antecipar coisas más.
-    info: Pessimismo é um estilo cognitivo e emocional caracterizado por esperar resultados ruins. Um certo nível moderado pode ser útil para avaliar corretamente os perigos à sua volta. No entanto, pessimismo crônico está associado com maior chance de depressão e piora da saúde em geral.
-  emotion.playful:
-    label: brincadeira
-    summary: Disposição animada e desejo por diversão e jogos.
-    info: 'Brincadeira é um estado emocional caracterizado pela alegria no jogo, senso de humour e experimentalismo. Nos adultos, atua como previsor positivo da criatividade e bem-estar mental saudável. Função evolutiva: desenvolver habilidades em contexto seguro.'
-  emotion.proud:
-    label: orgulho
-    summary: Sensação positiva da satisfação com os próprios sucessos
-    info: |-
-      Orgulhoso é uma emoção associada à sensação de sucesso ou pertencimento algo valioso
-      Postura ereta, cabeça erguida e peito arqueado são expressões universais do orgulho
-      Ele pode ser saudável motivando o desenvolvimento pessoal ou insalubre como arrogância
-      Na visão Hinduismo o orgulho chamado Ahamkāra constitui um obstáculo ao crescimento espiritual
-  emotion.relieved:
-    label: alívio
-    summary: Sensação prazeirosa causada pelo término de situações tensas
-    info: Alívio é uma emoção sentida após o fim do estresse, da preocupação ou dor física. Manifesta-se com um suspiro profundo, alívio no tônus muscular e sensação de leveza corporal. É importante sob ponto de vista evolutivo pois indica que não há mais ameaça iminente permitindo ao corpo entrar num estado de repouso.
+    summary: Sentir-se bem e sorrir
+    info: |
+      Você fica feliz quando acontece alguma coisa boa, como brincar com um amigo ou ganhar um abraço.
+      Quando está feliz, você sorri, seus olhos brilham e talvez dê vontade de pular.
+      A felicidade é contagiante: quando você sorri para alguém, muitas vezes a pessoa sorri de volta.
   emotion.sad:
     label: triste
-    summary: Sentir luto ou insatisfação, estar deprimido.
-    info: Tristeza é uma emoção natural como resposta à perda ou decepção. Manifesta-se com lágrimas, cantos da boca caídos e postura baixa.
-  emotion.scared:
-    label: assustado
-    summary: Sentir medo ou terror diante de um perigo ou ameaça.
-    info: O medo é uma emoção defensiva básica. Dispara o liberação de adrenalina, acelera o coração e prepara o corpo para fugir ou se proteger.
-  emotion.serious:
-    label: seriedade
-    summary: Postura séria sem humor; atenção voltada para assuntos importantes.
-    info: Seriedade é uma atitude emocional caracterizada por concentração e ausência de leveza ou brincadeira. É importante em situações que exigem foco e pensamento cuidadoso. Pode ser percebida diferentemente nas culturas; algumas valorizam muito a seriedade enquanto outras associam com falta de acessibilidade.
-  emotion.shocked:
-    label: choque
-    summary: Reação emocional forte diante da recepção súbita de notícias impactantes.
-    info: Choque é uma emoção intensa causada por informações ou situações imprevisíveis e surpreendentes que provocam reações como paralisar repentinamente com os olhos arreganhados e pupilas dilatas. Sua função evolutiva está ligada à interrupção de atividades para processamento dessa informação não esperada.
-  emotion.shy:
-    label: timidez
-    summary: Ansiedade e comportamento retraído nas situações sociais.
-    info: A timidez é uma emoção social que manifesta-se por meio da ansiedade e do receio na presença de estranhos ou pessoas desconhecidas. Ela está associada à personalidade extrovertida, mas não são exatamente o mesmo conceito. Uma certa dose de timidez pode ser normal, porém formas mais graves podem prejudicar significativamente os relacionamentos sociais.
+    summary: Sentir-se mal e com vontade de chorar
+    info: |
+      Você pode ficar triste quando perde alguma coisa, quando um amigo se muda para longe ou quando sente saudade de alguém.
+      Quando você está triste, os cantos da boca caem e às vezes você chora.
+      Ajuda contar para alguém como você se sente ou ganhar um colo.
+  emotion.angry:
+    label: bravo
+    summary: Sentir raiva e calor por dentro
+    info: |
+      Você pode ficar bravo quando alguma coisa é injusta ou quando alguém quebra as suas coisas.
+      O rosto pode ficar vermelho e quente, você franze a testa e fecha as mãos com força.
+      Respirar fundo e devagar algumas vezes ajuda você a se acalmar antes de falar.
   emotion.surprised:
     label: surpreso
-    summary: Sentir espanto súbito diante de um evento inesperado.
-    info: Surpresa é uma emoção muito breve que dura apenas segundos. É expressa com a boca aberta, sobrancelhas levantadas e pupilas dilatadas.
+    summary: Espantado com algo inesperado
+    info: |
+      Você fica surpreso quando acontece alguma coisa que você não esperava, como uma festa surpresa.
+      Seus olhos se arregalam, as sobrancelhas sobem e a boca faz um "O".
+      Uma surpresa pode ser boa ou não tão boa.
+  emotion.scared:
+    label: com medo
+    summary: Sentir medo e querer se esconder
+    info: |
+      Você pode ficar com medo no escuro, durante uma tempestade ou quando um cachorro grande late.
+      Seu coração bate rápido, e talvez você queira sair correndo, se esconder ou segurar a mão de alguém.
+      O medo ajuda a manter você em segurança, e contar para um adulto deixa o medo menor.
   emotion.tired:
     label: cansado
-    summary: Sentir cansaço físico ou mental e necessidade de descanso.
-    info: O cansaço é um sinal do corpo indicando que ele precisa de repouso. Manifesta-se com sonolência, redução da velocidade das reações e diminuição da capacidade de concentração.
-  emotion.upset:
-    label: distress
-    summary: Desconforto emocional causado por evento negativo.
-    info: Distress é um estado geral de emoção negativa que combina tristeza, raiva e ansiedade. É uma resposta para eventos desagradáveis, decepcionantes ou conflitos. Fisiologicamente ativa o eixo do estresse (HPO), aumentando cortisol.
+    summary: Sentir sono e lentidão
+    info: |
+      Você fica cansado depois de um dia longo, depois de correr muito ou quando vai dormir tarde.
+      Os olhos ficam pesados, você boceja e o corpo quer descansar.
+      Uma boa noite de sono dá energia nova para o dia seguinte.
+  emotion.excited:
+    label: empolgado
+    summary: Cheio de energia alegre
+    info: |
+      Você fica empolgado quando alguma coisa incrível está para acontecer, como um aniversário ou uma viagem.
+      Talvez você pule sem parar, fale rápido e não consiga ficar quieto.
+      Às vezes a empolgação é tão forte que fica difícil dormir na noite anterior.
+  emotion.calm:
+    label: calmo
+    summary: Sentir-se tranquilo e relaxado
+    info: |
+      Você fica calmo quando nada está preocupando você, por exemplo quando lê um livro ou deita na grama.
+      Seu corpo fica relaxado e a respiração fica lenta e tranquila.
+      Respirar fundo e devagar pode ajudar você a se acalmar de novo quando está chateado.
+  emotion.bored:
+    label: entediado
+    summary: Sentir que não tem nada para fazer
+    info: |
+      Você fica entediado quando nada parece interessante, como numa espera longa ou numa tarde de chuva.
+      Talvez você boceje, se largue na cadeira e procure alguma coisa para fazer.
+      O tédio é uma boa hora para inventar uma brincadeira nova.
+  emotion.confused:
+    label: confuso
+    summary: Não entender o que está acontecendo
+    info: |
+      Você fica confuso quando não entende alguma coisa, como um quebra-cabeça difícil ou regras novas.
+      Talvez você incline a cabeça, franza a testa ou coce a cabeça.
+      Fazer uma pergunta é o melhor jeito de deixar de ficar confuso.
+  emotion.disgusted:
+    label: com nojo
+    summary: Sentir "eca!"
+    info: |
+      Você sente nojo quando alguma coisa tem uma aparência, um cheiro ou um gosto horrível, como comida estragada.
+      Você franze o nariz, põe a língua para fora e vira o rosto.
+      O nojo protege você de comer coisas que poderiam deixar você doente.
+  emotion.embarrassed:
+    label: envergonhado
+    summary: Sentir-se bobo na frente dos outros
+    info: |
+      Você pode ficar envergonhado quando tropeça na frente dos outros ou fala alguma coisa sem querer.
+      Seu rosto fica vermelho, e talvez você queira escondê-lo com as mãos.
+      Todo mundo se sente assim às vezes, e isso passa logo.
+  emotion.proud:
+    label: orgulhoso
+    summary: Ficar contente com o que você fez
+    info: |
+      Você fica orgulhoso quando faz alguma coisa bem-feita, como aprender a andar de bicicleta.
+      Você fica bem reto, sorri e quer mostrar para todo mundo.
+      Você também pode sentir orgulho de outra pessoa, como um irmão ou um amigo.
+  emotion.jealous:
+    label: com ciúme
+    summary: Querer o que outra pessoa tem
+    info: |
+      Você pode sentir ciúme quando outra pessoa ganha alguma coisa que você queria, como um brinquedo novo ou mais atenção.
+      Talvez você franza a testa, cruze os braços e olhe para ela de canto de olho.
+      Ajuda conversar sobre esse sentimento, e também ficar feliz pela outra pessoa.
+  emotion.lonely:
+    label: sozinho
+    summary: Ficar triste por estar sem companhia
+    info: |
+      Você pode se sentir sozinho quando não tem com quem brincar ou quando está longe de casa.
+      Talvez você fique sentado num canto e se sinta meio triste.
+      Ajuda chamar alguém para brincar ou ligar para um amigo ou para os avós.
+  emotion.grateful:
+    label: grato
+    summary: Sentir gratidão
+    info: |
+      Você fica grato quando alguém ajuda você ou lhe dá alguma coisa.
+      Você sorri, diz "obrigado" e sente um quentinho por dentro.
+      Pensar nas coisas boas do seu dia faz você se sentir grato.
+  emotion.hopeful:
+    label: esperançoso
+    summary: Esperar que algo bom aconteça
+    info: |
+      Você fica esperançoso quando acha que alguma coisa boa pode acontecer, como fazer sol no dia do passeio.
+      Talvez você dê um sorrisinho e espere ansioso por isso.
+      A esperança ajuda você a continuar tentando quando as coisas estão difíceis.
   emotion.worried:
-    label: ansiedade
-    summary: Pensamentos repetidos sobre futuros problemas potenciais.
-    info: Ansiedade é um estado cognitivo e emocional focado em antecipar possíveis ameaças.
+    label: preocupado
+    summary: Achar que algo ruim pode acontecer
+    info: |
+      Você pode ficar preocupado antes de uma prova, quando alguém está doente ou quando perdeu alguma coisa.
+      Sua testa enruga, talvez você morda o lábio, e o pensamento fica voltando.
+      Contar a sua preocupação para um adulto muitas vezes faz ela parecer menor.
+  emotion.frustrated:
+    label: frustrado
+    summary: Sentir-se travado quando algo não dá certo
+    info: |
+      Você fica frustrado quando se esforça muito e alguma coisa continua sem dar certo, como um zíper emperrado ou um quebra-cabeça.
+      Talvez você trinque os dentes, feche as mãos com força e queira desistir.
+      Dar uma pausa curtinha e depois tentar de novo muitas vezes ajuda.
+  emotion.relieved:
+    label: aliviado
+    summary: Sentir-se melhor quando uma preocupação acaba
+    info: |
+      Você fica aliviado quando uma coisa que preocupava você termina bem, como achar um brinquedo perdido.
+      Você solta um suspiro bem grande, e o corpo relaxa.
+      Muitas vezes as pessoas dizem "ufa!" quando ficam aliviadas.
+  emotion.amused:
+    label: divertido
+    summary: Achar graça de alguma coisa
+    info: |
+      Você se diverte quando alguma coisa é engraçada, como uma piada ou uma careta.
+      Você sorri, dá risadinhas ou solta uma gargalhada.
+      Rir junto com os outros é uma das melhores sensações que existem.
+  emotion.nostalgic:
+    label: nostálgico
+    summary: Lembrar do passado com carinho
+    info: |
+      Você fica nostálgico quando lembra de momentos bons do passado, por exemplo quando olha fotos antigas.
+      É um sentimento feliz com um pouquinho de tristeza, porque aqueles tempos já passaram.
+      Brinquedos antigos, músicas e cheiros podem trazer essas lembranças de volta.
+  emotion.curious:
+    label: curioso
+    summary: Querer saber mais
+    info: |
+      Você fica curioso quando quer saber como alguma coisa funciona ou o que tem dentro de uma caixa.
+      Você chega mais perto, olha com atenção e faz um monte de perguntas.
+      É com curiosidade que os cientistas e os exploradores fazem novas descobertas.
+  emotion.confident:
+    label: confiante
+    summary: Ter certeza de que você consegue
+    info: |
+      Você fica confiante quando acredita que consegue fazer alguma coisa, como nadar ou falar na frente da turma.
+      Você fica com a postura reta, olha as pessoas nos olhos e fala com clareza.
+      Quanto mais você pratica alguma coisa, mais confiante fica.
+  emotion.anxious:
+    label: ansioso
+    summary: Sentir-se muito inquieto e tenso
+    info: |
+      Você pode ficar ansioso quando não sabe o que vai acontecer, por exemplo no primeiro dia numa escola nova.
+      O coração bate rápido, as mãos podem suar e fica difícil ficar parado.
+      Respirar devagar e conversar com alguém de confiança ajuda muito.
+  emotion.cheerful:
+    label: alegre
+    summary: Estar de bom humor
+    info: |
+      Uma pessoa alegre está de bom humor e sorri muito.
+      Dias de sol, música e bons amigos podem deixar você alegre.
+      Uma pessoa alegre muitas vezes alegra todo mundo em volta dela também.
+  emotion.melancholy:
+    label: melancólico
+    summary: Sentir uma tristeza quieta e pensativa
+    info: |
+      A melancolia é uma tristeza quieta e suave, um pouco como um dia cinzento e chuvoso.
+      Talvez você fique sentado perto da janela pensando na vida, sem vontade de brincar.
+      Normalmente ela passa, principalmente quando você faz alguma coisa de que gosta.
+  emotion.disappointed:
+    label: decepcionado
+    summary: Ficar triste quando as coisas dão errado
+    info: |
+      Você fica decepcionado quando uma coisa que você esperava com vontade não acontece, como uma viagem cancelada.
+      Seus ombros caem e você olha para baixo.
+      Ajuda conversar sobre isso e planejar outra coisa legal.
+  emotion.content:
+    label: contente
+    summary: Estar feliz e tranquilo com o que tem
+    info: |
+      Você fica contente quando está feliz com o que tem e não precisa de mais nada.
+      Talvez você sinta isso depois de uma comida gostosa ou quando se aconchega com um livro.
+      É um tipo de felicidade calma e suave.
+  emotion.nervous:
+    label: nervoso
+    summary: Ficar agitado antes de algo importante
+    info: |
+      Você pode ficar nervoso antes de uma coisa importante, como uma peça de teatro da escola ou uma corrida.
+      Talvez você sinta um frio na barriga e não pare de mexer as mãos ou os pés.
+      Quase todo mundo fica nervoso antes dos grandes momentos, e muitas vezes isso passa assim que você começa.
+  emotion.loving:
+    label: apaixonado
+    summary: Sentir amor por alguém especial
+    info: |
+      Estar apaixonado é sentir um amor muito forte por alguém especial.
+      Nos desenhos animados, quem está apaixonado tem corações nos olhos e bochechas rosadas.
+      A gente também sente amor pela família, pelos amigos e pelos bichos de estimação.
+  emotion.shocked:
+    label: chocado
+    summary: Levar um susto grande e repentino
+    info: |
+      Você fica chocado quando acontece uma coisa grande e inesperada, como um estrondo muito alto.
+      Seu queixo cai, seus olhos se arregalam e talvez você fique paralisado por um momento.
+      O choque é mais forte que a surpresa, e muitas vezes não é uma sensação boa.
+  emotion.determined:
+    label: determinado
+    summary: Querer chegar a um objetivo de qualquer jeito
+    info: |
+      Você fica determinado quando quer muito fazer alguma coisa e não vai desistir.
+      Seu rosto fica sério, você se concentra e continua tentando.
+      Ser determinado ajuda você a aprender coisas difíceis, como amarrar o cadarço ou nadar.
+  emotion.shy:
+    label: tímido
+    summary: Sentir-se inseguro perto de gente nova
+    info: |
+      Você pode ficar tímido quando conhece gente nova ou precisa falar na frente dos outros.
+      Talvez você olhe para baixo, fique um pouco vermelho ou se esconda atrás de um adulto.
+      A timidez muitas vezes diminui depois que você conhece as pessoas.
+  emotion.guilty:
+    label: culpado
+    summary: Sentir-se mal por ter feito algo errado
+    info: |
+      Você se sente culpado quando sabe que fez alguma coisa errada, como quebrar algo e esconder.
+      Talvez você olhe para baixo e não queira olhar para ninguém.
+      Pedir desculpas e consertar as coisas faz esse sentimento ir embora.
+  emotion.overwhelmed:
+    label: sobrecarregado
+    summary: Sentir que tudo é demais
+    info: |
+      Você se sente sobrecarregado quando acontece coisa demais ao mesmo tempo, como muito barulho, muitas tarefas ou muitas novidades.
+      Talvez você queira segurar a cabeça, tapar os ouvidos ou chorar.
+      Ajuda procurar um lugar tranquilo e fazer uma coisa de cada vez.
+  emotion.peaceful:
+    label: em paz
+    summary: Sentir-se quieto e sereno por dentro
+    info: |
+      Você se sente em paz quando tudo em volta de você e dentro de você está quieto.
+      Talvez você feche os olhos, escute os passarinhos ou olhe as nuvens.
+      Estar na natureza é um bom jeito de se sentir em paz.
+  emotion.playful:
+    label: brincalhão
+    summary: Querer se divertir e brincar
+    info: |
+      Você fica brincalhão quando quer se divertir, fazer piadas e brincar.
+      Talvez você dê um sorrisão, pisque um olho ou faça cócegas em alguém.
+      Os filhotes de cachorro e de gato também são muito brincalhões.
+  emotion.serious:
+    label: sério
+    summary: Sem brincadeira, pensando muito
+    info: |
+      Você fica com cara de sério quando está pensando muito ou quando está acontecendo alguma coisa importante.
+      Você não sorri nem faz piada, e o rosto fica parado.
+      Os adultos muitas vezes ficam sérios quando estão explicando uma coisa importante.
+  emotion.upset:
+    label: chateado
+    summary: Sentir-se mal e abalado
+    info: |
+      Você fica chateado quando acontece uma coisa ruim ou injusta, como uma briga com um amigo.
+      Talvez você se sinta triste e bravo ao mesmo tempo, com vontade de chorar.
+      Um abraço e uma conversa com alguém carinhoso ajudam você a se sentir melhor.
+  emotion.amazed:
+    label: maravilhado
+    summary: Cheio de encanto
+    info: |
+      Você fica maravilhado quando vê alguma coisa incrível, como fogos de artifício, um arco-íris ou um truque de mágica.
+      Seus olhos se arregalam, a boca se abre e talvez você diga "uau!".
+      Ficar maravilhado é um tipo feliz de surpresa.
+  emotion.annoyed:
+    label: incomodado
+    summary: Estar um pouco bravo
+    info: |
+      Você fica incomodado quando uma coisinha atrapalha você, como alguém chutando a sua cadeira sem parar.
+      Talvez você revire os olhos, cruze os braços e suspire.
+      Dizer com calma o que está incomodando muitas vezes resolve.
+  emotion.delighted:
+    label: encantado
+    summary: Muito, muito contente
+    info: |
+      Você fica encantado quando alguma coisa deixa você feliz de verdade, como um presente lindo.
+      Talvez você pule de alegria, bata palmas e abra um sorriso de orelha a orelha.
+      Ficar encantado é ainda mais do que ficar contente.
+  emotion.hopeless:
+    label: sem esperança
+    summary: Sentir que nada pode melhorar
+    info: |
+      Você pode ficar sem esperança quando acha que nada do que você fizer vai ajudar.
+      Talvez você se largue, apoie a cabeça nas mãos e queira desistir.
+      É importante contar para alguém como você se sente, porque com ajuda as coisas podem melhorar.
+  emotion.inspired:
+    label: inspirado
+    summary: Cheio de ideias novas
+    info: |
+      Você fica inspirado quando de repente tem uma ideia incrível e quer começar na mesma hora.
+      Nos desenhos animados, aparece uma lâmpada acesa em cima da cabeça da pessoa.
+      Livros, música, a natureza e outras pessoas podem inspirar você.
+  emotion.irritated:
+    label: irritado
+    summary: Mal-humorado e à beira de explodir
+    info: |
+      Você fica irritado quando alguma coisa não para de incomodar, como uma mosca zumbindo ou uma blusa de lã que pinica.
+      Talvez você trinque os dentes e responda mal às pessoas com mais facilidade.
+      Estar cansado ou com fome pode deixar você irritado mais rápido.
+  emotion.joyful:
+    label: radiante
+    summary: Cheio de uma alegria enorme
+    info: |
+      Você fica radiante quando está muito, muito feliz, por exemplo numa festa ou nas férias.
+      Talvez você ria, dance e queira abraçar todo mundo.
+      Essa alegria enorme é ainda mais forte que a felicidade.
+  emotion.miserable:
+    label: arrasado
+    summary: Sentir-se muito infeliz
+    info: |
+      Você fica arrasado quando está muito infeliz, por exemplo quando está doente ou tudo dá errado.
+      Parece que tem uma nuvem cinza de chuva em cima da sua cabeça.
+      Os cuidados e as palavras carinhosas dos outros ajudam, e esse sentimento passa.
+  emotion.optimistic:
+    label: otimista
+    summary: Esperar que coisas boas aconteçam
+    info: |
+      Uma pessoa otimista espera que as coisas deem certo.
+      Mesmo quando alguma coisa dá errado, ela procura o lado bom e faz joinha.
+      Ser otimista ajuda você a experimentar coisas novas.
+  emotion.pessimistic:
+    label: pessimista
+    summary: Esperar que coisas ruins aconteçam
+    info: |
+      Uma pessoa pessimista espera que as coisas deem errado.
+      Ela pode dizer "isso nunca vai dar certo" antes mesmo de tentar.
+      Lembrar das vezes em que as coisas deram certo pode ajudar você a ter mais esperança.

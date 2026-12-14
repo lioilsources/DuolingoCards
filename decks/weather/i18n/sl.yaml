@@ -1,204 +1,354 @@
 lang: sl
 pivot: false
-title: ""
+title: Vreme
 cards:
-  weather.aurora:
-    label: ""
-    summary: ""
-    info: ""
-  weather.avalanche:
-    label: ""
-    summary: ""
-    info: ""
-  weather.blizzard:
-    label: ""
-    summary: ""
-    info: ""
-  weather.breezy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.clear:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cold:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dew:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drizzle:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drought:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dust_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.flood:
-    label: ""
-    summary: ""
-    info: ""
-  weather.foggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.freezing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frost_flowers:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frosty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.gloomy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hailing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.haze:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_shimmer:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heatwave:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hot:
-    label: ""
-    summary: ""
-    info: ""
-  weather.humid:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hurricane:
-    label: ""
-    summary: ""
-    info: ""
-  weather.ice_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.icy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.misty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.monsoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.muggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.overcast:
-    label: ""
-    summary: ""
-    info: ""
-  weather.partly_cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainbow:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sandstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.shower:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sleet:
-    label: ""
-    summary: ""
-    info: ""
-  weather.slush:
-    label: ""
-    summary: ""
-    info: ""
-  weather.snowy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.stormy:
-    label: ""
-    summary: ""
-    info: ""
   weather.sunny:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunrise:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunset:
-    label: ""
-    summary: ""
-    info: ""
-  weather.thunderstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.tornado:
-    label: ""
-    summary: ""
-    info: ""
-  weather.typhoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.waterspout:
-    label: ""
-    summary: ""
-    info: ""
-  weather.whiteout:
-    label: ""
-    summary: ""
-    info: ""
+    label: sončno
+    summary: Močno sonce in modro nebo
+    info: |
+      Ob sončnem dnevu sije sonce, oblakov pa je malo ali nič.
+      Krema za sončenje in klobuk varujeta kožo pred sončnimi opeklinami.
+      Nikoli ne glej naravnost v sonce, ker si lahko poškoduješ oči.
+  weather.rainy:
+    label: deževno
+    summary: Vodne kaplje padajo iz oblakov
+    info: |
+      Dež pade, ko se drobne kapljice v oblaku združijo in postanejo pretežke, da bi lebdele.
+      Rastline in živali za življenje potrebujejo dež.
+      Ob deževnem dnevu te gumijasti škornji in dežnik ohranijo suhega.
+  weather.snowy:
+    label: snežno
+    summary: Z neba padajo bele snežinke
+    info: |
+      Sneg pada, ko je v oblakih tako mrzlo, da voda zmrzne v ledene kristale.
+      Vsaka snežinka ima šest krakov ali šest stranic.
+      Iz svežega snega je super narediti sneženega moža.
+  weather.cloudy:
+    label: oblačno
+    summary: Na nebu je veliko oblakov
+    info: |
+      Oblaki so iz drobnih vodnih kapljic ali koščkov ledu, ki lebdijo v zraku.
+      Ob oblačnem dnevu prekrivajo velik del neba in občasno zakrijejo sonce.
+      Beli puhasti oblaki navadno pomenijo suho vreme, temno sivi pa lahko prinesejo dež.
   weather.windy:
-    label: ""
-    summary: ""
-    info: ""
+    label: vetrovno
+    summary: Močan premikajoč se zrak, ki upogiba drevesa
+    info: |
+      Veter je zrak, ki se premika.
+      Ne vidimo ga, vidimo pa, kako upogiba drevesa in odnaša listje.
+      Vetroven dan je kot nalašč za spuščanje zmaja.
+  weather.foggy:
+    label: megleno
+    summary: Gost oblak čisto pri tleh
+    info: |
+      Megla je oblak, ki leži tik ob tleh.
+      V gosti megli vidiš le malo pred seboj.
+      Avtomobili prižgejo meglenke, da jih drugi vidijo.
+  weather.stormy:
+    label: viharno
+    summary: Temni oblaki, močan veter in naliv
+    info: |
+      Viharno vreme prinese temne oblake, močan veter in močan dež.
+      Pogosto ga spremljata grom in strela.
+      Med neurjem je najvarneje ostati v zaprtih prostorih.
+  weather.rainbow:
+    label: mavrica
+    summary: Pisan lok na nebu po dežju
+    info: |
+      Mavrica se pojavi, ko sončna svetloba posije skozi dežne kaplje.
+      Kaplje razklonijo belo svetlobo v barve, od rdeče na zunanji strani do vijolične na notranji.
+      Da jo vidiš, moraš imeti sonce za seboj, dež pa pred seboj.
+  weather.hailing:
+    label: toča
+    summary: Ledene kroglice, ki padajo iz nevihtnega oblaka
+    info: |
+      Zrna toče so ledene kroglice, ki zrastejo v velikih nevihtnih oblakih.
+      Navadno padajo med poletnimi nevihtami.
+      Velika zrna toče lahko poškodujejo avtomobile, strehe in pridelke.
+  weather.thunderstorm:
+    label: nevihta
+    summary: Neurje z grmenjem, strelami in nalivom
+    info: |
+      Nevihta zraste iz ogromnega, visokega oblaka.
+      Grom je zvok, ki ga naredi strela.
+      Ko zaslišiš grom, je čas, da greš v hišo.
+  weather.lightning:
+    label: strela
+    summary: Svetel blisk elektrike na nebu
+    info: |
+      Strela je velikanska električna iskra med oblakom in tlemi ali med oblaki.
+      Za trenutek je bolj vroča od površja Sonca.
+      Štej sekunde med bliskom in gromom: vsake tri sekunde pomenijo približno kilometer razdalje.
+  weather.frosty:
+    label: slana
+    summary: Zjutraj beli ledeni kristalčki na travi
+    info: |
+      Slana nastane v mrzlih, jasnih nočeh, ko temperatura pade pod 0 °C.
+      Vodna para v zraku zmrzne v drobne bele kristalčke na travi, listih in avtomobilih.
+      Navadno se stali, ko jutranje sonce vse ogreje.
+  weather.icy:
+    label: poledica
+    summary: Led na cestah in poteh, zelo spolzko
+    info: |
+      Ob poledici so ceste in pločniki prekriti s tanko plastjo ledu.
+      Led je zelo spolzek, zato ljudje hodijo počasi, avtomobili pa vozijo previdno.
+      Ceste posipajo s peskom ali soljo, da so varnejše.
+  weather.humid:
+    label: vlažno
+    summary: Topel zrak, poln vodne pare
+    info: |
+      Vlažen zrak vsebuje veliko nevidne vodne pare.
+      Ko je vlažno, se znoj ne posuši zlahka, zato se počutiš lepljivo.
+      V deževnih gozdovih je vlažno vse leto.
+  weather.hot:
+    label: vroče
+    summary: Zelo visoka temperatura in močno sonce
+    info: |
+      Ob vročem dnevu je sonce močno, zrak pa je topel celo v senci.
+      Pij veliko vode in nosi klobuk.
+      Okoli poldneva, ko je sonce najmočnejše, poskusi ostati v senci.
+  weather.cold:
+    label: mrzlo
+    summary: Nizka temperatura, ob kateri drgetaš
+    info: |
+      Ko je mrzlo, vidiš svoj dih kot majhen oblaček.
+      To je zato, ker se topel, vlažen zrak, ki ga izdihneš, v mrzlem zraku spremeni v drobne kapljice.
+      Plašč, kapa, šal in rokavice te grejejo.
+  weather.tornado:
+    label: tornado
+    summary: Vrtinčast steber zraka od oblaka do tal
+    info: |
+      Tornado je hitro vrteč se steber zraka, ki sega iz nevihtnega oblaka do tal.
+      Njegovi vetrovi so najmočnejši med vsemi neurji na Zemlji.
+      Največ tornadov je v Združenih državah Amerike.
+  weather.hurricane:
+    label: orkan
+    summary: Ogromno vrtinčasto neurje nad toplim oceanom
+    info: |
+      Orkan je ogromno, vrtinčasto neurje, ki nastane nad toplimi morji.
+      V sredini je mirno, jasno območje, ki mu pravimo oko.
+      Njegovi vetrovi pihajo s hitrostjo 119 km/h ali več in lahko podirajo drevesa in hiše.
+  weather.blizzard:
+    label: snežni metež
+    summary: Snežni vihar z močnim, ledenim vetrom
+    info: |
+      Snežni metež je snežni vihar z zelo močnim vetrom.
+      Zaradi sneženja in vetra skoraj nič ne vidiš.
+      Med metežem je najvarneje ostati v zaprtih prostorih.
+  weather.heatwave:
+    label: vročinski val
+    summary: Veliko zelo vročih dni zapored
+    info: |
+      Vročinski val je obdobje, ko je več dni zapored veliko bolj vroče kot običajno.
+      Utrujajoč je za ljudi, živali in rastline.
+      Pij veliko vode in se izogibaj opoldanskemu soncu.
+  weather.drought:
+    label: suša
+    summary: Dolgo obdobje brez dežja
+    info: |
+      Suša nastane, ko zelo dolgo ne dežuje.
+      Zemlja se izsuši in razpoka, rastline pa ovenijo.
+      Reke in jezera se skrčijo, za kmetije pa morda ni dovolj vode.
+  weather.flood:
+    label: poplava
+    summary: Voda prekrije zemljo, ki je navadno suha
+    info: |
+      Poplava nastane, ko voda prekrije zemljo, ki je običajno suha.
+      Pride lahko po zelo močnem deževju ali ko se naenkrat stali veliko snega.
+      Nikoli ne hodi in se ne igraj v poplavni vodi, ker je lahko globoka in deroča.
+  weather.sandstorm:
+    label: peščeni vihar
+    summary: Močan puščavski veter, poln peska
+    info: |
+      Med peščenim viharjem močan veter dvigne pesek iz puščave in ga nosi s seboj.
+      Pesek pika po koži in ti pride v oči.
+      Kamele imajo dolge trepalnice in lahko zaprejo nosnice, da ne pride vanje pesek.
+  weather.partly_cloudy:
+    label: delno oblačno
+    summary: Nekaj oblakov in nekaj sonca
+    info: |
+      Ko je delno oblačno, so na nebu oblaki, vmes pa tudi modre zaplate.
+      Sonce se kar naprej skriva za oblaki in spet pokuka ven.
+      To je zelo pogosto vreme.
+  weather.overcast:
+    label: pooblačeno
+    summary: Nebo je povsem prekrito s sivimi oblaki
+    info: |
+      Ko je pooblačeno, sivi oblaki prekrivajo vse nebo.
+      Sonca sploh ne vidiš.
+      Morda še ne dežuje, a dan je videti pust.
+  weather.sleet:
+    label: sneg z dežjem
+    summary: Dež in sneg padata skupaj
+    info: |
+      Sneg z dežjem je mešanica dežja in napol stopljenega snega.
+      Pada, ko je temperatura zraka okoli 0 °C.
+      Je moker in mrzel, vse pa spremeni v brozgo.
+  weather.drizzle:
+    label: pršenje
+    summary: Zelo rahel dež v drobnih kapljicah
+    info: |
+      Pršenje je zelo rahel dež iz drobnih kapljic.
+      Kapljice so tako majhne, da se zdi, kot da lebdijo, ne pa padajo.
+      Lahko traja več ur in ti počasi premoči oblačila.
+  weather.shower:
+    label: ploha
+    summary: Kratek nalet dežja
+    info: |
+      Ploha je dež, ki se nenadoma začne in kmalu neha.
+      Pade iz enega samega velikega oblaka, ki pluje nad nami.
+      Potem pogosto spet posije sonce in morda zagledaš mavrico.
+  weather.sunrise:
+    label: sončni vzhod
+    summary: Zjutraj sonce vzide
+    info: |
+      Ob sončnem vzhodu se sonce pokaže nad obzorjem in začne se dan.
+      Sonce vzhaja na vzhodu.
+      Poleti sonce vzide zgodaj, pozimi pa pozno.
+  weather.sunset:
+    label: sončni zahod
+    summary: Zvečer sonce zaide
+    info: |
+      Ob sončnem zahodu sonce zaide pod obzorje in dan se konča.
+      Sonce zahaja na zahodu.
+      Nebo se pogosto obarva oranžno, rožnato in rdeče.
+  weather.aurora:
+    label: severni sij
+    summary: Žareče barvne luči na nočnem nebu
+    info: |
+      Severni sij so žareče zavese svetlobe na nočnem nebu, pogosto zelene.
+      Pojavi se, ko drobni delci s Sonca zadenejo zrak visoko nad Zemljo.
+      Najlepše ga vidimo na skrajnem severu, na primer na Norveškem, Islandiji ali v Kanadi.
+  weather.misty:
+    label: rahla megla
+    summary: Tanka megla, ki vse omehča
+    info: |
+      Rahla megla je kot megla, le redkejša.
+      V rahli megli še vidiš stvari, ki so oddaljene več kot kilometer, v megli pa ne.
+      Zgodaj zjutraj pogosto leži po dolinah in nad rekami.
+  weather.freezing:
+    label: zmrzal
+    summary: Temperatura pod 0 °C
+    info: |
+      Zmrzal pomeni, da je temperatura pod 0 °C.
+      Voda se spremeni v led, luže zamrznejo, s streh pa visijo ledene sveče.
+      Toplo se obleci, še posebej zavaruj prste na rokah in nogah ter ušesa.
+  weather.muggy:
+    label: soparno
+    summary: Vroč, vlažen in lepljiv zrak
+    info: |
+      Soparno vreme je hkrati vroče in vlažno.
+      Zrak se zdi težak, ti pa se potiš in si utrujen.
+      Pogosto je soparno tik pred poletno nevihto.
+  weather.breezy:
+    label: vetrič
+    summary: Prijeten, blag veter
+    info: |
+      Vetrič je blag veter.
+      Šumi v listju in ti malo razmrši lase.
+      Ob vročem dnevu je vetrič čudovito osvežujoč.
+  weather.gloomy:
+    label: mračno
+    summary: Temno sivo nebo in malo svetlobe
+    info: |
+      Ob mračnem dnevu nizko visijo temno sivi oblaki in svetlobe je malo.
+      Temno se lahko zdi celo opoldne.
+      To je dober dan za knjigo in toplo pijačo.
+  weather.clear:
+    label: jasno nebo
+    summary: Nebo brez enega samega oblaka
+    info: |
+      Na jasnem nebu ni nobenega oblaka.
+      Podnevi je živo modro, ponoči pa vidiš veliko zvezd.
+      Jasne noči so pogosto bolj mrzle, ker ni oblakov, ki bi zadrževali toploto.
+  weather.dew:
+    label: rosa
+    summary: Zjutraj drobne vodne kapljice na travi
+    info: |
+      Roso sestavljajo drobne vodne kapljice, ki se čez noč naberejo na travi in listih.
+      Ni dež: nastane iz vodne pare v zraku, ki se dotakne hladnih tal.
+      Če zgodaj zjutraj hodiš po travi, si zmočiš čevlje.
+  weather.avalanche:
+    label: snežni plaz
+    summary: Sneg, ki drvi po gori navzdol
+    info: |
+      Snežni plaz nastane, ko ogromna količina snega nenadoma zdrsne po gori navzdol.
+      Premika se zelo hitro in je zelo nevaren.
+      Smučarji in plezalci pred odhodom v gore preverijo opozorila.
+  weather.typhoon:
+    label: tajfun
+    summary: Ogromno vrtinčasto neurje v Aziji
+    info: |
+      Tajfun je enako neurje kot orkan, le da nastane v severozahodnem Tihem oceanu.
+      Krajem, kot so Japonska, Filipini in Kitajska, lahko prinese zelo močan veter in močno deževje.
+      Tako kot orkan ima na sredini mirno oko.
+  weather.monsoon:
+    label: monsun
+    summary: Obdobje močnega deževja v južni Aziji
+    info: |
+      Monsun je veter, ki z letnimi časi spreminja smer.
+      Poleti prinese dolgo deževno obdobje državam, kot je Indija.
+      Kmetje tam potrebujejo monsunski dež, da lahko gojijo riž.
+  weather.dust_storm:
+    label: prašni vihar
+    summary: Veter, ki nosi ogromen oblak prahu
+    info: |
+      Med prašnim viharjem močan veter dvigne droben prah s suhih tal visoko v zrak.
+      Prah lahko prekrije nebo in svetlobo obarva oranžno ali rjavo.
+      Pojavlja se v suhih krajih, kjer ni rastlin, ki bi zadrževale prst.
+  weather.haze:
+    label: suha meglica
+    summary: Mlečen zrak, zaradi katerega so daljne stvari zabrisane
+    info: |
+      Suho meglico sestavljajo drobni delci prahu, dima ali onesnaženja, ki lebdijo v zraku.
+      Zaradi nje je nebo videti mlečno, oddaljene stvari pa zabrisane.
+      Pogosta je nad velikimi mesti ob vročih dneh brez vetra.
+  weather.frost_flowers:
+    label: ledene rože
+    summary: Ledeni vzorci na mrzlem oknu
+    info: |
+      Ledene rože so ledeni vzorci, podobni praprotim ali peresom.
+      Nastanejo na zelo mrzlem oknu, ko vodna para zmrzne na steklu.
+      Stalijo se takoj, ko se soba ogreje.
+  weather.ice_storm:
+    label: žled
+    summary: Ledeni dež, ki vse prekrije z ledom
+    info: |
+      Ob žledu dež zmrzne takoj, ko se dotakne mrzlih tal.
+      Drevesa, avtomobili in daljnovodi so na koncu prekriti z debelo plastjo prozornega ledu.
+      Led je tako težak, da se lahko lomijo veje.
+  weather.heat_lightning:
+    label: bliskavica
+    summary: Oddaljeni bliski brez grmenja
+    info: |
+      Bliskavica je bliskanje nevihte, ki je zelo daleč.
+      Nevihta je tako oddaljena, da groma ne slišiš.
+      Pogosto jo vidimo v toplih poletnih nočeh.
+  weather.waterspout:
+    label: vodna tromba
+    summary: Vrtinčast steber zraka nad vodo
+    info: |
+      Vodna tromba je kot tornado, le nad morjem ali jezerom.
+      Je vrtinčast steber zraka, ki sega iz oblaka do vode.
+      Čolni naj se ji izogibajo na veliki razdalji.
+  weather.whiteout:
+    label: bela tema
+    summary: Tako gost sneg, da je vse belo
+    info: |
+      Ob beli temi sneg in oblaki vse obarvajo popolnoma belo.
+      Ne vidiš, kje se končajo tla in začne nebo.
+      Zlahka se izgubiš, zato ljudje počakajo, da mine.
+  weather.heat_shimmer:
+    label: migetanje zraka
+    summary: Zrak, ki trepeta nad vročo cesto
+    info: |
+      Ob vročem dnevu se zrak tik nad tlemi zelo segreje.
+      Vroč zrak lomi svetlobo, zato se zdi, da stvari za njim trepetajo.
+      Vroča cesta je lahko videti celo, kot da jo prekriva voda.
+  weather.slush:
+    label: brozga
+    summary: Moker, napol stopljen sneg
+    info: |
+      Brozga je sneg, ki se je začel taliti.
+      Je mokra, siva in kašasta ter brizga, ko gredo čeznjo avtomobili.
+      Premoči ti čevlje, zato so najboljši gumijasti škornji.

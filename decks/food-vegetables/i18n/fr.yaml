@@ -1,212 +1,354 @@
 lang: fr
 pivot: false
-title: Légumes verts
+title: Légumes
 cards:
-  veg.artichoke:
-    label: Artichaut
-    summary: Plantes à feuilles vert piquant ressemblent au chardon ; on consomme uniquement ses boutons floraux.
-    info: L'artichaut est en fait un bourgeon d'une grande plante épineuse de la variété 'scolymus'. On mange son cœur et les bases charnu des écailles. Il donne goût aux apéritifs ; c'est pourquoi l'extrait d'artichaut figure dans certaines marques comme Cinzano ou Vermouth Cynar.
-  veg.arugula:
-    label: roquette
-    summary: Feuille verte sombre au goût épicé utilisée en salade.
-    info: La roquette de Rome provient du bassin méditerranéen et est connue pour son goût caractéristique épicé-dur à cause des glucosinolates qu'elle contient. Elle fait partie intégrante de la cuisine italienne ; on l'ajoute crue sur les pizzas après cuisson.
-  veg.asparagus:
-    label: Pousse
-    summary: Tendres pousses vertes de printemps ; délicatesse saisonnière.
-    info: L'asperge blanche est cultivée sans soleil et plus tendre que la verte ; elle produit un parfum urinaire caractéristique chez environ 20 à 40% des personnes consommant cette plante due au composé appelé 'asparginase'. C'est une légume traditionnellement apprécié dans les cuisines allemande ('Sparge') comme française.
-  veg.bamboo_shoot:
-    label: pousses de bambou
-    summary: Des jeunes pousses tendres utilisés comme légume asiatique.
-    info: Les pousses de bambous sont des jeunes pousseuses récoltées tôt après leur émergence du bambou. Elles constituent la base de la cuisine chinoise, japonaise et thaïlandaise.
-  veg.beet:
-    label: betterave
-    summary: Légume-racine rond d'une teinte sombre rougeâtre servant aussi bien comme aliment que pour sa pigmentation.
-    info: La betterave rouge contient du bétaïne, un puissant colorant naturel de couleur rouge. Elle est riche en nitrates qui améliorent les performances physiques et réduisent la pression artérielle. La canne à sucre est une variété différente ; elle fournit du sirop blanc.
-  veg.bok_choy:
-    label: Bokchoy
-    summary: Légume feuilleux d'origine Asiatique avec tiges blanches
-    info: Le pak choï ou bok choy ( Brassica napus sous-spb. pekinensis ) provient de Chine et est une base des cuisines thaïlandaise japonaise et asiatique en général . Il contient beaucoup de laitue , potassium , calcium ainsi que les vitamines A,C,K.
-  veg.broccoli:
-    label: brocoli
-    summary: Légume vert avec une tête florale dense sur un pied charnu.
-    info: Le brocoli est un légume vert de la famille des crocus. Il est particulièrement riche en vitamine C, en vitamine K et en antioxydants ; il provient d'Italie.
-  veg.cabbage:
-    label: chou
-    summary: Légumineuse arrondie à feuilles serrées ; base pour faire du kraût.
-    info: Le chou de tête (Brassica oleracea) est une légume ancien cultivé en Europe depuis des milliers d'années. Il contient les vitamines C et K ainsi que des glucosinolates possédant des propriétés anticancérigènes. Lorsqu'il fermentescence, il devient du sauerkraût riche en probiotiques.
   veg.carrot:
     label: carotte
-    summary: Légume-racine orange au goût sucré.
-    info: La carotte commune est une plante bisannuelle cultivée pour sa racine juteuse et orangée. Elle est riche en bêta-carotène (provitamine A) et en fibres.
-  veg.cauliflower:
-    label: chou-fleur
-    summary: Tête denses composée de nombreux bourgeons floraux ; une innovation culinaire en Belgique avec cette légumineuse.
-    info: Le chou-fleur (Brassica oleracea var. botritis) est apparenté au broccoli. Sa couleur blanche apparaît car les feuilles protègent la tête du soleil, empêchant ainsi l'apparition de la chlorophyllie. Il existe également des variétés violettes, orange et vertes.
-  veg.celeriac:
-    label: céleri rave
-    summary: Racine blanchâtre très odorante utilisée dans les recettes culinaires.
-    info: Le céleri-rave est une variété de céleri cultivée pour sa racine épaisse et blanche qui ressemble à un petit choux. Elle possède une forte odeur d'aneth ainsi qu'un goût prononcé en anis étoilé ou fenouil. C'est l'ingrédient principal des soupes au céleri, du rémoulade aux herbes aromatiques comme la mayonnaise relevée par exemple.
-  veg.celery:
-    label: céleri
-    summary: Légume vert croquant avec un fort aroma ; contient-il vraiment moins de calories ?
-    info: |-
-      {"hint":"légume croquant à tige verte","info":"Le céleri raveur (Apiun graveolens) provient de la Méditerranée\.\nOn affirme que consommer du céleri dépense plus de calories qu'il en fournit ; cela n'a pas été confirmé par des faits concrets\.\nIl est l'ingrédient fondamental d'une triade culinaire française : mirabelle (carotte, oignon et céleri).\\
-      La jus de céleri est une boisson détoxifiante populaire."}
-  veg.chard:
-    label: chard
-    summary: Légume-feuille colorée avec des tiges aux couleurs variées.
-    info: Le mangold est apparenté à la betterave rouge et possède des tiges vertes, rouges ou jaunes ainsi que multicolores. Il contient de nombreuses vitamines comme les vitamine K, A et C ainsi qu'en minéraux tels que potassium et magnésium.
-  veg.chickpeas:
-    label: pois chiche
-    summary: Légumineuse ronde brune utilisée dans plusieurs plats orientaux.
-    info: Le pois chiche (Cicer arietinum) est une légumineuse populaire du Proche-Orient et de l'Inde. Il sert notamment à préparer la purée appelée tahini pour les recettes comme le houmous ou des boulettes frites telles que les falafels.
-  veg.chili:
-    label: poivre
-    summary: Poireau rouge ou vert épicé ; base des cuisines relevées.
-    info: 'Le poivre de chili ( Capsicum annuum et suivants) est une variété très épicée du genre paprika. L''épaisseur provient d''une molécule appelée capsaïcine ; elle s''apprécie sur l’échelle de Scoville : jalapeños entre environ 2 500 à 8 000 unités HB ou « Hotness » , Carolina Reaper dépassent les deux millions . La fonction évolutionnaire de la capsaîcine consiste surtout à dissuader les mammifères sans affecter les oiseaux qui propagent les graines.'
-  veg.corn:
-    label: maïs
-    summary: Plante aux grains jaunes disposés en rangées sur l'épi.
-    info: Le maïs provient d'Amérique centrale et est aujourd'hui l'une des cultures les plus cultivées. Les grains contiennent des glucides, des protéines et des vitamines du groupe B.
-  veg.cucumber:
-    label: concombre
-    summary: Légume vert allongé à chair rafraîchissante et juteuse.
-    info: Le concombre est une plante potagère tropicale de la famille des cucurbitacées. Il contient 95 % d'eau, ce qui en fait un aliment rafraîchissant très apprécié dans les salades ou comme collation.
-  veg.eggplant:
-    label: aubergine
-    summary: Plante allongée violet foncé utilisée dans plusieurs recettes méditéerraneennes comme la moussaka.
-    info: La courgette noire ou l'eggplant provient d’Inde et est cultivée depuis des milliers d’années en Asie du Sud-Est avant de s’étendre vers la Méditerranée via les Arabes au Moyen Âge.
-  veg.endive:
-    label: Chicorie
-    summary: Légumineuse à tiges claires au goût amer souvent utilisée dans les salades.
-    info: 'La Chicoreade (en français : "endive") est une plante de la famille des Asteraceae qui possède un goût caractéristiquement amer et dont les feuilles sont utilisées comme légume vert. Sa couleur blanc-crème provient d''une culture en l''absence totale ou partielle du soleil selon qu''il s''agit respectivement de chicories ou witloofs belges. La saveur amère vient principalement d''un composant naturel appelé acide intybique ; cette amertume peut être réduite par éblanchissement.'
-  veg.fennel:
-    label: fenouil
-    summary: Plante ressemblant à un oignon blanc avec des feuilles en forme de pennes et au goût doux semblable à l'anis.
-    info: Le fenouil (Anethum graveolens), également appelé "fennel", est une plante aromatique utilisée dans la cuisine méditerranéenne et asiatique pour ses propriétés culinaires et digestives.
-  veg.garlic:
-    label: ail
-    summary: Bulbe blanche piquante à forte odeur, base du goût de nombreux plats.
-    info: L'ail cultivé est utilisé en cuisine depuis des milliers d'années comme épice et remède. Il contient l'allicine qui possède des propriétés antibactériennes et anti-inflammatoires.
-  veg.ginger:
-    label: Gingembre
-    summary: Racine aromatique au goût épicé.
-    info: Le gingembre est une plante originaire d'Asie du Sud-Est dont la racine tuberculeuse jaune-blanchâtre est utilisée comme épice et remède naturel. Il contient de l’acide génerique qui lui confère ses propriétés irritantes mais aussi anti-inflammatoires reconnues scientifiquement.
-  veg.green_beans:
-    label: pois mange-tout
-    summary: Des longues gousses vert pâle qui poussent sur la plante de fèves ; elles peuvent être consommées crues.
-    info: Les pois mangetout (Phaseolus vulgaris) sont récoltés avant leur maturation complète. Ils portent aussi les noms de haricots verts anglais ou haricots filets et contiennent des vitamines C, K ainsi que du folate.
-  veg.kale:
-    label: choux frisé
-    summary: Légumineuse bleue sombre aux feuilles bouclées ; superaliment.
-    info: La choux frisé (Brassica oleracea var. sabauda) est une légume feuillu très nutritif d'une couleur verte foncée. Il contient de la vitamine K, des antioxydants ainsi que les vitamines A et C en abondance. Au cours des années 2010, il devint un aliment iconique pour les régimes vegan/végétaliens et dans l'industrie santé. Le kale cru peut être amer ; on adoucit sa saveur par du massage à huile ou par éblanchissement.
-  veg.kohlrabi:
-    label: Choux-Rave
-    summary: Légume avec des tubercules ronds sur ses tiges ; proche du chou.
-    info: 'Le choux-rave (Brassica oleracea gongylodes) est une plante potagère apparentée au chou. On consomme la tige épaissie ainsi que les feuilles ; il possède un goût délicatement sucré et croquant, pouvant être cru ou cuit. Son nom provient de l''allemand : ''Kohl'', signifiant chou, et ''Rabe'', qui désigne sa forme arrondie.'
-  veg.leek:
-    label: poireau
-    summary: Légume doux ressemblant à une oignonnière utilisée pour faire des soupes.
-    info: Le poireau (Allium ampeloprasum) est apparenté à l'oignon et à l'ail. Il sert de symbole national du Pays-de-Galles ; les Gallois portent des feuilles de poireaux lors de la fête saint David.
-  veg.lentils:
-    label: lentille
-    summary: Petites graines plates de forme disque appartenant aux légumes secs utilisées comme base protéique dans un régime alimentaire non carniste.
-    info: 'Le lentil est une des légumineuses les plus anciennes ; cultivée depuis environ 10 000 ans. Elle existe en variétés rouge, verte, marron et noire (bélouga ou beluga). On peut la cuire sans préalablement la faire tremper pendant seulement 20 à 30 minutes : c’est donc plus rapide que pour les haricots.'
-  veg.lettuce:
-    label: laîtue
-    summary: Plante à feuilles croquantes utilisées comme base des salades vertes.
-    info: 'La laitue (Lactuca sativa) est cultivée depuis l''Antiquité en Égypte. Elle contient plus de 95% d''eau et c''est une légume faible en calories. Il existe plusieurs variétés : ice berg, roquette, lollo, tête de bœuf ou feuille d’érable.'
-  veg.lotus_root:
-    label: Souche de lotus
-    summary: Coupe traversante d'une racine de lotus avec ses beaux trous ; délicatesse asiatique.
-    info: 'La souche de lotus (Nelumbo nuciféra) est un organe souterrain du sacré lotus. En coupe transversale, elle révèle des trous réguliers en forme symétrique et constitue une base essentielle dans la cuisine asiatique : chinoise, japonaise ou encore indienne.'
-  veg.mushroom:
-    label: champignon
-    summary: Champignon blette-brun à chapeau et tige utilisé en cuisine.
-    info: Le champignon de Paris est le plus cultivé au monde. Riche en protéines, vitamines B et minéraux ; il s'utilise dans un grand nombre de plats.
-  veg.okra:
-    label: Oka
-    summary: Fruit long vert strié aux textures visqueuse ; utilisé dans la sauce au Gombo.
-    info: L'OKRA ou Abelmoschus esculetus provient d'Afrique équatoriale et est utilisée comme base du plat américain Gumbo grâce à sa texture glissante qui permet de faire des sauces onctueuses.
-  veg.onion:
-    label: oignon
-    summary: Oignon piquant en couche utilisé pour assaisonner les plats.
-    info: L'oignon commun est l'un des légumes les plus cultivés au monde. Il est utilisé partout dans le monde comme assaisonnement ; il contient des flavonoïdes ayant des effets antibactériens.
-  veg.parsley:
-    label: persil
-    summary: Herbe verte claire utilisée tanto pour décorer qu'épicier.
-    info: 'Le persil (Petroselinum crispum) est largement utilisé comme épice et pour la décoration des plats. Il contient plus de vitamine C que les oranges en poids. On distingue deux variétés : lisse ou plate, et frisée ; les chefs préfèrent généralement celle à feuilles plates car elle offre un goût plus prononcé.'
-  veg.parsnip:
-    label: panais
-    summary: 'Racine crème-blanc : légume fondamental d’Europe médiévale.'
-    info: Le panais est une racine blanche ressemblant à la carotte ; il était autrefois un aliment de base en Europe avant l'arrivée des pommes de terre et reste moins courant aujourd'hui.
-  veg.peas:
-    label: pois
-    summary: Petites boules vertes en gousse ; symbole printanier délicat.
-    info: |-
-      Le pois est une légumineuse cultivée depuis la préhistoire
-      Gregor Mendel étudiait les pois dans ses expériences sur l'hérédité de 1856 à 1863.
-  veg.pepper:
-    label: poivre
-    summary: Légume coloré au goût sucré ou épicé.
-    info: Le poivre annuel existe en variétés sucrées et épicées. Le poivre rouge contient la plus grande quantité de vitamine C parmi tous les légumes.
+    summary: Longue racine orange au goût sucré
+    info: |
+      La carotte est la racine de la plante, et elle pousse sous la terre.
+      Seules ses fanes vertes dépassent du sol.
+      On peut manger les carottes crues et croquantes, ou cuites et fondantes.
   veg.potato:
     label: pomme de terre
-    summary: Base brunâtre et淀粉质 d'une multitude de plats à travers le monde.
-    info: La pomme de terre provient des Andes en Amérique du Sud et est l'une des cultures les plus importantes au monde. Elle fournit des glucides, de la vitamine C et du potassium.
-  veg.pumpkin:
-    label: citrouille
-    summary: Grande citrouille orangé arrondie ; symbole emblématique pour Halloween.
-    info: La citrouille (Cucurbita maxima ou pepo) provient d'Amérique du Nord et est riche en bêta-carotène ainsi qu'en vitamines A et C. La tradition de la décoration halloweenesque avec des figures taillées dans les courges appelée « jack-o’-lantern » vient d'Irlande.
-  veg.radish:
-    label: Radis
-    summary: Petite plante colorée utilisée pour ses vertues médicinales.
-    info: Le radis (Raphanus sativus) est une racine comestible qui croît rapidement. Le petit radis de jardin est rouge ; les grandes variétés d'hiver sont souvent blanches comme la moutarde japonaise appelée 'daïkon'. Il contient des glucosinolates dotés de propriétés antibiotiques et en Asie il entre dans beaucoup de recettes culinaire.
-  veg.spinach:
-    label: Épinard
-    summary: Plante verte feuillue très riche en fer.
-    info: L'épinard provient de l'ancienne Perse médiévale et est riche en vitamines K, A, C ainsi qu'en acide fólique et fer. Depuis les années 1930, Popeye la mouche bleue promeut l’épinard comme aliment idéal pour enfants. La cuisson libère une grande quantité d’acides oxaliques qui peuvent lier calcium et fer.
-  veg.spring_onion:
-    label: Oignons verts
-    summary: Un légume fin à tige verte utilisée crue en salade.
-    info: L'oignon de printemps ou ognion vert est récolté avant d'être mature et présente une texture plus tendre que l'oignon ordinaire avec moins de picanteur. Il est couramment utilisé dans la cuisine asiatique comme accompagnement pour les assaisonnements, sauces froides et soupes.
-  veg.squash:
-    label: courgette
-    summary: 'Courges d’hivers de formes diverses : légume fondamental dans la cuisine automnale.'
-    info: La courge d'hiver (Cucurbita) comprend les variétés butternut, potiron à coques, délicate et kabocha. Elle forme une peau solide qui la protège pendant des mois ; elle peut être stockée toute l'année en hiver.
-  veg.swede:
-    label: navet
-    summary: Légume racine rond violet jaune ; accompagnement traditionnel écossais.
-    info: Le navet chinois ou mélange de laitue et betterave est populaire en Europe du Nord pour sa saveur sucrée légèrement épicé une fois cuit.
-  veg.sweet_potato:
-    label: patate
-    summary: Racine orange sucrée ; parente non traditionnelle des pommes de terres originant des régions sous-tropicale.
-    info: La patate douce (Ipomoea batatas), originaire d'Amérique du Sud et sans lien botanical avec la pomme de terre ordinaire, est riche en bêta-carotène ainsi qu'en vitamines A et C plus une bonne quantité de fibres alimentaires.
-  veg.taro:
-    label: manioc
-    summary: Grand tubercule淀粉质带紫色斑点；热带基本粮食。
-    info: '{"hint":"gros tubercule riche en amidon tacheté de violet","info":"Le manioc (Colocasia esculenta) est une racine tropicale cultivée depuis plus de 10 000 ans.슠Il constitue l''alimentation de base des populations polynésiennes, africaines et asiatiques ; la soupe hawaïenne appelée ''poi'' se fait à partir d''un manioc fermenté.슠Sa saveur légèrement noisetteuse lui donne un goût distinctif ; les taches violacées dans sa chair sont symboliquement importantes.슠La consommation crue contient des oxalates pouvant causer une sensation brûlante au palais ; il doit impérativement être cuisiné avant ingestion."}'
+    summary: Tubercule brun qui pousse sous la terre
+    info: |
+      Les pommes de terre poussent sous la terre, cachées sous les feuilles de la plante.
+      On les cuisine en frites, en purée et dans bien d'autres plats.
+      Elles viennent à l'origine d'Amérique du Sud.
+  veg.broccoli:
+    label: brocoli
+    summary: Légume vert qui ressemble à un petit arbre
+    info: |
+      Le brocoli ressemble à un petit arbre vert.
+      Ce que l'on mange, ce sont plein de minuscules boutons de fleurs qui ne sont pas encore ouverts.
+      C'est un proche cousin du chou et du chou-fleur.
   veg.tomato:
     label: tomate
-    summary: Fruit rouge et rond utilisé comme légume.
-    info: Le tomate est botaniquement un fruit (baie), mais il est utilisé en cuisine comme légume. Il provient d'Amérique du Sud et contient de la lycopine et de la vitamine C.
+    summary: Fruit rouge et juteux que l'on mange comme un légume
+    info: |
+      Les tomates poussent sur des plantes qui ont besoin de beaucoup de soleil.
+      Elles sont pleines de graines, alors les spécialistes des plantes les classent parmi les fruits, mais on les cuisine et on les mange comme des légumes.
+      Le ketchup est fait avec des tomates.
+  veg.onion:
+    label: oignon
+    summary: Bulbe rond fait de nombreuses couches
+    info: |
+      L'oignon est fait de nombreuses couches fines, emboîtées les unes dans les autres.
+      Quand on le coupe, il fait pleurer les yeux.
+      Il donne du goût aux soupes, aux sauces et à beaucoup d'autres plats.
+  veg.cucumber:
+    label: concombre
+    summary: Long légume vert, frais et juteux
+    info: |
+      Les concombres poussent sur une plante qui grimpe ou qui rampe sur le sol.
+      Ils sont faits surtout d'eau, alors ils ont un goût frais.
+      Les petits concombres, les cornichons, sont souvent conservés dans des bocaux.
+  veg.corn:
+    label: maïs
+    summary: Grains jaunes alignés sur un épi
+    info: |
+      Le maïs pousse sur de hautes plantes, et ses grains sont bien alignés sur l'épi.
+      L'épi est enveloppé de feuilles vertes, les spathes.
+      Le pop-corn est fait avec une sorte de maïs dont les grains éclatent quand on les chauffe.
+  veg.pepper:
+    label: poivron
+    summary: Légume brillant et croquant aux couleurs vives
+    info: |
+      Les poivrons peuvent être rouges, jaunes, orange ou verts.
+      À l'intérieur, ils sont creux, avec de petites graines blanches.
+      Ils ont un goût doux et croquant, et ne piquent pas comme le piment.
+  veg.mushroom:
+    label: champignon
+    summary: Petit champignon blanc au chapeau rond
+    info: |
+      Le champignon n'est pas une plante : il fait partie d'un règne à part, celui des champignons.
+      Il pousse à partir de minuscules spores au lieu de graines et n'a pas besoin de soleil.
+      Ne mange jamais un champignon trouvé dehors, sauf si un adulte qui connaît bien les champignons dit qu'il n'est pas dangereux.
+  veg.garlic:
+    label: ail
+    summary: Bulbe blanc fait de petites gousses
+    info: |
+      Une tête d'ail est faite de nombreux petits morceaux appelés gousses.
+      Il a une odeur et un goût très forts.
+      Un peu d'ail suffit pour parfumer tout un plat.
+  veg.spinach:
+    label: épinards
+    summary: Feuilles vert foncé, fondantes une fois cuites
+    info: |
+      Les épinards sont une plante dont on mange les feuilles vert foncé.
+      On peut mettre les feuilles en salade ou les faire cuire jusqu'à ce qu'elles soient fondantes.
+      À la cuisson, une grosse montagne d'épinards se réduit à un petit tas.
+  veg.lettuce:
+    label: laitue
+    summary: Feuilles vertes et croquantes pour la salade
+    info: |
+      La laitue pousse en une pomme ronde de feuilles vertes et tendres.
+      On la mange surtout crue, en salade et dans les sandwichs.
+      Elle pousse vite et se cultive facilement au jardin.
+  veg.cabbage:
+    label: chou
+    summary: Boule ronde de feuilles bien serrées
+    info: |
+      Le chou est une grosse boule lourde de feuilles bien serrées les unes contre les autres.
+      Il peut être vert, blanc ou rouge.
+      La choucroute est faite avec du chou.
+  veg.cauliflower:
+    label: chou-fleur
+    summary: Tête blanche faite de minuscules boutons de fleurs
+    info: |
+      La tête blanche du chou-fleur est faite de nombreux minuscules boutons de fleurs.
+      Des feuilles vertes l'enveloppent et le gardent blanc.
+      C'est un proche cousin du brocoli.
+  veg.eggplant:
+    label: aubergine
+    summary: Légume violet foncé et brillant
+    info: |
+      Les aubergines ont une peau violet foncé brillante et une chair tendre et claire.
+      On les mange en général cuites, par exemple dans la moussaka.
+      En Amérique, on les appelle « eggplant », plante à œufs, parce que certaines variétés sont petites, blanches et en forme d'œuf.
+  veg.zucchini:
+    label: courgette
+    summary: Longue courge verte d'été
+    info: |
+      La courgette est une sorte de courge que l'on cueille quand elle est encore petite.
+      Elle pousse vite en été sur une grande plante aux fleurs jaunes.
+      Aux États-Unis, on l'appelle « zucchini ».
+  veg.pumpkin:
+    label: citrouille
+    summary: Grosse courge ronde et orange
+    info: |
+      Les citrouilles poussent sur de longues plantes rampantes et mûrissent en automne.
+      Certaines deviennent si grosses qu'on ne peut pas les soulever.
+      À Halloween, on y sculpte des visages.
+  veg.squash:
+    label: courge butternut
+    summary: Courge en forme de poire à la chair orange
+    info: |
+      La courge butternut a la forme d'une grosse poire et une peau claire et lisse.
+      À l'intérieur, sa chair est orange et sucrée, avec les graines dans le bout arrondi.
+      On en fait une soupe épaisse et veloutée.
+  veg.beet:
+    label: betterave
+    summary: Racine rouge foncé
+    info: |
+      La betterave est une racine ronde qui pousse sous la terre.
+      Elle est d'un rouge si profond que son jus tache les doigts.
+      On la mange souvent cuite ou marinée, en salade.
+  veg.radish:
+    label: radis
+    summary: Petite racine rouge au goût piquant
+    info: |
+      Les radis sont petits et ronds, rouges à l'extérieur et blancs à l'intérieur.
+      Ils sont croquants et un peu piquants.
+      Ils poussent très vite, alors c'est souvent le premier légume que les enfants font pousser.
   veg.turnip:
     label: navet
-    summary: Légume-racine blanc-violet rond ; ancienne alimentation centrale-européenne.
-    info: La navette amère (Brassica napus ou Brassica oleracea var. sylvestris), parfois confondue avec la moutarde chinoise (Sinapis olerscea), est une plante cultivée pour ses feuilles et son tubercule racine comestibles.
-  veg.watercress:
-    label: Cresson
-    summary: Petite plante verte foncé avec saveurs fortement aromatisée trouvée en milieu aqueux.
-    info: La nasturcie aquatique ou "cresse de fontaine" est une plante hydrique qui croît dans les ruisseaux et sources froids. Elle possède un goût épicé similaire à la moutarde grâce aux glucosinolates comme l'épinardine. Cette herbe contient des quantités élevées de vitamine C, K ainsi que du bêta-carotène.
+    summary: Racine ronde et blanche au sommet violet
+    info: |
+      Le navet est une racine ronde, blanche en bas et souvent violette en haut.
+      Il pousse vite quand le temps est frais.
+      On le cuisine dans les soupes et les ragoûts.
+  veg.celery:
+    label: céleri branche
+    summary: Longues tiges vertes et croquantes
+    info: |
+      Du céleri branche, on mange les longues tiges croquantes.
+      Il est plein d'eau et a un goût frais et prononcé.
+      On le croque cru en en-cas ou on le cuit dans les soupes.
+  veg.leek:
+    label: poireau
+    summary: Long cousin de l'oignon, blanc et vert
+    info: |
+      Le poireau est un cousin de l'oignon, mais long et droit.
+      Sa partie du bas est blanche et ses feuilles sont vertes.
+      Il a un goût doux et sert souvent dans les soupes.
+  veg.asparagus:
+    label: asperge
+    summary: Jeunes pousses vertes que l'on mange au printemps
+    info: |
+      Les asperges sont de jeunes pousses qui sortent tout droit de la terre.
+      On les coupe au printemps, avant qu'elles ne deviennent de hautes plantes plumeuses.
+      Il existe des asperges vertes et aussi des asperges blanches, qui poussent à l'abri de la lumière.
+  veg.artichoke:
+    label: artichaut
+    summary: Bouton de fleur vert aux grosses écailles
+    info: |
+      L'artichaut est un gros bouton de fleur que l'on cueille avant qu'il ne s'ouvre.
+      On mange le bas tendre de ses feuilles et son cœur, qu'on appelle le fond.
+      Si on le laissait fleurir, il s'ouvrirait en une fleur violette, comme un chardon.
+  veg.peas:
+    label: petits pois
+    summary: Petites boules vertes dans une cosse
+    info: |
+      Les petits pois poussent dans des cosses vertes, sur une plante grimpante.
+      Chaque cosse contient une rangée de graines vertes et rondes.
+      Les petits pois frais, tout juste sortis de la cosse, ont un goût sucré.
+  veg.green_beans:
+    label: haricots verts
+    summary: Longues gousses vertes et fines
+    info: |
+      Les haricots verts sont des gousses de haricot cueillies quand elles sont encore jeunes et tendres.
+      On mange la gousse entière, avec les petits haricots qu'elle contient.
+      Ils poussent sur des plantes buissonnantes ou grimpantes.
+  veg.lentils:
+    label: lentilles
+    summary: Petites graines rondes et plates
+    info: |
+      Les lentilles sont de petites graines plates qui poussent dans des gousses.
+      Elles peuvent être vertes, brunes, rouges ou jaunes.
+      On les cuisine en soupes et en ragoûts.
+  veg.chickpeas:
+    label: pois chiches
+    summary: Graines rondes et beiges, toutes bosselées
+    info: |
+      Les pois chiches sont des graines rondes et beiges qui poussent dans des gousses.
+      Le houmous est fait avec des pois chiches écrasés.
+      On en fait aussi des falafels.
+  veg.sweet_potato:
+    label: patate douce
+    summary: Tubercule orange au goût sucré
+    info: |
+      Les patates douces poussent sous la terre, comme les pommes de terre.
+      À l'intérieur, elles sont le plus souvent orange et ont un goût sucré.
+      Malgré leur nom, elles ne sont pas de proches cousines de la pomme de terre.
   veg.yam:
-    label: yam
-    summary: Grande racine淀粉质 tropicale ; souvent confondue avec la patate douce.
-    info: |-
-      Le yam est une grande racine淀粉质 provenant des régions tropicales d'Afrique, d'Asie et du Caribe
-      Il diffère de la patate douce : le yam est plus sec, plus farinacé et moins sucré,
-      et peut peser jusqu'à 70 kilogrammes.
-      C'est un aliment de base en Afrique sub-saharienne où l'on cultive près de 95% de sa production mondiale.
-  veg.zucchini:
-    label: courge
-    summary: Légume vert estival polyvalent idéal pour cuisiner.
-    info: La Courge spaghetti (Cucumis meloniformis ou Cucurbite pépo selon les sources), est une variété de concombre cultivé en été et récolté avant maturité entre 7 à 25 centimètres environ. Originaire du Mexique ; elle fut introduite dans l'Europe par la Italie qui lui donna sa notoriété. Elle contient plus de 90% d'eau ce qui fait qu'elle soit faible en calories.
+    label: igname
+    summary: Gros tubercule farineux à la peau brune et rugueuse
+    info: |
+      Les ignames sont de gros tubercules à la peau brune et rugueuse qui poussent dans les pays chauds.
+      En Afrique de l'Ouest, c'est un aliment très important.
+      Il faut toujours les cuire avant de les manger.
+  veg.ginger:
+    label: gingembre
+    summary: Racine noueuse au goût piquant et épicé
+    info: |
+      La partie noueuse du gingembre pousse sous la terre.
+      Elle a un goût piquant et épicé.
+      On l'utilise en cuisine, dans le thé et dans le pain d'épices.
+  veg.parsley:
+    label: persil
+    summary: Herbe fraîche aux feuilles frisées
+    info: |
+      Le persil est une herbe aux feuilles vert vif, plates ou frisées.
+      On le hache et on le saupoudre sur les plats.
+      Il pousse bien au jardin ou dans un pot sur le rebord de la fenêtre.
+  veg.chili:
+    label: piment
+    summary: Petit piment rouge ou vert, très fort
+    info: |
+      Les piments sont de petits fruits de la famille du poivron qui ont un goût brûlant.
+      Leur force vient surtout des membranes claires et des graines à l'intérieur.
+      Ne te frotte jamais les yeux après avoir touché un piment.
+  veg.spring_onion:
+    label: oignon nouveau
+    summary: Oignon fin au bout blanc et aux feuilles vertes
+    info: |
+      Les oignons nouveaux sont de jeunes oignons, avec un petit bout blanc et de longues feuilles vertes.
+      Les deux parties se mangent.
+      Ils ont un goût doux et se mangent souvent crus ou en salade.
+  veg.kale:
+    label: chou kale
+    summary: Feuilles vert foncé aux bords frisés
+    info: |
+      Le chou kale a des feuilles épaisses, vert foncé, aux bords très frisés.
+      C'est un cousin du chou.
+      Il peut rester au jardin tout l'hiver et devient plus sucré après une gelée.
+  veg.chard:
+    label: blette
+    summary: Grandes feuilles sur des côtes de couleurs vives
+    info: |
+      La blette a de grandes feuilles vertes sur des côtes épaisses.
+      Les côtes peuvent être blanches, jaunes, roses ou rouges.
+      C'est une proche cousine de la betterave.
+  veg.endive:
+    label: endive
+    summary: Pomme pâle et bien fermée de feuilles amères
+    info: |
+      L'endive pousse en une pomme serrée et pâle, en forme de torpille.
+      On la cultive dans le noir, ce qui garde ses feuilles pâles.
+      Elle a un goût un peu amer et se mange en salade.
+  veg.watercress:
+    label: cresson
+    summary: Petites feuilles vertes au goût poivré
+    info: |
+      Le cresson de fontaine pousse dans l'eau claire qui coule, comme celle des ruisseaux.
+      Ses petites feuilles rondes ont un goût piquant et poivré.
+      On le mange cru, en salade et dans les sandwichs.
+  veg.arugula:
+    label: roquette
+    summary: Feuilles de salade au goût poivré
+    info: |
+      La roquette a de longues feuilles découpées au goût poivré.
+      On la mange crue en salade, et on en met souvent sur les pizzas.
+      En anglais, on l'appelle « rocket » au Royaume-Uni et « arugula » aux États-Unis.
+  veg.bok_choy:
+    label: pak-choï
+    summary: Légume-feuille chinois aux côtes blanches
+    info: |
+      Le pak-choï a d'épaisses côtes blanches et des feuilles vert foncé.
+      Il vient de Chine et c'est un cousin du chou.
+      On le cuit rapidement, par exemple sauté au wok.
+  veg.kohlrabi:
+    label: chou-rave
+    summary: Boule verte et ronde avec des feuilles sur le dessus
+    info: |
+      La boule ronde du chou-rave est une tige épaisse qui pousse juste au-dessus du sol.
+      C'est un cousin du chou.
+      Il est croquant et juteux et se mange cru.
+  veg.celeriac:
+    label: céleri-rave
+    summary: Grosse racine ronde et noueuse du céleri
+    info: |
+      Le céleri-rave est la grosse racine noueuse d'une sorte de céleri.
+      Il a l'air rugueux à l'extérieur, mais il est d'un blanc crème à l'intérieur.
+      On l'utilise dans les soupes et les salades.
+  veg.parsnip:
+    label: panais
+    summary: Racine blanc crème en forme de carotte
+    info: |
+      Le panais ressemble à une carotte pâle.
+      Il a un goût sucré, surtout après les premières gelées.
+      On le fait en général rôtir au four ou cuire dans les soupes.
+  veg.swede:
+    label: rutabaga
+    summary: Grosse racine ronde, violette et jaune
+    info: |
+      Le rutabaga est une grosse racine ronde à la peau violette et jaune et à la chair jaune.
+      Il pousse bien dans les régions froides.
+      On le mange en général cuit et écrasé en purée.
+  veg.fennel:
+    label: fenouil
+    summary: Bulbe blanc aux feuilles vertes plumeuses
+    info: |
+      Le fenouil a un bulbe blanc et des feuilles vertes, douces et plumeuses.
+      Il a un petit goût de réglisse.
+      On peut le manger cru en salade ou cuit.
+  veg.okra:
+    label: gombo
+    summary: Longue gousse verte à côtes
+    info: |
+      Le gombo est une longue gousse verte avec des côtes sur les flancs.
+      Quand on le coupe, il est un peu gluant à l'intérieur.
+      On l'utilise dans les ragoûts, par exemple dans le gumbo de Louisiane.
+  veg.lotus_root:
+    label: racine de lotus
+    summary: Tige sous l'eau, percée de trous
+    info: |
+      La racine de lotus est la tige épaisse du lotus, une plante qui pousse dans la vase des étangs.
+      Quand on la coupe en rondelles, on voit un joli motif de trous.
+      Elle est croquante et se mange dans la cuisine asiatique.
+  veg.bamboo_shoot:
+    label: pousses de bambou
+    summary: Jeunes pousses du bambou
+    info: |
+      Les pousses de bambou sont de jeunes tiges de bambou que l'on déterre dès qu'elles sortent du sol.
+      Il faut les cuire avant de les manger.
+      Elles sont très appréciées dans les cuisines chinoise et japonaise.
+  veg.taro:
+    label: taro
+    summary: Racine brune et farineuse à la peau poilue
+    info: |
+      Le taro est une racine ronde et farineuse à la peau brune et poilue.
+      Il pousse dans les endroits chauds et humides, et sa chair peut être blanche ou mouchetée de violet.
+      Il faut toujours le cuire, car le taro cru irrite la bouche.

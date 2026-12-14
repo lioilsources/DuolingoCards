@@ -2,216 +2,353 @@ lang: id
 pivot: false
 title: Cuaca
 cards:
-  weather.aurora:
-    label: cahaya Aurora
-    summary: Cahaya alami langka akibat aktivitas sinar Matahari.
-    info: Aurora polar atau australs dihasilkan ketika partikel bermuatan dari angin matahari berinteraksi dengan atmosfer Bumi dan menghasilkan warna hijau, ungu serta merah dalam bentuk tirai maupun spiral yang terlihat lebih baik pada daerah kutub seperti Norwegia, Islandia, Canada ataupun Antarctica.
-  weather.avalanche:
-    label: avalansi
-    summary: Massa es dan air mengalir turun dari sisi bukit.
-    info: Avalanche adalah gerakan cepat massa salju di lereng gunung atau pegunungan. Yang paling berbahaya adalah avalanche debu yang bisa mencapai kecepatan lebih dari 300 kilometer per jam.
-  weather.blizzard:
-    label: badai salju
-    summary: Cuaca buruk disertai turunnya butiran kristal air membeku secara intensif bersama tiupan udara dingin sangat deras sehingga membuat penglihatan menjadi sulit.
-    info: '{"hint":"badai salju parah dengan angin kencang dan visibilitas hampir nol","info":"Badai salju adalah fenomena cuaca kuat yang menggabungkan curahan salju tebal dan angin keras.\nPada badai ini terjadi kondisi visibilitas nyaris nihil atau white-out serta penimbunan salju berlebihan di permukaan tanah.\nSecara histori badai-badai seperti ini telah menyebabkan ribuan orang meninggal akibat tertimpa atau tersesat dalam kejadian alam tersebut.\nContohnya Badai Salju tahun 1888 AS menutup seluruh wilayah Kota New York oleh lapisan es setinggi lebih dari satu meter."}'
-  weather.breezy:
-    label: angin sepoi-sepoi
-    summary: Sebuah angin yang menenangkan di hari hangat.
-    info: Angin ringan bertiup dengan kecepatan antara 6 dan 11 meter per detik sesuai skala Beaufort nomor tiga atau empat menyebabkan daun bergerak serta mengibarkan helai-helai rambut manusia.
-  weather.clear:
-    label: cerah
-    summary: Langit benar-benar bersih tanpa satu pun awan.
-    info: Cerah adalah kondisi cuaca dengan awan kurang dari 1/8 penutup langit yang memungkinkan radiasi matahari terkuat dan pengamatan astronomis terbaik serta pada malam hari menyebarkan panas lebih kuat sehingga suhu turun cepat.
-  weather.cloudy:
-    label: berawan
-    summary: Langit tertutup awan tebal tanpa sinar matahari langsung.
-    info: Awan adalah gumpalan kecil tetesan air atau kristal es yang terlihat di langit. Lebih dari 60% langit Bumi selalu tertutup oleh awan.
-  weather.cold:
-    label: musim salju
-    summary: Kedinginan ekstrim dengan suhu jauh dibawah titik beku.
-    info: Suhu ekstrem sangat rendah terjadi ketika udara Arktik masuk ke wilayah lintang sedang. Suhu alamiah tertinggi yang pernah diukur adalah sebesar –89,2°C pada stasiun Vostok di Antarctica. Tubuh bereaksi terhadap dingin dengan cara menyempitkan pembuluh darah dan menggigil.
-  weather.dew:
-    label: roas
-    summary: Butiran kecil air hasil kondeksasi pada permukaan selama malam berdingin.
-    info: Ros adalah air yang mengkondensasi dari udara pada permukaan dingin di malam hari tenang dan membentuk ketika suhu turun hingga mencapai titik embun atau lebih rendah darinya.
-  weather.drizzle:
-    label: gerimis
-    summary: Hujan sangat tipis dalam bentuk butiran kecil.
-    info: Gerimis adalah hujan dengan tetesan sangat halus kurang dari 0,5 milimeter yang tidak berasal dari awan ciri-cirian konveksi seperti Cumulonimbus, melainkan dari lapisan awan rendah berbentuk strataformasi. Fenomen ini umum terjadi di iklim laut atau samudra dan meskipun ringannya dapat menyebabkan penyerapan air secara signifikan.
-  weather.drought:
-    label: Pemanasan global
-    summary: Cuaca panas secara terus-menerus mengakibatkan peningkatan kemarau.
-    info: Kemarau adalah kondisi cuaca dengan kurangnya curah hujan dalam jangka waktu lama yang menyebabkan kerugian hasil pertanian dan krisis air serta meningkatkan risiko api atau kebakaran di berbagai wilayah.
-  weather.dust_storm:
-    label: Badai Debu
-    summary: Wall debu dikembangkan dari angin keras dalam area kering.
-    info: '{"hint":"awan debu dan pasir yang besar terbawa angin di daerah gurun","info":{"label":"badai debu","summary":"dinding debus ditiup oleh angin kuat di wilayah kering."},"data":{}}'
-  weather.flood:
-    label: zaplav
-    summary: Melimpahnnya air dari sungai menuju daerah normalnya kering.
-    info: |-
-      {"hint":"banjir yang meluap ke daratan biasanya kering","info":"Banjir terjadi akibat hujan deras, pencairan salju atau kerusakan bendungan.\r
-      Banjir adalah bencana alam termahal di dunia.\r
-      Di Ceko banjir tahun 1997 dan 2002 menyebabkan korban jiwa puluhan orang serta merugikan triliunan dolar.\r
-      Upaya pencegahan secara alami seperti rawa dan hutan membantu mengurangi risiko ini."}
-  weather.foggy:
-    label: kebun
-    summary: Kabut tebal di permukaan tanah yang mengurangi visibilitas.
-    info: Kabut adalah awan pada tingkat permukaan bumi terdiri dari tetesan air kecil. Kabut muncul saat kelembapan udara tinggi dan mengurangi jarak pandang hingga kurang dari 1 kilometer.
-  weather.freezing:
-    label: '"MRÁZ"'
-    summary: Pada saat temperatur turun sampai batasan ambang nilai konstanta fisika tersebut maka akan terbentulah Es.
-    info: '{"hint":"Suhu di bawah nol derajat Celcius; segalanya membeku","info":"Es terjadi pada suhu dibawah titik beku air yaitu kurang dari atau sama dengan NOL Derajat Celsius dimana es dapat merusak tanaman secara biologi dan menyebabkan kecelakaan lalu lintas akibat licinnya permukaan karena adanya salju yang menempel disepanjang badan jalan serta trotoar . Di Ceko , bulan Januari merupakan waktu paling dingin untuk menghadapi cuaca ekstrim seperti ini ; catatan historis mencatat bahwa tahun 1875 ditemukan daerah bernama LITVINOVICHEK memiliki rekam medis tertinggi hingga minus empat puluhan derajad celcius ! Salju adalah bentuk padat dari molekul H₂O ; pembentukkan kristalisasi butiran-butirannya bergantung kepada faktor-faktornya termasuk juga inti pengembunan udara."}'
-  weather.frost_flowers:
-    label: bunga-bunga salju
-    summary: Kristal bunga es cantik yang dibentuk oleh kondensasi uap air di udara dingin.
-    info: Bunga es terbentuk dari kelembapan yang membeku pada permukaan sangat dingin di laut Arktika dan menciptakan pola kristal kompleks serta indah secara visual menjadi subjek populer dalam fotografi alam liar.
-  weather.frosty:
-    label: pagi bersalju
-    summary: Salju tipis memutihkan tumbuhan-tumbuhannya.
-    info: Frost terjadi ketika suhu permukaan turun di bawah titik beku dan kelembapan udara mengkristal menjadi kristal es yang membentuk pola menarik pada daun-daunan tanaman serta bagian luar seperti kaca atau tanah. Frost berbeda dengan embun beku karena frost adalah uap air langsung dibekukan dari atmosfer sedangkan embun beku merupakan tetesan air hasil kondensasi kemudian baru membeku.
-  weather.gloomy:
-    label: Mendung
-    summary: Kondisi langit penuh awan tebal disertai pencahayaan minim.
-    info: '{"hint":"cuaca gelap dan berawan dengan suasana yang menyedihkan","info":"Cuaca mendung ditandai oleh awan rendah yang gelap, cahaya redup serta udara dingin atau hujan.\nDiasosiasiakan dengan kesedihan musiman dan perasaan melankolis terutama di musim gugur.\nDisorder Afektif Musiman adalah gangguan mental akibat kurangnya paparan sinar matahari pada masa-masa tertentu seperti bulan-bulan salju\/musim dingin.\nLiteratur gothic maupun genre musik goth sering kali mengambil nuansa cuaca ini sebagai bagian dari gaya artistis mereka."}'
-  weather.hailing:
-    label: hujan es
-    summary: Curah hujan dengan kristal es dapat merusak tanaman pangan dan mobil.
-    info: Hujan es adalah curah hujan yang terdiri dari butiran es atau krupuk yang dibentuk di dalam awan badai. Butir-butir ini berasal ketika tetesan air berulang kali melewati bagian dingin dan hangat dari suatu awan. Mereka bisa mencapai diameter lebih dari 10 sentimeter serta menyebabkan kerusakan serius pada hasil pertanian, kendaraan maupun atap rumah.
-  weather.haze:
-    label: asap
-    summary: Pengurangan visibilitas akibat adanya debu tipis, asap pabrik ataupun pencemaran lingkungan.
-    info: Kabut adalah pengurangan kejernihan udara disebabkan oleh debu halus atau polusi yang mengandung partikel-partikel aerosol padat maupun cairan. Kabut berbeda dari awan kabut biasa karena terdiri atas butiran air sementara kabut tersusun dari kotoran dan emisi industri seperti asap.
-  weather.heat_lightning:
-    label: petir panas
-    summary: Kilatan dari badai jauh tanpa mendengarkan dentuman.
-    info: Petir panas adalah kilat badai yang terjadi di kejauhan sehingga guntur tidak bisa didengar karena jaraknya sangat jauh. Nama ini menyesatkan sebab bukanlah jenis petir khusus akibat suhu tinggi.
-  weather.heat_shimmer:
-    label: lensapanas
-    summary: Distorsi visual akibat perbedaan suhu udara.
-    info: Lensa panas atau ilusi cahaya terjadi karena pembiasan sinar di udara yang hangat dan bergerak ke atas.
-  weather.heatwave:
-    label: badai panas
-    summary: Periode pemanasan secara intensif melampaui batas biasanya; risiko untuk kesehatan.
-    info: Badai panas adalah periode berkepanjangan dengan suhu ekstrem yang melebihi temperatur musiman normalnya. Badai panas di Eropa pada tahun 2003 menyebabkan lebih dari 70 ribu kematian akibat terlalu banyak kehilangan cairan tubuh dan kondisi medis lainnya. Kondisi ini sangat membahayakan bagi lansia, anak-anak serta orang-orang sakit.
-  weather.hot:
-    label: panas ekstrem
-    summary: Panas terik mengakibatkan ketidaknyamanan serta risiko gangguan kesehatan.
-    info: Hiper panas adalah fenomena cuaca dengan suhu jauh di atas rata-rata musiman dan dapat menyebabkan dehidrasi atau gejala kesehatan serius seperti strok panas yang berbahaya bagi nyawa manusia.
-  weather.humid:
-    label: kelembaban
-    summary: Udara jenuh dengan uap air yang membuat rasa panas dan pengap.
-    info: Kelembapan mengukur kandungan uap air di udara.
-  weather.hurricane:
-    label: badai
-    summary: Angin puting beliung besar berkecepatan melebihi 120km per jam.
-    info: Badai topan adalah siklon tropis di Samudra Atlantik dan Pasifik Barat dengan angin lebih dari 120 km/jam. Juga disebut badai taufan (Pasifik Timur), atau siklone pasifik barat daya (Samudera Hindia). Energi yang dilepaskan oleh sebuah badai bisa setara puluhan bom nuklir dalam sehari.
-  weather.ice_storm:
-    label: badai salju beku
-    summary: Hujan dengan suhu rendah menutupi segala sesuatunya dalam bentuk tipis dari kristalisasi.
-    info: Salju beku atau badai hujan es terjadi ketika udara hangat di atas lapisan dingin menyebabkan air yang langsung membeku saat mengalir ke permukaan bumi dan menciptakan lapisan transparan dari salju beku pada cabang-cabang pohon, tali-talian listrik maupun jalan raya; berdasarkan data historis tahun 1998 Quebec pernah menderita kerusahan besar akibat fenomena ini.
-  weather.icy:
-    label: es tipis
-    summary: Lapisan es berbahaya pada permukaan menyebabkan slip.
-    info: Esper dapat terbentuk dari tetesan hujan atau mencairnya salju di permukaan dingin yang membeku menjadi es transparan dan licin.
-  weather.lightning:
-    label: petir
-    summary: Muatan statis antara dua awan atau antara awan dan tanah
-    info: |-
-      Petir adalah muatan listrik kuat yang terjadi ketika perbedaan beban di awan badai mencapai nilai kritisnya
-      Kecepatannya sekitar sepertiga kecepatan cahaya
-      di Bumi turun petir kurang lebih seratus kali setiap detik
-      Penyalur sambaran petir pertama dirancang secara ilmiiah oleh Franklin pada tahun 1752
-  weather.misty:
-    label: berkabut
-    summary: Kebiasaan rendah karena kabus tipis.
-    info: Cuaca berkabut terjadi akibat pengembunan uap air di lapisan udara permukaan bumi. Berbeda dengan kabut tebal yang mengurangi visibilitas hingga jarak pendek dari satu kilometer atau kurang.
-  weather.monsoon:
-    label: musim
-    summary: Perubahan musiman angin mengakibatkan periode hujan deras.
-    info: |-
-      Musim adalah fenomena iklim yang disebabkan oleh perubahan musiman angin antara lautan dan daratan.
-       Muson India-Pakistan membawa 70 sampai 90% curah hujan tahunan dari bulan Juni ke September.
-       Tujuh ratus juta orang bergantung pada musim untuk pertanian mereka;
-       Kegagalan musim menyebabkan kemarau panjang dan kelaparan,
-       sedangkan musim intens dapat memicu banjir.
-  weather.muggy:
-    label: gerah
-    summary: Udara panas dan lembap menyebabkan rasa gerah.
-    info: Gerah adalah gabungan suhu tinggi dan kelembapan relatif yang juga tinggi. Kelembaban tinggi menghambat penguapan keringat sehingga tubuh tidak bisa mendinginkan dirinya secara efisien.
-  weather.overcast:
-    label: langit tertutup
-    summary: Seluruh langit ditutup rapat oleh lapisan tebal awan abu-abu tanpa adanya pencahayaan langsung.
-    info: Langit tertutup penuh dengan awan mengakibatkan cahaya menjadi redup dan tidak membentuk bayangan langsung dari matahari. Kondisi ini dapat memengaruhi gangguan keadaan perasaan musiman yang disebabkan oleh kurangnya paparan sinar matahari secara alami di wilayah-wilayah beriklim dingin atau gelap sepanjang hari.
-  weather.partly_cloudy:
-    label: partly cloudy
-    summary: Langit parsial tertutup awak dan menyebabkan pergantian sinar matahari langsung maupun bayangan.
-    info: Partly cloudy adalah kondisi cuaca dengan penutupan awal antara 3 hingga 5 dari skala delapan bagian langit yang digunakan oleh para ahli meterologi untuk mengukur kepadatan awan di udara.
-  weather.rainbow:
-    label: pelangi
-    summary: Busur warna di langit setelah hujan ketika matahari bersinar.
-    info: Pelangi terbentuk karena pembiasaan dan pemantulan cahaya matahari dalam tetes-tetes air hujan. Pelangi mengandung tujuh warna yaitu merah, oranye, kuning, hijau, biru, nila, dan ungu.
-  weather.rainy:
-    label: hujan
-    summary: Butir-butir air turun dari awan sebagai hujan.
-    info: Hujan terbentuk melalui proses kondensasi uap air di dalam awan. Hujan sangat penting untuk mengisi aliran sungai, danau serta cadangan air minum; kecepatan rata-rata jatuhnya tetesan hujan adalah sekitar 9 meter per detik.
-  weather.sandstorm:
-    label: badai pasir
-    summary: Dinding tebal dari campuran pasir dan debu ditiup oleh angin keras dalam daerah gurun.
-    info: Badai pasir terjadi ketika angin kuat mengangkat jumlah besar debu dan pasir ke udara. Haboob adalah jenis badai pasir yang spesifik di wilayah Sahara dan Semenanjung Arab; dapat menutupi desa-desa serta menyebabkan masalah pernapasan bagi manusia.
-  weather.shower:
-    label: hujan lokal
-    summary: Hujan sing intensif saka awan kumulonimbus.
-    info: '{"hint":"hujan deras sing pendek","info":"Hujan lokal yaiku hujan ringan nanging bisa tekan tingkat intensif saka awan convective (cumulus utawa cumulonimbus).\nPanyebabna cepet lan mbubarake dina menitan nganti jam.\nIki karakteristik musim panas: pemanasan matahari nyebabaké convection lan pembentukan cumulonibus ing sore hari.\NSesudah hujan lokal ana kemungkinan terjadi pelangi."}'
-  weather.sleet:
-    label: hujan es
-    summary: Campuran hujan dengan butiran air atau kristal salji.
-    info: Hujan es yang membeku terjadi ketika kristal salju melewati lapisan udara hangat dan sedikit mencair di tengah jalan ke bumi.
-  weather.slush:
-    label: salju basah
-    summary: Campuran air dengan salju setengah cair membentuk lapisan permukaan musiman yang licin.
-    info: Salju yang meleleh parsial terjadi ketika suhu naik sedikit di atas titik beku dan salju mulai mencair. Ini sangat licin serta berbahaya bagi pejalan kaki maupun pengendara kendaraan bermotor.
-  weather.snowy:
-    label: salju
-    summary: Butiran salju putih turun dari awan.
-    info: Salju terbentuk ketika tetes air di dalam awan membeku menjadi kristal es—vločky. Setiap butir salju memiliki bentuk simetris yang unik.
-  weather.stormy:
-    label: badai
-    summary: Cuaca dramatis dengan petir, guntur, dan hujan deras.
-    info: Badai terjadi di awan kumulonimbus yang tinggi. Petir adalah kilatan listrik; guntur adalah suara yang disebabkan oleh pemanasan udara secara cepat akibat petir.
   weather.sunny:
     label: cerah
-    summary: Langit jernih dengan matahari bersinar terang, tanpa awan.
-    info: Cuaca cerah muncul ketika langit tidak tertutupi oleh awan yang menghalangi radiasi matahari. Matahari memberikan cahaya dan panas yang diperlukan untuk kehidupan di Bumi.
-  weather.sunrise:
-    label: fajar
-    summary: Momen dimana matahari mulai menunjukkan dirinya dari bawah garis ufuk.
-    info: '{"hint":"matahari muncul di atas cakrawala pada pagi hari","info":"Fajar adalah momen astronomis ketika permukaan matahari melewati garis ufuk.\nPewarnaannya yang berwarna jingga atau merah muda disebabkan oleh hamburan Cahaya Rayleigh.\nDi daerah kutub fajar terjadi dalam musim tertentu seperti siang dan malam kutuba.\nKilau hijau (''green flash'') merupakan fenomena optikal langka yang dapat diamati saat fajar dengan udara bersih."}'
-  weather.sunset:
-    label: senja
-    summary: Momen dimana sinar matahari tidak lagi muncul karena posisi mataharinya telah melewati batas ufuk.
-    info: Senja adalah momen di mana matahari tenggelam ke bawah garis cakrawala akibat rotasi Bumi terhadap Matahari yang membuatnya tampak bergerak dari timur ke barat sepanjang hari hingga menghilang ketika malam tiba.
-  weather.thunderstorm:
-    label: badai
-    summary: Peristiwa cuaca intensif dengan petir, guntur, hujan, serta angin.
-    info: Petir terjadi di dalam awan cumulonimbus yang besar dan mencapai tinggi lebih dari 10 kilometer. Petir adalah gangguan statis listrik; petir dapat memanas udara menjadi suhu sekitar 30 ribu derajat Celcius hanya dalam sepersekian detik.
-  weather.tornado:
-    label: angin putih
-    summary: Putaran aliran udara kuat menembus awan ke arah daratan.
-    info: Angin tornado adalah angin yang berputar sangat cepat dan berasal dari badai hingga menyentuh permukaan tanah. Kecepatannya bisa mencapai lebih dari 804 kilometer per jam atau setara dengan 500 mil/jam di udara bebasnya. Angin ini paling sering terjadi di wilayah bernama 'The Tornado Alley' Amerika Serikat seperti Kansas, Oklahoma serta Texas.
-  weather.typhoon:
-    label: taifu
-    summary: Badai tropis dengan kecepatan udara melebihi 86 mph.
-    info: Taifu adalah nama untuk badai topan di Filiphina, Tiongkok, Jepang dan sekitarnya. Rata-rata setiap tahunnya, pulau-pulau ini terkena taifu hingga dua kali dalam satu minggu atau lebih dari seratus hari per bulan selama musim angin kencang yang berlangsung antara Mei sampai November.
-  weather.waterspout:
-    label: puting beliung laut
-    summary: Puting beliung laut menghubungkan lautan dengan awan melalui kolom udara dan air.
-    info: Puting beliung laut adalah putaran angin berisi uap di atas permukaan perairan yang terbentuk dari badai atau awan cumulonimbus.
-  weather.whiteout:
-    label: '"keadaan gelap putih"'
-    summary: Keadaan badai polar dimana hujan salju menimbulkan hilangnya semua perbedaan visual.
-    info: '{"hint":"Kondisi badai putih dengan visibilitas nihil di salju yang mengkilap","info":"Bibir laut terjadi ketika badai salju dan refleksi cahaya dari permukaan es menyebabkan langit dan tanah bergabung menjadi satu medan warna putih tunggal.\nIni memberikan visibilitas nol serta disorientasi bagi pengamatnya. \nSituasi ini sangat berbahayanya dalam lingkungan kutub atau pegunungan tinggi. \nPara pilot pesawat bisa kehilangan orientasi horizontal mereka selama kondisi seperti ini."}'
+    summary: Matahari bersinar terang dan langit biru
+    info: |
+      Pada hari yang cerah, matahari bersinar dan awannya sedikit atau tidak ada sama sekali.
+      Tabir surya dan topi melindungi kulitmu dari sengatan matahari.
+      Jangan pernah menatap matahari langsung, karena bisa merusak matamu.
+  weather.rainy:
+    label: hujan
+    summary: Tetes air yang jatuh dari awan
+    info: |
+      Hujan turun saat tetes-tetes air kecil di awan bergabung dan menjadi terlalu berat untuk melayang.
+      Tumbuhan dan hewan butuh hujan untuk hidup.
+      Saat hujan, sepatu bot karet dan payung menjagamu tetap kering.
+  weather.snowy:
+    label: bersalju
+    summary: Butiran salju putih yang turun dari langit
+    info: |
+      Salju turun saat udara di awan begitu dingin sehingga air membeku menjadi kristal es.
+      Setiap kepingan salju punya enam cabang atau enam sisi.
+      Salju yang baru turun bagus sekali untuk membuat manusia salju.
+  weather.cloudy:
+    label: berawan
+    summary: Banyak awan di langit
+    info: |
+      Awan terbuat dari tetes-tetes air atau butiran es yang sangat kecil yang melayang di udara.
+      Saat berawan, awan menutupi sebagian besar langit dan sesekali menyembunyikan matahari.
+      Awan putih yang mengembang biasanya berarti cuaca kering, sedangkan awan kelabu gelap bisa membawa hujan.
   weather.windy:
     label: berangin
-    summary: Angin kencang yang menggoyahkan pohon dan membawa daun.
-    info: Angin terjadi karena perbedaan pemanasan permukaan bumi yang menyebabkan udara bergerak dari area tekanan tinggi ke area tekanan rendah.
+    summary: Udara bergerak kencang yang membuat pohon melengkung
+    info: |
+      Angin adalah udara yang bergerak.
+      Kita tidak bisa melihatnya, tetapi bisa melihat angin membuat pohon melengkung dan menerbangkan daun.
+      Hari yang berangin cocok untuk bermain layang-layang.
+  weather.foggy:
+    label: berkabut
+    summary: Awan tebal yang turun sampai ke tanah
+    info: |
+      Kabut adalah awan yang berada tepat di atas tanah.
+      Dalam kabut tebal, kamu hanya bisa melihat sampai jarak dekat.
+      Mobil menyalakan lampu kabut supaya terlihat oleh orang lain.
+  weather.stormy:
+    label: badai
+    summary: Awan gelap, angin kencang, dan hujan lebat
+    info: |
+      Cuaca badai membawa awan gelap, angin kencang, dan hujan lebat.
+      Biasanya disertai guntur dan kilat.
+      Saat badai, paling aman berada di dalam rumah.
+  weather.rainbow:
+    label: pelangi
+    summary: Lengkungan berwarna-warni di langit setelah hujan
+    info: |
+      Pelangi muncul saat sinar matahari menembus tetes-tetes hujan.
+      Tetes hujan menguraikan cahaya putih menjadi warna-warni, dari merah di sisi luar sampai ungu di sisi dalam.
+      Untuk melihatnya, matahari harus ada di belakangmu dan hujan di depanmu.
+  weather.hailing:
+    label: hujan es
+    summary: Bola-bola es yang jatuh dari awan badai
+    info: |
+      Butiran hujan es adalah bola-bola es yang terbentuk di dalam awan badai petir yang besar.
+      Hujan es biasanya turun saat badai pada musim panas.
+      Butiran es yang besar bisa merusak mobil, atap, dan tanaman di ladang.
+  weather.thunderstorm:
+    label: badai petir
+    summary: Badai dengan guntur, kilat, dan hujan lebat
+    info: |
+      Badai petir tumbuh dari awan yang sangat besar dan tinggi.
+      Guntur adalah suara yang dihasilkan kilat.
+      Kalau kamu mendengar guntur, saatnya masuk ke dalam rumah.
+  weather.lightning:
+    label: kilat
+    summary: Kilatan listrik yang terang di langit
+    info: |
+      Kilat adalah percikan listrik raksasa antara awan dan tanah, atau antara awan dengan awan.
+      Selama sekejap, kilat lebih panas daripada permukaan Matahari.
+      Hitunglah detik antara kilatan dan guntur: setiap tiga detik berarti jaraknya sekitar satu kilometer.
+  weather.frosty:
+    label: embun beku
+    summary: Kristal es putih di rumput pada pagi hari
+    info: |
+      Embun beku terbentuk pada malam yang dingin dan cerah, saat suhu turun di bawah 0 °C.
+      Air di udara membeku menjadi kristal putih yang sangat kecil di rumput, daun, dan mobil.
+      Biasanya embun beku mencair begitu matahari pagi menghangatkan sekitarnya.
+  weather.icy:
+    label: jalan berlapis es
+    summary: Es di jalan dan trotoar yang sangat licin
+    info: |
+      Saat jalan berlapis es, jalan raya dan trotoar tertutup lapisan es yang tipis.
+      Es sangat licin, jadi orang berjalan pelan-pelan dan mobil melaju dengan hati-hati.
+      Kerikil halus atau garam ditaburkan di jalan supaya lebih aman.
+  weather.humid:
+    label: lembap
+    summary: Udara hangat yang penuh uap air
+    info: |
+      Udara yang lembap mengandung banyak uap air yang tidak terlihat.
+      Saat udara lembap, keringat tidak mudah kering, jadi badanmu terasa lengket.
+      Hutan hujan lembap sepanjang tahun.
+  weather.hot:
+    label: panas
+    summary: Suhu sangat tinggi dan matahari terik
+    info: |
+      Pada hari yang panas, matahari terik dan udara terasa hangat bahkan di tempat teduh.
+      Minumlah banyak air dan pakailah topi.
+      Sebisa mungkin berteduhlah sekitar tengah hari, saat matahari paling terik.
+  weather.cold:
+    label: dingin
+    summary: Suhu rendah yang membuatmu menggigil
+    info: |
+      Saat udara dingin, kamu bisa melihat napasmu seperti awan kecil.
+      Itu karena udara hangat dan lembap yang kamu embuskan berubah menjadi tetes-tetes kecil di udara yang dingin.
+      Mantel, topi, syal, dan sarung tangan menjagamu tetap hangat.
+  weather.tornado:
+    label: tornado
+    summary: Pusaran udara yang menjulur dari awan ke tanah
+    info: |
+      Tornado adalah kolom udara yang berputar sangat cepat dan menjulur dari awan badai petir sampai ke tanah.
+      Anginnya paling kencang di antara semua badai di Bumi.
+      Kebanyakan tornado terjadi di Amerika Serikat.
+  weather.hurricane:
+    label: hurikan
+    summary: Badai berputar raksasa dari samudra yang hangat
+    info: |
+      Hurikan adalah badai berputar raksasa yang terbentuk di atas laut yang hangat.
+      Di tengahnya ada bagian yang tenang dan cerah yang disebut mata badai.
+      Anginnya bertiup 119 km/jam atau lebih dan bisa merobohkan pohon dan rumah.
+  weather.blizzard:
+    label: badai salju
+    summary: Hujan salju dengan angin kencang yang dingin
+    info: |
+      Badai salju adalah hujan salju dengan angin yang sangat kencang.
+      Salju yang beterbangan membuat kita hampir tidak bisa melihat apa-apa.
+      Saat badai salju, paling aman berada di dalam rumah.
+  weather.heatwave:
+    label: gelombang panas
+    summary: Banyak hari yang sangat panas berturut-turut
+    info: |
+      Gelombang panas adalah masa ketika cuaca jauh lebih panas daripada biasanya selama beberapa hari.
+      Gelombang panas melelahkan bagi manusia, hewan, dan tumbuhan.
+      Minumlah banyak air dan hindari terik matahari siang.
+  weather.drought:
+    label: kekeringan
+    summary: Waktu yang lama tanpa hujan
+    info: |
+      Kekeringan terjadi saat hujan tidak turun dalam waktu yang sangat lama.
+      Tanah mengering dan retak-retak, dan tanaman layu.
+      Sungai dan danau menyusut, dan air untuk pertanian mungkin tidak cukup.
+  weather.flood:
+    label: banjir
+    summary: Air yang menggenangi tanah yang biasanya kering
+    info: |
+      Banjir terjadi saat air menggenangi tanah yang biasanya kering.
+      Banjir bisa datang setelah hujan yang sangat lebat atau saat banyak salju mencair sekaligus.
+      Jangan pernah berjalan atau bermain di air banjir, karena airnya bisa dalam dan deras.
+  weather.sandstorm:
+    label: badai pasir
+    summary: Angin gurun yang kencang dan penuh pasir
+    info: |
+      Saat badai pasir, angin kencang mengangkat pasir dari gurun dan menerbangkannya.
+      Pasir itu terasa perih di kulit dan masuk ke mata.
+      Unta punya bulu mata yang panjang dan bisa menutup lubang hidungnya supaya pasir tidak masuk.
+  weather.partly_cloudy:
+    label: cerah berawan
+    summary: Ada awan dan ada sinar matahari
+    info: |
+      Saat cerah berawan, ada awan di langit, tetapi juga ada bagian langit yang biru.
+      Matahari terus bersembunyi di balik awan lalu muncul lagi.
+      Ini jenis cuaca yang sangat umum.
+  weather.overcast:
+    label: mendung
+    summary: Langit tertutup awan kelabu seluruhnya
+    info: |
+      Saat mendung, awan kelabu menutupi seluruh langit.
+      Matahari sama sekali tidak terlihat.
+      Mungkin belum hujan, tetapi hari terlihat muram.
+  weather.sleet:
+    label: hujan salju basah
+    summary: Hujan dan salju yang turun bersamaan
+    info: |
+      Hujan salju basah adalah campuran hujan dan salju yang setengah mencair.
+      Ini turun saat suhu udara sekitar 0 °C.
+      Basah dan dingin, dan membuat segalanya becek.
+  weather.drizzle:
+    label: gerimis
+    summary: Hujan sangat ringan dengan tetes kecil
+    info: |
+      Gerimis adalah hujan yang sangat ringan dengan tetes-tetes yang kecil.
+      Tetesnya begitu kecil sehingga seperti melayang, bukan jatuh.
+      Gerimis bisa berlangsung berjam-jam dan pelan-pelan membuat pakaianmu basah kuyup.
+  weather.shower:
+    label: hujan sebentar
+    summary: Hujan yang turun singkat
+    info: |
+      Hujan sebentar adalah hujan yang turun tiba-tiba dan cukup cepat berhenti.
+      Hujan ini turun dari satu awan besar yang lewat di atas kita.
+      Sesudahnya matahari sering bersinar lagi, dan mungkin kamu bisa melihat pelangi.
+  weather.sunrise:
+    label: matahari terbit
+    summary: Matahari muncul pada pagi hari
+    info: |
+      Saat matahari terbit, matahari muncul di cakrawala dan hari dimulai.
+      Matahari terbit di timur.
+      Pada musim panas matahari terbit lebih awal, dan pada musim dingin lebih lambat.
+  weather.sunset:
+    label: matahari terbenam
+    summary: Matahari tenggelam pada sore hari
+    info: |
+      Saat matahari terbenam, matahari turun ke bawah cakrawala dan hari berakhir.
+      Matahari terbenam di barat.
+      Langit sering berubah menjadi jingga, merah muda, dan merah.
+  weather.aurora:
+    label: aurora
+    summary: Cahaya warna-warni yang berpendar di langit malam
+    info: |
+      Aurora adalah tirai cahaya yang berpendar di langit malam, sering berwarna hijau.
+      Aurora muncul saat partikel-partikel kecil dari Matahari menghantam udara jauh di atas Bumi.
+      Aurora paling jelas terlihat di daerah paling utara, misalnya di Norwegia, Islandia, atau Kanada.
+  weather.misty:
+    label: kabut tipis
+    summary: Kabut tipis yang membuat segalanya tampak lembut
+    info: |
+      Kabut tipis mirip kabut, tetapi lebih tipis.
+      Dalam kabut tipis kamu masih bisa melihat benda yang jaraknya lebih dari satu kilometer, sedangkan dalam kabut tebal tidak.
+      Kabut tipis sering menyelimuti lembah dan sungai pada pagi hari.
+  weather.freezing:
+    label: membeku
+    summary: Suhu di bawah 0 °C
+    info: |
+      Cuaca membeku berarti suhunya di bawah 0 °C.
+      Air berubah menjadi es, genangan air membeku, dan tetesan es bergantungan di atap.
+      Pakailah pakaian yang hangat, terutama untuk jari tangan, jari kaki, dan telinga.
+  weather.muggy:
+    label: gerah
+    summary: Udara panas, lembap, dan lengket
+    info: |
+      Cuaca gerah berarti panas dan lembap sekaligus.
+      Udaranya terasa berat, dan badanmu berkeringat dan lelah.
+      Udara sering terasa gerah tepat sebelum badai petir pada musim panas.
+  weather.breezy:
+    label: angin sepoi-sepoi
+    summary: Angin lembut yang menyenangkan
+    info: |
+      Angin sepoi-sepoi adalah angin yang lembut.
+      Angin ini membuat daun bergemeresik dan sedikit menggerakkan rambutmu.
+      Pada hari yang panas, angin sepoi-sepoi terasa sejuk dan menyenangkan.
+  weather.gloomy:
+    label: suram
+    summary: Langit kelabu gelap dan cahaya redup
+    info: |
+      Pada hari yang suram, awan kelabu gelap menggantung rendah dan cahayanya sedikit.
+      Bahkan pada tengah hari, suasananya bisa terasa gelap.
+      Ini hari yang cocok untuk membaca buku sambil minum minuman hangat.
+  weather.clear:
+    label: langit cerah
+    summary: Langit tanpa awan sama sekali
+    info: |
+      Langit cerah sama sekali tidak berawan.
+      Siang hari langitnya biru terang, dan malam hari kamu bisa melihat banyak bintang.
+      Malam yang cerah sering lebih dingin, karena tidak ada awan yang menahan kehangatan.
+  weather.dew:
+    label: embun
+    summary: Tetes air kecil di rumput pada pagi hari
+    info: |
+      Embun terdiri dari tetes-tetes air kecil yang muncul di rumput dan daun pada malam hari.
+      Embun bukan hujan: embun berasal dari uap air di udara yang menyentuh tanah yang dingin.
+      Kalau kamu berjalan di rumput pagi-pagi, sepatumu jadi basah.
+  weather.avalanche:
+    label: longsoran salju
+    summary: Salju yang meluncur deras menuruni gunung
+    info: |
+      Longsoran salju terjadi saat salju dalam jumlah sangat besar tiba-tiba meluncur menuruni gunung.
+      Longsoran bergerak sangat cepat dan sangat berbahaya.
+      Para pemain ski dan pendaki memeriksa peringatan sebelum pergi ke gunung.
+  weather.typhoon:
+    label: topan
+    summary: Badai berputar raksasa di Asia
+    info: |
+      Topan adalah badai yang sama jenisnya dengan hurikan, tetapi terbentuk di Samudra Pasifik barat laut.
+      Topan bisa membawa angin yang sangat kencang dan hujan lebat ke tempat-tempat seperti Jepang, Filipina, dan Tiongkok.
+      Seperti hurikan, di tengahnya ada mata badai yang tenang.
+  weather.monsoon:
+    label: muson
+    summary: Musim hujan lebat di Asia Selatan
+    info: |
+      Muson adalah angin yang berganti arah mengikuti musim.
+      Pada musim panas, muson membawa musim hujan yang panjang ke negara-negara seperti India.
+      Petani di sana membutuhkan hujan muson untuk menanam padi.
+  weather.dust_storm:
+    label: badai debu
+    summary: Angin yang membawa awan debu raksasa
+    info: |
+      Saat badai debu, angin kencang mengangkat debu halus dari tanah yang kering tinggi ke udara.
+      Debu itu bisa menutupi langit dan membuat cahaya menjadi jingga atau cokelat.
+      Badai debu terjadi di tempat kering yang tanahnya tidak punya tanaman untuk menahannya.
+  weather.haze:
+    label: kabut asap
+    summary: Udara keruh yang membuat benda di kejauhan tampak buram
+    info: |
+      Kabut asap terdiri dari butiran debu, asap, atau polusi yang sangat kecil yang melayang di udara.
+      Kabut asap membuat langit tampak keruh seperti susu dan benda-benda di kejauhan tampak buram.
+      Kabut asap sering terlihat di atas kota-kota besar pada hari yang panas dan tanpa angin.
+  weather.frost_flowers:
+    label: bunga es
+    summary: Pola es di jendela yang dingin
+    info: |
+      Bunga es adalah pola es yang mirip daun pakis atau bulu.
+      Bunga es tumbuh di jendela yang sangat dingin saat uap air membeku di kaca.
+      Bunga es mencair begitu ruangan menjadi hangat.
+  weather.ice_storm:
+    label: badai hujan beku
+    summary: Hujan beku yang menyelimuti segalanya dengan es
+    info: |
+      Saat badai hujan beku, hujan langsung membeku begitu menyentuh tanah yang dingin.
+      Pohon, mobil, dan kabel listrik akhirnya terbungkus lapisan es bening yang tebal.
+      Esnya begitu berat sehingga dahan-dahan bisa patah.
+  weather.heat_lightning:
+    label: kilat tanpa guntur
+    summary: Kilatan di kejauhan tanpa suara guntur
+    info: |
+      Kilat tanpa guntur adalah cahaya kilat dari badai petir yang sangat jauh.
+      Badainya begitu jauh sehingga gunturnya tidak terdengar.
+      Kilat ini sering terlihat pada malam musim panas yang hangat.
+  weather.waterspout:
+    label: puting beliung air
+    summary: Pusaran udara di atas air
+    info: |
+      Puting beliung air mirip tornado, tetapi terjadi di atas laut atau danau.
+      Ini adalah kolom udara berputar yang menjulur dari awan sampai ke permukaan air.
+      Kapal sebaiknya menjauh darinya.
+  weather.whiteout:
+    label: whiteout
+    summary: Salju begitu tebal sehingga semuanya tampak putih
+    info: |
+      Saat whiteout, salju dan awan membuat semuanya tampak putih sama sekali.
+      Kamu tidak bisa membedakan di mana tanah berakhir dan langit dimulai.
+      Orang mudah tersesat, jadi mereka menunggu sampai keadaan ini berlalu.
+  weather.heat_shimmer:
+    label: udara bergetar karena panas
+    summary: Udara yang tampak bergoyang di atas jalan panas
+    info: |
+      Pada hari yang panas, udara tepat di atas tanah menjadi sangat panas.
+      Udara panas membelokkan cahaya, jadi benda-benda di baliknya tampak bergoyang.
+      Jalan yang panas bahkan bisa terlihat seperti tergenang air.
+  weather.slush:
+    label: salju lembek
+    summary: Salju basah yang setengah mencair
+    info: |
+      Salju lembek adalah salju yang sudah mulai mencair.
+      Salju ini basah, kelabu, dan lembek, dan muncrat saat dilewati mobil.
+      Salju lembek membuat sepatu basah, jadi sepatu bot karet paling cocok.

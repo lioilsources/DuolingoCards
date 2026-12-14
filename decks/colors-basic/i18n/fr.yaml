@@ -2,203 +2,327 @@ lang: fr
 pivot: false
 title: Couleurs de base
 cards:
-  color.amber:
-    label: ambres
-    summary: Une chaleur dorée orangée semblable au minéral ambré.
-    info: L'ambre est une couleur chaude dorée-orangée nommée d'après le minéral ambre (résine fossilisée). L'ambre était précieux dans l'ancien temps comme matériau décoratif et spirituel.
-  color.aqua:
-    label: aquamarine
-    summary: Teinte de couleur turquoise comme l'eau pure.
-    info: 'Aquamarine est une teinte bleue et verte claire ; en HTML et CSS, ''aquamarine'' ou ''cyan'' sont des termes équivalents (#00FFFF). Le nom vient du latin : « aqua » signifie eau.'
-  color.azure:
-    label: bleu céleste
-    summary: Un brillant bleu ciel évoquant un été lumineux.
-    info: Le bleu azur est une teinte vive et claire de ciel ; il tire son nom du minéral lapis-lазуrite. Il figure sur les armoiries d'une multitude de pays comme la France, Israël ou Finlande. Le lapis-lазуrite était plus précieux que l'or à la Renaissance et servait notamment pour confectionner des manteaux bleus portés par la Vierge.
-  color.beige:
-    label: beige
-    summary: Une brune sableux clair ; une couleur neuve chaude.
-    info: Beige est une couleur claire et chaude située entre la blanc et brun doré. Elle provient d'un mot ancien en français pour décrire l'onde naturelle du lin. On utilise fréquemment cette nuance dans les projets de décorations intérieures comme base chaleureuse mais neutre.
-  color.black:
-    label: noire
-    summary: La couleur noire, la plus sombre des couleurs, l'absence de lumière.
-    info: Le noir est l'absence totale de toute lumière visible. Il symbolise l'élegance, le mystère et le pouvoir ; en mode, il est considéré comme une couleur universelle fondamentale.
-  color.blue:
-    label: bleu
-    summary: Couleur primaire froide du ciel et de l'océan.
-    info: Le bleu est une couleur primaire froide de la lumière. C'est la couleur la plus populaire au monde et elle symbolise la tranquillité, la confiance et la profondeur.
-  color.bronze:
-    label: bronze
-    summary: Une teinte métallique sombre de la couleur du métal appelé bronze.
-    info: La couleur bronze est une teinte métallique sombre entre dorée et brun foncé qui rappelle alliage du cuivre au étain.
-  color.brown:
-    label: marron
-    summary: Couleur secondaire terrestre du bois et des sols.
-    info: Le marron est une couleur secondaire obtenue en mélangant le rouge, le jaune et le noir. Elle symbolise la terre, la nature et la stabilité ; elle est populaire dans les thèmes naturels et automnaux.
-  color.burgundy:
-    label: bordeaux
-    summary: Une couleur rouge sombre rappelant un vin rouge provenant du vignoble bourguignon.
-    info: Le bordeaux est une teinte rouge violacée profonde nommée d'après la région viticole de Bourgogne en France. Elle évoque les vins rouges, le luxe et l’opulence. C'est dans la mode l'une des couleurs automnales préférées.
-  color.charcoal:
-    label: antrecite
-    summary: Une couleur grise extrêmement foncée semblable au charbon.
-    info: Antrecite est une teinte de gris très sombre presque noire qui ressemble au charbon. Elle est populaire dans la conception intérieure moderne comme alternative à l'orange pur. Dans les tendances vestimentaires actuelles, c'est un coloris neutre idéal pour des tenues élégantes.
-  color.chartreuse:
-    label: jaune citron
-    summary: Teinte vivante se trouvant à mi-distance entre la couleur orange et celle verte.
-    info: Le jaune citron est une teinte vive située exactement entre le jaune et le vert dans le spectre des couleurs. Son nom provient du liqueur herbois Citrus de l'abbaye éponyme en France.
-  color.cobalt:
-    label: bleu cobalt
-    summary: Un médium à tonalité sombre très vivace comme le pigment du cobalt.
-    info: Bleu Cobalt est une teinte vive et saturée de bleu nommé d'après l’élément chimique cobalt (Co). C’était un des pigments bleus les plus populaires au XIXe siècle pour la peinture. Il sert dans la céramique, le verre ainsi que dans l'art pictural.
-  color.copper:
-    label: cuivré
-    summary: Teinte rouille-marron d’un aspect brillant comme celui du cuivre.
-    info: La couleur cuivrée est une teinte rougeâtre-brun qui rappelle l'apparence métallique du cuivre (cupre). Le cuivre était un des premiers métaux travaillés par l'homme à la période chalcolithique ou de la pierre et du cuivre. Les anciennes toitures en cuivre deviennent vertes avec l’oxydation ; ce type particulier s’appelle patine.
-  color.coral:
-    label: coraille
-    summary: Une vivante nuance de rose orangé comme un coral marin.
-    info: Corail est une couleur chaude et vive entre l'orange et le rose nommée d'après les coraux marins. C'est très populaire dans la mode étéienne et le design intérieur.
-  color.cream:
-    label: crème
-    summary: Une nuance blanche-beige comme celle d'un yaourt.
-    info: La couleur crème est un ton très clair de jaune-blanc ressemblant à celui du lait frais ou des couleurs naturelsles plus chaudes que les tons blancs purs.
-  color.crimson:
-    label: crimson
-    summary: Rouge intense très sombre qui dépasse même les nuances éclatantes comme le carmin.
-    info: Crimson est une teinte rouge profonde et vive nommée d'après l'écarlate, un pigment colorant rougeâtre. L'écarlate était traditionnellement produite à partir du cochenille (Dactylopius coccus). C'est la couleur de l'université Harvard (The Harvard Crimson) ; en héraldique elle s'appelle 'gules'.
-  color.cyan:
-    label: bleu cyane
-    summary: Teinte vive entre le turquoise et le violet ; utilisé pour imprimer.
-    info: 'Le bleu azur est une teinte vive de vert et de bleu ; dans le modèle RVB elle possède les valeurs : Rouge à O, Vert à 255, Bleu à 255. C''est l''une des quatre couleurs primaires utilisées en impression CYANMAGENTA-JAUNE-Noir (CMJN). Elle apparaît naturellement comme couleur du ciel tropical clair au-dessus de la mer peu profonde.'
-  color.fuchsia:
-    label: Rose de fuschia
-    summary: Teinte vivace entre le pourpre-violet typique des fleurs de cette espèce.
-    info: Le rose de fuschia est une teinte vive et violette nommée d'après la plante du même nom (la fuschia). La plante doit son nom à l'universitaire allemand Leonard Fuchs (1497–1566), célèbre médecin-botaniste. En programmation web avec les langages comme CSS ou HTML, 'rose de fuschia' peut être utilisé comme un terme équivalent au violet intense ('# FF00FF'). C'est aussi une couleur extravagante associée aux années 80 ainsi qu'à certaines tendances artistiques populaires.
-  color.gold:
-    label: Or
-    summary: Une teinte profonde jaune brillante comme celle du métal précieux.
-    info: L'or est une couleur évoquant l'éclat du métal précieux de même nom. Elle symbolise la richesse, la prestige, le succès et les honneurs élevés. En héraldique, c'est un des deux métaux utilisables directement dans les armoiries.
-  color.green:
-    label: verte
-    summary: La couleur de l'herbe et des feuilles, une couleur secondaire obtenue en mélangeant le bleu et le jaune.
-    info: Le vert est une couleur secondaire qui résulte du mélange du bleu et du jaune. Elle symbolise la nature, les plantes et la fraîcheur ; l’œil humain perçoit cette couleur plus facilement que toutes les autres.
-  color.grey:
-    label: gris
-    summary: Couleur entre noire et blanche ; celle des nuages et du béton.
-    info: Le gris est une couleur acromatique créée en mélangeant du blanc et du noir. Il est considéré comme neutre et discret. En psychologie, il symbolise la neutralité, l'équilibre parfois aussi l'absence de vitalité.
-  color.indigo:
-    label: indigo
-    summary: Une nuance sombre entre le bleu foncé et le violine.
-    info: 'L''indigo est une teinte profonde de bleu-violacé nommée d’après la substance colorante naturelle extraite des plantes appelées ''indigo''. Pendant des milliers d''années, cette couleur était considérée comme précieuse et très recherchée pour sa beauté unique. Elle fait partie intégrale aux sept couleurs arc-en-ciel : rouge, orangé, jaune, vert, bleu, indigo, violette.'
-  color.ivory:
-    label: ivorie
-    summary: Une couleur blanc-crème comme un dent d’éléphante ; plus chaude que du blanc pur.
-    info: Ivorie est une couleur blanche crème légèrement jaune pâle. Le nom provient des défenses d'éléphant (ivoire). Elle est utilisée en mode, dans la conception et pour décrire les couleurs de peau.
-  color.khaki:
-    label: Kaki
-    summary: Teinte marron-beige claire ; nuance militaire.
-    info: Le kaki est une teinte de couleur beige-brunâtre ternie qui fut popularisée par l'armée britannique en Inde au XIXᵉ siècle. Le mot provient du ourdu ou hindi où 'khak' signifie poussière et boue. C'est la base des uniformes militaires ainsi que pour les habits d'équitation.
-  color.lavender:
-    label: lilas
-    summary: Une très pâle couleur lilas comme celle des fleurs du plantain.
-    info: La lavande est une délicate teinte violine nommée d'après l'herbe laurier-citronnelle (lavandin). Elle évoque calme et pureté ainsi que les paysages de Provence en France.
-  color.lime:
-    label: citron
-    summary: Une vivante nuance verte-jauane semblable aux couleurs des agrumes.
-    info: Le citron vert est une couleur vive et saturée de jaune-vert nommée d'après la fruitière clémentine ou limes. Elle est plus intense que les verts feuilles ; elle contient davantage du teinte jaunâtre. Il s'utilise fréquemment dans un graphisme comme accent coloré ainsi qu'une couleur pour inciter à agir.
-  color.magenta:
-    label: pourpre
-    summary: Une teinte vive de rose-violet ; se situe entre le rouge et le violet.
-    info: Le pourpre (mauve) est une couleur vive entre la rouge et la bleue sans longueur d'onde correspondante dans le spectre visible.
-  color.maroon:
-    label: Marron
-    summary: Une nuance profonde de brun roux ; ressemblant à du vin.
-    info: Le Marron est une teinte de rouge-brun sombre nommé d'après la châtaigne ('marrón' en espagnol). C'est une couleur populaire dans les tendances vestimentaires ainsi que pour des tenues et uniformes sportifs.
-  color.mauve:
-    label: violette
-    summary: Teinte apaisée entre le pourpre et le rose ; un gris lavande.
-    info: 'Le mauve ou violet pâle est une teinte douce de rose-violet éteint. Le nom vient du français ''slézovnice'' (Malva sylvestris). C''était la première couleur synthétique jamais produite : l''aniline violine par William Perkin en 1856.'
-  color.mint:
-    label: matte
-    summary: Une très pâle nuance vert comme celle du feuillage ou dentifrice.
-    info: Matte est une teinte verte claire et fraîche nommée d'après l'herbe menthe (menthol). Elle évoque la propreté, la fraîcheur et un effet rafraîchissant. C'est une couleur populaire dans les designs intérieurs contemporains ainsi que pour des styles rétro tels qu'ils étaient à partir de années soixante.
-  color.navy:
-    label: bleu marine
-    summary: Un bleu profond comme celui d'un océan nocturne.
-    info: Bleu marine est une teinte de bleu très sombre qui tire son nom des uniformes du Royaume-Uni au XVIIIᵉ siècle. C'est l'une des couleurs les plus populaires en mode et dans la tenue habillée classique.
-  color.ochre:
-    label: ocre
-    summary: Teinte terreuse brun-jaune comme le pigment minéra l.
-    info: Ocre est une teinte terreuse jaune-brunâtre nommée d'après un pig ment nature l oxyhydroxyde de fer. C'est l'un des plus anciens p igments ; les peuples préhistoriques s'en servaient pour la peinture rupestre . On le trouve en tant que pierre ocreuse dans le sol.
-  color.olive:
-    label: verte
-    summary: Teinte vert châtaignier.
-    info: La couleur verte est une teinte jaune-mauve ternie nommée en l'honneur de la plante Olea europea L., dont les fruits donnent cette nuance caractéristique. C'est classiquement utilisée comme couleur militaire et pour camping grâce à son camouflage dans un environnement naturel.
-  color.orange:
-    label: orange
-    summary: Une couleur secondaire chaude issue du rouge et du jaune.
-    info: L'orange est une couleur secondaire obtenue en mélangeant le rouge et le jaune. Elle symbolise l'enthousiasme et la créativité ; elle tire son nom de la couleur du fruit d'oranger.
-  color.periwinkle:
-    label: bleu pervenche
-    summary: Une couleur bleu-fuchsia claire comme celle des pétales.
-    info: La Periwinkle est une teinte bleu-pourpre clair nommée d'après la fleur Vinca minime (bruyère). Elle se situe entre un bleu ciel et du lavande.
-  color.pink:
-    label: rose
-    summary: Un ton clair de rouge, couleur douce et charmante.
-    info: Le rose est un teinte claire de la couleur rouge. Dans beaucoup de cultures, il est associé à la gentillesse, au romantisme et à la légèreté.
-  color.purple:
-    label: violette
-    summary: Une couleur secondaire mystérieuse entre la rouge et la bleue.
-    info: Le violet est une couleur secondaire obtenue en mélangeant du rouge et du bleu. Histoirement, c'était la teinte la plus coûteuse, associée au pouvoir royal et à l'opulence.
   color.red:
     label: rouge
-    summary: Chaleur de la couleur primaire associée au sang et au feu.
-    info: Le rouge est l'une des trois couleurs primaires de la lumière. Il évoque l'énergie, la passion et le danger ; dans plusieurs cultures, il symbolise également le bonheur et la force.
-  color.rose:
-    label: rosière
-    summary: Une délicate nuance de rouge comme un pétales de roses.
-    info: 'Rose est une douce teinte de rouge-pink nommée d''après la fleur du rosier. Elle diffère légèrement du rosa clair : la couleur ''rose'' est plus foncée et contient davantage de rouge que ce dernier.'
-  color.salmon:
-    label: salmon
-    summary: Couleur claire de type orange-pink semblable à celle des filets de saumons.
-    info: Salmon est une douce couleur rose orangée nommée d'après la chair du saumon. Elle est plus chaude et lumineuse que corail. Utilisée fréquemment en mode comme alternative subtile au rouge framboise.
-  color.scarlet:
-    label: écaille
-    summary: Teinte rouge-orangée vif ; plus clair que le carmin.
-    info: Écarlate est une teinte rouge-orange vive nommée d'après la substance colorante écarlate. Elle est légèrement plus claire et davantage orangée que le cramoisi. Historiquement, elle désignait des textiles rouges de luxe.
-  color.sienna:
-    label: terre de Sienne
-    summary: Une pigmentation brun-orange comme un pigment de Sienne.
-    info: La terre de Sienne est une couleur terreuse rougeâtre-brunâtre nommée d'après la ville italienne de Sienne. La raw Sienna est jaune-marron ; la Burnt Sienna (cuite au feu) est plus roussie et foncée en tonalité brune. C'est une couleur populaire dans les peintures du Renaissance ainsi qu'une chaleur naturelle des couleurs terrestres.
-  color.silver:
-    label: argent
-    summary: Une teinte gris brillant comme celle du métaux argent.
-    info: Argent est une couleur métallique évoquant le précieux métal argent. Elle symbolise la modernité, l'élégance, les technologies et le design industriel.
-  color.tan:
-    label: brun doré
-    summary: Une teinte brun claro comme celle d'une peau hâlée.
-    info: Tan est une couleur châtain clair qui rappelle la terre ou la peau bronzée. Le nom provient du processus de transformation des cuirs par lessivage au tanin.
-  color.teal:
-    label: bleuet
-    summary: Bleu avec un soupçon de vert semblable à celle des océans.
-    info: Teinte bleue-verdâtre nommé d'après l'aile de la sarcelle huppée dont les plumes sont dans cette teinte. C'est une couleur située en haut du spectre turquoise et populaire en graphisme comme couleur contrastante par rapport à l’orange.
-  color.turquoise:
-    label: turquoise
-    summary: Une vivante nuance verte avec un reflet azur.
-    info: La couleur turquoise est une teinte vive de vert bleuté nommée d'après la pierre semi-précieuse du même nom. Les turquoises étaient appréciées en Égypte antique, à l'époque perse et aux Amériques. C'est aussi la couleur des eaux marines tropicales ou encore celle du ciel clair.
-  color.vermillion:
-    label: carmin
-    summary: Teinte rouge-orangée intense comme celle obtenue avec le cinabre.
-    info: Le carmin est une teinte rouge orangé vive nommé sur la base du minéraux céruse ou cinabre (HgS). C'était l'un des pigments rouges les plus utilisés dans l'histoire. Le soufre de mercure utilisé autrefois était un composant chimique très toxique ; aujourd'hui on utilise sa version synthétique.
-  color.violet:
-    label: violette
-    summary: Couleur bleutée-violette ; située en fin du spectre visible.
-    info: 'Le violet est la couleur à l''extrémité du spectre visible avec une longueur d’onde approximative de 380–420 nanomètres. Il tire son nom de la fleur Violacée (genre Viola). Dans la perception des couleurs, il diffère légèrement du pourpre : le violet est plus proche du bleu tandis que le pourpre se situe entre rouge et bleu.'
-  color.white:
-    label: blanche
-    summary: La couleur la plus claire, réflexion de toute la lumière.
-    info: Le blanc contient toutes les couleurs du spectre visible en même temps. Il symbolise la pureté, l'innocence et de nouveaux départs ; dans beaucoup de cultures, c'est la couleur de la paix.
+    summary: La couleur des fraises et des camions de pompiers
+    info: |
+      Les fraises, les cerises, les coccinelles et les camions de pompiers sont rouges.
+      Les feux de circulation et les panneaux stop utilisent le rouge, car il se voit facilement et veut dire « stop » ou « danger ».
+      Le rouge est la première couleur de l'arc-en-ciel.
+  color.blue:
+    label: bleu
+    summary: La couleur du ciel et de la mer
+    info: |
+      Par beau temps, le ciel est bleu, et l'eau de la mer profonde aussi.
+      Les myrtilles, les myosotis et la plupart des jeans sont bleus.
+      Si on mélange de la peinture bleue et de la rouge, on obtient du violet.
+  color.green:
+    label: vert
+    summary: La couleur de l'herbe et des feuilles
+    info: |
+      L'herbe, les feuilles, les petits pois, les grenouilles et les concombres sont verts.
+      Quand le feu est vert, on peut passer.
+      Si on mélange de la peinture bleue et de la jaune, on obtient du vert.
   color.yellow:
     label: jaune
-    summary: Une couleur primaire chaude et brillante du soleil et de l'or.
-    info: Le jaune est une couleur primaire de la lumière et l'une des couleurs les plus lumineuses. Elle symbolise le bonheur, l'énergie et l'optimisme ; elle attire bien l’attention.
+    summary: La couleur du soleil et des citrons
+    info: |
+      Les citrons, les bananes, les tournesols et les petits poussins sont jaunes.
+      Les bus scolaires et les panneaux d'avertissement sont souvent jaunes, pour qu'on les voie bien.
+      Si on mélange de la peinture jaune et de la rouge, on obtient de l'orange.
+  color.orange:
+    label: orange
+    summary: La couleur des oranges et des carottes
+    info: |
+      Les oranges, les carottes, les citrouilles et les poissons rouges sont orange.
+      Dans l'arc-en-ciel, l'orange se trouve entre le rouge et le jaune.
+      Les gilets de sécurité sont souvent orange vif, pour qu'on voie les gens de loin.
+  color.purple:
+    label: violet
+    summary: La couleur des prunes et des aubergines
+    info: |
+      Les prunes, les aubergines et certains raisins sont violets.
+      Autrefois, la teinture pourpre coûtait si cher que seuls les rois et les empereurs pouvaient en porter.
+      Le violet est un mélange de rouge et de bleu.
+  color.pink:
+    label: rose
+    summary: La couleur des flamants roses et de la barbe à papa
+    info: |
+      Les flamants, les porcelets, la barbe à papa et beaucoup de fleurs sont roses.
+      On obtient du rose en mélangeant de la peinture rouge avec du blanc.
+      Tes joues deviennent roses quand tu as froid ou que tu es intimidé.
+  color.brown:
+    label: marron
+    summary: La couleur du chocolat et des troncs d'arbres
+    info: |
+      Le chocolat, les troncs d'arbres, la terre, les marrons et beaucoup d'ours sont marron.
+      Si on mélange beaucoup de peintures différentes, on obtient en général du marron.
+      Un pelage marron aide de nombreux animaux de la forêt à se cacher.
+  color.black:
+    label: noir
+    summary: La couleur du ciel la nuit
+    info: |
+      Le ciel de la nuit est noir, tout comme les corbeaux, le charbon et les touches courtes du piano.
+      Les vêtements noirs chauffent au soleil, car le noir absorbe la lumière.
+      Dans la plupart des livres, les lettres sont imprimées en noir.
+  color.white:
+    label: blanc
+    summary: La couleur de la neige et du lait
+    info: |
+      La neige, le lait, les nuages et les cygnes sont blancs.
+      Les vêtements blancs restent plus frais au soleil, car le blanc renvoie la lumière.
+      Les médecins et les cuisiniers s'habillent souvent en blanc.
+  color.grey:
+    label: gris
+    summary: La couleur des nuages de pluie et des éléphants
+    info: |
+      Les nuages de pluie, les éléphants, les souris et beaucoup de pierres sont gris.
+      On obtient du gris en mélangeant de la peinture noire et de la blanche.
+      Chez beaucoup de gens, les cheveux deviennent gris avec l'âge.
+  color.beige:
+    label: beige
+    summary: La couleur du sable
+    info: |
+      Le beige est un brun clair qui rappelle le sable de la plage ou le café au lait.
+      C'est une couleur calme, souvent choisie pour les murs, les canapés et les manteaux.
+  color.ivory:
+    label: ivoire
+    summary: Un blanc chaud et crémeux
+    info: |
+      L'ivoire est un blanc chaud et crémeux.
+      Il doit son nom à l'ivoire, la matière dont sont faites les défenses des éléphants.
+      Autrefois, les touches de piano étaient en ivoire, mais les éléphants sont aujourd'hui protégés et les touches sont en plastique.
+  color.cream:
+    label: crème
+    summary: La couleur de la crème fraîche
+    info: |
+      Le crème est un blanc jaunâtre très pâle, comme la crème fraîche ou la glace à la vanille.
+      Il est plus doux et plus chaud que le blanc pur.
+      C'est une couleur appréciée pour les murs, les tasses et les assiettes.
+  color.maroon:
+    label: bordeaux
+    summary: La couleur des cerises bien mûres
+    info: |
+      Le bordeaux est un rouge foncé tirant sur le brun, comme les cerises très mûres ou les marrons.
+      En anglais, cette couleur s'appelle maroon, d'après le mot français « marron », le fruit du châtaignier.
+      Beaucoup d'uniformes scolaires et de maillots de sport sont bordeaux.
+  color.navy:
+    label: bleu marine
+    summary: La couleur des uniformes de marins
+    info: |
+      Le bleu marine est un bleu très foncé, presque noir.
+      Il doit son nom aux uniformes bleu foncé des marins de la marine.
+      Les uniformes scolaires et les costumes sont souvent bleu marine.
+  color.teal:
+    label: bleu canard
+    summary: Un bleu-vert foncé
+    info: |
+      Le bleu canard est un bleu-vert foncé, à mi-chemin entre le bleu et le vert.
+      Il doit son nom à un petit canard, la sarcelle, qui porte une bande de cette couleur sur la tête.
+  color.turquoise:
+    label: turquoise
+    summary: La couleur des mers tropicales
+    info: |
+      Le turquoise est un bleu-vert lumineux, comme l'eau peu profonde des mers tropicales.
+      Il doit son nom à une pierre bleu-vert, la turquoise, qu'on utilise en bijouterie.
+  color.lime:
+    label: vert citron
+    summary: La couleur des citrons verts
+    info: |
+      Le vert citron est un vert vif tirant sur le jaune, comme la peau d'un citron vert.
+      Il est si éclatant qu'on l'utilise souvent pour les gilets de sécurité et les baskets.
+  color.olive:
+    label: vert olive
+    summary: La couleur des olives vertes
+    info: |
+      Le vert olive est un vert terne tirant sur le jaune, comme les olives vertes.
+      Les uniformes des soldats sont souvent vert olive, car cette couleur se fond parmi les feuilles et l'herbe.
+  color.gold:
+    label: doré
+    summary: La couleur de la médaille du vainqueur
+    info: |
+      Le doré est un jaune profond et brillant, comme le métal précieux qu'est l'or.
+      Le vainqueur d'une course reçoit une médaille d'or.
+      Dans les contes, les rois et les reines portent des couronnes en or.
+  color.silver:
+    label: argenté
+    summary: La couleur des cuillères et des pièces
+    info: |
+      L'argenté est un gris brillant, comme le métal argent.
+      Les cuillères, les fourchettes et beaucoup de pièces de monnaie sont argentées.
+      Celui qui arrive deuxième à une course reçoit une médaille d'argent.
+  color.copper:
+    label: cuivré
+    summary: La couleur des casseroles en cuivre neuves
+    info: |
+      Le cuivré est un brun rougeâtre brillant, comme le métal cuivre.
+      Les casseroles et les pièces en cuivre neuves brillent ainsi, mais les vieux toits en cuivre verdissent peu à peu.
+  color.bronze:
+    label: bronze
+    summary: La couleur de la médaille de la troisième place
+    info: |
+      Le bronze est un doré foncé tirant sur le brun, comme le métal bronze, fait de cuivre et d'étain.
+      Celui qui arrive troisième à une course reçoit une médaille de bronze.
+      Beaucoup de statues anciennes sont en bronze.
+  color.coral:
+    label: corail
+    summary: Un orange rosé et chaleureux
+    info: |
+      Le corail est un orange rosé et chaleureux.
+      Il doit son nom à la couleur de certains coraux qui poussent dans les mers chaudes.
+  color.salmon:
+    label: saumon
+    summary: La couleur du saumon
+    info: |
+      Le saumon est un orange rosé clair, comme la chair d'un saumon.
+      Les saumons doivent cette couleur aux minuscules animaux ressemblant à des crevettes qu'ils mangent.
+  color.rose:
+    label: vieux rose
+    summary: La couleur des pétales de rose
+    info: |
+      Le vieux rose est un rouge rosé et doux, comme les pétales d'une rose rose-rouge.
+      On offre des roses pour montrer à quelqu'un qu'on l'aime.
+  color.magenta:
+    label: magenta
+    summary: Un rose vif tirant sur le violet
+    info: |
+      Le magenta est un rose vif tirant sur le violet, entre le rouge et le violet.
+      Il doit son nom à Magenta, une petite ville d'Italie.
+  color.violet:
+    label: bleu-violet
+    summary: La couleur des violettes
+    info: |
+      Le bleu-violet est un violet tirant sur le bleu, comme la petite fleur appelée violette.
+      C'est la dernière couleur de l'arc-en-ciel, juste après l'indigo.
+  color.indigo:
+    label: indigo
+    summary: La couleur des jeans
+    info: |
+      L'indigo est un bleu-violet profond.
+      Son nom vient d'une plante qu'on utilise depuis des milliers d'années pour teindre les tissus, et les jeans sont encore teints à l'indigo.
+      Dans l'arc-en-ciel, il se trouve entre le bleu et le violet.
+  color.lavender:
+    label: lavande
+    summary: La couleur des fleurs de lavande
+    info: |
+      Le lavande est un violet pâle et doux, comme les fleurs de la lavande.
+      Les fleurs de lavande sentent très bon, et on en met de petits sachets dans les tiroirs pour parfumer les vêtements.
+  color.mint:
+    label: vert menthe
+    summary: La couleur de la glace à la menthe
+    info: |
+      Le vert menthe est un vert pâle et frais, comme la glace à la menthe.
+      Il doit son nom à la menthe, dont les feuilles sentent le frais et qu'on met dans le thé et le dentifrice.
+  color.khaki:
+    label: kaki
+    summary: La couleur des uniformes militaires
+    info: |
+      Le kaki est un brun jaunâtre terne.
+      Son nom vient d'un vieux mot qui veut dire « poussiéreux ».
+      Les soldats et les explorateurs portent du kaki, car la poussière et la saleté s'y voient peu.
+  color.tan:
+    label: camel
+    summary: La couleur du cuir clair
+    info: |
+      Le camel est un brun clair et chaud.
+      Beaucoup de chaussures en cuir, de ceintures, de sacs et de selles sont camel.
+  color.amber:
+    label: ambre
+    summary: La couleur du miel et de l'ambre
+    info: |
+      L'ambre est un orange doré et chaleureux, comme le miel.
+      Il doit son nom à l'ambre, une résine d'arbre durcie vieille de millions d'années, qui renferme parfois des insectes.
+      En Grande-Bretagne, le feu du milieu s'appelle amber, c'est-à-dire « ambre ».
+  color.crimson:
+    label: cramoisi
+    summary: Un rouge profond et intense
+    info: |
+      Le cramoisi est un rouge profond et intense, un peu plus foncé que l'écarlate.
+      Autrefois, on fabriquait la teinture cramoisie à partir de minuscules insectes.
+  color.scarlet:
+    label: écarlate
+    summary: Un rouge vif et flamboyant
+    info: |
+      L'écarlate est un rouge vif avec une pointe d'orange.
+      La scarlatine est une maladie qui doit son nom aux plaques rouges qu'elle provoque.
+  color.cobalt:
+    label: bleu cobalt
+    summary: Un bleu intense et lumineux
+    info: |
+      Le bleu cobalt est un bleu intense et lumineux, fabriqué avec un métal, le cobalt.
+      On s'en sert pour peindre des tableaux, colorer le verre et dessiner les motifs bleus des tasses et des assiettes en porcelaine.
+  color.aqua:
+    label: bleu aqua
+    summary: La couleur de l'eau des piscines
+    info: |
+      Le bleu aqua est un bleu-vert clair et lumineux.
+      Aqua veut dire « eau » en latin.
+      L'eau des piscines a souvent cette couleur.
+  color.chartreuse:
+    label: chartreuse
+    summary: Un jaune-vert éclatant
+    info: |
+      Le chartreuse est une couleur vive, à mi-chemin entre le jaune et le vert.
+      Les jeunes feuilles du printemps et certaines balles de tennis ont presque cette couleur.
+  color.mauve:
+    label: mauve
+    summary: Un rose violacé tout doux
+    info: |
+      Le mauve est un rose violacé, doux et un peu grisé.
+      Il doit son nom à la mauve, une fleur.
+      C'est l'une des premières couleurs jamais fabriquées en laboratoire, il y a plus de 150 ans.
+  color.periwinkle:
+    label: pervenche
+    summary: La couleur des fleurs de pervenche
+    info: |
+      Le pervenche est un bleu-violet doux, qui doit son nom à la petite fleur appelée pervenche.
+      Il est plus clair que le bleu-violet et plus bleu que le lavande.
+  color.fuchsia:
+    label: fuchsia
+    summary: La couleur des fleurs de fuchsia
+    info: |
+      Le fuchsia est un rose violacé vif et éclatant, qui doit son nom à la fleur de fuchsia.
+      Le fuchsia, la plante, porte lui-même le nom d'un botaniste allemand, Leonhart Fuchs.
+  color.cyan:
+    label: cyan
+    summary: Un bleu vif tirant sur le vert
+    info: |
+      Le cyan est un bleu vif tirant sur le vert, entre le bleu et le vert.
+      C'est l'une des quatre encres d'une imprimante couleur, avec le magenta, le jaune et le noir.
+  color.vermillion:
+    label: vermillon
+    summary: Un rouge-orange éclatant
+    info: |
+      Le vermillon est un rouge-orange éclatant.
+      Autrefois, les peintres le fabriquaient à partir d'un minéral rouge, le cinabre.
+      Beaucoup de temples chinois et de portails de sanctuaires japonais sont peints en vermillon.
+  color.ochre:
+    label: ocre
+    summary: La couleur de la terre jaune
+    info: |
+      L'ocre est un jaune brunâtre, couleur de terre.
+      C'est l'une des plus anciennes peintures du monde : il y a des dizaines de milliers d'années, les humains peignaient déjà sur les parois des grottes avec de la terre d'ocre.
+  color.sienna:
+    label: terre de Sienne
+    summary: Une couleur de terre brun-rouge
+    info: |
+      La terre de Sienne est un brun rougeâtre qui doit son nom à Sienne, une ville d'Italie où l'on extrayait la terre servant à cette peinture.
+      Quand on chauffe cette terre, elle devient plus foncée et plus rouge, et on l'appelle terre de Sienne brûlée.
+  color.azure:
+    label: azur
+    summary: La couleur d'un ciel d'été sans nuages
+    info: |
+      L'azur est un bleu lumineux, comme le ciel par une belle journée d'été.
+      On dit souvent que les mers chaudes du Sud sont couleur d'azur.
+  color.charcoal:
+    label: gris anthracite
+    summary: Un gris très foncé
+    info: |
+      Le gris anthracite est un gris très foncé, presque noir, comme le charbon de bois du barbecue ou du dessin.
+      Les voitures, les manteaux et les costumes sont souvent gris anthracite.
+  color.burgundy:
+    label: bourgogne
+    summary: Un rouge profond tirant sur le violet
+    info: |
+      Le bourgogne est un rouge profond avec une touche de violet.
+      Il doit son nom à la Bourgogne, une région de France célèbre pour son vin rouge.

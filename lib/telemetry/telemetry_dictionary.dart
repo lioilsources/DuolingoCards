@@ -4,7 +4,7 @@ import '../models/card_style.dart';
 
 /// The app version this build reports; `test/telemetry_test.dart` keeps it
 /// equal to `version:` in `pubspec.yaml`.
-const kAppVersion = '2.3.4';
+const kAppVersion = '2.4.0';
 
 /// Route name → screen. Every `push` in the app names its route with one of
 /// these keys; an unnamed or unknown route reports `other`.
@@ -35,7 +35,12 @@ const kDeckIds = {
   'food-fruits',
   'food-vegetables',
   'geo-flags',
+  'musical-instruments',
   'numbers-1-10',
+  'ships',
+  'space',
+  'toys',
+  'transport',
   'weather',
   'other',
 };

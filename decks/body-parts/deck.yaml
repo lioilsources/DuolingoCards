@@ -5,7 +5,7 @@ tier: 1
 brief_attrs: ["(cute cartoon character:1.2)", "(simple illustration:1.2)", "(clear focus:1.3)", "(child-friendly:1.1)"]
 styles:
   - photo
-  - watercolor
+  - illustrious-flat
 default_style: photo
 
 cards:
@@ -148,9 +148,9 @@ cards:
     hint: the rear of the torso
     image: body.back.png
     brief:
-      subject: cartoon back
-      attrs: [simple character, back highlighted, rear view]
-      setting: [white background, child-friendly]
+      subject: cartoon child in a t-shirt seen from behind
+      attrs: [full body, the back of the t-shirt glowing light blue, simple cartoon, wholesome]
+      setting: [white background, rear view]
       avoid: [text]
 
   - key: body.stomach
@@ -175,8 +175,8 @@ cards:
     hint: one of the five digits on the hand
     image: body.finger.png
     brief:
-      subject: cartoon finger
-      attrs: [pointing up, one finger highlighted, clear, simple]
+      subject: cartoon child's open hand with all five fingers spread wide
+      attrs: [palm facing viewer, one fingertip glowing yellow, simple, friendly, waving]
       setting: [white background, close-up hand]
       avoid: [text]
 
@@ -382,9 +382,9 @@ cards:
     hint: the outer covering of the body; largest organ
     image: body.skin.png
     brief:
-      subject: cartoon skin texture close-up
-      attrs: [smooth, illustrated, simple cross-section or surface]
-      setting: [white background, educational style]
+      subject: cartoon forearm with a magnifying glass over the skin
+      attrs: [skin surface enlarged inside the lens, tiny pores, simple, educational]
+      setting: [white background, close-up]
       avoid: [text, blood, realistic]
 
   - key: body.throat
@@ -400,18 +400,18 @@ cards:
     hint: the back part of the lower leg, below the knee
     image: body.calf.png
     brief:
-      subject: cartoon calf muscle
-      attrs: [leg, calf highlighted, simple cartoon]
-      setting: [white background, side view]
+      subject: cartoon child standing in shorts and sneakers, seen from behind
+      attrs: [full body, back of the lower legs below the knees glowing orange, simple cartoon, wholesome]
+      setting: [white background, rear view]
       avoid: [text]
 
   - key: body.thigh
     hint: the part of the leg between the hip and the knee
     image: body.thigh.png
     brief:
-      subject: cartoon thigh
-      attrs: [simple cartoon leg, thigh highlighted, front view]
-      setting: [white background, clear]
+      subject: cartoon child standing in knee-length shorts
+      attrs: [full body, upper legs above the knees glowing orange, simple cartoon, wholesome]
+      setting: [white background, front view]
       avoid: [text]
 
   - key: body.belly_button

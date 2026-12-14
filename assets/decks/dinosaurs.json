@@ -3,9 +3,14 @@
   "version": 1,
   "tier": 1,
   "styles": [
-    "photo"
+    "photo",
+    "linocut"
   ],
   "styleAvailability": {
+    "linocut": {
+      "bundled": true,
+      "cdn": true
+    },
     "photo": {
       "bundled": true,
       "cdn": true

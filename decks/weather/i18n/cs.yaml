@@ -4,411 +4,351 @@ title: Počasí
 cards:
   weather.sunny:
     label: slunečno
-    summary: Jasné nebe se svítícím sluncem, bez mraků.
-    info: Slunečné počasí vzniká, když oblačnost neblokuje sluneční záření. Slunce dodává světlo a teplo nezbytné pro život na Zemi.
+    summary: Jasné slunce a modrá obloha
+    info: |
+      Když je slunečno, svítí slunce a na obloze není skoro žádný mrak.
+      Před spálením tě ochrání opalovací krém a čepice.
+      Nikdy se nedívej přímo do slunce, mohl by sis poškodit oči.
   weather.rainy:
     label: deštivo
-    summary: Z mraků padají kapky vody jako déšť.
-    info: Déšť vzniká kondenzací vodní páry v mracích. Je nezbytný pro plnění řek, jezer a zásob pitné vody; průměrný déšť padá rychlostí 9 m/s.
+    summary: Z mraků padají kapky vody
+    info: |
+      Prší, když se drobné kapičky v mraku spojí a jsou tak těžké, že se už neudrží ve vzduchu.
+      Rostliny i zvířata potřebují déšť k životu.
+      V deštivém dni tě udrží v suchu holínky a deštník.
   weather.snowy:
     label: sněžení
-    summary: Z mraků padají bílé sněhové vločky.
-    info: Sníh vzniká, když se vodní kapky v mracích mrznou na ledové krystaly – vločky. Každá sněhová vločka má jedinečný symetrický tvar.
+    summary: Z oblohy padají bílé vločky
+    info: |
+      Sněží, když je v mracích taková zima, že voda zmrzne na ledové krystalky.
+      Každá sněhová vločka má šest ramínek nebo šest stran.
+      Z čerstvého sněhu se nejlépe staví sněhulák.
   weather.cloudy:
     label: oblačno
-    summary: Obloha pokrytá hustými mraky, bez přímého slunce.
-    info: Mraky jsou viditelné shluky drobných kapek vody nebo ledových krystalů. Přes 60 % oblohy Země je vždy pokryto oblačností.
+    summary: Na obloze je hodně mraků
+    info: |
+      Mraky jsou z drobných kapiček vody nebo ledových krystalků, které se vznášejí ve vzduchu.
+      Když je oblačno, zakrývají velkou část oblohy a slunce se za nimi občas schová.
+      Bílé načechrané mraky obvykle znamenají sucho, tmavě šedé mohou přinést déšť.
   weather.windy:
     label: větrno
-    summary: Silný pohyb vzduchu ohýbající stromy a unášející listy.
-    info: Vítr vzniká rozdílným zahříváním zemského povrchu, které způsobuje pohyb vzduchu z oblastí vysokého tlaku do oblastí nízkého tlaku.
+    summary: Silný vítr, který ohýbá stromy
+    info: |
+      Vítr je vzduch, který se pohybuje.
+      Vidět ho nemůžeš, ale vidíš, jak ohýbá stromy a fouká do listí.
+      Ve větrném dni se skvěle pouštějí draci.
   weather.foggy:
     label: mlhavo
-    summary: Hustá přízemní mlha snižující viditelnost.
-    info: Mlha je mraky na úrovni zemského povrchu, tvořená kapičkami vody. Vzniká při vysoké vlhkosti a snižuje viditelnost pod 1 km.
+    summary: Hustý mrak až u země
+    info: |
+      Mlha je vlastně mrak, který leží přímo na zemi.
+      V husté mlze vidíš jen kousek před sebe.
+      Auta si zapínají mlhovky, aby je ostatní viděli.
   weather.stormy:
-    label: bouřka
-    summary: Dramatické počasí s blesky, hromem a silným deštěm.
-    info: Bouřka vzniká ve vysokých kumulonimbových mracích. Blesk je elektrický výboj; hrom je zvuk způsobený rychlým ohřátím vzduchu kolem blesku.
+    label: bouřlivé počasí
+    summary: Tmavé mraky, silný vítr a liják
+    info: |
+      Bouřlivé počasí přináší tmavé mraky, silný vítr a vydatný déšť.
+      Často při něm hřmí a blýská se.
+      Během bouře je nejbezpečnější zůstat doma.
   weather.rainbow:
     label: duha
-    summary: Barevný oblouk na obloze po dešti, kdy svítí slunce.
-    info: Duha vzniká lomem a odrazem slunečního světla v kapkách deště. Obsahuje sedm barev – červenou, oranžovou, žlutou, zelenou, modrou, indigovou a fialovou.
-
+    summary: Barevný oblouk na obloze po dešti
+    info: |
+      Duha vznikne, když sluneční světlo prosvítá dešťovými kapkami.
+      Kapky rozloží bílé světlo na barvy, od červené na vnější straně po fialovou uvnitř.
+      Abys ji viděl, musíš mít slunce za zády a déšť před sebou.
   weather.hailing:
     label: krupobití
-    summary: Srážky ledových zrn; kroupy mohou poškodit úrodu a vozidla.
+    summary: Z bouřkového mraku padají ledové kroupy
     info: |
-      Krupobití je srážka tvořená ledovými zrny (kroupami) vytvářenými v bouřkových oblacích.
-      Kroupy vznikají, když vodní kapky opakovaně přecházejí chladnou a teplou částí oblaku.
-      Mohou dosáhnout průměru přes 10 cm a způsobit vážné škody na úrodě, vozidlech i střechách.
-      Největší zaznamenaná kroupy měla průměr přes 20 cm.
-
+      Kroupy jsou kuličky ledu, které rostou uvnitř velkých bouřkových mraků.
+      Většinou padají při letních bouřkách.
+      Velké kroupy dokážou poškodit auta, střechy i úrodu.
   weather.thunderstorm:
     label: bouřka
-    summary: Intenzivní atmosferický jev s blesky, hromem, deštěm a větrem.
+    summary: Hromy, blesky a vydatný déšť
     info: |
-      Bouřka vzniká v kumulonimbech, mohutných oblacích dosahujících výšky přes 10 km.
-      Bleskový výboj je elektrostatická porucha; blesk ohřeje vzduch na 30 000 °C za zlomek sekundy.
-      Hrom je zvukový efekt rychlé expanze zahřátého vzduchu.
-      Bouřky vznikají v létě, kdy slunce ohřívá půdu a způsobuje konvektivní proudy.
-
+      Bouřka vzniká v obrovském, vysoko vypínajícím se mraku.
+      Hrom je zvuk, který vydává blesk.
+      Když uslyšíš hřmít, je čas jít dovnitř.
   weather.lightning:
     label: blesk
-    summary: Elektrostatický výboj mezi mrakem a zemí nebo mezi mraky.
+    summary: Jasný elektrický záblesk na obloze
     info: |
-      Blesk je silný elektrický výboj vznikající, když rozdíl nábojů v bouřkovém oblaku dosáhne kritické hodnoty.
-      Rychlost blesku je přibližně třetina rychlosti světla.
-      Na Zemi udeří přibližně 100 blesků za sekundu.
-      Hromosvod (Franklin, 1752) je prvním vědecky navrženým ochranným zařízením.
-
+      Blesk je obrovská elektrická jiskra mezi mrakem a zemí nebo mezi mraky.
+      Na okamžik je žhavější než povrch Slunce.
+      Počítej vteřiny mezi zábleskem a hromem: každé tři vteřiny znamenají asi kilometr.
   weather.frosty:
-    label: mrazivé ráno
-    summary: Povrchový jinovatka; ledové krystaly pokrývají rostliny a zem.
+    label: jinovatka
+    summary: Bílé ledové krystalky na ranní trávě
     info: |
-      Jinovatka vzniká, když teplota povrchu klesne pod bod mrazu a vzdušná vlhkost zkrystalizuje.
-      Tvoří nádherné vzory na listech, sklech a povrchu půdy.
-      Liší se od inea (mrazu): jinovatka je sublimovaný vzdušný led, inej je zmrzlá rosa.
-      Jinovatka je pro rostliny nebezpečná; zemědělci ji monitorují k ochraně úrody.
-
+      Jinovatka se tvoří za studených jasných nocí, když teplota klesne pod 0 °C.
+      Vodní pára ze vzduchu namrzne v drobné bílé krystalky na trávě, listech i autech.
+      Většinou zmizí, jakmile ranní slunce všechno zahřeje.
   weather.icy:
     label: náledí
-    summary: Nebezpečný led na površích způsobující klouzání.
+    summary: Led na silnicích a chodnících, hrozně to klouže
     info: |
-      Náledí vzniká zmrznutím dešťových kapek nebo tání sněhu na studených površích.
-      Je jednou z nejnebezpečnějších zimních situací pro dopravu.
-      Kluzavost ledu je způsobena tenkou vrstvou kapalné vody na jeho povrchu.
-      Posyp solí nebo pískem snižuje nebezpečí klouzání.
-
+      Při náledí pokrývá silnice a chodníky tenká vrstva ledu.
+      Strašně to klouže, a tak lidé chodí opatrně a auta jezdí pomalu.
+      Silnice se sypou solí nebo štěrkem, aby byly bezpečnější.
   weather.humid:
-    label: vlhkost
-    summary: Vzduch nasycený vodní parou; horký a dusný pocit.
+    label: vlhko
+    summary: Teplý vzduch plný vodní páry
     info: |
-      Vlhkost (humidity) měří obsah vodní páry ve vzduchu.
-      Relativní vlhkost 100 % znamená nasycení vzduchu; při překročení kondenzuje voda.
-      Vysoká vlhkost zvyšuje pocit horka, protože pot se neodpařuje.
-      Tropické oblasti mají celoroční vysokou vlhkost; u nás je nejvyšší v létě.
-
+      Vlhký vzduch obsahuje hodně neviditelné vodní páry.
+      Když je vlhko, pot špatně schne a člověk se cítí upocený.
+      V deštných pralesích je vlhko po celý rok.
   weather.hot:
     label: horko
-    summary: Extrémní teplo způsobující npohodlí a zdravotní rizika.
+    summary: Vysoká teplota a ostré slunce
     info: |
-      Extrémní horko je meteorologický jev s teplotami výrazně nad sezonním průměrem.
-      V kombinaci s vlhkostí může způsobit úpal (heat stroke) ohrožující život.
-      V Česku přesáhly teploty v horkých vlnách 38 °C.
-      Globální oteplování zvyšuje frekvenci a intenzitu veder.
-
+      Když je horko, slunce silně pálí a teplo je i ve stínu.
+      Pij hodně vody a nos čepici.
+      Kolem poledne, kdy slunce pálí nejvíc, se drž ve stínu.
   weather.cold:
     label: zima
-    summary: Extrémní chlad s teplotami hluboko pod bodem mrazu.
+    summary: Nízká teplota, až se člověk třese
     info: |
-      Extrémní chlad (mrazy) nastávají, když arktický vzduch pronikne do mírných šířek.
-      Nejnižší přirozeně naměřená teplota na Zemi: -89,2 °C na stanici Vostok v Antarktidě.
-      Organismus reaguje na chlad zúžením krevních cév a třesením.
-      Hypotermie nastává, kdy tělesná teplota klesne pod 35 °C.
-
+      Když je zima, vidíš svůj dech jako malý obláček.
+      Teplý a vlhký vzduch, který vydechuješ, se ve studeném vzduchu promění v drobné kapičky.
+      V teple tě udrží bunda, čepice, šála a rukavice.
   weather.tornado:
     label: tornádo
-    summary: Ničivý rotující vzduchový sloup sahající od oblaku k zemi.
+    summary: Vír vzduchu, který sahá od mraku k zemi
     info: |
-      Tornádo je rychle rotující sloupeček vzduchu vzniklý z bouřky dotýkající se zemského povrchu.
-      Rychlost větru může přesáhnout 500 km/h.
-      Nejčastěji se vyskytuje v Tornado Alley v USA (Kansas, Oklahoma, Texas).
-      V Česku tornáda existují, ale jsou vzácná; v létě 2021 zasáhlo jižní Moravu silné tornádo.
-
+      Tornádo je rychle se točící sloup vzduchu, který sahá z bouřkového mraku až k zemi.
+      Fouká v něm silnější vítr než v jakékoli jiné bouři na Zemi.
+      Nejvíc tornád se vyskytuje ve Spojených státech.
   weather.hurricane:
     label: hurikán
-    summary: Mohutný tropický cyklon s větry přes 120 km/h.
+    summary: Obrovská vířící bouře nad teplým oceánem
     info: |
-      Hurikán je tropický cyklon v Atlantiku a východním Pacifiku s větry přes 120 km/h.
-      Též zvaný tajfun (západní Pacifik) nebo cyklón (Indický oceán).
-      Energie hurikánu odpovídá desítkám atomových bomb za den.
-      Nejsilnější hurikány dosáhly 5. kategorie s větry přes 250 km/h.
-
+      Hurikán je obrovská vířící bouře, která vzniká nad teplým mořem.
+      Uprostřed má klidné místo s jasnou oblohou, kterému se říká oko.
+      Vítr v něm fouká rychlostí nejméně 119 km/h a dokáže vyvracet stromy a ničit domy.
   weather.blizzard:
-    label: sněhová bouře
-    summary: Silná sněhová bouře s hustým sněhem a větrem téměř nulovou viditelností.
+    label: vánice
+    summary: Sněhová bouře s ostrým větrem
     info: |
-      Sněhová bouře je silný sněhový jev kombinující husté sněžení a silný vítr.
-      Způsobuje téměř nulovou viditelnost (whiteout) a vysoké sněhové závěje.
-      Historicky způsobovaly sněhové bouře smrt tisíců lidí.
-      Blizzard of 1888 v USA pohřbil New York pod 130 cm sněhu.
-
+      Vánice je sněhová bouře s velmi silným větrem.
+      Zvířený sníh skoro nedovolí nic vidět.
+      Ve vánici je nejbezpečnější zůstat doma.
   weather.heatwave:
-    label: vedra
-    summary: Prolongovaná période nadprůměrného horka; zdravotní riziko.
+    label: vlna veder
+    summary: Mnoho velmi horkých dní za sebou
     info: |
-      Vlna veder je prolongovaná perioda extrémního horka přesahující normální sezonní teploty.
-      Evropská vlna veder 2003 způsobila přes 70 000 přemrštěných úmrtí.
-      Zvláště nebezpečná pro seniory, děti a nemocné.
-      Globální oteplování způsobuje prodlužování a zesilování veder.
-
+      Vlna veder je období, kdy je několik dní po sobě mnohem větší horko než obvykle.
+      Unavuje lidi, zvířata i rostliny.
+      Pij hodně vody a v poledne nechoď na přímé slunce.
   weather.drought:
     label: sucho
-    summary: Dlouhodobý nedostatek srážek způsobující nedostatek vody.
+    summary: Dlouho neprší
     info: |
-      Sucho je meteorologická situace s dlouhotrvajícím deficitem srážek.
-      Vede ke ztrátám úrody, nedostatku vody a požárům.
-      V Česku bylo sucho v letech 2015-2020 nejhorší za 500 let.
-      Globální oteplování zhoršuje sucha v mnoha oblastech světa.
-
+      Sucho nastane, když velmi dlouho neprší.
+      Půda vyschne a popraská a rostliny vadnou.
+      Řeky a rybníky se zmenšují a vody nemusí být dost ani pro pole.
   weather.flood:
-    label: záplava
-    summary: Přelití vody z koryt vodních toků na normálně suché území.
+    label: povodeň
+    summary: Voda zaplaví místa, kde bývá sucho
     info: |
-      Záplava vzniká při nadměrných srážkách, tání sněhu nebo selhání hrází.
-      Povodně jsou nejnákladnější přírodní katastrofou na světě.
-      V Česku způsobily povodně 1997 a 2002 miliardové škody a desítky mrtvých.
-      Přírodní protipovodňová opatření (mokřady, lesy) pomáhají snižovat riziko.
-
+      Při povodni zaplaví voda místa, kde je normálně sucho.
+      Přichází po velmi silných deštích nebo když najednou roztaje hodně sněhu.
+      Nikdy nechoď do povodňové vody a nehraj si v ní, může být hluboká a rychlá.
   weather.sandstorm:
     label: písečná bouře
-    summary: Zeď písku a prachu hnána silným větrem v pouštních oblastech.
+    summary: Silný pouštní vítr plný písku
     info: |
-      Písečná bouře vzniká, když silný vítr zdvihne obrovské množství prachu a písku.
-      Habub je specifický typ písečné bouře v Sahelu a Arabském poloostrově.
-      Může pohřbít vesnice a způsobit respirační problémy.
-      Haboob v Arizoně (USA) jsou výjimečným přírodním divadlem.
-
+      Při písečné bouři zvedá silný vítr písek z pouště a žene ho před sebou.
+      Písek štípe do kůže a dostává se do očí.
+      Velbloudi mají dlouhé řasy a umějí zavřít nozdry, aby se jim do nich písek nedostal.
   weather.partly_cloudy:
     label: polojasno
-    summary: Obloha částečně pokryta oblaky; střídání slunce a stínu.
+    summary: Trochu mraků a trochu slunce
     info: |
-      Polojasno je meteorologická situace s 3/8 až 5/8 oblačnosti.
-      Je jedním z nejpříjemnějších typů počasí pro venkovní aktivity.
-      Obsahuje kumulové oblaky (cumulus), které se vyvíjejí v teplejší části dne.
-      Meteorologové sledují oblačnost v okás (1 okta = 1/8 pokrytí oblohy).
-
+      Když je polojasno, jsou na obloze mraky, ale i kusy modré oblohy.
+      Slunce se za mraky schovává a zase vykukuje.
+      Je to u nás velmi běžné počasí.
   weather.overcast:
     label: zataženo
-    summary: Obloha kompletně pokrytá šedými mraky bez přímého slunce.
+    summary: Celá obloha je pod šedými mraky
     info: |
-      Zatažená obloha nastane při 7/8 nebo 8/8 oblačnosti.
-      Světlo je difúzní a nevytváří stíny.
-      V geograficky závislé depresivní poruše (SAD) hraje nedostatek slunce klíčovou roli.
-      Svetlosní terapie simuluje sluneční světlo a pomáhá.
-
+      Když je zataženo, šedé mraky zakrývají celou oblohu.
+      Slunce není vidět vůbec.
+      Pršet ještě nemusí, ale den je šedivý.
   weather.sleet:
-    label: mrznoucí déšť
-    summary: Směs deště a sněhu; částečně roztátá sněhová zrna.
+    label: déšť se sněhem
+    summary: Padá déšť a sníh najednou
     info: |
-      Mrznoucí déšť (sleet) vzniká, když sněhové vločky procházejí teplou vrstvou vzduchu a částečně se roztaví.
-      Pokryje povrchy tenkou vrstvou ledu (náledí).
-      Je nebezpečný pro dopravu.
-      V češtině se sleet označuje jako mrznoucí déšť nebo průtrž mraku.
-
+      Déšť se sněhem je směs dešťových kapek a napůl roztátých vloček.
+      Padá, když je teplota vzduchu kolem 0 °C.
+      Je mokrý a studený a všude po něm zůstává břečka.
   weather.drizzle:
     label: mrholení
-    summary: Velmi lehký déšť v drobných kapičkách.
+    summary: Velmi slabý déšť z drobných kapiček
     info: |
-      Mrholení je srážka s velmi drobnými kapkami menšími než 0,5 mm.
-      Nevzniká z konvektivních cumulonimbů, ale z nízké stratiformní oblačnosti.
-      Je typické pro oceánické klima (Velká Británie, severozápad Francie).
-      Přes svou jemnost může způsobit výrazné nasáknutí.
-
+      Mrholení je velmi slabý déšť z drobounkých kapiček.
+      Kapičky jsou tak malé, že se spíš vznášejí, než aby padaly.
+      Může trvat celé hodiny a pomalu promáčí oblečení.
   weather.shower:
     label: přeháňka
-    summary: Krátký intenzivní déšť z kumulonimbového oblaku.
+    summary: Krátký déšť, který rychle přejde
     info: |
-      Přeháňka je krátká intenzivní srážka z konvektivního oblaku (cumulus nebo cumulonimbus).
-      Nastane rychle a odezní za minuty až hodiny.
-      Je typická pro léto: solární ohřev způsobuje konvekci a tvorbu cumulonimbů odpoledne.
-      Po přeháňce se může objevit duha.
-
+      Přeháňka je déšť, který začne náhle a brzy zase skončí.
+      Spadne z jednoho velkého mraku, který zrovna přechází nad námi.
+      Potom často vysvitne slunce a možná uvidíš i duhu.
   weather.sunrise:
-    label: svítání
-    summary: Moment, kdy se slunce zvedá nad horizont na začátku dne.
+    label: východ slunce
+    summary: Slunce ráno vychází
     info: |
-      Svítání je astronomický okamžik, kdy sluneční kotouč překročí horizont.
-      Jeho barevnost (oranžová, růžová) způsobuje Rayleighův rozptyl světla.
-      V polárních oblastech nastává svítání ve specifické sezoně (polární den a noc).
-      Zelený záblesk (green flash) je vzácný optický jev viditelný při svítání v čisté atmosféře.
-
+      Při východu slunce se slunce objeví nad obzorem a začíná den.
+      Vychází na východě.
+      V létě vychází brzy ráno, v zimě pozdě.
   weather.sunset:
     label: západ slunce
-    summary: Moment, kdy slunce zmizí pod horizont na konci dne.
+    summary: Slunce večer zapadá
     info: |
-      Západ slunce je denní okamžik, kdy slunce klesne pod horizont.
-      Barevná paleta (oranžová, červená, fialová) je způsobena rozptylem slunečního světla.
-      Nejkrásnější západy slunce nastávají po sopečných erupcích, kdy prach v atmosféře zesiluje barvy.
-      Západ slunce byl od starověku symbolem konce, klidu a romantiky.
-
+      Při západu slunce zmizí slunce pod obzorem a den končí.
+      Zapadá na západě.
+      Obloha se při tom často zbarví do oranžova, růžova a červena.
   weather.aurora:
     label: polární záře
-    summary: Přírodní světelný jev způsobený slunečním větrem v magnetosféře.
+    summary: Zářící barevná světla na noční obloze
     info: |
-      Polární záře (aurora borealis na severu, aurora australis na jihu) vzniká, když nabitické sluneční částice interagují s atmosférou.
-      Vytváří záclony a spirály zelené, fialové a červené barvy.
-      Nejlépe viditelná v polárních oblastech (Norsko, Island, Kanada, Antarktida).
-      Indiáni ji považovali za tančící duchy předků.
-
+      Polární záře jsou zářící závoje světla na noční obloze, nejčastěji zelené.
+      Vznikají, když drobné částice ze Slunce narazí do vzduchu vysoko nad Zemí.
+      Nejlépe je uvidíš daleko na severu, třeba v Norsku, na Islandu nebo v Kanadě.
   weather.misty:
-    label: mlhavo
-    summary: Nízká viditelnost kvůli tenké mlze nebo světlé mlze.
+    label: opar
+    summary: Řídká mlha, ve které vše vypadá jemně
     info: |
-      Mlhavé počasí nastává při kondenzaci vodní páry v přízemní vrstvě vzduchu.
-      Od husté mlhy se liší tím, že viditelnost je omezena, ale ne pod 1 km.
-      Často se tvoří nad řekami, rybníky a v dolinách za studených nocí.
-      Mlhavé ráno nad českou krajinou je typickým obrazem podzimu.
-
+      Opar je jako mlha, jen řidší.
+      V oparu dohlédneš dál než na kilometr, v mlze ne.
+      Brzy ráno se často drží v údolích a nad řekami.
   weather.freezing:
     label: mráz
-    summary: Teploty pod bodem mrazu způsobující zmrznutí vody.
+    summary: Teplota pod 0 °C
     info: |
-      Mráz nastává při teplotách pod 0 °C, kdy se voda přeměňuje na led.
-      Biologicky ohrožuje rostliny, příledí způsobuje dopravní nehody.
-      Nejsilnější mrazy v Česku bývají v lednu (historické minimum přes -42 °C v Litvínovicích 1929).
-      Sníh je tuhé skupenství vody; jeho tvorba v oblacích závisí na teplotě a kondenzačních jádrech.
-
+      Mráz znamená, že teplota klesla pod 0 °C.
+      Voda se mění v led, kaluže zamrzají a ze střech visí rampouchy.
+      Dobře se obleč a chraň hlavně prsty, uši a nohy.
   weather.muggy:
     label: dusno
-    summary: Nepříjemně horký a vlhký vzduch způsobující pocit udušení.
+    summary: Horký, vlhký a těžký vzduch
     info: |
-      Dusno je kombinace vysoké teploty a vysoké relativní vlhkosti.
-      Vysoká vlhkost zabraňuje odpařování potu, takže tělo nemůže efektivně chladit.
-      Index tepla (heat index) kombinuje teplotu a vlhkost pro vyjádření pocitové teploty.
-      Dusno je typické pro tropické a subtropické oblasti v létě.
-
+      Když je dusno, je zároveň horko i vlhko.
+      Vzduch je těžký, člověk se potí a je unavený.
+      Dusno bývá hlavně před letní bouřkou.
   weather.breezy:
-    label: větřík
-    summary: Příjemný mírný vítr osvěžující teplý den.
+    label: vánek
+    summary: Příjemný mírný vítr
     info: |
-      Větřík je mírný vítr o rychlosti 6 až 11 m/s (Beaufort 3-4).
-      Způsobuje pohyb listů, vlasů a lehkých předmětů.
-      Fyziologicky snižuje pocit horka odpařováním potu.
-      Beaufortova stupnice (1806) klasifikuje vítr do 12 stupňů; větřík je 3 (lehký vánek) nebo 4.
-
+      Vánek je jemný, mírný vítr.
+      Šustí listím a lehce ti čechrá vlasy.
+      V horkém dni krásně osvěží.
   weather.gloomy:
-    label: chmurno
-    summary: Temné zatažené počasí s depresivní atmosférou.
+    label: pošmourno
+    summary: Tmavě šedá obloha a málo světla
     info: |
-      Chmurné počasí je charakteristické nízkými tmavými oblaky, tlumeným světlem a mrazivou nebo deštivou atmosférou.
-      Asociuje se s melancholií a podzimem.
-      SAD (Seasonal Affective Disorder) je porucha způsobená nedostatkem slunce v zimě.
-      Gothická literatura a gotická hudba čerpají z estetiky chmurného počasí.
-
+      Když je pošmourno, visí nízko tmavě šedé mraky a je málo světla.
+      Šero může být i v poledne.
+      Je to dobrý den na knížku a teplý čaj.
   weather.clear:
     label: jasno
-    summary: Dokonale čistá obloha bez jediného oblaku.
+    summary: Obloha bez jediného mraku
     info: |
-      Jasno je meteorologická situace s oblačností menší než 1/8 pokrytí oblohy.
-      Umožňuje nejsilnější sluneční záření a nejlepší astronomická pozorování.
-      V noci při jasnu je tepelné záření silnější; teploty klesají rychleji.
-      Jasná obloha je v češtině spojena s pohodou a příznivými podmínkami pro outdoor aktivity.
-
+      Když je jasno, není na obloze ani mráček.
+      Ve dne je obloha sytě modrá a v noci je vidět spousta hvězd.
+      Jasné noci bývají chladnější, protože teplo nezadrží žádné mraky.
   weather.dew:
     label: rosa
-    summary: Vodní kapičky kondenzující na povrchu za studenou noc.
+    summary: Drobné kapky vody na ranní trávě
     info: |
-      Rosa je voda kondenzující ze vzduchu na studených površích za klidných nocí.
-      Tvoří se, když povrch vychladne pod rosný bod (dew point).
-      Je důležitým zdrojem vody pro rostliny a živočichy v suchých oblastech.
-      Pastevci v poušti Atacama jímají ranní rosu pomocí sítí.
-
+      Rosa jsou drobné kapičky vody, které se přes noc objeví na trávě a listech.
+      Není to déšť: vzniká z vodní páry ve vzduchu, která se dotkne chladné země.
+      Když jdeš brzy ráno trávou, namočíš si boty.
   weather.avalanche:
     label: lavina
-    summary: Masa sněhu a ledu řítící se z horského svahu.
+    summary: Sníh se řítí z hory
     info: |
-      Lavina je rychlé pohybující se sněhové masy po horském svahu.
-      Nejnebezpečnější jsou laviny prachového sněhu dosahující rychlosti přes 300 km/h.
-      V Alpách zabijí průměrně 150 lidí ročně.
-      Signál beeperu (lavinový vyhledávač) je povinným vybavením v lavinovém terénu.
-
+      Lavina vznikne, když se z hory náhle utrhne a sjede obrovské množství sněhu.
+      Řítí se velkou rychlostí a je velmi nebezpečná.
+      Lyžaři a horolezci si proto před cestou do hor zjišťují lavinové nebezpečí.
   weather.typhoon:
     label: tajfun
-    summary: Tropický cyklon v severozápadním Pacifiku s větry přes 120 km/h.
+    summary: Obrovská vířící bouře v Asii
     info: |
-      Tajfun je název pro hurikán ve Filipínách, Číně, Japonsku a okolí.
-      Filipíny jsou zasaženy průměrně 20 tajfuny ročně.
-      Tajfun Nina (1975) způsobil povodeň v Číně, která si vyžádala přes 229 000 životů.
-      Název pochází pravděpodobně z čínského tai fung (velký vítr).
-
+      Tajfun je stejný druh bouře jako hurikán, jen vzniká v severozápadní části Tichého oceánu.
+      Přináší silný vítr a prudké deště například do Japonska, na Filipíny nebo do Číny.
+      Stejně jako hurikán má uprostřed klidné oko.
   weather.monsoon:
     label: monzun
-    summary: Sezonní změna větrů přinášející období intenzivních dešťů.
+    summary: Období vydatných dešťů v jižní Asii
     info: |
-      Monzun je klimatický jev způsobený sezonní reverzi větrů mezi oceánem a souší.
-      Indo-Pákistánský monzun přináší od června do září 70 až 90 % ročních srážek.
-      Na 700 milionů lidí závisí na monzunu pro zemědělství.
-      Selhání monzunu způsobuje sucha a hladomory; silný monzun záplavy.
-
+      Monzun je vítr, který během roku mění směr.
+      V létě přináší do zemí, jako je Indie, dlouhé období dešťů.
+      Tamní zemědělci monzunové deště potřebují, aby jim rostla rýže.
   weather.dust_storm:
-    label: prašná bouře
-    summary: Zeď prachu hnána silným větrem v suchých oblastech.
+    label: prachová bouře
+    summary: Vítr žene obrovský oblak prachu
     info: |
-      Prašná bouře vzniká, když silný vítr zdvihne jemnozrnné suchozemské částice do vzduchu.
-      V Saharské Africe se prachu říká harmattan.
-      Saharský prach pravidelně překrývá Atlantik a dosahuje Ameriky; výzkumy ukazují jeho vliv na Amazonský les.
-      Prašné bouře v USA (Dust Bowl) v 30. letech 20. stol. způsobily ekologickou katastrofu na středozápadě.
-
+      Při prachové bouři zvedá silný vítr jemný prach ze suché země vysoko do vzduchu.
+      Prach může zakrýt oblohu a zbarvit světlo do oranžova nebo hněda.
+      Stává se to v suchých krajích, kde půdu nedrží žádné rostliny.
   weather.haze:
-    label: opar
-    summary: Snížená viditelnost způsobená prachem, dýmem nebo znečištěním.
+    label: smogový opar
+    summary: Zakalený vzduch, vzdálené věci jsou rozmazané
     info: |
-      Opar je snížená atmosferická průhlednost způsobená prachem, dýmem nebo jemnými aerosolovými částicemi.
-      Liší se od mlhy: mlha je tvořena vodními kapkami, opar pevnými nebo kapalnými aerosoly.
-      Asijské megaměsto bývají ohrožena smogem (kombinace oparu a průmyslu).
-      UPM (fine particulate matter) v oparu je zdravotním rizikem pro dýchací soustavu.
-
+      Tento opar tvoří drobné částečky prachu, kouře nebo znečištění, které se vznášejí ve vzduchu.
+      Obloha pak vypadá mléčně a vzdálené věci jsou rozmazané.
+      Často bývá nad velkými městy za horkých dní bez větru.
   weather.frost_flowers:
-    label: ledové květiny
-    summary: Krásné ledové krystaly tvořící se na studených površích.
+    label: ledové květy
+    summary: Ledové obrazce na studeném okně
     info: |
-      Ledové květiny (ice flowers) jsou krystalické útvary vzniklé zamrznutím vlhkosti na extrémně studených površích.
-      Na arktickém moři vznikají intricate ledové krystalické vzory.
-      Jsou vizuálně neobyčejně krásné a jsou oblíbeným objektem přírodní fotografie.
-      Tvoří se jen za specifických podmínek: teplý vlhký povrch a extrémně studený vzduch.
-
+      Ledové květy jsou obrazce z ledu, které vypadají jako kapradí nebo peříčka.
+      Tvoří se na hodně studeném okně, když na skle zmrzne vodní pára.
+      Jakmile se v místnosti oteplí, roztají.
   weather.ice_storm:
-    label: ledová bouře
-    summary: Mrzoucí déšť pokrývající vše tenkou vrstvou průhledného ledu.
+    label: ledovka
+    summary: Mrznoucí déšť pokryje všechno ledem
     info: |
-      Ledová bouře (freezing rain storm) nastane, když teplý vzduch nad studenou vrstvou způsobí déšť, který okamžitě zmrzne.
-      V důsledku jsou větve, dráty a vozovky pokryty silnou průhlednou vrstvou ledu.
-      Vyčerpaná elektrická síť pod tíhou ledu způsobuje blackouty.
-      Ledová bouře 1998 v Québecu způsobila největší kalamitu v kanadských dějinách.
-
+      Při ledovce déšť zmrzne, jakmile dopadne na studenou zem.
+      Stromy, auta i elektrické dráty pak pokryje silná vrstva průhledného ledu.
+      Led je tak těžký, že se pod ním lámou větve.
   weather.heat_lightning:
-    label: tepelné blesky
-    summary: Vzdálené záblesky bouřky bez slyšitelného hromu.
+    label: blýskání na časy
+    summary: Vzdálené záblesky bez hromu
     info: |
-      Tepelné blesky jsou záblesky vzdálené bouřky, jejichž hrom není slyšet kvůli velké vzdálenosti.
-      Název je zavádějící; nejde o specifický typ blesku způsobený horkem.
-      Slyšíme jen blesky vzdálené do 16 km; vzdálenější jsou tiché.
-      Slouží jako letní noční divadlo viditelné na obzoru za jasného počasí.
-
+      Blýskání na časy jsou záblesky z bouřky, která je hodně daleko.
+      Bouřka je tak vzdálená, že její hrom už neslyšíš.
+      Často ho uvidíš za teplých letních nocí.
   weather.waterspout:
-    label: vodní smrš
-    summary: Rotující sloup vody spojující moře nebo jezero s oblakem.
+    label: vodní smršť
+    summary: Vířící sloup vzduchu nad vodou
     info: |
-      Vodní smrš je rotující vzduchový sloup nad vodní plochou.
-      Nebezpečná tornická vodní smrš se tvoří z bouřky; slabší fair-weather waterspout z kumulonimbu.
-      Může nasát ryby nebo jiné živočichy a přenést je na pevninu.
-      V Jadranu a kolem Floridy jsou vodní smrště relativně časté.
-
+      Vodní smršť je podobná tornádu, jen se točí nad mořem nebo jezerem.
+      Je to vířící sloup vzduchu, který sahá z mraku až k hladině.
+      Lodě by se jí měly zdaleka vyhnout.
   weather.whiteout:
     label: bílá tma
-    summary: Stav polární bouře, při němž sníh způsobí ztrátu veškerého kontrastu.
+    summary: Tolik sněhu, že je všechno bílé
     info: |
-      Whiteout nastane, když sněhová bouře a reflexe sněhu způsobí, že nebe a země splyne v jedno bílé pole.
-      Poskytuje nulovou viditelnost a dezorientaci.
-      Je smrtelně nebezpečný v polárním nebo horském prostředí.
-      Piloti letadel se mohou v whiteout dezorientovat a ztratit referenci horizontu.
-
+      Při bílé tmě splyne sníh s mraky a všechno kolem je úplně bílé.
+      Nepoznáš, kde končí zem a začíná obloha.
+      Snadno se dá zabloudit, a tak je lepší počkat, až přejde.
   weather.heat_shimmer:
-    label: marení
-    summary: Optické zkroucení vzduchu nad horkými povrchy; optický klam.
+    label: tetelení vzduchu
+    summary: Vzduch se chvěje nad rozpálenou silnicí
     info: |
-      Marení (heat shimmer, mirrage) je optický jev způsobený lámáním světla v teplem stoupajícím vzduchu.
-      Horký vzduch nad asfaltem nebo pouští má nižší hustotu; světelné paprsky se ohýbají.
-      Způsobuje zdánlivé kaluže na horké silnici (mirrage).
-      Fata morgana je složitější mirage způsobená teplotními inverzemi.
-
+      Za horkého dne se vzduch těsně nad zemí hodně rozpálí.
+      Horký vzduch ohýbá světlo, a tak se věci za ním zdánlivě chvějí.
+      Rozpálená silnice pak může vypadat, jako by na ní byla voda.
   weather.slush:
     label: rozbředlý sníh
-    summary: Částečně roztátý sníh smíšený s vodou; kluzká a nepříjemná zimní povrchová vrstva.
+    summary: Mokrý, napůl roztátý sníh
     info: |
-      Rozbředlý sníh (slush) vzniká, když teplota stoupne těsně nad bod mrazu a sníh se začne tát.
-      Je velmi kluzký a nebezpečný pro chodce i motoristy.
-      Na vozovkách způsobuje aquaplaning a snižuje adhezi pneumatik.
-      Bývá kombinován s posypem solí nebo pískem ke zlepšení trakce.
+      Rozbředlý sníh je sníh, který začal tát.
+      Je mokrý, šedivý a kašovitý a cáká, když jím projede auto.
+      Promáčí boty, takže nejlepší jsou holínky.
