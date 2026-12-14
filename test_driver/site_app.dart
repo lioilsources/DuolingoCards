@@ -271,6 +271,8 @@ class _DriverStore implements PurchaseBackend {
   @override
   void Function(String error)? onPurchaseError;
   @override
+  void Function(String sku)? onPurchaseCanceled;
+  @override
   bool get isAvailable => true;
   @override
   Future<void> initialize() async {}
