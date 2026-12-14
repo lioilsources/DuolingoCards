@@ -14,9 +14,10 @@ re-run with --apply. Nothing here submits for review.
 Needs the "ASO App Manager" key (the CI key is Developer-only and gets 403 on
 every metadata write). The key is read from its file, never printed:
 
-    ASC_KEY_ID=YBT496SW43  ASC_ISSUER=<uuid>  ASC_KEY_PATH=<.p8>
+    ASC_KEY_ID=<key id>  ASC_ISSUER=<issuer uuid>  ASC_KEY_PATH=<.p8>
 
-(defaults are that key's id, issuer and location).
+ASC_KEY_ID and ASC_ISSUER are required (they never live in this public repo);
+ASC_KEY_PATH defaults to the key's usual place in the Distribution checkout.
 
 `text` reads, per locale, fastlane/metadata/<locale>/:
     subtitle.txt       → appInfoLocalizations.subtitle
@@ -47,8 +48,10 @@ SHOTS = ROOT / "store" / "listing_screenshots"
 API = "https://api.appstoreconnect.apple.com/v1"
 BUNDLE_ID = "com.ol1n.duolingoCards"
 
-KEY_ID = os.environ.get("ASC_KEY_ID", "YBT496SW43")
-ISSUER = os.environ.get("ASC_ISSUER", "edeaacd0-9ce8-4fae-91b7-e451efabc799")
+KEY_ID = os.environ.get("ASC_KEY_ID", "")
+ISSUER = os.environ.get("ASC_ISSUER", "")
+if not KEY_ID or not ISSUER:
+    sys.exit("Set ASC_KEY_ID and ASC_ISSUER (ASO App Manager key).")
 KEY_PATH = pathlib.Path(os.environ.get(
     "ASC_KEY_PATH",
     pathlib.Path.home() / "Dev/GitHub/Distribution/Apple/_Keys" / f"AuthKey_{KEY_ID}.p8"))
