@@ -628,4 +628,7 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Hilft, die App zu verbessern. Kein Konto, keine Kennung, nichts, was du eintippst. Beim Ausschalten wird auch Ungesendetes gelöscht.';
+
+  @override
+  String get rateApp => 'App bewerten';
 }

@@ -625,4 +625,7 @@ class AppLocalizationsEl extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Βοηθούν να βελτιωθεί η εφαρμογή. Χωρίς λογαριασμό, χωρίς αναγνωριστικό, τίποτα από όσα πληκτρολογείτε. Η απενεργοποίηση διαγράφει ό,τι δεν έχει σταλεί ακόμη.';
+
+  @override
+  String get rateApp => 'Αξιολόγησε την εφαρμογή';
 }

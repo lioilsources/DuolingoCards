@@ -619,4 +619,7 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Uygulamayı geliştirmeye yardımcı olur. Hesap yok, tanımlayıcı yok, yazdığınız hiçbir şey yok. Kapatınca henüz gönderilmemiş olanlar da silinir.';
+
+  @override
+  String get rateApp => 'Uygulamayı değerlendir';
 }

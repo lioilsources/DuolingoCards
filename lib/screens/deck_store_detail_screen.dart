@@ -8,6 +8,7 @@ import '../models/card_style.dart';
 import '../models/language_deck.dart';
 import '../services/deck_download_service.dart';
 import '../telemetry/telemetry_dictionary.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import '../services/entitlement_service.dart';
 import '../services/language_deck_service.dart';
@@ -287,6 +288,7 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
       widget.entitlements.notifyDeckReady();
     } else {
       Telemetry.errorShown('download');
+      Ol1nLiveOps.review.negativeSignal('download');
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(AppLocalizations.of(context).downloadFailed)),
       );

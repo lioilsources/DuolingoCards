@@ -1,11 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../l10n/app_localizations.dart';
+import '../liveops/review_prompt.dart';
 import '../telemetry/telemetry_setup.dart';
 
-/// Settings. Today it holds one thing: the anonymous statistics switch, shown
-/// only where measuring can run ([telemetryToggleVisible]).
+/// Whether there is any setting to show on this platform and build.
+bool settingsVisible() => telemetryToggleVisible() || rateRowVisible();
+
+/// Settings: the anonymous statistics switch, where measuring can run
+/// ([telemetryToggleVisible]), and the store page for a review, where Lexify
+/// asks for one ([rateRowVisible]).
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
 
@@ -39,6 +45,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 await Telemetry.setEnabled(on);
                 if (mounted) setState(() {});
               },
+            ),
+          if (rateRowVisible())
+            // Always the store page: a button must not call the native dialog.
+            ListTile(
+              key: const ValueKey('rate-app'),
+              leading: const Icon(Icons.star_outline),
+              title: Text(l10n.rateApp),
+              onTap: () => Ol1nLiveOps.review.openStorePage(),
             ),
         ],
       ),

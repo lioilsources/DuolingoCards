@@ -228,7 +228,25 @@ Legacy fields (`imageUrl`, `frontAudio`, `backAudio`) supported for backwards co
 `ol1n_telemetry` (`lib/telemetry/`, dictionary and rules in
 `docs/telemetry.md`). **Never on Android** (Google Play Families policy) and
 never on the web: `startTelemetry` returns before `Telemetry.init`, and the
-settings entry is hidden. Every `push` names its route (`kScreenRoutes`). A
+switch is hidden. Every `push` names its route (`kScreenRoutes`). A
 new event or property is a privacy policy change; `test/telemetry_test.dart`
 keeps code, dictionary and doc in step and fails on a new deck slug missing
 from `kDeckIds`.
+
+## Review prompt
+
+`ol1n_liveops` (`lib/liveops/review_prompt.dart`) asks for an App Store review
+with the native dialog. **iOS only:** on Google Play the audience includes
+children under 13, and the desktop builds do not come from a store.
+
+- Success moment `session_done`: the learner leaves a study session with at
+  least 10 rated cards. The prompt is considered when at least half were known,
+  once the study screen is gone, never over the cards.
+- The package decides whether the dialog is due (3 active days, 5 finished
+  sessions, 120 days apart, at most 3 a year). A failed download or purchase
+  and a card report hold it back for 14 days, a cancelled purchase for 10
+  minutes.
+- Settings → Rate the app opens the store page. A button never calls the
+  native dialog.
+- Nothing is measured (no `meter`): the `TelemetryDictionary.liveOps` events
+  would be a privacy policy change.

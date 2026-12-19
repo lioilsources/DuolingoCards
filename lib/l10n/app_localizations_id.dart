@@ -620,4 +620,7 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Membantu menyempurnakan aplikasi. Tanpa akun, tanpa pengenal, tanpa apa pun yang Anda ketik. Menonaktifkan juga menghapus data yang belum terkirim.';
+
+  @override
+  String get rateApp => 'Beri nilai aplikasi';
 }

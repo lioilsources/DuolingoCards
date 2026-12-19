@@ -61,7 +61,7 @@ Every `push` names its route; `TelemetryNavigatorObserver` maps the name.
 | `/store` | `store` |
 | `/store/deck` | `store_deck` |
 | `/study` | `study` |
-| `/settings` | `settings` (only exists where measuring runs) |
+| `/settings` | `settings` (iOS, and wherever measuring runs) |
 
 ## Activation
 

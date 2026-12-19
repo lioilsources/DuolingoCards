@@ -625,4 +625,7 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Pomáhají appku zlepšovat. Žádný účet, žádný identifikátor, nic z toho, co napíšete. Vypnutím se smaže i to, co ještě nebylo odesláno.';
+
+  @override
+  String get rateApp => 'Ohodnotit aplikaci';
 }

@@ -622,4 +622,7 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Ayudan a mejorar la app. Sin cuenta, sin identificador, nada de lo que escribes. Al desactivarlas se borra lo que aún no se ha enviado.';
+
+  @override
+  String get rateApp => 'Valorar la app';
 }

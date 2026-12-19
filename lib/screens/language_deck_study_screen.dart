@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:path_provider/path_provider.dart';
+import '../liveops/review_prompt.dart';
 import '../models/deck_palette.dart';
 import '../models/language_deck.dart';
 import '../services/priority_service.dart';
@@ -41,7 +42,8 @@ class _LanguageDeckStudyScreenState extends State<LanguageDeckStudyScreen> {
   String? _docsPath;
 
   /// Anonymous statistics: one `study` flow per visit, with how many cards
-  /// were rated. The study logic never reads them.
+  /// were rated (the review prompt counts them too). The study logic never
+  /// reads them.
   late final TelemetryFlow _flow;
   int _known = 0;
   int _unknown = 0;
@@ -71,6 +73,9 @@ class _LanguageDeckStudyScreenState extends State<LanguageDeckStudyScreen> {
   @override
   void dispose() {
     _flow.end(_known + _unknown > 0 ? 'ok' : 'cancel', _counts());
+    // Disposed once the pop animation is over, so a review prompt can only
+    // come up on the screen behind, never over the cards.
+    studySessionLeft(known: _known, unknown: _unknown);
     super.dispose();
   }
 
