@@ -616,4 +616,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Helps improve the app. No account, no identifier, nothing you type. Switching off deletes what has not been sent yet.';
+
+  @override
+  String get rateApp => 'Rate the app';
 }

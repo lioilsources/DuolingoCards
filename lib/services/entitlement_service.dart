@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -434,8 +435,12 @@ class EntitlementService extends ChangeNotifier {
     _iap.onPurchaseError = (e) {
       debugPrint('IAP error: $e');
       _endPurchaseFlow('error');
+      Ol1nLiveOps.review.negativeSignal('purchase');
     };
-    _iap.onPurchaseCanceled = (sku) => _endPurchaseFlow('cancel', sku: sku);
+    _iap.onPurchaseCanceled = (sku) {
+      _endPurchaseFlow('cancel', sku: sku);
+      Ol1nLiveOps.paywallClosed();
+    };
 
     await _iap.initialize();
     if (_iap.isAvailable) {

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'l10n/app_localizations.dart';
+import 'liveops/review_prompt.dart';
 import 'screens/home_screen.dart';
 import 'telemetry/telemetry_dictionary.dart';
 import 'telemetry/telemetry_setup.dart';
@@ -13,6 +14,7 @@ void main() {
   // Anonymous usage statistics (docs/telemetry.md). Never on Android (Google
   // Play Families policy) or the web; silent in any build without a key.
   unawaited(startTelemetry());
+  unawaited(startReviewPrompt());
   runApp(const LexifyApp());
 }
 

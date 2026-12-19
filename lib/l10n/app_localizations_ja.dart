@@ -606,4 +606,7 @@ class AppLocalizationsJa extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'アプリの改善に役立ちます。アカウントも識別子も、入力した内容も含みません。オフにすると未送信の分も削除されます。';
+
+  @override
+  String get rateApp => 'アプリを評価';
 }

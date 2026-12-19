@@ -615,4 +615,7 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'ऐप को बेहतर बनाने में मदद करते हैं। कोई खाता नहीं, कोई पहचानकर्ता नहीं, आपका लिखा कुछ भी नहीं। बंद करने पर जो अभी भेजा नहीं गया, वह भी मिट जाता है।';
+
+  @override
+  String get rateApp => 'ऐप को रेट करें';
 }

@@ -624,6 +624,9 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Ajudam a melhorar o app. Sem conta, sem identificador, nada do que você digita. Ao desativar, o que ainda não foi enviado também é apagado.';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -1246,4 +1249,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   @override
   String get statsToggleSubtitle =>
       'Ajudam a melhorar a app. Sem conta, sem identificador, nada do que escreve. Ao desativar, o que ainda não foi enviado também é apagado.';
+
+  @override
+  String get rateApp => 'Avaliar a app';
 }

@@ -11,7 +11,6 @@ import '../services/home_order_service.dart';
 import '../services/language_deck_service.dart';
 import '../services/priority_service.dart';
 import '../telemetry/telemetry_dictionary.dart';
-import '../telemetry/telemetry_setup.dart';
 import '../utils/bundled_images.dart';
 import '../widgets/deck_cover_tile.dart';
 import 'deck_store_screen.dart';
@@ -312,10 +311,9 @@ class _HomeScreenState extends State<HomeScreen> {
             onPressed: _openStore,
             tooltip: l10n.homeStoreTooltip,
           ),
-          // The only setting is the statistics switch, so the entry exists
-          // only where measuring can run (never on Android, never without
-          // a key).
-          if (telemetryToggleVisible())
+          // Only where a setting exists: the statistics switch or the rate
+          // row (never on Android).
+          if (settingsVisible())
             IconButton(
               icon: const Icon(Icons.settings_outlined),
               onPressed: _openSettings,

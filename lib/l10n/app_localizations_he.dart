@@ -618,4 +618,7 @@ class AppLocalizationsHe extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'עוזרות לשפר את האפליקציה. בלי חשבון, בלי מזהה, בלי שום דבר שאתם מקלידים. כיבוי מוחק גם את מה שעוד לא נשלח.';
+
+  @override
+  String get rateApp => 'דירוג האפליקציה';
 }

@@ -633,4 +633,7 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'تساعد على تحسين التطبيق. بلا حساب ولا معرّف ولا أي شيء تكتبه. الإيقاف يحذف ما لم يُرسل بعد.';
+
+  @override
+  String get rateApp => 'قيّم التطبيق';
 }

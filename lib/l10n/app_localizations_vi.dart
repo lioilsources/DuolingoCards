@@ -616,4 +616,7 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get statsToggleSubtitle =>
       'Giúp cải thiện ứng dụng. Không tài khoản, không mã định danh, không có gì bạn nhập. Tắt đi sẽ xóa luôn những gì chưa được gửi.';
+
+  @override
+  String get rateApp => 'Đánh giá ứng dụng';
 }
