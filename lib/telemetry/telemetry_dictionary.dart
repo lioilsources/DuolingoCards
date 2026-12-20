@@ -108,6 +108,14 @@ final lexifyDictionary = TelemetryDictionary(
           {'translation', 'image', 'pronunciation', 'meaning', 'other'}),
       'via': const EnumProp({'mail', 'clipboard'}),
     },
+    // Review prompt, iOS only (lib/liveops/review_prompt.dart).
+    'core_action': {
+      'action': const EnumProp({'session_done'}),
+    },
+    'review_requested': {
+      'moment': const EnumProp({'session_done'}),
+    },
+    'store_review_link': const {},
     ...TelemetryDictionary.flow('study', start: {
       'deck': EnumProp(kDeckIds),
       'style': EnumProp(kStyleIds),

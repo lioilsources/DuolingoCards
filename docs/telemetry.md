@@ -234,6 +234,30 @@ never the comment or the card. *Where content is broken.*
 | `issue` | enum | `translation`, `image`, `pronunciation`, `meaning`, `other` |
 | `via` | enum | `mail`, `clipboard` |
 
+### `core_action`
+
+iOS only. A study session with at least 10 rated cards was left. *How often
+learners get real work done, the base for the review prompt.*
+
+| Property | Type | Values |
+|---|---|---|
+| `action` | enum | `session_done` |
+
+### `review_requested`
+
+iOS only. The app asked the system for the App Store review dialog. Apple
+decides whether it appears and never says, so this counts requests, not
+dialogs or reviews. *Whether the review rules are too strict.*
+
+| Property | Type | Values |
+|---|---|---|
+| `moment` | enum | `session_done` |
+
+### `store_review_link`
+
+iOS only. "Rate the app" was tapped in settings. No properties. *Whether
+anyone uses the row.*
+
 ### `study_start`
 
 A study session opened. *What learners study, from where.*

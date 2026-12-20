@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:ol1n_liveops/ol1n_liveops.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../telemetry/telemetry_dictionary.dart' show kAppVersion;
@@ -42,11 +43,25 @@ class PrefsLiveOpsStore implements LiveOpsStore {
       (await SharedPreferences.getInstance()).remove(key);
 }
 
+/// Passes on the three ol1n_liveops events that are in Lexify's dictionary and
+/// privacy policy (docs/telemetry.md); anything else the package may report is
+/// dropped here. Like all measuring, silent on Android, without a key and when
+/// the learner switched statistics off.
+void measureReviewPrompt(String event, Map<String, Object> props) {
+  switch (event) {
+    case 'core_action':
+      Telemetry.track('core_action', props);
+    case 'review_requested':
+      Telemetry.track('review_requested', props);
+    case 'store_review_link':
+      Telemetry.track('store_review_link', props);
+  }
+}
+
 /// Start the review rules, unless [platform] never asks: then every
 /// `Ol1nLiveOps.*` call stays a no-op. The other parameters are for tests.
 ///
-/// There is no `meter`: its events would be a privacy policy change
-/// (docs/telemetry.md), so nothing about reviews is measured.
+/// What it reports goes through [measureReviewPrompt].
 Future<void> startReviewPrompt({
   TargetPlatform? platform,
   bool web = kIsWeb,
@@ -63,6 +78,7 @@ Future<void> startReviewPrompt({
         appVersion: kAppVersion,
         appStoreId: kAppStoreId,
         store: store,
+        meter: measureReviewPrompt,
       ),
       platform: reviewPlatform,
       clock: clock,
