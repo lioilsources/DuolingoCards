@@ -31,8 +31,10 @@ class DeepLinkService with WidgetsBindingObserver {
   }
 
   @override
-  Future<bool> didPushRouteInformation(RouteInformation info) async {
-    final uri = info.uri;
+  Future<bool> didPushRouteInformation(
+    RouteInformation routeInformation,
+  ) async {
+    final uri = routeInformation.uri;
     if (uri.scheme != scheme) return false;
     final slug = deckSlug(uri);
     // A link we do not understand still opened the app; leave it where it is.
