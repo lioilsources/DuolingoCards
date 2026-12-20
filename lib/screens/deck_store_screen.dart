@@ -19,7 +19,11 @@ import 'deck_store_detail_screen.dart';
 /// Tap a deck to open [DeckStoreDetailScreen] where the user picks language,
 /// style, previews cards, and unlocks or opens the deck.
 class DeckStoreScreen extends StatefulWidget {
-  const DeckStoreScreen({super.key});
+  const DeckStoreScreen({super.key, this.openSlug});
+
+  /// Deck to open on top once the store has loaded (a deep link). A slug the
+  /// store does not offer just leaves the store open.
+  final String? openSlug;
 
   @override
   State<DeckStoreScreen> createState() => _DeckStoreScreenState();
@@ -41,6 +45,9 @@ class _DeckStoreScreenState extends State<DeckStoreScreen> {
   List<DeckSearchEntry> _results = [];
   bool _isLoading = true;
   String? _error;
+
+  /// [DeckStoreScreen.openSlug] until it has been opened.
+  late String? _pendingSlug = widget.openSlug;
 
   @override
   void initState() {
@@ -98,12 +105,23 @@ class _DeckStoreScreenState extends State<DeckStoreScreen> {
         _results = index.search(_searchCtrl.text);
         _isLoading = false;
       });
+      _openPending();
     } catch (e) {
       if (!mounted) return;
       setState(() {
         _error = e.toString();
         _isLoading = false;
       });
+    }
+  }
+
+  void _openPending() {
+    final slug = _pendingSlug;
+    _pendingSlug = null;
+    // Not when the learner has already tapped another deck or gone back.
+    if (slug == null || ModalRoute.of(context)?.isCurrent != true) return;
+    for (final deck in _allDecks) {
+      if (deck.slug == slug) return _openDetail(deck);
     }
   }
 

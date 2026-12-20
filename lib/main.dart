@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'l10n/app_localizations.dart';
 import 'screens/home_screen.dart';
+import 'services/deep_link_service.dart';
 import 'theme/app_theme.dart';
 
 void main() {
+  DeepLinkService.instance.attach();
   runApp(const LexifyApp());
 }
 
@@ -46,6 +48,7 @@ class LexifyApp extends StatelessWidget {
     return MaterialApp(
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       debugShowCheckedModeBanner: false,
+      navigatorKey: DeepLinkService.instance.navigatorKey,
       // Every user-visible string comes from lib/l10n. The device locale picks
       // the language and anything not shipped falls back to English, so the
       // chrome is always in one language — App Review rejected 2.2.2 for
