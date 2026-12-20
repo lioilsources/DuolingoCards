@@ -84,6 +84,8 @@ class _DeckStoreScreenState extends State<DeckStoreScreen> {
     });
     try {
       await _entitlements.initialize();
+      await _openPendingLocal();
+      if (!mounted) return;
       // Short timeout inside; offline falls back to the cached catalog.
       await _entitlements.refreshRemoteCatalog();
       // A deck with no deliverable style has nothing to sell: every image would
@@ -108,7 +110,7 @@ class _DeckStoreScreenState extends State<DeckStoreScreen> {
         _results = index.search(_searchCtrl.text);
         _isLoading = false;
       });
-      _openPending();
+      _openPending(_allDecks);
     } catch (e) {
       if (!mounted) return;
       Telemetry.errorShown('store_load');
@@ -119,12 +121,28 @@ class _DeckStoreScreenState extends State<DeckStoreScreen> {
     }
   }
 
-  void _openPending() {
+  /// Opens the linked deck straight away when it is on the device (bundled or
+  /// downloaded); the store goes on loading under it. A link should not wait
+  /// for the catalog and every remote deck.
+  Future<void> _openPendingLocal() async {
+    final slug = _pendingSlug;
+    if (slug == null) return;
+    try {
+      if (!await _deckService.isAvailableLocally(slug)) return;
+      final deck = await _deckService.load(slug);
+      if (deck.offerableStyles.isNotEmpty) _openPending([deck]);
+    } catch (_) {
+      // Left pending: the loaded store tries again.
+    }
+  }
+
+  void _openPending(List<LanguageDeck> decks) {
+    if (!mounted) return;
     final slug = _pendingSlug;
     _pendingSlug = null;
     // Not when the learner has already tapped another deck or gone back.
     if (slug == null || ModalRoute.of(context)?.isCurrent != true) return;
-    for (final deck in _allDecks) {
+    for (final deck in decks) {
       if (deck.slug == slug) return _openDetail(deck);
     }
   }
