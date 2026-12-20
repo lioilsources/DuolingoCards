@@ -251,3 +251,7 @@ children under 13, and the desktop builds do not come from a store.
 - Three anonymous events are measured (`core_action`, `review_requested`,
   `store_review_link`; `docs/telemetry.md`). `measureReviewPrompt` drops any
   other event of the package: a new one is a privacy policy change.
+
+## Odkazy do appky (iOS)
+
+`lexify://deck/<slug>` otevře obchod a v něm balíček (`lib/services/deep_link_service.dart`, schéma v `ios/Runner/Info.plist`). Používají ho In-App Events v App Store, které odkaz vyžadují. Balíček, který obchod nenabízí, nechá otevřený jen obchod.
