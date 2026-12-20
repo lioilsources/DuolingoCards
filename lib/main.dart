@@ -5,6 +5,7 @@ import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'l10n/app_localizations.dart';
 import 'liveops/review_prompt.dart';
 import 'screens/home_screen.dart';
+import 'services/deep_link_service.dart';
 import 'telemetry/telemetry_dictionary.dart';
 import 'telemetry/telemetry_setup.dart';
 import 'theme/app_theme.dart';
@@ -15,6 +16,7 @@ void main() {
   // Play Families policy) or the web; silent in any build without a key.
   unawaited(startTelemetry());
   unawaited(startReviewPrompt());
+  DeepLinkService.instance.attach();
   runApp(const LexifyApp());
 }
 
@@ -57,6 +59,7 @@ class LexifyApp extends StatelessWidget {
     return MaterialApp(
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       debugShowCheckedModeBanner: false,
+      navigatorKey: DeepLinkService.instance.navigatorKey,
       // Every user-visible string comes from lib/l10n. The device locale picks
       // the language and anything not shipped falls back to English, so the
       // chrome is always in one language — App Review rejected 2.2.2 for
