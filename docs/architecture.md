@@ -248,5 +248,6 @@ children under 13, and the desktop builds do not come from a store.
   minutes.
 - Settings → Rate the app opens the store page. A button never calls the
   native dialog.
-- Nothing is measured (no `meter`): the `TelemetryDictionary.liveOps` events
-  would be a privacy policy change.
+- Three anonymous events are measured (`core_action`, `review_requested`,
+  `store_review_link`; `docs/telemetry.md`). `measureReviewPrompt` drops any
+  other event of the package: a new one is a privacy policy change.

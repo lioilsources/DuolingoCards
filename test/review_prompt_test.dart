@@ -10,6 +10,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ol1n_liveops/ol1n_liveops.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
+import 'package:ol1n_telemetry/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:duolingo_cards/l10n/app_localizations.dart';
@@ -18,6 +20,7 @@ import 'package:duolingo_cards/models/language_deck.dart';
 import 'package:duolingo_cards/screens/language_deck_study_screen.dart';
 import 'package:duolingo_cards/screens/settings_screen.dart';
 import 'package:duolingo_cards/telemetry/telemetry_dictionary.dart';
+import 'package:duolingo_cards/telemetry/telemetry_setup.dart';
 import 'package:duolingo_cards/widgets/card_stack.dart';
 
 class _FakePlatform implements ReviewPlatform {
@@ -94,6 +97,28 @@ void main() {
     await tester.pump(const Duration(seconds: 2));
     expect(coreActions(), '10');
     expect(platform.requests, 1);
+  });
+
+  testWidgets('measuring: exactly the three events in the dictionary',
+      (tester) async {
+    addTearDown(Telemetry.resetForTest);
+    await startTelemetry(
+      platform: TargetPlatform.iOS,
+      web: false,
+      store: MemoryTelemetryStore(),
+      prefsKeys: () => const [],
+      sink: FakeSink(),
+      startTimer: false,
+      observeLifecycle: false,
+    );
+    await start(TargetPlatform.iOS);
+    final before = Telemetry.debugQueue.length;
+    studySessionLeft(known: 10, unknown: 0);
+    await tester.pump(const Duration(seconds: 2));
+    await Ol1nLiveOps.review.openStorePage();
+    Ol1nLiveOps.paywallView(); // not in Lexify's dictionary: dropped
+    expect(Telemetry.debugQueue.skip(before).map((e) => e.name),
+        ['core_action', 'review_requested', 'store_review_link']);
   });
 
   testWidgets('a short session is not a success', (tester) async {

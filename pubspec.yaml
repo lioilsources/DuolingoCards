@@ -76,7 +76,8 @@ dependencies:
       url: https://github.com/lioilsources/Ol1nTelemetry.git
       ref: v0.1.0
 
-  # Review prompt rules (docs/architecture.md). iOS only; sends nothing.
+  # Review prompt rules (docs/architecture.md). iOS only; it sends
+  # nothing itself, its three events go through ol1n_telemetry.
   ol1n_liveops:
     git:
       url: https://github.com/lioilsources/ol1n_liveops.git
