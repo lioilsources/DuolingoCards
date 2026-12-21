@@ -88,6 +88,61 @@ Future<String> _handle(String? message) async {
   if (message != null && message.startsWith('tap:')) {
     return _tapText(message.substring(4));
   }
+  // Scroll the current route's list down until a Text reading [text] has
+  // been built, then bring it into view. Done in-app: the store's cover
+  // strips never settle, so a driver-side scroll waits for a quiet frame
+  // forever.
+  if (message != null && message.startsWith('scrollto:')) {
+    final text = message.substring(9);
+    Element? built() {
+      Element? at;
+      void visit(Element e) {
+        final w = e.widget;
+        if (at == null &&
+            w is Text &&
+            w.data == text &&
+            (ModalRoute.of(e)?.isCurrent ?? false) &&
+            Scrollable.maybeOf(e)?.axisDirection == AxisDirection.down) {
+          at = e;
+        }
+        e.visitChildren(visit);
+      }
+
+      WidgetsBinding.instance.rootElement?.visitChildren(visit);
+      return at;
+    }
+
+    ScrollableState? list;
+    void visitList(Element e) {
+      if (list == null &&
+          e is StatefulElement &&
+          e.state is ScrollableState &&
+          (e.state as ScrollableState).axisDirection == AxisDirection.down &&
+          (ModalRoute.of(e)?.isCurrent ?? false)) {
+        list = e.state as ScrollableState;
+      }
+      e.visitChildren(visitList);
+    }
+
+    WidgetsBinding.instance.rootElement?.visitChildren(visitList);
+    for (var i = 0; i < 40 && built() == null && list != null; i++) {
+      final p = list!.position;
+      if (p.pixels >= p.maxScrollExtent) break;
+      await p.animateTo(
+        (p.pixels + 300).clamp(0, p.maxScrollExtent),
+        duration: const Duration(milliseconds: 250),
+        curve: Curves.easeOut,
+      );
+    }
+    final at = built();
+    if (at == null) return 'missing';
+    await Scrollable.ensureVisible(
+      at,
+      alignment: 0.3,
+      duration: const Duration(milliseconds: 400),
+    );
+    return 'ok';
+  }
   // Scroll the list holding [text] so it sits [alignment] down the viewport.
   if (message != null && message.startsWith('show:')) {
     final text = message.substring(5);
@@ -120,6 +175,7 @@ Future<String> _handle(String? message) async {
     return jsonEncode({
       'title': deck.title(locale.languageCode),
       'next': l10n.next,
+      'first': deck.preferredStyle,
       'styles': {
         for (final s in deck.offerableStyles) s: CardStyle.labelOf(s, l10n),
       },

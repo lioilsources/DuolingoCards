@@ -69,7 +69,6 @@ Future<void> main() async {
       final d = jsonDecode(await driver.requestData('deck:$videoDeck')) as Map;
       final title = d['title'] as String;
       final styles = (d['styles'] as Map).cast<String, String>();
-      final home = Platform.environment['VIDEO_STYLE'] ?? 'photo';
       await driver.runUnsynchronized(() async {
         // The deck is first on home: no scroll, so the opening shot holds still.
         await hold(1.5);
@@ -98,9 +97,15 @@ Future<void> main() async {
         await hold(0.4);
         await driver.enterText(title);
         await hold(1.5);
+        // Search keeps catalog order, so a title that also turns up in other
+        // decks' cards ("Transport") can sit below the fold, unbuilt.
+        final shown = await driver.requestData('scrollto:$title');
+        if (shown != 'ok') throw StateError('scrollto "$title": $shown');
+        await hold(1);
         await tap(title);
         await hold(2);
-        final others = styles.keys.where((s) => s != home).toList();
+        // The detail opens on the deck's preferred style; show the rest.
+        final others = styles.keys.where((s) => s != d['first']).toList();
         for (final s in others) {
           await tap(styles[s]!);
           await hold(2.5);
