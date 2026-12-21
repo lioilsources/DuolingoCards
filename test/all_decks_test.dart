@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -392,6 +393,57 @@ void main() {
       for (var k = 0; k < 5; k++) {
         expect(skus, contains(_tier(k)));
       }
+    });
+  });
+  group('Ol1n Pass', () {
+    test('opens every paid deck and hides the bundle while it lasts',
+        () async {
+      final store = FakeStore();
+      final ent = await _service(store);
+      final pass = ValueNotifier(false);
+      var notified = 0;
+      ent.addListener(() => notified++);
+      ent.attachPass(pass);
+
+      expect(ent.ownsDeck(_deckSlug(0)), isFalse);
+      expect(ent.allDecksOffer, isNotNull);
+
+      pass.value = true;
+      expect(ent.hasPass, isTrue);
+      expect(ent.ownsDeck(_deckSlug(0)), isTrue);
+      expect(ent.ownsDeck(_deckSlug(10)), isTrue);
+      expect(ent.allDecksOffer, isNull);
+      expect(notified, greaterThanOrEqualTo(2));
+
+      // A refunded Pass locks the decks again: nothing was stored.
+      pass.value = false;
+      expect(ent.ownsDeck(_deckSlug(0)), isFalse);
+      expect(ent.ownedPaidDeckCount, 0);
+    });
+
+    test('Pass products are left to RevenueCat', () {
+      expect(IAPService.isPassProduct('com.ol1n.pass.lifetime.lexify'), isTrue);
+      expect(IAPService.isPassProduct('pass_lifetime'), isTrue);
+      expect(IAPService.isPassProduct(_deckSku(0)), isFalse);
+      expect(IAPService.isPassProduct(_tier(0)), isFalse);
+    });
+
+    test('a deck that is not for sale stays locked with the Pass', () async {
+      final ent = await _service(FakeStore());
+      ent.attachPass(ValueNotifier(true));
+      expect(ent.ownsDeck('brand-new-deck'), isFalse);
+    });
+
+    test('Restore purchases restores the Pass too', () async {
+      final store = FakeStore(owned: {_deckSku(0)});
+      final ent = await _service(store);
+      var passRestores = 0;
+      ent.attachPass(ValueNotifier(false), restore: () async => passRestores++);
+
+      await ent.restore();
+
+      expect(passRestores, 1);
+      expect(ent.ownsDeck(_deckSlug(0)), isTrue);
     });
   });
 }

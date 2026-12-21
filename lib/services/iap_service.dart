@@ -57,6 +57,11 @@ class IAPService implements PurchaseBackend {
   @override
   void Function(String sku)? onPurchaseCanceled;
 
+  /// Ol1n Pass products share the store's purchase queue, but RevenueCat
+  /// finishes them; finishing one here could lose it before it is recorded.
+  static bool isPassProduct(String productId) =>
+      productId.startsWith('com.ol1n.pass.') || productId.startsWith('pass_');
+
   bool _isAvailable = false;
   Map<String, ProductDetails> _products = {};
   final Set<String> _ownedSkus = {};
@@ -85,6 +90,7 @@ class IAPService implements PurchaseBackend {
       final paymentWrapper = SKPaymentQueueWrapper();
       final transactions = await paymentWrapper.transactions();
       for (final transaction in transactions) {
+        if (isPassProduct(transaction.payment.productIdentifier)) continue;
         await paymentWrapper.finishTransaction(transaction);
       }
     }
@@ -142,6 +148,7 @@ class IAPService implements PurchaseBackend {
   }
 
   Future<void> _handlePurchase(PurchaseDetails purchase) async {
+    if (isPassProduct(purchase.productID)) return;
     switch (purchase.status) {
       case PurchaseStatus.pending:
         debugPrint('Purchase pending: ${purchase.productID}');

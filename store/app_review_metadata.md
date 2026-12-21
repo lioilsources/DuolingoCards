@@ -184,6 +184,8 @@ answer ("No, we do not collect data") is still accurate.
 | Usage Data → **Product Interaction** | **No** | **No** | **Analytics** |
 | Diagnostics → **Performance Data** | **No** | **No** | **Analytics** |
 | Location → **Coarse Location** | **No** | **No** | **Analytics** |
+| Purchases → **Purchase History** (Ol1n Pass, RevenueCat) | **Yes** | **No** | **App Functionality** |
+| Identifiers → **User ID** (Ol1n Pass, random ID) | **Yes** | **No** | **App Functionality** |
 
 - *Product Interaction*: launches, screens and seconds on them, deck pages
   opened, decks added, study sessions (deck, style, language, cards rated),
@@ -193,15 +195,21 @@ answer ("No, we do not collect data") is still accurate.
 - *Coarse Location*: the receiver derives the country from the connection's
   IP address and keeps only the country; the IP address itself is neither
   stored nor logged. Declared the same way in every ol1n app.
+- *Purchase History* and *User ID* (from the first build with Ol1n Pass, i.e.
+  one built with `RC_IOS_KEY`): RevenueCat receives a random Pass ID and the
+  app's purchase history to check whether the user owns Ol1n Pass. Linked,
+  because the ID stays the same on the device; not connected to the
+  statistics. Deleted on request by e-mail (`docs/privacy.html`, section 7).
 
 Not collected (leave unticked): Contact Info, Health & Fitness, Financial
 Info, Precise Location, Sensitive Info, Contacts, User Content, Browsing
-History, Search History (the store search query is never sent), Identifiers
-(no User ID, no Device ID: the session id is random, lives in memory only and
-is never reused), Purchases, Other Usage Data, Crash Data, Other Diagnostic
-Data, Other Data.
+History, Search History (the store search query is never sent), Device ID
+(the statistics' session id is random, lives in memory only and is never
+reused), Other Usage Data, Crash Data, Other Diagnostic Data, Other Data.
+Before the build with Ol1n Pass also User ID and Purchases stay unticked.
 
-**Linked to the user: No** for every type. **Tracking: No**: nothing is
+**Linked to the user: No** for the statistics, **Yes** for the two Ol1n Pass
+types. **Tracking: No**: nothing is
 combined with other companies' data, there is no advertising, no App Tracking
 Transparency prompt (`NSPrivacyTracking` is `false`).
 

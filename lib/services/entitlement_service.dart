@@ -118,6 +118,25 @@ class EntitlementService extends ChangeNotifier {
   final Set<String> _ownedCodes = {};
   final Set<String> _activatedKeys = {};
 
+  ValueListenable<bool>? _pass;
+  Future<void> Function()? _restorePass;
+
+  /// The user owns Ol1n Pass, which opens every paid deck while it lasts.
+  /// Never stored in the owned codes: a refunded Pass locks them again.
+  bool get hasPass => _pass?.value ?? false;
+
+  /// Makes [hasPass] a second way to own every paid deck, and [restore] part
+  /// of Restore Purchases.
+  void attachPass(
+    ValueListenable<bool> hasPass, {
+    Future<void> Function()? restore,
+  }) {
+    _pass?.removeListener(notifyListeners);
+    _pass = hasPass..addListener(notifyListeners);
+    _restorePass = restore;
+    notifyListeners();
+  }
+
   StoreCatalog? get catalog => _catalog;
 
   /// All activated (slug, l1, l2, style) combinations.
@@ -137,7 +156,7 @@ class EntitlementService extends ChangeNotifier {
     if (cat.isFree(slug, tier: tier)) return true;
     final product = cat.productForDeck(slug);
     if (product == null) return false;
-    return ownsAllDecks || _ownedCodes.contains(product.code);
+    return hasPass || ownsAllDecks || _ownedCodes.contains(product.code);
   }
 
   /// Whether any tier of the "All decks" bundle is owned.
@@ -156,7 +175,7 @@ class EntitlementService extends ChangeNotifier {
   /// purchase moves the offer one tier down without a restart.
   AllDecksOffer? get allDecksOffer {
     final bundle = _catalog?.allDecks;
-    if (bundle == null || ownsAllDecks) return null;
+    if (bundle == null || ownsAllDecks || hasPass) return null;
     final steps = <SetLadderStep>[
       for (final t in bundle.tiers)
         if (t.skuForCurrentPlatform() case final sku?)
@@ -224,8 +243,16 @@ class EntitlementService extends ChangeNotifier {
     _purchaseSku = null;
   }
 
-  /// Ask the store to replay owned non-consumables (App Store "Restore").
-  Future<void> restore() => _iap.restorePurchases();
+  /// Ask the store to replay owned non-consumables (App Store "Restore"),
+  /// Ol1n Pass included.
+  Future<void> restore() async {
+    await _iap.restorePurchases();
+    try {
+      await _restorePass?.call();
+    } catch (e) {
+      debugPrint('Pass restore failed: $e');
+    }
+  }
 
   // ── Activation ────────────────────────────────────────────────────────────
 
@@ -573,6 +600,7 @@ class EntitlementService extends ChangeNotifier {
   @override
   void dispose() {
     // Singleton — do not cancel the IAP subscription.
+    _pass?.removeListener(notifyListeners);
     super.dispose();
   }
 }
