@@ -55,9 +55,11 @@ jobs:
 
       # No TELEMETRY_KEY / TELEMETRY_HOST here, on purpose: Lexify is never
       # measured on Android (Google Play Families policy, docs/telemetry.md).
+      # RC_ANDROID_KEY turns on Ol1n Pass in the Play build only; the APK for
+      # Firebase testers has no Play Billing, so it gets no Pass.
       - name: Build release AAB
         working-directory: .
-        run: flutter build appbundle --release
+        run: flutter build appbundle --release --dart-define=RC_ANDROID_KEY=${{ secrets.RC_ANDROID_KEY }}
 
       - name: Build release APK
         working-directory: .
