@@ -9,6 +9,7 @@ import '../models/language_deck.dart';
 import '../models/search_index.dart';
 import '../models/store_cover.dart';
 import '../services/deck_download_service.dart';
+import '../services/pass_access.dart';
 import '../services/entitlement_service.dart';
 import '../services/language_deck_service.dart';
 import '../services/search_service.dart';
@@ -172,6 +173,7 @@ class _DeckStoreScreenState extends State<DeckStoreScreen> {
         elevation: 0,
         foregroundColor: Colors.black87,
         actions: [
+          const PassButton(),
           // Apple requires a way to restore non-consumables, and a bare clock
           // glyph did not say what it restored. Refresh lived next to it and
           // did the same thing as pulling the list down, so it is gone.

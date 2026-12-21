@@ -6,6 +6,7 @@ import 'l10n/app_localizations.dart';
 import 'liveops/review_prompt.dart';
 import 'screens/home_screen.dart';
 import 'services/deep_link_service.dart';
+import 'services/pass_access.dart';
 import 'telemetry/telemetry_dictionary.dart';
 import 'telemetry/telemetry_setup.dart';
 import 'theme/app_theme.dart';
@@ -17,6 +18,8 @@ void main() {
   unawaited(startTelemetry());
   unawaited(startReviewPrompt());
   DeepLinkService.instance.attach();
+  // Ol1n Pass, when this build has the RevenueCat keys; never blocks start.
+  unawaited(PassAccess.init());
   runApp(const LexifyApp());
 }
 
