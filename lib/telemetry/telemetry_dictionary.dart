@@ -4,7 +4,7 @@ import '../models/card_style.dart';
 
 /// The app version this build reports; `test/telemetry_test.dart` keeps it
 /// equal to `version:` in `pubspec.yaml`.
-const kAppVersion = '2.4.0';
+const kAppVersion = '2.5.0';
 
 /// Route name → screen. Every `push` in the app names its route with one of
 /// these keys; an unnamed or unknown route reports `other`.
