@@ -168,6 +168,11 @@ layout. Check them with
 subtitle, which Apple already indexes). Subtitles and keywords only change with
 a new app version; the promotional text can change any time.
 
+The repo is the source of the promotional text. `tools/asc_listing.py promo`
+puts it on the live version at once, and `tools/asc_submit.py` writes it onto
+every version it submits, since a new version otherwise carries the old text
+and overwrites the live one on release.
+
 Keywords aim at the long tail, not at "flashcards" and "vocabulary" where
 Duolingo, Anki and Quizlet own the results: the language a visitor wants to
 learn, in their own language ("englisch", "英単語", "背单词"), plus "kids" and

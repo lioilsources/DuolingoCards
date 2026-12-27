@@ -8,10 +8,15 @@ it, and submit the lot for App Review.
 An in-app purchase that has never been approved can only go to review together
 with an app version; `inAppPurchaseSubmissions` queues it for the next one.
 Uses the same App Manager key as asc_listing.py.
+
+Before submitting it also writes fastlane/metadata/<locale>/promotional_text.txt
+onto the version. A new version starts from whatever text the version in
+preparation had, so without this every release put back the old promo text
+(2.4.1 and 2.5.0 both shipped without the Dinosaurs line).
 """
 import sys
 
-from asc_listing import app_id, call, versions
+from asc_listing import app_id, call, patch_field, read_meta, version_locs, versions
 
 
 def main(argv):
@@ -39,6 +44,12 @@ def main(argv):
     if apply:
         call("PATCH", f"appStoreVersions/{ver['id']}/relationships/build",
              {"data": {"type": "builds", "id": b[0]["id"]}})
+
+    # Promotional text from the repo, so whoever releases cannot revert it.
+    n = sum(patch_field("appStoreVersionLocalizations", obj, "promotionalText",
+                        read_meta(loc, "promotional_text.txt"), apply)
+            for loc, obj in sorted(version_locs(ver["id"]).items()))
+    print(f"promotional text: {n} locale(s) to update")
 
     products = {}
     url = f"apps/{aid}/inAppPurchasesV2?limit=200"
