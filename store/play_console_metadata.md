@@ -19,7 +19,7 @@ three ways worth knowing before you start:
 | Full description | 4000 | see below |
 | Category | — | Education |
 | Tags | — | Flashcards, Language learning, Vocabulary |
-| Contact email | — | `oldrich.vorechovsky.jr@gmail.com` |
+| Contact email | — | `business@olin.now` |
 | Website | — | `https://lioilsources.github.io/DuolingoCards/` |
 | Privacy Policy | — | `https://lioilsources.github.io/DuolingoCards/privacy.html` |
 
@@ -75,7 +75,7 @@ soft pastel or watercolour, depending on the deck. Switch whenever you like.
 
 LEARN OFFLINE
 Deck images download once, then everything runs on your device. No account, no
-sign-up, no server. Your learning progress never leaves your phone.
+sign-up. Which words you know never leaves your phone.
 
 SAFE FOR CHILDREN
 No ads, no account, no third-party analytics. Anonymous usage statistics can be
