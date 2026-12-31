@@ -175,6 +175,6 @@ and overwrites the live one on release.
 
 Keywords aim at the long tail, not at "flashcards" and "vocabulary" where
 Duolingo, Anki and Quizlet own the results: the language a visitor wants to
-learn, in their own language ("englisch", "英単語", "背单词"), plus "kids" and
-"picture". Apple indexes several locales per storefront (the US also reads
+learn, in their own language ("englisch", "英単語", "背单词"), plus
+"picture". The app is 13+, so no listing text or keyword mentions children. Apple indexes several locales per storefront (the US also reads
 es-MX), so neighbouring locales repeat less than they could.
