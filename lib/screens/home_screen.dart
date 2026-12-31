@@ -312,7 +312,7 @@ class _HomeScreenState extends State<HomeScreen> {
             tooltip: l10n.homeStoreTooltip,
           ),
           // Only where a setting exists: the statistics switch or the rate
-          // row (never on Android).
+          // row (iOS and Android).
           if (settingsVisible())
             IconButton(
               icon: const Icon(Icons.settings_outlined),

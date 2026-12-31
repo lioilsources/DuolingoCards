@@ -13,8 +13,8 @@ import 'theme/app_theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  // Anonymous usage statistics (docs/telemetry.md). Never on Android (Google
-  // Play Families policy) or the web; silent in any build without a key.
+  // Anonymous usage statistics (docs/telemetry.md). Never on the web; silent
+  // in any build without a key.
   unawaited(startTelemetry());
   unawaited(startReviewPrompt());
   DeepLinkService.instance.attach();

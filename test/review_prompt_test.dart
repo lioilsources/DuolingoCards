@@ -78,17 +78,26 @@ void main() {
         home: home,
       );
 
-  test('only iOS asks; Android never does (children in the audience)',
-      () async {
+  test('only the store apps ask: iOS and Android', () async {
     for (final p in TargetPlatform.values) {
-      expect(reviewsAllowedOn(p, web: false), p == TargetPlatform.iOS);
+      expect(reviewsAllowedOn(p, web: false),
+          p == TargetPlatform.iOS || p == TargetPlatform.android);
     }
     expect(reviewsAllowedOn(TargetPlatform.iOS, web: true), isFalse);
+    expect(reviewsAllowedOn(TargetPlatform.android, web: true), isFalse);
 
-    await start(TargetPlatform.android);
+    await start(TargetPlatform.macOS);
     expect(Ol1nLiveOps.isReady, isFalse);
     studySessionLeft(known: 20, unknown: 0);
     expect(coreActions(), '9');
+  });
+
+  testWidgets('a finished session on Android asks too', (tester) async {
+    await start(TargetPlatform.android);
+    studySessionLeft(known: 6, unknown: 4);
+    await tester.pump(const Duration(seconds: 2));
+    expect(coreActions(), '10');
+    expect(platform.requests, 1);
   });
 
   testWidgets('a finished session asks for a review', (tester) async {
@@ -170,7 +179,7 @@ void main() {
     expect(platform.requests, 1);
   });
 
-  testWidgets('settings: the row opens the store page, iOS only',
+  testWidgets('settings: the row opens the store page on iOS and Android',
       (tester) async {
     await start(TargetPlatform.iOS);
     debugDefaultTargetPlatformOverride = TargetPlatform.iOS;
@@ -181,7 +190,12 @@ void main() {
     expect(platform.requests, 0);
 
     debugDefaultTargetPlatformOverride = TargetPlatform.android;
-    expect(settingsVisible(), isFalse);
+    expect(settingsVisible(), isTrue);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pumpWidget(app(const SettingsScreen()));
+    expect(find.byKey(const ValueKey('rate-app')), findsOneWidget);
+
+    debugDefaultTargetPlatformOverride = TargetPlatform.macOS;
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pumpWidget(app(const SettingsScreen()));
     expect(find.byKey(const ValueKey('rate-app')), findsNothing);

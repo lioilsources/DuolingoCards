@@ -226,18 +226,18 @@ Legacy fields (`imageUrl`, `frontAudio`, `backAudio`) supported for backwards co
 ## Anonymous statistics
 
 `ol1n_telemetry` (`lib/telemetry/`, dictionary and rules in
-`docs/telemetry.md`). **Never on Android** (Google Play Families policy) and
-never on the web: `startTelemetry` returns before `Telemetry.init`, and the
-switch is hidden. Every `push` names its route (`kScreenRoutes`). A
+`docs/telemetry.md`). Every native platform, Android included (Google Play
+audience 13+); never on the web: `startTelemetry` returns before
+`Telemetry.init`, and the switch is hidden. Every `push` names its route (`kScreenRoutes`). A
 new event or property is a privacy policy change; `test/telemetry_test.dart`
 keeps code, dictionary and doc in step and fails on a new deck slug missing
 from `kDeckIds`.
 
 ## Review prompt
 
-`ol1n_liveops` (`lib/liveops/review_prompt.dart`) asks for an App Store review
-with the native dialog. **iOS only:** on Google Play the audience includes
-children under 13, and the desktop builds do not come from a store.
+`ol1n_liveops` (`lib/liveops/review_prompt.dart`) asks for an App Store or
+Google Play review with the native dialog. **iOS and Android only:** the
+desktop builds do not come from a store.
 
 - Success moment `session_done`: the learner leaves a study session with at
   least 10 rated cards. The prompt is considered when at least half were known,
