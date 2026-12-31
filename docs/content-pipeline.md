@@ -197,3 +197,13 @@ labels, flags from Wikimedia Commons, populations from a curated table in the
 script (Wikidata's capital populations mix city, district and metro figures).
 Its only style is `flag`. Edit the script, not the generated files, then
 `make ship DECK=geo-flags`.
+
+## Proofreading export
+
+`uv run tools/export_proofreading.py [LANG ...]` writes one spreadsheet per shipped
+language to `run/proofreading/lexify-<lang>.xlsx` (git-ignored), straight from
+`assets/decks/*.json`, i.e. exactly what the app ships. Rows: deck, card key, field
+(`title`, `label`, `summary`, `info`), the English pivot, the current text, and empty
+`Correction` and `Note` columns for the proofreader. Deck, Key and Field map to
+`decks/<deck>/i18n/<lang>.yaml` (`cards.<key>.<field>`, or `title`), so returned
+corrections go back into the source YAML, then `make build`.
