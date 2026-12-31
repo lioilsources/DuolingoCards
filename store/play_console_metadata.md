@@ -19,7 +19,7 @@ three ways worth knowing before you start:
 | Full description | 4000 | see below |
 | Category | — | Education |
 | Tags | — | Flashcards, Language learning, Vocabulary |
-| Contact email | — | `oldrich.vorechovsky.jr@gmail.com` |
+| Contact email | — | `business@olin.now` |
 | Website | — | `https://lioilsources.github.io/DuolingoCards/` |
 | Privacy Policy | — | `https://lioilsources.github.io/DuolingoCards/privacy.html` |
 
@@ -75,12 +75,11 @@ soft pastel or watercolour, depending on the deck. Switch whenever you like.
 
 LEARN OFFLINE
 Deck images download once, then everything runs on your device. No account, no
-sign-up, no server. Your learning progress never leaves your phone.
+sign-up. Which words you know never leaves your phone.
 
-SAFE FOR CHILDREN
-No ads, no tracking, no analytics, no data collection of any kind. Pronounce
-any word with a tap. Report a wrong translation or image straight from the
-card.
+No ads, no account, no third-party analytics. Anonymous usage statistics can be
+turned off in Settings. Pronounce any word with a tap. Report a wrong
+translation or image straight from the card.
 ```
 
 Czech listings can be added later; the short description above is ready, and
@@ -173,16 +172,23 @@ device or advertising ID. Declare **data collected: yes, shared: no**:
 
 Families: RevenueCat is not an ads SDK, the ID is not a device identifier,
 and it serves only purchase fulfilment; the Pass paywall offers no sign-in
-(`kidsMode: true`). Statistics stay off on Android as below.
+(`kidsMode: true`).
 
-This stays true with the anonymous usage statistics of the iOS, macOS and
-desktop builds: **the Android app never starts them** (Families policy, see
-Target audience). `startTelemetry` returns before `Telemetry.init` on Android,
-`release-android.yml` gets no statistics key, and `test/telemetry_test.dart`
-checks both. Do not change this answer unless that rule changes.
+From the first Android build with the anonymous usage statistics (the first
+one after 2.5.0, `docs/telemetry.md`): the app sends them to the developer's
+own server, on Android as on every other native platform. Declare in addition,
+in the same release, **collected: yes, shared: no**, optional (the switch in
+Settings), purpose **Analytics**:
 
-Answer the follow-ups: no data collected → the questionnaire ends. Purchases
-are processed by Google and we never receive payment data.
+- App activity → **App interactions**.
+- App info and performance → **Diagnostics** (how long deck pictures take to
+  download).
+- Location → **Approximate location** (the receiver keeps only the country
+  derived from the connection).
+
+These mirror the App Privacy answers in `store/app_review_metadata.md`.
+
+Purchases are processed by Google and we never receive payment data.
 
 ## Content rating (IARC questionnaire)
 
@@ -193,13 +199,11 @@ a PEGI 3 / ESRB Everyone rating.
 
 ## Target audience
 
-Age groups: all, including under 13. Because children are in the audience,
-Play applies its Families policy — which the app already satisfies: no ads, no
-analytics, no external links inside the app apart from the report-a-card
-e-mail; the only data collected is the random Ol1n Pass ID and purchase
-history for purchase checking (Data safety above). The anonymous statistics other platforms send are off on
-Android by design (`docs/telemetry.md`, "Where it runs"); the Play listing
-text ("no tracking, no analytics") is therefore accurate for the Android app.
+Age groups: **13 and over**, so the Families policy does not apply. The app has
+no ads, no third-party analytics and no external links inside the app apart
+from the report-a-card e-mail. It collects the random Ol1n Pass ID and purchase
+history for purchase checking, and the anonymous usage statistics (Data safety
+above, `docs/telemetry.md`).
 
 ## Uploading a build to internal testing
 

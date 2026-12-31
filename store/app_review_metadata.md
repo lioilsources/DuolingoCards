@@ -137,7 +137,7 @@ languages (Czech and English on one screen). The UI is now fully localized.
 |---|---|
 | Sign-in required | No |
 | Demo account | Not applicable — no accounts exist |
-| Contact | Oldřich Vorechovský · oldrich.vorechovsky.jr@gmail.com |
+| Contact | Oldřich Vorechovský · business@olin.now |
 
 Notes for the reviewer:
 
