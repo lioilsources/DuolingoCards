@@ -85,7 +85,6 @@ WORKS OFFLINE
 Deck images download once, then everything runs on your device. No account, no
 sign-up. Which words you know never leaves your phone.
 
-BUILT FOR CHILDREN AND ADULTS
 No ads, no account, no third-party analytics. Anonymous usage statistics help
 us improve Lexify and switch off in Settings. Pronounce any word with a tap. Report a wrong translation or image straight from the
 card.
