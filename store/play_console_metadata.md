@@ -77,7 +77,6 @@ LEARN OFFLINE
 Deck images download once, then everything runs on your device. No account, no
 sign-up. Which words you know never leaves your phone.
 
-SAFE FOR CHILDREN
 No ads, no account, no third-party analytics. Anonymous usage statistics can be
 turned off in Settings. Pronounce any word with a tap. Report a wrong
 translation or image straight from the card.
