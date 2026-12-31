@@ -6,12 +6,11 @@ import 'telemetry_dictionary.dart';
 
 /// Whether Lexify measures anything on [platform].
 ///
-/// **Never on Android.** On Google Play the app's target audience includes
-/// children under 13, so the Families policy applies (plan 04 §10.3, owner's
-/// decision: Lexify is not measured on Android). The web build has no sink
-/// anyway. iOS, macOS, Windows and Linux are measured.
-bool telemetryAllowedOn(TargetPlatform platform, {bool web = kIsWeb}) =>
-    !web && platform != TargetPlatform.android;
+/// Every native platform is measured: iOS, Android, macOS, Windows and Linux.
+/// Lexify's Google Play audience is 13+, so the Families policy does not
+/// apply (owner's decision of 2026-12-30: every app is measured the same way).
+/// The web build has no sink.
+bool telemetryAllowedOn(TargetPlatform platform, {bool web = kIsWeb}) => !web;
 
 /// Whether the settings switch is shown: a platform that is measured and a
 /// build that can send (a key). [Telemetry.isConfigured] alone is not enough,
@@ -44,7 +43,7 @@ class PrefsTelemetryStore implements TelemetryStore {
   Future<void> remove(String key) => _prefs.remove(key);
 }
 
-/// Start measuring, unless [platform] is not measured (Android, web): then
+/// Start measuring, unless [platform] is not measured (web): then
 /// `Telemetry.init` is never called and every `Telemetry.*` call stays a
 /// no-op. The remaining parameters are for tests.
 Future<void> startTelemetry({

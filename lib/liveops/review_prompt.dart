@@ -17,14 +17,12 @@ const kSessionDone = 'session_done';
 /// end of a set, so opening a deck and swiping twice must not count.
 const kSessionDoneCards = 10;
 
-/// Where Lexify may ask for a review: the iPhone and iPad app only.
-///
-/// **Never on Android.** There the target audience includes children under 13
-/// (Google Play Families policy, as in `telemetryAllowedOn`), and ol1n_liveops
-/// allows no automatic prompt in an app for children. The desktop builds come
-/// from GitHub, not from a store with reviews.
+/// Where Lexify may ask for a review: the store apps, iOS (App Store) and
+/// Android (Google Play, audience 13+). The desktop builds come from GitHub,
+/// not from a store with reviews.
 bool reviewsAllowedOn(TargetPlatform platform, {bool web = kIsWeb}) =>
-    !web && platform == TargetPlatform.iOS;
+    !web &&
+    (platform == TargetPlatform.iOS || platform == TargetPlatform.android);
 
 /// Whether settings offer "Rate the app".
 bool rateRowVisible() => reviewsAllowedOn(defaultTargetPlatform);
@@ -45,7 +43,7 @@ class PrefsLiveOpsStore implements LiveOpsStore {
 
 /// Passes on the three ol1n_liveops events that are in Lexify's dictionary and
 /// privacy policy (docs/telemetry.md); anything else the package may report is
-/// dropped here. Like all measuring, silent on Android, without a key and when
+/// dropped here. Like all measuring, silent on the web, without a key and when
 /// the learner switched statistics off.
 void measureReviewPrompt(String event, Map<String, Object> props) {
   switch (event) {

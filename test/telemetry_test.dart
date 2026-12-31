@@ -1,6 +1,6 @@
 // The checks every app copies from ol1n_telemetry (dictionary ↔ doc, no free
 // text, version ↔ pubspec, literal event names, no key → no network, off →
-// nothing), plus Lexify's own rule: nothing is measured on Android.
+// nothing), plus Lexify's own rule: every native platform, never the web.
 
 import 'dart:convert';
 import 'dart:io';
@@ -84,14 +84,15 @@ void main() {
     });
   });
 
-  group('Android is never measured (Google Play Families policy)', () {
+  group('every native platform is measured, the web never', () {
     tearDown(Telemetry.resetForTest);
 
     test('platform rule', () {
-      expect(telemetryAllowedOn(TargetPlatform.android, web: false), isFalse);
       expect(telemetryAllowedOn(TargetPlatform.iOS, web: true), isFalse);
+      expect(telemetryAllowedOn(TargetPlatform.android, web: true), isFalse);
       for (final p in [
         TargetPlatform.iOS,
+        TargetPlatform.android,
         TargetPlatform.macOS,
         TargetPlatform.windows,
         TargetPlatform.linux,
@@ -100,13 +101,13 @@ void main() {
       }
     });
 
-    test('startTelemetry on Android never calls init, even with a sink',
+    test('startTelemetry on the web never calls init, even with a sink',
         () async {
       final store = MemoryTelemetryStore();
       final sink = FakeSink();
       await startTelemetry(
         platform: TargetPlatform.android,
-        web: false,
+        web: true,
         store: store,
         prefsKeys: () => const [],
         sink: sink,
@@ -123,14 +124,14 @@ void main() {
       expect(sink.sent, isEmpty);
       expect(store.operations, 0);
       expect(
-          telemetryToggleVisible(platform: TargetPlatform.android, web: false),
+          telemetryToggleVisible(platform: TargetPlatform.android, web: true),
           isFalse);
     });
 
-    test('the same call on iOS measures', () async {
+    test('the same call on Android measures', () async {
       final store = MemoryTelemetryStore();
       await startTelemetry(
-        platform: TargetPlatform.iOS,
+        platform: TargetPlatform.android,
         web: false,
         store: store,
         prefsKeys: () => const [],
@@ -140,15 +141,15 @@ void main() {
       );
       expect(Telemetry.isConfigured, isTrue);
       expect(Telemetry.debugQueue.map((e) => e.name), contains('app_open'));
-      expect(telemetryToggleVisible(platform: TargetPlatform.iOS, web: false),
-          isTrue);
-      // A configured engine still never shows the switch on Android.
       expect(
           telemetryToggleVisible(platform: TargetPlatform.android, web: false),
+          isTrue);
+      // A configured engine still never shows the switch on the web.
+      expect(telemetryToggleVisible(platform: TargetPlatform.iOS, web: true),
           isFalse);
     });
 
-    testWidgets('settings shows no switch on Android', (tester) async {
+    testWidgets('settings shows the switch on iOS and Android', (tester) async {
       await startTelemetry(
         platform: TargetPlatform.iOS,
         web: false,
@@ -171,7 +172,7 @@ void main() {
       debugDefaultTargetPlatformOverride = TargetPlatform.android;
       await tester.pumpWidget(const SizedBox.shrink());
       await pump();
-      expect(find.byKey(const ValueKey('telemetry-switch')), findsNothing);
+      expect(find.byKey(const ValueKey('telemetry-switch')), findsOneWidget);
       debugDefaultTargetPlatformOverride = null;
     });
   });

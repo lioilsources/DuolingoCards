@@ -16,12 +16,13 @@ Adding an event or a property is a change to the privacy policy
 
 | Platform | Measured |
 |---|---|
-| iOS, macOS | yes |
+| iOS, Android, macOS | yes |
 | Windows, Linux | yes |
-| **Android** | **never.** Lexify's Google Play target audience includes children under 13, so the Families policy applies. `startTelemetry` returns before `Telemetry.init`, every `Telemetry.*` call is a no-op and the settings entry is hidden. The Android release workflow gets no key either. |
 | Web | never (the package has no sink on the web) |
 
-`test/telemetry_test.dart` checks the Android rule.
+Android has been measured since 2026-12-31: the Google Play target audience
+is 13+, so the Families policy does not apply, and every Ol1n app is measured
+the same way. `test/telemetry_test.dart` checks the platform rule.
 
 ## Rules
 
@@ -43,9 +44,9 @@ stores no IP address, only the country. Raw events are kept 12 months.
 | `TELEMETRY_DEBUG` | `true` prints events to the console instead of sending them. |
 | `TELEMETRY_TESTER` | `true` marks a tester build (`tester: true`). |
 
-`release-ios`, `release-macos`, `release-windows` and `release-linux` pass
-the key and host from the GitHub secrets of the same names. `release-android`
-does not, on purpose. The values never go into this public repository.
+`release-ios`, `release-android`, `release-macos`, `release-windows` and
+`release-linux` pass the key and host from the GitHub secrets of the same
+names. The values never go into this public repository.
 
 Storage: the client's few `telemetry_*` values live in SharedPreferences
 (`PrefsTelemetryStore`). A device that already has Lexify data (seeded free
@@ -61,7 +62,7 @@ Every `push` names its route; `TelemetryNavigatorObserver` maps the name.
 | `/store` | `store` |
 | `/store/deck` | `store_deck` |
 | `/study` | `study` |
-| `/settings` | `settings` (iOS, and wherever measuring runs) |
+| `/settings` | `settings` |
 
 ## Activation
 
@@ -92,7 +93,7 @@ Sent with every event.
 | Property | Type | Values |
 |---|---|---|
 | `app_version` | enum | the app version (`kAppVersion`, checked against `pubspec.yaml`) |
-| `platform` | enum | `ios`, `macos`, `windows`, `linux`, `other` (`android` never occurs) |
+| `platform` | enum | `ios`, `android`, `macos`, `windows`, `linux`, `other` |
 | `lang` | enum | UI language: `en`, `cs`, `ar`, `de`, `el`, `es`, `fr`, `he`, `hi`, `id`, `ja`, `ko`, `pt`, `pt_PT`, `ru`, `tr`, `vi`, `zh`, `zh_Hant` |
 | `session_band` | band | session number: `1`, `2`, `3-5`, `6-10`, `11+` |
 | `days_band` | band | days since measuring began: `0`, `1`, `2-6`, `7-29`, `30+`, `pre` |
@@ -236,7 +237,7 @@ never the comment or the card. *Where content is broken.*
 
 ### `core_action`
 
-iOS only. A study session with at least 10 rated cards was left. *How often
+iOS and Android. A study session with at least 10 rated cards was left. *How often
 learners get real work done, the base for the review prompt.*
 
 | Property | Type | Values |
@@ -245,8 +246,8 @@ learners get real work done, the base for the review prompt.*
 
 ### `review_requested`
 
-iOS only. The app asked the system for the App Store review dialog. Apple
-decides whether it appears and never says, so this counts requests, not
+iOS and Android. The app asked the system for the App Store or Google Play
+review dialog. Apple and Google decide whether it appears and never say, so this counts requests, not
 dialogs or reviews. *Whether the review rules are too strict.*
 
 | Property | Type | Values |
@@ -255,7 +256,7 @@ dialogs or reviews. *Whether the review rules are too strict.*
 
 ### `store_review_link`
 
-iOS only. "Rate the app" was tapped in settings. No properties. *Whether
+iOS and Android. "Rate the app" was tapped in settings. No properties. *Whether
 anyone uses the row.*
 
 ### `study_start`
