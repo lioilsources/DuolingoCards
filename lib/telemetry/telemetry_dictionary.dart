@@ -64,7 +64,10 @@ String telemetryStyle(String s) => kStyleIds.contains(s) ? s : 'other';
 /// `telemetryLocaleId` spells them.
 const kUiLangs = {
   'en', 'cs', 'ar', 'de', 'el', 'es', 'fr', 'he', 'hi', 'id', 'ja', 'ko', //
-  'pt', 'pt_PT', 'ru', 'tr', 'vi', 'zh', 'zh_Hant',
+  'pt', 'pt_PT', 'ru', 'tr', 'vi', 'zh', 'zh_Hant', //
+  'bn', 'ca', 'da', 'fi', 'gu', 'hr', 'hu', 'it', 'kn', 'ml', //
+  'mr', 'ms', 'nb', 'nl', 'or', 'pa', 'pl', 'ro', 'sk', 'sl', 'sv', //
+  'ta', 'te', 'th', 'uk', 'ur',
 };
 
 /// The one event dictionary of Lexify, mirrored in `docs/telemetry.md`.
@@ -104,8 +107,13 @@ final lexifyDictionary = TelemetryDictionary(
       'free': const BoolProp(),
     },
     'card_report': {
-      'issue': const EnumProp(
-          {'translation', 'image', 'pronunciation', 'meaning', 'other'}),
+      'issue': const EnumProp({
+        'translation',
+        'image',
+        'pronunciation',
+        'meaning',
+        'other',
+      }),
       'via': const EnumProp({'mail', 'clipboard'}),
     },
     // Review prompt, iOS only (lib/liveops/review_prompt.dart).
@@ -116,24 +124,32 @@ final lexifyDictionary = TelemetryDictionary(
       'moment': const EnumProp({'session_done'}),
     },
     'store_review_link': const {},
-    ...TelemetryDictionary.flow('study', start: {
-      'deck': EnumProp(kDeckIds),
-      'style': EnumProp(kStyleIds),
-      'l2': EnumProp(kCardLangs),
-      'free': const BoolProp(),
-      'from': const EnumProp({'home', 'store'}),
-    }, end: {
-      'rated': const IntProp(100000),
-      'known': const IntProp(100000),
-      'unknown': const IntProp(100000),
-    }),
-    ...TelemetryDictionary.flow('purchase', start: {
-      'deck': EnumProp(kDeckIds),
-    }),
-    ...TelemetryDictionary.flow('download', start: {
-      'deck': EnumProp(kDeckIds),
-      'style': EnumProp(kStyleIds),
-      'from': const EnumProp({'home', 'store'}),
-    }),
+    ...TelemetryDictionary.flow(
+      'study',
+      start: {
+        'deck': EnumProp(kDeckIds),
+        'style': EnumProp(kStyleIds),
+        'l2': EnumProp(kCardLangs),
+        'free': const BoolProp(),
+        'from': const EnumProp({'home', 'store'}),
+      },
+      end: {
+        'rated': const IntProp(100000),
+        'known': const IntProp(100000),
+        'unknown': const IntProp(100000),
+      },
+    ),
+    ...TelemetryDictionary.flow(
+      'purchase',
+      start: {'deck': EnumProp(kDeckIds)},
+    ),
+    ...TelemetryDictionary.flow(
+      'download',
+      start: {
+        'deck': EnumProp(kDeckIds),
+        'style': EnumProp(kStyleIds),
+        'from': const EnumProp({'home', 'store'}),
+      },
+    ),
   },
 );

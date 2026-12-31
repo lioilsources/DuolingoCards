@@ -94,7 +94,7 @@ Sent with every event.
 |---|---|---|
 | `app_version` | enum | the app version (`kAppVersion`, checked against `pubspec.yaml`) |
 | `platform` | enum | `ios`, `android`, `macos`, `windows`, `linux`, `other` |
-| `lang` | enum | UI language: `en`, `cs`, `ar`, `de`, `el`, `es`, `fr`, `he`, `hi`, `id`, `ja`, `ko`, `pt`, `pt_PT`, `ru`, `tr`, `vi`, `zh`, `zh_Hant` |
+| `lang` | enum | UI language: `en`, `cs`, `ar`, `de`, `el`, `es`, `fr`, `he`, `hi`, `id`, `ja`, `ko`, `pt`, `pt_PT`, `ru`, `tr`, `vi`, `zh`, `zh_Hant`, `bn`, `ca`, `da`, `fi`, `gu`, `hr`, `hu`, `it`, `kn`, `ml`, `mr`, `ms`, `nb`, `nl`, `or`, `pa`, `pl`, `ro`, `sk`, `sl`, `sv`, `ta`, `te`, `th`, `uk`, `ur` |
 | `session_band` | band | session number: `1`, `2`, `3-5`, `6-10`, `11+` |
 | `days_band` | band | days since measuring began: `0`, `1`, `2-6`, `7-29`, `30+`, `pre` |
 | `first_session` | bool | the very first session of a new install |

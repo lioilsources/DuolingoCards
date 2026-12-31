@@ -1,0 +1,10 @@
+# Deck card ids such as "car.aston_martin_db5" look like API keys to the generic rule.
+title = "Lexify gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "deck card ids"
+regexTarget = "match"
+regexes = ['''car\.[a-z0-9_]+''']
