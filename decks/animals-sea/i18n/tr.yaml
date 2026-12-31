@@ -2,217 +2,353 @@ lang: tr
 pivot: false
 title: Deniz Hayvanları
 cards:
-  animal.anglerfish:
-    label: deniz şeytanı
-    summary: Derine giden su ortamına sahip fosforlu bir tuzakla donatılmıştır.
-    info: '{"hint":"derin denizde yaşayan ve fosforesan bir tuzağı olan balık","info":"Deniz şeytanı (Lophius), okyanusun en az bin metre derinine kadar uzanan gölgeli bölgelerinde yaşar\. Dişilerinin baş kısmında avları çekerken aynı zamanda erkeklere de ilham vermek için fosforlu olarak aydınlatılmış küçük bir tüp vardır\.(illicium)") Erkekler oldukça küçüktür; dişi buldukları zaman onların üzerine yapışır ve bu şekilde hayati fonksiyonlarını kaybederler\(biyolojik füzyon"). Fosforyum ışıltısı ise avlanma organının içinde simbioz halinde yaşayan mikroplardandır"}'
-  animal.barnacle:
-    label: ışık taşırak
-    summary: Kürek şeklindeki bacaklarını kullanarak fitre beslenen küçük bir su arıtılmamışlığı.
-    info: |-
-      Işık taşıyanlar, sement ile salınım yoluyla kayalara ve gemilere tutunan Cirripedia alt sınıfına bağlı sessiz kabuklu deniz hayvanlarıdır;
-      larvaları yüzen olup yerleşip sabit bir yaşam sürmeye dönüşürler.
-  animal.beluga_whale:
-    label: belğa
-    summary: Küçük gri ya da siyah renkteki bu hayvanın başı yuvarlaştırılmıştır.
-    info: Beliğua (Delphinapterus leucas), kutup ve yarı-kutupsal denizlerde yaşayan küçük bir beyaz balina türüdür.
-  animal.blue_tang:
-    label: kanik mavi
-    summary: '''Nemo''nun Araması'' filminin baş karakteridir.'
-    info: Güvercin mavisi deniz balığı olan kanik mavi (Paracantheus hippopotamus), İndokuzelindeki koral kayalarında yaşar ve sarı bir yanağı vardır. 'Dora'yı Bul' adlı filmi ile ilgilenenler arttı ancak evde beslemek için oldukça isteksiziştir.
-  animal.carp_river:
-    label: nehir kaprı
-    summary: Nezih sular olan akarsularda yaşayan büyük sarışmavi renkte tatlısu balığıdır.
-    info: Hint kapri Hindistan'dan Avrupa'ya Orta Çağda getirilmiştir. Etçildir ama her şeyi yer çünkü tabana kazıyan bir hayvan türüdür bu yüzden suyu bulandırabilirler. Çevremizdeki Noel bayramlarında satılan canlı balıklardan dolayı çok tanınmıştır. Dünyada en yaygın yetiştirilen balıklardan olup ondan yüzden fazla ırkı vardır.
-  animal.catfish:
-    label: sumak
-    summary: Yırtıcı davranış sergileyen bu tür, akarsuların dibinde gizlenir.
-    info: '{"info":"Büyük Sumak Avrupa''nın en büyük tatlı su balığıdır ve iki metre uzunluğunda olabilirken kilogramdan fazla bir ağırlığa ulaşır."}'
-  animal.clam:
-    label: giganta kapağı
-    summary: Tropikal karides kayalarında yaşamasıyla bilinen dünyanın en büyük kapaklı su canlısıdır.
-    info: Giant clam (Tridacna gigas), dünyadaki en büyük deniz kabuklu hayvanlardan biri olup boyu metrelerce ve kilosu ise iki yüzdene fazla olabilir. Kabuğu içinde yaşayan zooxantella adlı fotootsentez yapan algleri barındırarak simbiotik ilişki kurarlar. Hayatları yüzden fazladır.
-  animal.clown_triggerfish:
-    label: klaunder killer
-    summary: Beyaz lekelere sahip, turuncu dudakları olan belirgin renkteki sıcak sulu balık.
-    info: Klaunkiller balonu büyük bir deniz türüdür ve bu adı ilk yarışma dişinin ikinci yarışmayı engelleyen kilitleme sistemi gibi işlev gördüğüne verilmiştir.
-  animal.clownfish:
-    label: ocaklı denizanası
-    summary: Sembiosis halindeki toksumlu denizanasında yaşayarak turuncu renkte bir türüdür.
-    info: Ocaklı denizanası içinde yaşayan kloun balığı toksik dokunaçlar tarafından diğer balıklar öldürülürken bağışık olur çünkü koruyucu bir berrak tabaka vardır. Symbiyotik olarak denizañasını temizler ve avcıları uzaktan tutar; denize nasası ona refah sağlar. Tüm ocaklı denizanası erkek ile doğarken baskın olan dişilik hale getirebilir.
-  animal.crab:
-    label: böcek
-    summary: On ayaklı, kabuklu ve çengelli bir deniz hayvanıdır.
-    info: Böcekler, kısa uylu (Brachyura) alt sırasına ait bir kabukludur. Sert kitin kaplısı düzenli olarak çıkararak büyümesini sağlar. Yandan yana hareket eder. Çengelleri savunma, av alma ve iletişim için kullanılır. Okyanuslarda, tatlı sularda ya da karada yaşayabilir.
   animal.dolphin:
-    label: defne
-    summary: Denizde yuvarlanan akıllı bir deniz memeli hayvandır.
-    info: Defne, defnovitler familyasından gelen bir deniz memelisi türüdür. Yükseltici zekâsıyla, eko-lokasyon yeteneğiyle ve oyunlara meraklı tutumuyla tanınır; defnelere gemilerden suya sıçramayı severken, fısıltılarla ve sesle iletişim kurar. Genellikle 'heyna' adı verilen gruplar halinde yaşarlar ve balinalarla yakın akrabadırlar.
-  animal.dugong:
-    label: denizdeki bitkiler
-    summary: Hint Denizi'deki yumuşak su yemişçisi
-    info: Kıyasılabilir bir deniz memeli olan Dugongo benzerdir ve Hint Okyanusu'nda yaşarlar.
-  animal.eel:
-    label: Yılanbalık/Moran
-    summary: Kayağa benzer şekilde hareket eder.
-    info: Morua denizlerden bir geyik balığıdır ve Muranidae familyasına bağlıdır. Koral kayalıklarındaki çatlaklarda saklanır. Dışta dişli iki tane altçene ile besini yutarken içte faringeal iskeletleri vardır ki bu da onların avlarını boğazlarına itmesine yardımcı olmaktadır.
-  animal.flying_fish:
-    label: flyingfish
-    summary: Gösterilen balıklardan Exocoetiadeler adlı grup, kanat şeklindeki ön yüzerken suyun üstünde uzayabilen tropical balıktır.
-    info: Flyingfish (Exocoetidae), sıcak denizlerde yaşayan vejetatif balık türüdür. Genişleştirdiği göğüs yüzgeçleriyle havada süzebilir; bu şekilde yarım ila bir metre yüksekliğe çıkabilir ya da yaklaşık olarak 200 metre boyunca uçarak avcılarından kaçışır.
-  animal.frogfish:
-    label: balık
-    summary: Balıkların çoğu yumurtadan çıkarlar.
-    info: Kamufle kabuğu ile örtülü bir deniz balığıdır ve yemek için avı çalar.
-  animal.giant_squid:
-    label: dev devetimsi
-    summary: Okyanusların derinliklerinde yaşamakta olan dünyanın en büyük çene-sirasız canlısı.
-    info: Devletli yengeçlerin en büyüğü olan Architeuthis dux denizin derinliklerinde yaşayan dünyadaki en büyük çenesiraylıdır ve uzunluğu 13 metre kadar olabilir. Hayvanlar alebindeki en büyük gözleri vardır; bu gözlere ortalamadan sonra 25 santimetre boyutu ile uyum sağlayarak okyanus tabanının karanlığını algılamalarını sağlamıştır. Genellikle 300 ila bin metre arasında yer alan su katmanlarında yaşarlar ve başlıca besini balinalardır.
-  animal.hammerhead_shark:
-    label: kaşıklı köpekbalığı
-    summary: T harfine benzeyen karakteristik bir şekilde genleşmiş düz bir başa sahip köpekbalığı.
-    info: Kafalı yılanbalığı olarak bilinen bu balık soyunun baş kısmı oldukça genişlemiştir ki buna cefalofoil denir. Genişleme ampul Lorenzinii adlı elektrosensör organlarla besin kaynaklarını daha iyi algılama imkanını sağlayarak hareket kabiliyetinin artmasına yardımcı olur. Bu hayvanlar sıcak kuşak okyanuslarında yaşarlar ve özellikle küçük balıkları, istatları ve kalamarları avlamaktadırlar.
-  animal.horseshoe_crab:
-    label: Deniz Kefesi
-    summary: Yaklaşık 450 milyondur önemli değişim olmasa da yaşamlarına devam edebilen eski bir çenevurdudurlar.
-    info: Kıkırdaklı deniz kabuklusu ( Limulus polyphemus ) yaklaşık olarak ilk çağlardan beri büyük değişiklikler olmadan hayatta kalabilen ve 450 milyon yıldır yaşamını sürdüren bir canlıdır.
-  animal.jellyfish:
-    label: medüza
-    summary: Saydam bir deniz hayvanı; zonkluydu biçiminde ve zehirli uzunlukları vardır.
-    info: Medüza, sinirden başka organı olmayan, yaklaşık yüzde 95’i su olan bir deniz organizmasıdır. Zonkluydu şeklindeki bedeni ile kasılmalar yoluyla hareket eder. Uzantılarında bulunan nematokist hücreleri avlarını felç eder. Bazı türler hemen hemen ölümsüzdür çünkü erginlikten yeniden gençliğe dönebilir.
-  animal.lionfish:
-    label: ' Krutopasek'
-    summary: ' Dramatik boyutta dikerlerine sahip olan bu sıcak sular balığının üzerinde çubuk şeklinde deseni mevcuttur.'
-    info: ' Kırmızı krutopasek bir deniz balığıdır ve Scorpaenidae familyasına mensuptur. Belirgin kırmızı-beyaz çizgilerle örtülüdür ayrıca toksik dikenleri vardır. Zehiri ciddi ağrıya neden olabilir ancak hayat tehdit edici durumlara nadiren sebebiyet verir.'
-  animal.lobster:
-    label: karide
-    summary: Büyük boyutlarda olan bu deniz kabuğu türü klâvlarıyla tanınır.
-    info: Atlantis karidesi deniz kabuklu bir hayvan olup uzunluğu 60 santimetreyi aşabilir ve Nephropidae familyasına dahildir. Ham hali koyu lacivert yeşil renktedir ama pişirmesiyle kırmızıya döner. Hayat süresi elli yılı geçebilmektedir.
-  animal.manatee:
-    label: deniz boynuzu/manate
-    summary: Denize sahip olan bir ot yiyicisi olarak bilinen manate
-    info: Manatlar denizin dibinde yaşayan büyük memeli hayvanlardır ve tamamıyla tuzlu otlarla beslenirler.
-  animal.manta_ray:
-    label: mantaray
-    summary: Yükseklikten gelen planktonları süzerek beslenen bu devasa graciöz balık.
-    info: Deniz mantarı denizin yüzeyinde yılan balığı olarak bilinen en büyük hayvanlardan biridir ve kanat açıklıkları 7 metreden fazla olabilirken kilosu ise bin ikiyüzü geçebilir.
-  animal.mussel:
-    label: slaka
-    summary: Gelip giden dalgaların olduğu kayalık alanlarda yığılan siyah kabuklu ikili kapaklı hayvan.
-    info: Yemek slakası Atlas Okyanusu ve Pasifik'in gelgit bölgelerinde yaşayan bir midyedir. Kayalara sert iplere benzer yapılarla tutunur. Su filtrelerini deniz kirliği göstergesi olarak kullanır çünkü toksinleri ve ağır metalleri biriktirebilir. Değeri yüksek besindendir; Belçikalı fritlenmiş midye dünya çapında ünlüdür.
-  animal.narwhal:
-    label: nördling
-    summary: Kutupta yaşayan unicorn benzeri spiral diştir.
-    info: Unicornfish denizinin bir çeşidi olan nördlingler küçük kutupsal balinalardır (en fazla beş metre uzunluğunda). Spiral şeklindeki dişi aslında sol kesici olarak bilinen aşırı gelişmiş dişe sahiptir. Bu dişim üç metreyi geçebilir ama bu özellik yalnızca erkek bireylere özgüdür.
-  animal.nautilus:
-    label: nautilus
-    summary: Eski zamanlardan beri hayatta kalabilmiş olan Nautilus'un kaplaması çok katmanlıdır.
-    info: '{"hint":"antik bir başlıngıç kabuklu denizanasıyla dolu sarmal kameralı kabuk","info":"Nautilüs yaklaşık olarak milyon yıldır neredeyse değişmeden yaşamaya devam eden spiral şeklinde kıvrılmış kabuğu ile ilkel bir başlıngenendir\nKabuk bölümlere ayrılmıştır ve gazla doldurulan bu bölmelerle balansını ayarlar\nDiğer başlıngerlerden farklı olarak lens olmayan basit gözleri vardır (delikli kamera)\nAvlanmasından dolayı uluslararası anlaşmalar tarafından korunmaktadır","label":"nautilus","summary":"Dinozaur çağında yaşayan eski bir başlıngecin sargılı kabuktaki hali"}'
+    label: yunus
+    summary: Dünyanın okyanusları · memeli
+    info: |
+      Yunus bir memelidir; bu yüzden başının üstündeki soluk deliğinden hava almak için yüzeye çıkar.
+      Balıkları tıkırtılar çıkarıp yankılarını dinleyerek bulur.
+      Yunuslar sürüler hâlinde yaşar ve sık sık sudan yükseğe sıçrar.
+  animal.shark:
+    label: köpek balığı
+    summary: Kıyı denizleri · balık
+    info: |
+      Büyük beyaz köpek balığının boyu yaklaşık 6 metreye ulaşabilir.
+      Birkaç sıra dişi vardır; bir dişi düşünce yerini almak için yenisi öne gelir.
+      Fok ve büyük balık avlar; insanlara saldırması çok nadirdir.
+  animal.whale:
+    label: balina
+    summary: Bütün okyanuslar · memeli
+    info: |
+      Mavi balina, şimdiye kadar yaşamış en büyük hayvandır; boyu 30 metre kadar olabilir.
+      Dişleri yoktur; karidese benzeyen minik hayvanlar olan krilden muazzam miktarlarda yer.
+      Nefesini verdiğinde fışkırttığı su yaklaşık 9 metre yükseğe çıkabilir.
   animal.octopus:
-    label: kalamar
-    summary: Sekiz tentakulu olan ve renk ile vücut şeklini değiştirebilen yumuşakçalar sınıfına ait bir hayvan.
-    info: Kalamarlar omurgasız hayvanlardır ve başlıngıçlılara (cephalopoda) aittirler. Üç kalbe sahiptirler, kanları mavidir ve anında cilt rengini ve dokusunu değiştirme yeteneğine sahip olup bu işlem pigment hücreleri sayesinde gerçekleşir. Ayrıca oldukça akıllıdır; kapalı kutuları açabilecek ve labirentleri çözebilecek seviye de göstermektedir.
-  animal.orca:
-    label: orka
-    summary: Denizlerin siyah-beyaz renkteki tepe avcılarıdır.
-    info: Orkalar füleğen balinaların en büyüğüdür ve dünyanın en akıllı hayvanlarından biridir.
-  animal.oyster:
-    label: üzümle
-    summary: Suyu süzmeyi sağlayan bu kabuklu canlılar aynı zamanda incilerin üretiminde de rol alır.
-    info: Üzümlüler suyu süzen deniz kabuklu hayvanlardır ve bir üzümleci günde yaklaşık olarak iki yüz litrelik miktarı süzerler.
-  animal.piranha:
-    label: piron
-    summary: Tatlı sularda yaşayan keskin dişli Güney Amerika avcı balığıdır.
-    info: Amazon'dan gelen pirana çatallı dişleriyle bilinen bir tatlı su yılan balığıdır. Ölü ya da hasar görmüş canlıları tercih ederler ama sağlıklı insanlar için ciddi tehdil oluşturmazlar.
-  animal.puffer_fish:
-    label: balon balığı
-    summary: Yuvarlanabilen ve acemi olan balıkların örneğinden oluşan balon balığı hem tatlılık hem de öldürücülük içeriyor.
-    info: Balon balığı, tetradontidler familyasından bir dizi yuvarlak ve sert tüylü balık olup tehdit altında kalındığında su veya hava ile şişebilen gövdesine sahiptir.
-  animal.salmon:
-    label: somon
-    summary: Denizden nehirlere gelerek üreyen büyük somonlu bir balyoz.
-    info: Somon bir anydrömik balık olup denizde yetişir ancak yüzlerce kilometer sonra doğduğu nehirlere geri döner ve üremeye devam eder.
-  animal.sea_anemone:
-    label: deniz anemones
-    summary: Zehirli uzuvlarıyla dikkati çekebilen, karideslerin yaşadığı mercan sahillerde yaşayan deniz organizmasıdır.
-    info: Deniz anemonları, Cnidaria sınıfına mensup bir deniz hayvanıdır ve genellikle kayalara tutunmuş çiçeklere benzer görünümlüdürler.
-  animal.sea_cucumber:
-    label: sümüş
-    summary: Denizin dibinden organik artıkları toplayan silindir şeklindeki bir deniz canlısıdır.
-    info: Leylekciler deniz yıldızı sınıfına giren ve okyanusal tabanda yaşayan suda süzülen maddelerle besleyen hayvanlardır.
-  animal.sea_lion:
-    label: lachtan
-    summary: Plötvenler üzerinde yürüyebilen kulaklı memeli bir deniz hayvanıdır.
-    info: Kalifornia lachtanı Otariidae familyasının en tanınmış üyesidir.
-  animal.sea_otter:
-    label: deniz yarası
-    summary: Deniz yarası sırt üstünde yüzer ve kamalya kabuklarını çatlatmak için taşlar kullanır.
-    info: '{"hint":"deniz yarası olarak bilinen ve arka bacakları üzerinde yüzen bir deniz memeli hayvanıdır","info":"Deniz yarası Kuzey Amerika''dan gelen en yoğun tüylü memelidir (her santimetre kare başına yaklaşık sekiz yüz bin tüyle).\nKamelyalar gibi taşlar kullanarak midye ve mercimekle斗争i açar.\nYüzme pozisyonunda uyurken diğer deniz yarası ile el ele tutuşurlar ki bu da akıntıların taşımasını engeller.\nCiltlerinden dolayı neredeyse yok edildiler ama koruma projelerine saygılı populasyonlarının yeniden canlanmasında yardımcı oldular."}'
-  animal.sea_slug:
-    label: plakyofor
-    summary: Çeşitli formlarda bulunan, corallardaki kabuksuz, çok rengârengenimselenmiş deniz yengeçlerine benzer canlıdır.
-    info: Plakoforesler ya da nudibranşiyalar denizli kabuklu olmayan ve sadece coral kayalıklarında yaşayan deniz memelileridir. Hayvanlar aleminde en dikkati çeken renklere sahiptirler çünkü bununla toksik oldukları konusunda uyarı vermektedirler. Bazı türleri besininden (poliplerden), zararsız hale getirdiği bir hücreyi alır ve kendini savunmak için kullanırlar.
-  animal.sea_turtle:
-    label: deniz kaplumbağı
-    summary: Yumurtlamak için sahilere geri dönen büyük bir deniz sürüngüsü.
-    info: Deniz kaplumbağası yeşil, yedi deniz kaplumbağa türünden biridir. Dişiler her iki ila beş yılda bir kendilerinin doğduğu sahile dönerek yumurta bırakırlar. Yetişkinler otçul ve deniz otları ile yosunlardan beslenirken, yavruları hepsinden yer.
-  animal.sea_urchin:
-    label: deniz yıldızkası
-    summary: Sahilden uzaktaki karaların dibinde yaşayan kulaklı deniz hayvanıdır.
-    info: Deniz yıldızı gibi bir deniz organizmasıdır ve hareketli sert kıllarla kaplı durur. Kırları arasında temizlik için özel pediseller adında yapılar vardır. Yosunları, mantarlardan kalıntılarını toplamak suretiyle beslenirler.
+    label: ahtapot
+    summary: Dünyanın deniz dipleri · yumuşakça
+    info: |
+      Ahtapotun vantuzlarla kaplı sekiz kolu vardır; bunlarla dokunur, tat alır ve yakalar.
+      Kemikleri olmadığı için çok küçük aralıklardan sıyrılıp geçebilir.
+      Üç kalbi ve mavi kanı vardır; saklanmak için bir anda renk değiştirebilir.
   animal.seahorse:
     label: deniz atı
-    summary: Dikey pozisyonda yüzen küçük bir balık türüdür; erkek birey yavruları taşır.
-    info: Deniz atı, sırt yüzeyi vücut pozisyonunda hareket eden Hippocampus cinsinden bir deniz hayvanıdır. İlginç olan şey, yavruları taşıyanın dişi değil erkektir. Deniz fenerlerinin etrafında dolaşıp avlarını beklemektedir.
-  animal.seal:
-    label: kutruphoça
-    summary: Denizin içinde balık avlayan ve kayaların üzerinde dinlenen kutruphoçadır.
-    info: Kutruphoca genel olarak Aerodinamik bir bedene sahip olan kulakları olmayan Phocoidea familyası memeli deniz hayvanıdır.
-  animal.shark:
-    label: sülük
-    summary: Sivri dişli ve hidrodinamik vücutlu büyük bir avcı balık.
-    info: Beyaz sülük dünyadaki en büyük avcı balıktır ve altı metreden fazla uzunluğa ulaşabilir. Yemeklerinin elektrik alanlarını Lorenzetti amfibi adı verilen duyu organlarıyla algılayabilmektedir. İnsanlar üzerinde saldırıları çok nadirdir; sülükler okyanus ekosisteminde ana avcılar olarak önemli rol oynar.
+    summary: Sığ kıyı denizleri · balık
+    info: |
+      Deniz atı, dik duruşla yüzen ve kıvrık kuyruğuyla deniz yosunlarına tutunan bir balıktır.
+      Yavrular doğana kadar yumurtaları karnındaki bir kesede baba taşır.
+      Çok yavaş yüzdüğü için çevresine uyacak şekilde renk değiştirerek saklanır.
+  animal.sea_turtle:
+    label: deniz kaplumbağası
+    summary: Sıcak okyanuslar · sürüngen
+    info: |
+      Deniz kaplumbağaları neredeyse bütün hayatlarını denizde geçirir ve hava almak için yüzeye çıkar.
+      Dişiler yumurtlamak için kumsallara, çoğu zaman da kendi doğdukları kumsala sürünerek çıkar.
+      Karadaki kaplumbağalardan farklı olarak başlarını kabuklarının içine çekemezler.
+  animal.crab:
+    label: yengeç
+    summary: Deniz kıyıları ve deniz dibi · kabuklu
+    info: |
+      Yengecin on bacağı vardır; öndeki ikisi yiyeceği tutmaya ve kırmaya yarayan güçlü kıskaçlardır.
+      Sert kabuğu büyümez, bu yüzden yengeç ondan çıkar ve yeni, daha büyük bir kabuk yapar.
+      Çoğu yengeç yan yan yürür.
+  animal.jellyfish:
+    label: denizanası
+    summary: Bütün okyanuslar · knidli
+    info: |
+      Denizanasının beyni, kalbi ve kemikleri yoktur; vücudu çoğunlukla sudan oluşur.
+      Denizle birlikte sürüklenir ve yiyeceğini yakıcı dokunaçlarıyla yakalar.
+      Bazılarının yakması insanların canını acıtır, bu yüzden bir denizanasına asla dokunmayın, kumsalda ölü yatanına bile.
+  animal.lobster:
+    label: ıstakoz
+    summary: Kayalık deniz dibi · kabuklu
+    info: |
+      Istakozun sert bir kabuğu ve iki büyük kıskacı vardır: biri ezmek için ağır, öteki kesmek için daha incedir.
+      Canlı ıstakoz koyu mavi-yeşil ya da kahverengidir; ancak pişirilince kızarır.
+      Gündüzleri kayaların arasındaki deliklerde saklanır, geceleri yiyecek aramaya çıkar.
   animal.shrimp:
-    label: karide
-    summary: Denizde yaşayabilen küçük kabuklu canlılar olup dünya genelinde en çok tüketilen su ürünleri ikincilidir.
-    info: |-
-      Karideslerin on çift bacakları vardır ve deniz ya da tatlı sularda yaşayan küçük kabuklu hayvanlardır.
-      Yaklaşık bin türü bulunmaktadır;
-      hem filtreleyici hem de avcıdırlar,
-      denizin besin zincirinde önemli bir halkayı oluştururlar.
+    label: karides
+    summary: Denizler ve nehirler · kabuklu
+    info: |
+      Karides, uzun duyargaları ve on bacağı olan küçük bir kabuklu hayvandır.
+      Tehlikedeyken kuyruğunu çırpar ve geriye doğru fırlar.
+      Pek çok balık ve kuş karides yer, insanlar da.
+  animal.starfish:
+    label: deniz yıldızı
+    summary: Dünyanın deniz dipleri · derisidikenli
+    info: |
+      Deniz yıldızlarının çoğunun beş kolu vardır; biri koparsa yerine yenisi çıkar.
+      Her kolun altında, ilerlemesine ve tutunmasına yardım eden yüzlerce minik tüp ayak bulunur.
+      Her kolun ucunda aydınlığı karanlıktan ayırt edebilen basit bir göz vardır.
+  animal.sea_urchin:
+    label: deniz kestanesi
+    summary: Kayalık deniz dibi · derisidikenli
+    info: |
+      Deniz kestanesi, onu koruyan sivri dikenlerle kaplı yuvarlak bir hayvandır.
+      Minik tüp ayaklarıyla kayaların üstünde yavaşça ilerler ve gövdesinin altındaki beş dişiyle yosunları kazır.
+      Üstüne basmak çok acıtır, bu yüzden insanlar kayalık kumsallarda ayakkabı giyer.
+  animal.clownfish:
+    label: palyaço balığı
+    summary: Mercan resifleri · balık
+    info: |
+      Palyaço balığı bir deniz şakayığının yakıcı dokunaçları arasında yaşar; üstündeki sümüksü tabaka onu yanmaktan korur.
+      Deniz şakayığı palyaço balığını korur, palyaço balığı da deniz şakayığını temiz tutar.
+      "Kayıp Balık Nemo" filmindeki Nemo bir palyaço balığıdır.
+  animal.seal:
+    label: fok
+    summary: Soğuk kıyılar · memeli
+    info: |
+      Foklar denizde balık avlayan, kayalarda ve kumsallarda dinlenen memelilerdir.
+      Kalın bir yağ tabakası onları soğuk suda sıcak tutar.
+      Karada yüzgeçlerinin üstünde yürüyemezler, bu yüzden karınlarının üstünde kıvrılarak ilerlerler.
+  animal.walrus:
+    label: mors
+    summary: Kuzey Kutbu denizleri · memeli
+    info: |
+      Mors, iki uzun dişi ve kıl kıl bir bıyığı olan kocaman bir Kuzey Kutbu hayvanıdır.
+      Dişlerini sudan buzun üstüne çıkmak için kullanır.
+      Hassas bıyıklarıyla karanlık deniz dibinde midye arar.
+  animal.orca:
+    label: orka
+    summary: Bütün okyanuslar · memeli
+    info: |
+      Katil balina da denen orka, aslında yunusların en büyük türüdür.
+      Orkalar aile grupları hâlinde yaşar ve birlikte avlanır; balık, fok, hatta başka balinaları yakalarlar.
+      Her orkanın kendine özgü siyah beyaz bir deseni vardır, bu yüzden bilim insanları onları birbirinden ayırabilir.
+  animal.narwhal:
+    label: deniz gergedanı
+    summary: Kuzey Kutbu denizleri · memeli
+    info: |
+      Deniz gergedanı, Kuzey Kutbu'nun buzlu denizlerinde yaşayan bir balinadır.
+      Uzun, burgu gibi boynuzu aslında üst dudağından dışarı çıkan bir diştir ve yaklaşık 3 metre uzunlukta olabilir.
+      Genellikle yalnızca erkeklerin bu dişi vardır.
+  animal.manatee:
+    label: manati
+    summary: Sıcak kıyılar ve nehirler · memeli
+    info: |
+      Manati, deniz çayırı ve su bitkileri yiyen iri, yavaş ve uysal bir memelidir.
+      Kıyılar boyunca ve nehirlerde sıcak, sığ sularda yaşar.
+      Bir inek gibi bitki otladığı için insanlar ona deniz ineği der.
+  animal.sea_lion:
+    label: deniz aslanı
+    summary: Pasifik kıyıları · memeli
+    info: |
+      Deniz aslanı arka yüzgeçlerini öne çevirebilir, bu yüzden karada yürüyebilir, hatta koşabilir.
+      Gerçek foklarda olmayan küçük kulak kepçeleri vardır.
+      Deniz aslanları yüksek sesle havlayan gürültücü hayvanlardır.
+  animal.manta_ray:
+    label: manta vatozu
+    summary: Sıcak okyanuslar · balık
+    info: |
+      Manta vatozu, yüzgeçlerini kanat gibi çırparak suda süzülen dev bir balıktır.
+      Bir yüzgecinin ucundan öbürüne kadar yaklaşık 7 metre olabilir.
+      Sudan süzdüğü minik canlılar olan planktonla beslenir; iğnesi yoktur.
+  animal.swordfish:
+    label: kılıç balığı
+    summary: Açık okyanus · balık
+    info: |
+      Kılıç balığının kılıç biçiminde uzun, yassı bir burnu vardır.
+      Balıklara vurmak için kılıcını iki yana savurur, sonra onları yer.
+      Denizdeki en hızlı balıklardan biridir.
+  animal.tuna:
+    label: ton balığı
+    summary: Açık okyanus · balık
+    info: |
+      Ton balıkları, açık okyanusu sürüler hâlinde boydan boya geçen iri, hızlı balıklardır.
+      Mavi yüzgeçli ton balığının boyu 3 metreyi aşabilir.
+      Çoğu balığın aksine vücudunu çevresindeki sudan daha sıcak tutabilir.
+  animal.salmon:
+    label: somon
+    summary: Nehirler ve denizler · balık
+    info: |
+      Somonlar nehirlerde yumurtadan çıkar, büyümek için denize yüzer, sonra yumurtlamak için geri döner.
+      Nehrin yukarısına dönerken şelalelerin üstünden atlarlar.
+      Doğdukları nehrin yolunu kokularıyla bulurlar.
+  animal.eel:
+    label: müren
+    summary: Mercan resifleri · balık
+    info: |
+      Müren, yılan biçiminde, pulsuz, uzun bir balıktır.
+      Resifteki deliklere saklanır ve yalnızca başını dışarı uzatır.
+      Ağzını sürekli açıp kapatır ama bu yalnızca nefes alma şeklidir.
   animal.squid:
     label: kalamar
-    summary: Su içinden jet ile ileri giden desen armalı bir yengeç türü.
-    info: Kalamarlar ten-armlı deniz hayvanlarıdır ve avlamak için iki özel uzuv kullanırlar. Su içinde jet hareket ederler ve renk değiştirebilirler çünkü pigment hücreleri vardır. Dünyanın en büyük omurgasız canlısı olan dev kalamarların boyu on üç metre kadar olabilir.
-  animal.starfish:
-    label: Yıldızkol
-    summary: Kol kaybının yerini tekrar doldurabilme yetisine sahip olan beş kolu bulunan okyanus canlısıdır.
-    info: |-
-      Yıldızılar tipik olarak beş kollu denizli derisi tabakalıdır.
-      Kaybedilen kolun tamamını yeniden oluşturabilir ya da kesilmiş bir kole yeni beden yaratabilirler.
-      Papatyalar gibi yumuşacıkları açarak beslenir ve bu işlemde yapışkan bacakları kullanırlar.
-      Ters suyu bölgelerden başlayıp enine kadar uzanan bin sekiz yüzten fazla çeşidi vardır.
+    summary: Açık okyanus · yumuşakça
+    info: |
+      Kalamarın sekiz kolu ve yiyecek yakalamak için iki daha uzun dokunacı vardır.
+      Vücudundan su fışkırtarak, bir jet gibi hızla yüzer.
+      Tehlikedeyken bir mürekkep bulutu püskürtür ve kaçar.
+  animal.nautilus:
+    label: nautilus
+    summary: Derin tropik denizler · yumuşakça
+    info: |
+      Nautilus, içi birçok odaya bölünmüş, sarmal bir kabuğun içinde yaşar.
+      Odalardaki gaz ve su miktarını değiştirerek, bir denizaltı gibi yükselir ya da batar.
+      Ona benzeyen hayvanlar dinozorlardan çok önce de denizde yaşıyordu.
+  animal.clam:
+    label: dev istiridye
+    summary: Mercan resifleri · yumuşakça
+    info: |
+      Dev istiridye dünyanın en büyük çift kabuklusudur ve genişliği 1 metreyi aşabilir.
+      Mercan resiflerinde yaşar ve bir kez yerleştikten sonra hiç yer değiştirmez.
+      Renkli, yumuşak gövdesinde yaşayan minik algler güneş ışığından onun için besin üretir.
+  animal.oyster:
+    label: istiridye
+    summary: Kıyı suları · yumuşakça
+    info: |
+      İstiridye, sıkıca kapatabildiği iki pürüzlü kabuğun arasında yaşar.
+      Deniz suyunu vücudundan pompalayıp içindeki minik yiyecek parçalarını süzerek beslenir.
+      İçine küçük bir şey sıkışınca istiridye onu yavaş yavaş katmanlarla kaplayıp inci yapabilir.
+  animal.mussel:
+    label: midye
+    summary: Kayalık kıyılar · yumuşakça
+    info: |
+      Midyelerin koyu mavimsi siyah kabukları vardır ve kayaların üstünde büyük gruplar hâlinde yaşarlar.
+      Sağlam ipliklerle tutundukları için dalgalar onları sürükleyip götüremez.
+      Deniz suyunu süzerek beslenirler, bu da suyun temiz kalmasına yardım eder.
+  animal.sea_anemone:
+    label: deniz şakayığı
+    summary: Kayalık kıyılar ve resifler · knidli
+    info: |
+      Deniz şakayığı bir çiçeğe benzer ama bir hayvandır.
+      Bir kayaya yapışır ve küçük hayvanları yakıcı dokunaçlarıyla yakalar.
+      Palyaço balıkları onun dokunaçları arasında güvenle yaşar.
   animal.stingray:
-    label: Ray
-    summary: Yumuşak tabanda dinlenen, yılan benzeri kırbacın üzerindeki zehirli dişe sahip düz sucul memeli
-    info: |-
-      Rays balina körelinin yakınıdır ve denizin dibine uyum sağlayacak şekilde düz bir levhalı bedene sahiptir.
-      Bazı türlerin kuyruklarında savunma amaçlı zehirli dikenleri vardır.
-      Göğüs yüzeri hareket ettirmesiyle kanatlama gibi ilerleme yapar.
-      Elektrojenik olan bazı türler avlarını elektrik çarpması ile etkisiz hale getirebilir.
-  animal.swordfish:
-    label: makre
-    summary: Uzun bıçak gibi görünüşlü, hızlı hareket edebilen derin denizde yaşayan yırtıcı balık.
-    info: Makre vejetli büyük bir deniz balığıdır ve sıcak su bölgelerinde yaşarlar. Uzun düz bıçağa benzeyen burunu ile avlarını etkisiz hale getirip yakalarlar ama delmemektedirler. Bu türden olan makrelar saatte yüz kilometreden fazla hız yapabilmekteyken hem sporcu hem de yemeği olarak değerlidir.
-  animal.tuna:
-    label: Tuna
-    summary: Gıda sanayii için çok sayıda yakalanılan hızlı pelagoğik balık.
-    info: Bluefin tunyası en büyük tuna türüdür ve boyca üç metreyi aşar, kiloya ise yedi yüz kilogramı geçer. Endotermlidir ya da sıcakkanlıdır ve çevresel su sıcaklığını geçen bir bedensel ısıyı korur. Okyanustaki en hızlı balıklardan biridir; saatte yetmiş kilometreden fazla hız ulaşabilir. Aşırı avlama nedeniyle ciddiyetinde etkilenebilme riskindedir; Japonya'daki pazarlardan bazı örnekler bin dolara satılmıştır.
-  animal.walrus:
-    label: polar ayısı
-    summary: Uzun bacakları olan bir kutupsal su mameli.
-    info: Polar ayılar büyük kutupsal deniz memelileridir ve dişleri boyunca metrelerce uzanan devasa sülün tükeleri ile tanınır.
-  animal.whale:
-    label: mavi balina
-    summary: Yeryüzündeki en büyük hayvan – havayla nefes alan deniz memeli.
-    info: Mavi balina, dünyada yaşamış en büyük hayvandır; uzunluğu 30 metre ve kilosu 150 tondan fazladır. Yalnızca 'krill' adı verilen küçük kabuklu canlılarla beslenir ve bu canlıları kemik levhaları üzerinden süzer. Tüm hayvanlardan en yüksek sesleri üretir.
+    label: vatoz
+    summary: Kumlu deniz dibi · balık
+    info: |
+      Vatozun yassı bir gövdesi vardır ve kumlu deniz dibinde, çoğu zaman yarı gömülü yatar.
+      Kuyruğunda yalnızca kendini korumak için kullandığı sivri bir diken bulunur.
+      Gözleri gövdesinin üstünde, ağzı ise altındadır.
+  animal.hammerhead_shark:
+    label: çekiç başlı köpek balığı
+    summary: Sıcak kıyı denizleri · balık
+    info: |
+      Çekiç başlı köpek balığının çekiç biçiminde geniş, yassı bir başı ve başının iki ucunda birer gözü vardır.
+      Başı etrafına bakmasına ve kuma saklanmış avı sezmesine yardım eder.
+      Büyük çekiç başlı köpek balığı en çok vatoz yemeyi sever.
+  animal.beluga_whale:
+    label: beluga
+    summary: Kuzey Kutbu denizleri · memeli
+    info: |
+      Beluga, Kuzey Kutbu'nun soğuk denizlerinde yaşayan küçük, beyaz bir balinadır.
+      O kadar çok ıslık ve tıkırtı çıkarır ki denizciler ona deniz kanaryası demiştir.
+      Çoğu balinanın aksine başını çevirebilir ve yuvarlak alnının biçimini değiştirebilir.
+  animal.puffer_fish:
+    label: balon balığı
+    summary: Sıcak denizler · balık
+    info: |
+      Balon balığı korktuğunda hızla su yutar ve büyük, dikenli bir top gibi şişer.
+      Böylece çoğu avcının yutamayacağı kadar büyük ve dikenli olur.
+      Balon balıklarının çoğu yendiğinde de çok zehirlidir.
+  animal.anglerfish:
+    label: fener balığı
+    summary: Derin okyanus · balık
+    info: |
+      Fener balığı okyanusun karanlık derinliklerinde yaşar.
+      Başındaki ışıklı yem bir olta gibi çalışır ve küçük balıkları kocaman ağzına çeker.
+      Uzun, sivri dişleri geriye doğru bakar, bu yüzden avı kaçamaz.
+  animal.sea_cucumber:
+    label: deniz hıyarı
+    summary: Dünyanın deniz dipleri · derisidikenli
+    info: |
+      Deniz hıyarı, deniz dibinde yavaşça sürünen, sosis biçiminde yumuşak bir hayvandır.
+      Kum ve çamur yutar, içindeki yiyecek parçalarını sindirir; bu da deniz dibinin temiz kalmasına yardım eder.
+      Deniz yıldızlarının ve deniz kestanelerinin akrabasıdır.
+  animal.sea_slug:
+    label: deniz sümüklüböceği
+    summary: Deniz dibi ve resifler · yumuşakça
+    info: |
+      Deniz sümüklüböceği, kabuğu olmayan bir deniz salyangozudur.
+      Parlak renkleri başka hayvanlara tadının kötü olduğunu ya da zehirli olduğunu haber verir.
+      Birçoğunun sırtında nefes almasına yardım eden yumuşak, tüy gibi püsküller vardır.
+  animal.barnacle:
+    label: deniz palamudu
+    summary: Kayalık kıyılar · kabuklu
+    info: |
+      Deniz palamudu, yengeç gibi kabuklu bir hayvandır; başıyla bir kayaya, bir gemiye, hatta bir balinaya yapışır ve ömrü boyunca orada kalır.
+      Sert, beyaz plakalardan oluşan küçük bir evin içinde yaşar.
+      Deniz yükselince plakalarını açar ve tüy gibi bacaklarıyla yiyecekleri ağzına süpürür.
+  animal.sea_otter:
+    label: deniz samuru
+    summary: Kuzey Pasifik kıyıları · memeli
+    info: |
+      Deniz samuru sırtüstü yüzer ve karnını masa gibi kullanır.
+      Kabuklu deniz hayvanlarını bir taşla vurarak kırar.
+      Bütün hayvanlar arasında en gür kürk ondadır; bu kürk onu soğuk denizde sıcak tutar.
+  animal.dugong:
+    label: dugong
+    summary: Hint ve Pasifik okyanusları · memeli
+    info: |
+      Dugong, manatinin akrabası olan uysal bir deniz memelisidir.
+      Deniz dibindeki deniz çayırlarında otladığı için ona da deniz ineği denir.
+      Kuyruğu balina kuyruğu biçimindedir; manatinin kuyruğu ise kürek gibi yuvarlaktır.
+  animal.piranha:
+    label: pirana
+    summary: Güney Amerika nehirleri · balık
+    info: |
+      Kırmızı karınlı pirana Güney Amerika'nın nehirlerinde yaşar.
+      Çok keskin, üçgen dişleri makas gibi birbirine geçer.
+      Piranalar sürü hâlinde yüzer; balık, böcek, tohum ve ölü hayvan yerler ve insanlar için hikâyelerde anlatıldığından çok daha az tehlikelidirler.
+  animal.catfish:
+    label: yayın balığı
+    summary: Avrupa'nın nehirleri ve gölleri · balık
+    info: |
+      Yayın balığı Avrupa'nın en büyük tatlı su balığıdır ve boyu 2 metreyi aşabilir.
+      Ağzının çevresindeki uzun bıyıklar, karanlık ve bulanık suda yiyecek bulmasına yardım eder.
+      Gündüzleri saklanır, çoğunlukla geceleri avlanır.
+  animal.carp_river:
+    label: sazan
+    summary: Nehirler ve göletler · balık
+    info: |
+      Sazan, yavaş akan nehirlerde, göllerde ve göletlerde yaşayan bir tatlı su balığıdır.
+      Ağzının yanındaki iki çift kısa bıyıkla çamurlu dipte yiyecek arar.
+      İnsanlar yüzlerce yıldır göletlerde sazan yetiştirir; bazı ülkelerde Noel'de sazan yenir.
+  animal.frogfish:
+    label: kurbağa balığı
+    summary: Tropik resifler · balık
+    info: |
+      Kurbağa balığı, bir süngere ya da kayaya benzeyen yumru yumru bir balıktır.
+      Yüzmek yerine çoğu zaman yüzgeçlerinin üstünde resifte yürür.
+      Kıpırdamadan bekler ve yanından geçen balıkları göz açıp kapayıncaya kadar yutar.
+  animal.lionfish:
+    label: aslan balığı
+    summary: Mercan resifleri · balık
+    info: |
+      Aslan balığının, aslan yelesi gibi açılan uzun, çizgili dikenleri vardır.
+      Dikenleri zehirlidir, bu yüzden öteki balıklar ona dokunmaz.
+      Küçük balıkları geniş yüzgeçleriyle bir köşeye sıkıştırarak avlar.
+  animal.clown_triggerfish:
+    label: palyaço tetik balığı
+    summary: Mercan resifleri · balık
+    info: |
+      Palyaço tetik balığı siyahtır; karnında büyük beyaz benekler, ağzının çevresinde sarı renk vardır.
+      Sırtındaki dikeni bir tetik gibi dik konumda kilitleyip kendini bir çatlağa sıkıştırabilir; böylece hiçbir şey onu oradan çekip çıkaramaz.
+      Güçlü dişleriyle yengeçleri ve deniz kestanelerini çatır çatır kırar.
+  animal.blue_tang:
+    label: mavi cerrah balığı
+    summary: Mercan resifleri · balık
+    info: |
+      Mavi cerrah balığı, siyah desenli ve sarı kuyruklu, parlak mavi bir balıktır.
+      Kuyruğunun yanında kendini korumak için kullandığı bıçak gibi keskin bir diken vardır.
+      "Kayıp Balık Nemo" filmindeki Dory bir mavi cerrah balığıdır.
+  animal.horseshoe_crab:
+    label: at nalı yengeci
+    summary: Kumlu kıyılar · eklembacaklı
+    info: |
+      At nalı yengeci aslında yengeç değildir: örümceklere ve akreplere daha yakın akrabadır.
+      Dinozorlardan çok önceden beri denizde neredeyse hiç değişmeden yaşamaktadır.
+      Kanı açık mavidir.
+  animal.giant_squid:
+    label: dev kalamar
+    summary: Derin okyanus · yumuşakça
+    info: |
+      Dev kalamar okyanusun karanlık derinliklerinde yaşar; dokunaçlarıyla birlikte yaklaşık 12 metre uzunlukta olabilir.
+      Gözleri yemek tabağı kadar büyüktür; bu da karanlıkta görmesine yardım eder.
+      En büyük düşmanı kaşalottur.
+  animal.flying_fish:
+    label: uçan balık
+    summary: Sıcak okyanuslar · balık
+    info: |
+      Uçan balık çok hızlı yüzer, sudan fırlar ve büyük yüzgeçlerini kanat gibi açar.
+      Aç balıklardan kaçmak için dalgaların üstünde 50 metreden fazla süzülebilir.
+      Yüzgeçlerini bir kuş gibi çırpamaz; yalnızca süzülür.

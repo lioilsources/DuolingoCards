@@ -1,204 +1,354 @@
 lang: nb
 pivot: false
-title: ""
+title: Følelser
 cards:
-  emotion.amazed:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.amused:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.angry:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.annoyed:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.anxious:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.bored:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.calm:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.cheerful:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.confident:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.confused:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.content:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.curious:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.delighted:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.determined:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.disappointed:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.disgusted:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.embarrassed:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.excited:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.frustrated:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.grateful:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.guilty:
-    label: ""
-    summary: ""
-    info: ""
   emotion.happy:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.hopeful:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.hopeless:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.inspired:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.irritated:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.jealous:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.joyful:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.lonely:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.loving:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.melancholy:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.miserable:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.nervous:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.nostalgic:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.optimistic:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.overwhelmed:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.peaceful:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.pessimistic:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.playful:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.proud:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.relieved:
-    label: ""
-    summary: ""
-    info: ""
+    label: glad
+    summary: Har det godt og smiler
+    info: |
+      Du blir glad når noe fint skjer, for eksempel når du leker med en venn eller får en klem.
+      Når du er glad, smiler du, øynene stråler, og kanskje har du lyst til å hoppe rundt.
+      Glede smitter: Når du smiler til noen, smiler de ofte tilbake.
   emotion.sad:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.scared:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.serious:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.shocked:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.shy:
-    label: ""
-    summary: ""
-    info: ""
+    label: lei seg
+    summary: Er trist og nær ved å gråte
+    info: |
+      Du kan bli lei deg når du mister noe, når en venn flytter, eller når du savner noen.
+      Når du er lei deg, går munnvikene ned, og noen ganger gråter du.
+      Det hjelper å fortelle noen hvordan du har det, eller å få en kos.
+  emotion.angry:
+    label: sint
+    summary: Er sur og varm inni seg
+    info: |
+      Du kan bli sint når noe er urettferdig, eller når noen ødelegger tingene dine.
+      Ansiktet kan bli rødt og varmt, du rynker pannen og knytter nevene.
+      Hvis du puster sakte og dypt noen ganger, roer du deg ned før du sier noe.
   emotion.surprised:
-    label: ""
-    summary: ""
-    info: ""
+    label: overrasket
+    summary: Skvetter av noe uventet
+    info: |
+      Du blir overrasket når det skjer noe du ikke hadde ventet, for eksempel et overraskelsesselskap.
+      Øynene blir store, øyenbrynene går opp, og munnen lager en «O».
+      En overraskelse kan være fin eller ikke så fin.
+  emotion.scared:
+    label: redd
+    summary: Er redd og vil gjemme seg
+    info: |
+      Du kan bli redd i mørket, når det tordner, eller når en stor hund bjeffer.
+      Hjertet slår fort, og kanskje vil du løpe vekk, gjemme deg eller holde noen i hånden.
+      Frykt hjelper deg å holde deg trygg, og den blir mindre når du forteller en voksen om den.
   emotion.tired:
-    label: ""
-    summary: ""
-    info: ""
-  emotion.upset:
-    label: ""
-    summary: ""
-    info: ""
+    label: trøtt
+    summary: Er søvnig og treg
+    info: |
+      Du blir trøtt etter en lang dag, etter mye løping, eller når du legger deg sent.
+      Øynene kjennes tunge, du gjesper, og kroppen vil hvile.
+      En god natts søvn gir deg ny energi til neste dag.
+  emotion.excited:
+    label: spent
+    summary: Full av glad energi
+    info: |
+      Du blir spent når noe fantastisk snart skal skje, for eksempel en bursdag eller en tur.
+      Kanskje hopper du opp og ned, snakker fort og har vanskelig for å sitte stille.
+      Noen ganger er følelsen så sterk at det er vanskelig å sovne kvelden før.
+  emotion.calm:
+    label: rolig
+    summary: Er stille og avslappet
+    info: |
+      Du er rolig når ingenting bekymrer deg, for eksempel når du leser en bok eller ligger i gresset.
+      Kroppen er avslappet, og du puster sakte og lett.
+      Sakte, dype pust kan hjelpe deg å bli rolig igjen når du er opprørt.
+  emotion.bored:
+    label: kjeder seg
+    summary: Synes det ikke er noe å gjøre
+    info: |
+      Du kjeder deg når ingenting virker spennende, for eksempel når du må vente lenge, eller en regnfull ettermiddag.
+      Kanskje gjesper du, henger i stolen og ser deg rundt etter noe å gjøre.
+      Når du kjeder deg, er det et fint tidspunkt å finne på en ny lek.
+  emotion.confused:
+    label: forvirret
+    summary: Skjønner ikke hva som skjer
+    info: |
+      Du blir forvirret når du ikke forstår noe, for eksempel et vanskelig puslespill eller nye regler.
+      Kanskje legger du hodet på skrå, rynker pannen eller klør deg i hodet.
+      Den beste måten å slutte å være forvirret på er å stille et spørsmål.
+  emotion.disgusted:
+    label: frastøtt
+    summary: Synes noe er «æsj!»
+    info: |
+      Du blir frastøtt når noe ser, lukter eller smaker skikkelig ekkelt, for eksempel råtten mat.
+      Du rynker på nesen, rekker ut tunga og snur deg bort.
+      Avsky beskytter deg mot å spise ting som kan gjøre deg syk.
+  emotion.embarrassed:
+    label: flau
+    summary: Føler seg dum foran andre
+    info: |
+      Du kan bli flau når du snubler foran andre eller kommer til å si noe feil.
+      Ansiktet blir rødt, og kanskje vil du gjemme det i hendene.
+      Alle har det sånn av og til, og det går fort over.
+  emotion.proud:
+    label: stolt
+    summary: Fornøyd med det man har gjort
+    info: |
+      Du blir stolt når du har gjort noe bra, for eksempel lært å sykle.
+      Du står rak i ryggen, smiler og vil vise det til alle.
+      Du kan også være stolt av noen andre, for eksempel en bror eller en venn.
+  emotion.jealous:
+    label: sjalu
+    summary: Vil ha det noen andre har
+    info: |
+      Du kan bli sjalu når noen andre får noe du gjerne skulle hatt, som en ny leke eller mer oppmerksomhet.
+      Kanskje rynker du pannen, krysser armene og ser på dem med et sideblikk.
+      Det hjelper å snakke om følelsen, og å glede seg på den andres vegne.
+  emotion.lonely:
+    label: ensom
+    summary: Lei seg fordi man er alene
+    info: |
+      Du kan føle deg ensom når du ikke har noen å leke med, eller når du er langt hjemmefra.
+      Kanskje sitter du for deg selv og er litt lei deg.
+      Det hjelper å spørre noen om de vil leke, eller å ringe en venn, en bestemor eller en bestefar.
+  emotion.grateful:
+    label: takknemlig
+    summary: Har lyst til å si takk
+    info: |
+      Du blir takknemlig når noen hjelper deg eller gir deg noe.
+      Du smiler og sier «takk», og det blir varmt inni deg.
+      Når du tenker på de fine tingene i dagen din, føler du deg takknemlig.
+  emotion.hopeful:
+    label: håpefull
+    summary: Tror at noe fint skal skje
+    info: |
+      Du er håpefull når du tror at noe fint kan skje, for eksempel sol på en utflukt.
+      Kanskje smiler du litt og gleder deg.
+      Håp hjelper deg å fortsette å prøve når ting er vanskelige.
   emotion.worried:
-    label: ""
-    summary: ""
-    info: ""
+    label: bekymret
+    summary: Tenker at noe ille kan skje
+    info: |
+      Du kan bli bekymret før en prøve, når noen er syke, eller når du har mistet noe.
+      Pannen rynker seg, kanskje biter du deg i leppa, og tanken kommer tilbake igjen og igjen.
+      Når du forteller en voksen om bekymringen, kjennes den ofte mindre.
+  emotion.frustrated:
+    label: frustrert
+    summary: Står fast når noe ikke virker
+    info: |
+      Du blir frustrert når du prøver hardt og noe fortsatt ikke virker, for eksempel en glidelås som henger seg opp, eller et puslespill.
+      Kanskje biter du tennene sammen, knytter nevene og har lyst til å gi opp.
+      Ofte hjelper det å ta en liten pause og så prøve igjen.
+  emotion.relieved:
+    label: lettet
+    summary: Har det bedre når en bekymring er over
+    info: |
+      Du blir lettet når noe du var bekymret for, ender godt, for eksempel når du finner en leke du hadde mistet.
+      Du puster ut dypt, og kroppen slapper av.
+      Mange sier «puh!» når de blir lettet.
+  emotion.amused:
+    label: moret
+    summary: Synes noe er morsomt
+    info: |
+      Du blir moret når noe er morsomt, for eksempel en vits eller en tullete grimase.
+      Du smiler, fniser eller ler høyt.
+      Å le sammen med andre er en av de beste følelsene som finnes.
+  emotion.nostalgic:
+    label: nostalgisk
+    summary: Tenker varmt tilbake på det som var
+    info: |
+      Du blir nostalgisk når du husker fine stunder fra før, for eksempel når du ser på gamle bilder.
+      Det er en glad følelse med litt tristhet i, fordi den tiden er over.
+      Gamle leker, sanger og lukter kan vekke slike minner.
+  emotion.curious:
+    label: nysgjerrig
+    summary: Vil finne ut mer
+    info: |
+      Du blir nysgjerrig når du vil vite hvordan noe virker, eller hva som er inni en eske.
+      Du lener deg nærmere, ser nøye etter og stiller masse spørsmål.
+      Det er nysgjerrighet som gjør at forskere og oppdagelsesreisende gjør nye oppdagelser.
+  emotion.confident:
+    label: selvsikker
+    summary: Er sikker på at man klarer det
+    info: |
+      Du er selvsikker når du tror at du klarer noe, for eksempel å svømme eller å snakke foran klassen.
+      Du står rak i ryggen, ser folk i øynene og snakker tydelig.
+      Jo mer du øver på noe, jo mer selvsikker blir du.
+  emotion.anxious:
+    label: engstelig
+    summary: Er veldig urolig og anspent
+    info: |
+      Du kan bli engstelig når du ikke vet hva som skal skje, for eksempel første dag på en ny skole.
+      Hjertet slår fort, hendene kan bli svette, og du har vanskelig for å sitte stille.
+      Rolig pust og en prat med noen du stoler på, hjelper mye.
+  emotion.cheerful:
+    label: blid
+    summary: Er i godt humør
+    info: |
+      Noen som er blid, er i godt humør og smiler mye.
+      Solfylte dager, musikk og gode venner kan gjøre deg blid.
+      En blid person gjør ofte alle rundt seg i bedre humør også.
+  emotion.melancholy:
+    label: melankolsk
+    summary: Stille trist og ettertenksom
+    info: |
+      Å være melankolsk er en stille, mild tristhet, litt som en grå og regnfull dag.
+      Kanskje sitter du ved et vindu, tenker på ting og har ikke lyst til å leke.
+      Det går som regel over, særlig når du gjør noe du liker.
+  emotion.disappointed:
+    label: skuffet
+    summary: Lei seg når noe går dårlig
+    info: |
+      Du blir skuffet når noe du har gledet deg til, ikke blir noe av, for eksempel en tur som blir avlyst.
+      Skuldrene synker, og du ser ned.
+      Det hjelper å snakke om det og å planlegge noe annet hyggelig.
+  emotion.content:
+    label: fornøyd
+    summary: Stille glad for det man har
+    info: |
+      Du er fornøyd når du er glad for det du har, og ikke trenger noe mer.
+      Du kan kjenne det etter et godt måltid, eller når du koser deg med en bok.
+      Det er en rolig og mild slags glede.
+  emotion.nervous:
+    label: nervøs
+    summary: Er urolig før noe stort
+    info: |
+      Du kan bli nervøs før noe viktig, for eksempel en skoleforestilling eller et løp.
+      Kanskje har du sommerfugler i magen og fikler med hendene eller tripper med føttene.
+      De fleste blir nervøse før store øyeblikk, og det går ofte over så snart man begynner.
+  emotion.loving:
+    label: forelsket
+    summary: Er glad i noen helt spesiell
+    info: |
+      Å være forelsket betyr å være veldig, veldig glad i en helt spesiell person.
+      I tegnefilmer har forelskede figurer hjerter i øynene og rosa kinn.
+      Vi er også glad i familien, vennene og kjæledyrene våre.
+  emotion.shocked:
+    label: sjokkert
+    summary: Får en stor og plutselig overraskelse
+    info: |
+      Du blir sjokkert når noe stort og uventet skjer, for eksempel et høyt brak.
+      Haka faller ned, øynene blir store, og kanskje stivner du et øyeblikk.
+      Sjokk er sterkere enn overraskelse, og det er ofte ikke en god følelse.
+  emotion.determined:
+    label: målbevisst
+    summary: Vil nå målet sitt, uansett hva
+    info: |
+      Du er målbevisst når du virkelig vil gjøre noe og ikke gir deg.
+      Ansiktet ser alvorlig ut, du konsentrerer deg og fortsetter å prøve.
+      Når du er målbevisst, kan du lære vanskelige ting, som å knyte skolisser eller å svømme.
+  emotion.shy:
+    label: sjenert
+    summary: Usikker sammen med nye folk
+    info: |
+      Du kan bli sjenert når du møter nye folk eller må snakke foran andre.
+      Kanskje ser du ned, blir litt rød eller gjemmer deg bak en voksen.
+      Sjenansen blir ofte mindre når du blir kjent med folk.
+  emotion.guilty:
+    label: dårlig samvittighet
+    summary: Har det vondt fordi man har gjort noe galt
+    info: |
+      Du får dårlig samvittighet når du vet at du har gjort noe galt, for eksempel knust noe og gjemt det.
+      Kanskje ser du ned og har ikke lyst til å se på noen.
+      Når du sier unnskyld og gjør det godt igjen, forsvinner følelsen.
+  emotion.overwhelmed:
+    label: overveldet
+    summary: Synes at alt blir for mye
+    info: |
+      Du blir overveldet når det skjer for mye på en gang, for eksempel mye bråk, mange oppgaver eller mye nytt.
+      Kanskje vil du holde deg for hodet, holde for ørene eller gråte.
+      Det hjelper å finne et stille sted og gjøre én ting om gangen.
+  emotion.peaceful:
+    label: fredfull
+    summary: Stille og rolig inni seg
+    info: |
+      Du føler deg fredfull når alt rundt deg og inni deg er stille.
+      Kanskje lukker du øynene, lytter til fuglene eller ser på skyene.
+      Å være ute i naturen er en fin måte å finne fred på.
+  emotion.playful:
+    label: leken
+    summary: Har lyst til å tulle og leke
+    info: |
+      Du er leken når du har lyst til å ha det gøy, tulle og leke.
+      Kanskje gliser du, blunker eller kiler noen.
+      Valper og kattunger er også veldig lekne.
+  emotion.serious:
+    label: alvorlig
+    summary: Tuller ikke og tenker grundig
+    info: |
+      Du ser alvorlig ut når du tenker hardt, eller når noe viktig skjer.
+      Du smiler ikke og tuller ikke, og ansiktet er helt stille.
+      Voksne ser ofte alvorlige ut når de forklarer noe viktig.
+  emotion.upset:
+    label: opprørt
+    summary: Ulykkelig og rystet
+    info: |
+      Du blir opprørt når noe ille eller urettferdig har skjedd, for eksempel en krangel med en venn.
+      Du kan være lei deg og sint på samme tid og ha lyst til å gråte.
+      En klem og en prat med noen snille hjelper deg å få det bedre.
+  emotion.amazed:
+    label: forbløffet
+    summary: Full av undring
+    info: |
+      Du blir forbløffet når du ser noe fantastisk, for eksempel fyrverkeri, en regnbue eller et magitriks.
+      Øynene blir store, munnen åpner seg, og kanskje sier du «wow!».
+      Å være forbløffet er en glad slags overraskelse.
+  emotion.annoyed:
+    label: irritert
+    summary: Er litt sur
+    info: |
+      Du blir irritert når en liten ting plager deg, for eksempel når noen sparker i stolen din igjen og igjen.
+      Kanskje himler du med øynene, krysser armene og sukker.
+      Ofte løser det seg hvis du rolig sier hva som plager deg.
+  emotion.delighted:
+    label: henrykt
+    summary: Er veldig, veldig glad
+    info: |
+      Du blir henrykt når noe gjør deg skikkelig glad, for eksempel en nydelig gave.
+      Kanskje hopper du av glede, klapper i hendene og smiler fra øre til øre.
+      Henrykt er enda gladere enn fornøyd.
+  emotion.hopeless:
+    label: håpløs
+    summary: Tror ikke at noe kan bli bedre
+    info: |
+      Du kan føle deg håpløs når du tror at ingenting du gjør, hjelper.
+      Kanskje synker du sammen, legger hodet i hendene og vil gi opp.
+      Det er viktig å fortelle noen hvordan du har det, for med hjelp kan ting bli bedre.
+  emotion.inspired:
+    label: inspirert
+    summary: Full av nye ideer
+    info: |
+      Du blir inspirert når du plutselig får en god idé og vil begynne med en gang.
+      I tegnefilmer dukker det opp en lyspære over hodet på den som får en idé.
+      Bøker, musikk, naturen og andre mennesker kan inspirere deg.
+  emotion.irritated:
+    label: gretten
+    summary: Er sur og lettirritert
+    info: |
+      Du blir gretten når noe plager deg hele tiden, for eksempel en summende flue eller en genser som klør.
+      Kanskje biter du tennene sammen og freser lettere til folk.
+      Når du er trøtt eller sulten, blir du fortere gretten.
+  emotion.joyful:
+    label: lykkelig
+    summary: Full av stor glede
+    info: |
+      Du er lykkelig når du er veldig, veldig glad, for eksempel på en fest eller i ferien.
+      Kanskje ler du, danser og har lyst til å klemme alle.
+      Lykke er enda sterkere enn glede.
+  emotion.miserable:
+    label: ulykkelig
+    summary: Er veldig lei seg
+    info: |
+      Du er ulykkelig når du er veldig lei deg, for eksempel når du er syk, eller når alt går galt.
+      Det kan føles som om en grå regnsky henger over hodet ditt.
+      Omsorg og snille ord fra andre hjelper, og følelsen går over.
+  emotion.optimistic:
+    label: optimistisk
+    summary: Tror at det går bra
+    info: |
+      En optimistisk person tror at ting ender godt.
+      Selv når noe går galt, ser de etter lyspunktene og gir tommel opp.
+      Å være optimistisk gjør det lettere å prøve nye ting.
+  emotion.pessimistic:
+    label: pessimistisk
+    summary: Tror at det går dårlig
+    info: |
+      En pessimistisk person tror at ting kommer til å gå dårlig.
+      Kanskje sier de «det kommer aldri til å virke» før de i det hele tatt har prøvd.
+      Å huske på ganger da ting gikk bra, kan hjelpe deg å få mer håp.

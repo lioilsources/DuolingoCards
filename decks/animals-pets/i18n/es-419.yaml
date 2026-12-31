@@ -1,213 +1,354 @@
 lang: es-419
 pivot: false
-title: Animales domésticos
+title: Mascotas
 cards:
-  pet.angelfish:
-    label: Escalope
-    summary: Bonito pez tropical con cuerpo redondo y amplias alas laterales.
-    info: '{"hint":"pez de acuario tropical en forma de disco alto (Symphysodon spp)","info":"El pez escala es una de las especies más populares para el acuarismo debido a su elegante cuerpo triangular y sus largas aletas que fluyen al nadar.\nProviene del Amazonas y requiere agua cálida entre los 24°C y 28°C.\nEs carnívoro y puede comer pequeños peces.\nEn Japón fue introducido por primera vez como un tipo exótico en la década de 1950","label":"escama","summary":"Pequeño pez tropical con cuerpo plano y anchos bordes."}'
-  pet.axolotl:
-    label: axolotl
-    summary: Anfibio acuático nativo de México con branquias permanentes.
-    info: El axólotl es un anfibio acuático originario de México que conserva su forma larvaria durante toda la vida (un fenómeno llamado neotonía). Tiene branquias externas prominentes y una expresión característica parecida a estar sonriendo.
-  pet.ball_python:
-    label: cobra royal
-    summary: Serpiente tranquila que se enrolla formando un bollo cuando siente miedo; ideal para principiantes.
-    info: La cobra real proviene de África occidental y central donde habita en sabanas y bosques. Cuando está amenazada forma una bola compacta con su cuerpo enrollado (por eso también serpiente pelota). Alcanza entre 120 y 150 centímetros de longitud y vive más allá de los treinta años.
-  pet.bearded_dragon:
-    label: dragones barbudos
-    summary: Una lagartija originaria de Australia popular como mascota por sus necesidades térmicas moderadas.
-    info: El dragón barbudo es uno de los reptiles más comunes en cautividad debido a su naturaleza tranquila y fácil manejo para el cuidador humano.
-  pet.betta_fish:
-    label: betta
-    summary: Pez ladrón colorido con aletas largas de Sureste Asiatico.
-    info: "{\"hint\":\"pez ladrón colorido con aletas largas de sureste asiático\",\"info\":\"El betta es una especie que vive en los arrozales poco profundos del Tailandia y respira aire mediante un órgano especial llamado laberinto.\nLos machos son muy territoriales entre sí;\nde ahí su nombre común \"siamese fighting fish\" \ny por cría se han desarrollado formas espectaculares con grandes aletas fluyentes.\nPueden vivir hasta cinco años aproximadamente."
-  pet.blue_tongue_skink:
-    label: escínquido
-    summary: Reptil autraliano cuya llamativa lengua azul sirve principalmente como estrategia defensiva.
-    info: El escinco de lengua azul es un gran reptil australiano con una característica lengua completamente azul que muestra como advertencia para los depredadores ya que el color actúa disuasorio y lo hace pasar por más peligroso o venenoso del que en realidad no es.
-  pet.budgerigar:
-    label: agaporni
-    summary: Pajaro en jaula mas comun y pequeno loro Australiano.
-    info: El agapornis ondulado es el pájaro de compañía más extendido del mundo después del canario.
-  pet.canary:
-    label: Canario
-    summary: Pájaro pequeño canto desarrollado especialmente gracias a la vocalización única combinando una apariencia naranja intensa.
-    info: '{"hint":"pequeño pájaro cantor criado por su voz y color amarillo brillante (Serinus canaria)","info":"El canario proviene de las islas Canarias e fue domesticado en el siglo XV por los conquistadores españoles.\nPor medio del cruce aparecieron muchos tipos distintos: cantores como Roller o Waterslager, colores tales como rojos o blancos y formas específicas.\nLos machos entonan melodías complejas; pueden aprender trozos de otras canciones.\nhistóricamente servían para detectar monóxido de carbono dentro de minas subterráneas","label":"canario","summary":"Pequeño ave cantora seleccionada genéticamente debido al sonido que produce junto con un intenso tonalidad dorada."}'
-  pet.cat:
-    label: gato
-    summary: Mascota doméstica independiente con patas suaves.
-    info: El gato doméstico es un felino de la familia de los félidos que se cría como mascota. Es conocido por ser ágil, limpio y tener un carácter independiente.
-  pet.chameleon:
-    label: Camaleón
-    summary: Réplic capaz de cambiar el color de la piel e ira con los ojos en movimiento independiente.
-    info: '{"hint":"reptil cambiador de color con ojos que se mueven independientemente","info":{"label":"camaleón","summary":"Reptil capaz de cambiar su piel y tiene dos ojos moviéndose por separado.","data":{}}}'
-  pet.chinchilla:
-    label: chincila
-    summary: Roedor sudamericano con la capa pilosa más densa de todos los mamíferos terrestres.
-    info: '{"info":"La chincila es un roedor de los Andes con pelaje extremadamente denso; cada foliculo produce entre 60 y 80 pelos (solo uno en humanos). Prefiere temperaturas hasta 25°C ya que el sobrecalentamiento puede ser mortal para ella. Puede vivir unos quince años o incluso más allá del veinte."}'
-  pet.clownfish:
-    label: payaso
-    summary: Pequeno pez naranjado que vive en simbiosis con anemonas.
-    info: '{"hint":"pequeño pez marino de color naranja y blanco que vive en actinias mediterráneas (subfamilia Amphiprioninae)","info":"El pescado payaso amarillento es un pequeño animal acuático tropical del océano Índico-Pacifico que vive en simbiosis con las anémonas."}'
-  pet.cockatiel:
-    label: ninfa
-    summary: Pequeña periquera crestada originaria de Australia conocida por sus habilidades para cantar.
-    info: La ninfa proviene de Australia y habita en praderas y bosques. Los machos son excelentes imitadores que pueden aprender canciones, melodías e incluso palabras humanas. Es un ave social muy capaz de establecer vínculos con su dueño cuando está cautiva.
-  pet.corn_snake:
-    label: serpiente
-    summary: Serpiente amigable color naranja-rojo adecuada para principiantes.
-    info: La serpiente de maíz proviene del sureste de Estados Unidos y vive en campos y bosques. Es no venenosa e indiferente al atacar con dientes afilados que rara vez muerden por su resistencia.
-  pet.crayfish:
-    label: cangrejo de acuario
-    summary: Pequeño cangrejo colorido que vive en aguas continentales dentro de los acuarios.
-    info: '{"hint":"racas de agua dulce mantenidos en acuarios (Cambiaellus o Procambarus)","info":"Los cangrejos para acuario son habitantes populares del acuarismo continental debido al comportamiento activo y colores vivos.\nEl camaroncillo azul de Florida (Procambarus allenii) es la especie más popular como animal de un acuario.\nSe les cae el caparazón durante su crecimiento mediante ecdisis; el nuevo caparazón inicialmente está blando.\nSon útiles porque limpian el fondo consumiendo algas y restos alimenticios."}'
-  pet.crested_gecko:
-    label: Gecko de Nueva Caledonia
-    summary: Lagarto nocturno que tiene un característico penacho sobre los ojos.
-    info: '{"hint":"lagarto nocturno con crestas similares a cejas","info":"El Gecko de New Caledonia es originario y fue considerado extinto hasta el año 1994\.\nPuede saltar e está activo durante la noche\.\A diferencia de otros géneros no requiere iluminación especial UBV\.Se alimenta principalmente frutas y insectos además en cautividad hay una gran variedad de colores por mutaciones genéticas").'
-  pet.degu:
-    label: '"degradó"'
-    summary: Pequeño mamífero herbívoro sudamericano cuyo comportamiento social recuerda al de las Ardillas.
-    info: |-
-      {"info":"El degrado es un pequeño roedor originario de Chile que está emparentado con el cobayo y la ardilla común.
-      Es estrictamente diurno (activo durante el día) y muy sociable;
-      enferma si vive solo en cautividad.
-      Tiene tendencia al desarrollo del diabetes tipo II por lo tanto no debe comer frutas dulces cuando esté encerrado,
-      es considerado como organismo modelo para investigar enfermedades neurodegredativas tales como el Alzhaimer."}
-  pet.discus_fish:
-    label: escalar disco
-    summary: Un impresionante pez en forma de disco considerado el rey del acuario热带.
-    info: Los Diskus son una gran especie de pez originaria del Amazonas con forma circular y colores hermosos.
   pet.dog:
     label: perro
-    summary: Mascota fiel de la casa, amigo del ser humano.
-    info: El perro es un lobo domesticado y el animal más antiguo que ha sido domesticado por los humanos. Existen más de 400 razas y se conoce como el «mejor amigo del hombre».
-  pet.dove_pet:
-    label: paloma común
-    summary: Paloma blancuzla mantenida como mascota o para liberaciones ceremoniales.
-    info: La paloma blanca es un tipo de paloma roca domesticada y criada por su color blanco completamente limpio.
-  pet.electric_eel:
-    label: pulpo eléctrico
-    summary: Pez sudamericano que genera descargas eléctricas hasta de 860 volts.
-    info: El pulpo eléctrico no es un verdadero anguillo sino pariente de los bagres sudamericanos del río amazonas.
-  pet.ferret:
-    label: hurón
-    summary: Animal mamífero semiamenizado originario de la familia Mustélidos.
-    info: El hurón es una forma domesticada del tejón blanco que fue domesticado hace más de dos mil quinientos años para cazar liebres. Es curioso y juguetón; típicamente duerme entre 14 y 18 horas al día y el resto del tiempo se dedica principalmente a jugar con entusiasmo.
-  pet.frilled_lizard:
-    label: agamón collarudo
-    summary: Una lagarta australiana que muestra dramáticamente su piel colgando en el cuello para defenderse.
-    info: El agamón collarudo es una lagartija de Australia que cuando se siente amenazada abre un gran pliegue alrededor del cuello reforzado por costillas extendidas y emite un sonido silbante mientras camina sobre sus patas traseras como si fuera un pequeño dinosaurio tiranosauro rex.
-  pet.gerbil:
-    label: jorobi
-    summary: Pequeño roedor desértico con una cola peluda larga.
-    info: El jorobi mongol proviene de las estepas secas de Mongolia y China. Está adaptado para vivir en el desierto; bebe muy poco porque procesa eficientemente la humedad proveniente del alimento que consume.
-  pet.goldfish:
-    label: pez dorado
-    summary: Pequeño pez de color naranja amarillento criado en acuarios.
-    info: El pez dorado es un carpino domesticado que se cría en acuarios alrededor del mundo. Existe en cientos de variedades de colores y tipos de aletas.
-  pet.guinea_pig:
-    label: cuy
-    summary: Pequeño roedor peludo, mascota popular para niños.
-    info: El cuy es un animal social originario de Sudamérica que hace ruidos como si estuviera susurrando y disfruta la compañía humana. Es amigable y se adapta bien al cuidado humano.
-  pet.hamster:
-    label: hamster
-    summary: Pequeño y adorable roedor con las mejillas hinchadas.
-    info: El hamster dorado es un popular animal de compañía. Almacena comida en sus mejillas, está activo principalmente por la noche y disfruta corriendo en su rueda.
-  pet.hedgehog:
-    label: erizo
-    summary: Pequeño mamífero carnívoro que se enrolla como bola cuando está amenazado.
-    info: El erizo de Guinea es un animal doméstico exótico popular criado en todo el mundo.
-  pet.hermit_crab:
-    label: cangrejo ermitaño
-    summary: Pequeño crustáceo viviendo dentro de una concha prestada, popular animalito exótico.
-    info: El cangrejo ermitaño es un crustáceo que no tiene su propio caparazón duro y protege sus partes blandas con caracoles vacíos de moluscos. Cuando crecen buscan una concha más grande. Los secos son tratados como mascotas en la región tropical porque son sociales e incluso habitan juntos.
-  pet.iguana:
-    label: '"label": "iguana",'
-    summary: Gran reptil verde originario de América tropical muy popular entre las personas interesadas por animales exóticos.
-    info: '{"info":"El Iguana iguana es una lagartija herbívora grande de Centroamérica que se cría como mascota doméstica y puede crecer hasta alcanzar dos metros de longitud\. Es estrictamente vegetariana y en cautividad requiere variedades vegetales junto con iluminación ultravioleta tipo B\(UVB"). Tiene un tercer ojo sensible al luz ubicado encima del cuero cabelludo \"ojo parietal\'
-  pet.koi:
-    label: karashi
-    summary: Variación decorativa del cyprínida común cultivada específicamente por su intensa paleta cromática utilizándose principalmente dentro de lagunas artificiales domésticas.
-    info: '{"hint":"variante ornamental del pez gordo común criado por sus colores vivos (Ciprinus cipo)","info":"El karashi es una variedad decorativa de la especie Cyprinus carpio que ha sido seleccionada en Japón desde el siglo XVII\nExiste más de un centenar de variantes con respecto al color y los individuos más valiosos pueden alcanzar precios superiores a las decenas o incluso cientos de miles de coronas checas\nPuede llegar a sobrevivir fácilmente doscientos años siendo Hanaco el ejemplar conocido como el más longevivo llegando hasta los veintidos mil días\nEn la cultura japonesa simboliza valor , perseverancia y felicidad","label":"capo koyi","summary":"pez dorado ornamentales con llamativos tonos mantenido en estanques para uso recreativo."}'
-  pet.leopard_gecko:
-    label: Geckón Leopardo
-    summary: Pequeño réptil nocturno con manchas muy adecuado para principiantes.
-    info: El geco leopardo proviene de las regiones desérticas de Pakistán y Afganistán. Al contrario que la mayoría de los gékones no tiene ventosas en sus dedos por lo tanto no puede escalar vidrio. Tiene párpados móviles algo poco común entre los gékones.
-  pet.lovebird:
-    label: agapón
-    summary: Pequeño lorito con fuerte vinculo emocional hacia su compañero.
-    info: El agapornis es un pequeño loro de África conocido por sus fuertes vínculos románticos entre parejas. Las aves en pareja comparten actividades como alimentarse mutuamente y limpiarse el plumaje mientras pasan la mayor parte del tiempo juntas; esto da origen al nombre 'lovebirds'. Existen nueve especies que varían principalmente según su coloración y distribución geográfica.
-  pet.mandarin_fish:
-    label: pequeño
-    summary: La especie tiene una apariencia psicodélica.
-    info: El mandarinero espléndido es un pequeño pez marino de los arrecifes del Índico y Pacífico con uno de los colores más llamativos en el reino animal.
-  pet.mini_pig:
-    label: cerdito minituario
-    summary: Pequeño cerdo domestico mantenido como mascota.
-    info: Los cerditos miniatura o de taza son razas pequeñas criadas del cerdo domestico que pueden ser entrenados como perros y evitan el sol porque no tienen glándulas sudorales; muchos dueños descubren sorprendidos cuando sus animales crecen más grandes de lo anunciado por los comerciantes.
-  pet.moon_jellyfish:
-    label: '"meduja lunar"'
-    summary: Una medusa transparente con capacidad lumínica que se cría en acuarios especiales.
-    info: '{"info":"La medusa lunar es uno de los tipos más comunes y resulta bastante segura para las personas."}'
-  pet.mouse:
-    label: ratón
-    summary: Pequeño mamífero herbívoro criado principalmente para uso científico o como mascota.
-    info: El ratón blanco es una variedad doméstica del ratón común que ha sido criada tanto como animal experimental y decorativo. Es un animal muy listo capaz de aprender rápidamente laberintos e imitar trucos sencillos. Vive entre dos y tres años y prefiere vivir en grupos por ser social.
-  pet.mynah_bird:
-    label: '"mina"'
-    summary: Pajaro hablador asiatico que tiene excepcional capacidad imitar voces.
-    info: '{"hint":"pájaro de la familia del estornino originario de Asia","info":"El mina es un pájaro perteneciente a la familia de los córvidos famoso por tener una de las mejores habilidades para hablar entre todos los aves\nImita tonalidads, acento y entonación con notable precisión\nEsoriginario de sureste Asiático e India\nEn cautividad puede aprender cientos de palabras y expresiones"}'
-  pet.oscar_fish:
-    label: oscars
-    summary: Grande ciclide inteligente del río amazónico que reconoce a su dueño.
-    info: '{"hint":"gran ciclide intelijente de Sudamérica (Astronotus ocellatus)","info":"El oscars es un gran cicliode sudamericano famoso por su inteligencia y capacidad para reconocer al dueño\u{a}. Requiere una pecera grande (mínimo 200 litros) con alimentación regular en comida viva u horneada\. Alcanza más de 35 centímetros de longitud y vive hasta quince años\. A veces actúa como si fuera perro antes que pez; nada hacia el vidrio cuando el propietario está cerca","label":"oscars","summary":"Gran ciclide inteligente del río amazonas que responde ante el dueño."}'
-  pet.parrot:
-    label: loro
-    summary: Pájaro colorido capaz de imitar la voz humana.
-    info: El loro común es el tipo más extendido de loro criado como mascota. Es inteligente, sociable y puede imitar sonidos e incluso palabras.
-  pet.prairie_dog:
-    label: psoun de pradera
-    summary: Roedor social excavador de túneles en las llanuras americanas.
-    info: El psoun de pradera es un roedor social originario del norte de América que vive en colonias subterráneas extensas y comunica mediante una compleja gama sonora considerada por los científicos como el lenguaje animal más desarrollado después del humano.
-  pet.quail_pet:
-    label: codorniz mascota
-    summary: Un pequeñito animal no exigente comúnmente mantenido dentro del hogar.
-    info: La codorniz japonesa es un pequeño pájaro criado ya sea para sus huevos o como mascota doméstica. Solo pesa unos cien gramos y se considera la ave de corral más pequeña en cría. Los machos emiten sonidos característicos tipo 'pío', mientras que las hembras graznan suavemente.
+    summary: Mascota fiel y nuestro amigo animal más antiguo
+    info: |
+      Los perros fueron los primeros animales que domesticó la gente, hace mucho tiempo, a partir de los lobos.
+      El olfato de un perro es muchísimo mejor que el nuestro.
+      El golden retriever es amigable y le encanta nadar y traer cosas.
+  pet.cat:
+    label: gato
+    summary: Mascota suavecita que ronronea
+    info: |
+      Los gatos duermen casi todo el día, muchas veces más de 12 horas.
+      Ronronean cuando están contentos y tranquilos.
+      El gato atigrado tiene rayas, y muchos tienen una letra «M» en la frente.
   pet.rabbit:
     label: conejo
-    summary: Animal peludo con orejas largas.
-    info: El conejo doméstico es un animal de compañía popular con pelaje suave y orejas largas características. Se alimenta principalmente con heno, vegetales y hierba fresca.
-  pet.rat:
-    label: rata común
-    summary: Habilidad mental notable en una mascota cariñosa.
-    info: La rata domesticada es uno de los mamíferos más inteligentes y puede aprender su nombre e incluso realizar complejos trabajos mentales. Es socialmente desarrollada formando fuertes vínculos con humanos u otras ratas. Vive entre dos y tres años siendo en Asia un símbolo del ingenio y la prosperidad según el calendario chinés.
-  pet.red_eared_slider:
-    label: Tortuga Hermosa
-    summary: Popular tortuga acuarística dulceacuícola con marcas rojas alrededor de las orejas.
-    info: La tortuga hermosa es originaria de América del Norte y es el reptil más común en cautividad en todo el mundo. Su característico parche rojo detrás de la oreja la distingue fácilmente entre otras especies similares.
-  pet.sea_horse_pet:
-    label: caballo del mar
-    summary: Caballo del mar en acuario salino, animal exótico que llama mucho.
-    info: El caballito de mar es uno de los animales marinos más difíciles de criar en cautiverio; requiere alimento vivo como artemias y misionas además de un ambiente tranquilo. El macho lleva las crías en una bolsa abdominal durante el embarazo e impide cientos de bebés simultáneamente. Viven por pares y son fieles para toda la vida.
-  pet.sugar_glider:
-    label: volador
-    summary: Pequeño mamífero australiano que planea por los árboles usando una piel especial.
-    info: El volador de cola corta es un pequeño canguroaustraliano capaz de planear gracias al membrano que se extiende entre sus patas delanteras y traseras. Tiene grandes ojos adaptados para la noche e interactúa mucho con otros individuos en su hábitat natural.
-  pet.tarantula:
-    label: arana teraposa
-    summary: Araña velluda muy grande mascota exótica para valientes
-    info: |-
-      El avispero rosado es una araña tarija popular entre principiantes debido a su naturaleza tranquila
-      La especie más grande de esta familia, el avispón gigante, es la mayor araña del mundo con patas que pueden medir hasta treinta centimetros
-      del largo
-      Su veneno se compara al de las abejas y no representa peligro para un adulto saludable
-  pet.tortoise_pet:
-    label: tortuga terrestre
-    summary: Tortuga terrestre muy duradera que vive toda la vida.
-    info: La tortuga hermán es una pequeña tortuga mediterránea popular como mascota doméstica y puede vivir más de cien años superando la vida útil del dueño actual. En invierno entra en estado dehibernación donde casi detiene sus procesos metabólicos.
+    summary: Mascota peluda de orejas largas
+    info: |
+      El conejo puede ver casi todo a su alrededor sin girar la cabeza.
+      Sus dientes nunca dejan de crecer, así que necesita mucho heno para masticar.
+      Cuando un conejo está feliz, a veces da un salto en el aire y se retuerce.
+  pet.hamster:
+    label: hámster
+    summary: Mascota pequeña que se llena los cachetes de comida
+    info: |
+      El hámster dorado viene de las tierras secas de Siria.
+      Se mete comida en las bolsas de los cachetes para llevarla a su casa.
+      De día duerme y de noche corretea, muchas veces kilómetros enteros en su rueda.
+  pet.goldfish:
+    label: pez dorado
+    summary: Pez anaranjado que se tiene en una pecera o un estanque
+    info: |
+      Los peces dorados son parientes de la carpa, y en China ya se tenían como mascota hace más de mil años.
+      Un pez dorado puede vivir muchos años, a veces más de 20.
+      Su memoria dura meses, no unos pocos segundos como dice la gente.
+  pet.parrot:
+    label: loro
+    summary: Ave mascota muy lista que imita palabras
+    info: |
+      Los loros son aves listas que necesitan compañía y juguetes.
+      Muchos loros de mascota pueden imitar palabras y silbar melodías.
+      El lorito verde de la imagen es un periquito.
   pet.turtle:
     label: tortuga
-    summary: Animal lento con caparazón duro.
-    info: La tortuga roja es una tortuga doméstica popular. Vive en acuarios con acceso a tierra firme, donde se calienta bajo una lámpara de luz ultravioleta.
+    summary: Reptil mascota con caparazón
+    info: |
+      Esta tortuga de orejas rojas vive en el agua, pero se sube a las rocas para tomar el sol.
+      La tortuga lleva su caparazón toda la vida, porque el caparazón es parte de su esqueleto.
+      Las tortugas de mascota pueden vivir décadas.
+  pet.guinea_pig:
+    label: conejillo de Indias
+    summary: Mascota redondita y amigable que chilla
+    info: |
+      Los conejillos de Indias son roedores amigables de Sudamérica.
+      Chillan fuerte cuando están emocionados, sobre todo a la hora de comer.
+      Igual que las personas, necesitan la vitamina C de las verduras frescas.
+  pet.mouse:
+    label: ratón
+    summary: Mascota diminuta de orejas grandes y bigotes
+    info: |
+      Los ratones de mascota son pequeños, curiosos y muy rápidos.
+      Usan los bigotes para orientarse a tientas en la oscuridad.
+      A los ratones les gusta la compañía, así que son más felices viviendo con otros ratones.
+  pet.rat:
+    label: rata
+    summary: Mascota lista que aprende trucos
+    info: |
+      Las ratas de mascota son listas y amigables y pueden aprender trucos.
+      Se asean muy seguido, igual que los gatos.
+      Cuando les hacen cosquillas, las ratas se ríen con un chillido tan agudo que no lo podemos oír.
+  pet.ferret:
+    label: hurón
+    summary: Mascota alargada y juguetona
+    info: |
+      El hurón es un pariente domesticado del turón.
+      Su cuerpo largo y delgado puede escurrirse por túneles angostos.
+      Los hurones duermen mucho, pero cuando se despiertan son muy juguetones.
+  pet.gerbil:
+    label: jerbo
+    summary: Roedor pequeño del desierto con cola larga
+    info: |
+      Los jerbos vienen de las praderas secas y los desiertos de Mongolia y China.
+      Cavan túneles y golpean el suelo con las patas de atrás para avisarse de un peligro.
+      Toman muy poca agua.
+  pet.chinchilla:
+    label: chinchilla
+    summary: Roedor con el pelaje más suave
+    info: |
+      La chinchilla viene de la cordillera de los Andes, en Sudamérica.
+      Su pelaje es uno de los más suaves de todos los animales.
+      En lugar de bañarse en agua, se revuelca en polvo fino para mantener limpio su pelaje.
+  pet.hedgehog:
+    label: erizo
+    summary: Animal pequeño lleno de púas
+    info: |
+      El erizo pigmeo africano es más pequeño que el erizo europeo.
+      Cuando se asusta, se enrolla en una bola apretada llena de púas.
+      Es activo de noche y come insectos.
+  pet.sugar_glider:
+    label: petauro del azúcar
+    summary: Animal diminuto que planea de árbol en árbol
+    info: |
+      El petauro del azúcar es un animalito con bolsa de Australia y Nueva Guinea, como un primo diminuto del canguro.
+      Una piel estirada entre sus patas de adelante y las de atrás le permite planear de árbol en árbol.
+      Le encantan la savia dulce de los árboles y el néctar.
+  pet.bearded_dragon:
+    label: dragón barbudo
+    summary: Lagarto australiano con una barba de púas
+    info: |
+      El dragón barbudo es un lagarto del centro seco de Australia.
+      Cuando se molesta, infla la piel con púas que tiene debajo de la barbilla, que puede ponerse negra como una barba.
+      Le encanta asolearse bajo una luz cálida y come insectos y verduras.
+  pet.leopard_gecko:
+    label: gecko leopardo
+    summary: Gecko con manchas y cola gruesa
+    info: |
+      El gecko leopardo viene de lugares secos y rocosos de Pakistán, Afganistán y la India.
+      A diferencia de la mayoría de los geckos, tiene párpados y no puede trepar por el vidrio.
+      Guarda grasa en su cola gruesa.
+  pet.corn_snake:
+    label: serpiente del maíz
+    summary: Serpiente tranquila de color naranja y rojo
+    info: |
+      La serpiente del maíz es una serpiente tranquila y no venenosa de América del Norte.
+      Su dibujo naranja y rojo le ayuda a esconderse entre las hojas caídas.
+      Come ratones y aprieta a sus presas.
+  pet.axolotl:
+    label: ajolote
+    summary: Salamandra rosada que siempre vive en el agua
+    info: |
+      El ajolote es una salamandra de los lagos cercanos a la Ciudad de México.
+      Conserva sus branquias plumosas toda la vida y nunca sale del agua.
+      Le puede volver a crecer una pata perdida, y hasta partes del corazón.
+  pet.cockatiel:
+    label: cacatúa ninfa
+    summary: Loro pequeño con copete que silba
+    info: |
+      La cacatúa ninfa es un loro pequeño de Australia con un copete en la cabeza.
+      Las manchas anaranjadas de sus mejillas parecen chapitas de rubor.
+      A las ninfas les encanta silbar, y algunas aprenden melodías completas.
+  pet.lovebird:
+    label: inseparable
+    summary: Loro pequeño que vive en pareja
+    info: |
+      Los inseparables son loros pequeños de África.
+      Se llaman así porque las parejas se sientan muy juntitas y se arreglan las plumas una a la otra.
+      Son vivarachos y parlanchines, y necesitan mucha compañía.
+  pet.budgerigar:
+    label: periquito
+    summary: Loro pequeño, el ave mascota favorita
+    info: |
+      Los periquitos silvestres siempre son verdes y amarillos; los azules y los blancos los obtuvo la gente criándolos.
+      El periquito macho normalmente tiene una mancha de piel azul encima del pico.
+      Los periquitos son aves alegres y parlanchinas, y les gusta vivir en pareja o en grupo.
+  pet.canary:
+    label: canario
+    summary: Pajarito amarillo que canta
+    info: |
+      Los canarios son famosos por su canto, y los machos son los que mejor cantan.
+      Vienen de las islas Canarias, donde los pájaros silvestres son verdes y amarillos.
+      Los canarios necesitan una jaula grande donde puedan volar.
+  pet.betta_fish:
+    label: pez betta
+    summary: Pez colorido de aletas largas y ondulantes
+    info: |
+      El pez betta, o luchador de Siam, viene de los arrozales y los estanques de Tailandia y países cercanos.
+      Dos machos se pelean, así que cada macho necesita su propia pecera.
+      Puede respirar aire en la superficie, por eso sobrevive hasta en agua poco profunda y lodosa.
+  pet.clownfish:
+    label: pez payaso
+    summary: Pez anaranjado con rayas blancas
+    info: |
+      El pez payaso vive entre los tentáculos urticantes de una anémona de mar, que lo protegen de sus enemigos.
+      Una capa de moco evita que la anémona lo pique.
+      Todos los peces payaso nacen machos, y el más grande del grupo se convierte en hembra.
+  pet.crayfish:
+    label: cangrejo de río
+    summary: Pequeño primo de agua dulce de la langosta
+    info: |
+      Los cangrejos de río son parientes de agua dulce de las langostas.
+      Los cangrejos de río de color azul brillante se crían para los acuarios.
+      El cangrejo de río crece soltando su caparazón duro y formando uno nuevo, más grande.
+  pet.tarantula:
+    label: tarántula
+    summary: Araña grande y peluda
+    info: |
+      La tarántula rosada de Chile es una araña tranquila que mucha gente tiene como mascota.
+      Cuando se siente amenazada, se arranca y lanza pelitos que dan comezón.
+      Las tarántulas hembra pueden vivir más de 20 años.
+  pet.hermit_crab:
+    label: cangrejo ermitaño
+    summary: Cangrejo que vive en una concha prestada
+    info: |
+      El cangrejo ermitaño tiene el cuerpo blando, así que vive dentro de una concha de caracol vacía.
+      A medida que crece, se muda a una concha más grande.
+      Los cangrejos ermitaños de tierra necesitan aire húmedo y un platito con agua para estar sanos.
+  pet.iguana:
+    label: iguana
+    summary: Gran lagarto verde con una cresta de púas
+    info: |
+      La iguana verde viene de las selvas de Centroamérica y Sudamérica.
+      Solo come plantas: hojas, flores y frutas.
+      Puede llegar a medir más de 1,5 metros de largo, y la mayor parte es cola.
+  pet.chameleon:
+    label: camaleón
+    summary: Lagarto que cambia de color
+    info: |
+      Los camaleones cambian de color para mostrar cómo se sienten y para calentarse o refrescarse.
+      Cada ojo se mueve por su cuenta, así que el camaleón puede mirar hacia dos lados a la vez.
+      Atrapa insectos con una lengua pegajosa más larga que su cuerpo.
+  pet.degu:
+    label: degú
+    summary: Roedor pequeño y parlanchín de Chile
+    info: |
+      El degú es un roedor pequeño de Chile.
+      A diferencia de muchos roedores, está despierto durante el día.
+      Los degús viven en grupo y se comunican con muchos sonidos distintos.
+  pet.prairie_dog:
+    label: perrito de la pradera
+    summary: Roedor que ladra
+    info: |
+      Los perritos de la pradera no son perros, sino roedores, parientes de las ardillas.
+      Viven en grandes «pueblos» bajo tierra en las praderas de América del Norte.
+      Ladran para avisarse de un peligro, y de ahí viene su nombre.
+  pet.mini_pig:
+    label: minicerdo
+    summary: Cerdo pequeño que se tiene como mascota
+    info: |
+      Los minicerdos son más pequeños que los cerdos de granja, pero uno adulto puede pesar tanto como un perro grande.
+      Son listos y pueden aprender trucos, como los perros.
+      A los cerdos les encanta escarbar con el hocico, así que necesitan espacio al aire libre.
+  pet.koi:
+    label: koi
+    summary: Carpa colorida para estanques de jardín
+    info: |
+      Las koi son carpas coloridas que se criaron por primera vez en Japón.
+      Se tienen en estanques de jardín, y muchas se vuelven tan mansas que comen de la mano.
+      Las koi pueden vivir muchas décadas.
+  pet.angelfish:
+    label: pez ángel
+    summary: Pez de acuario alto y plano con aletas largas
+    info: |
+      El pez ángel viene del río Amazonas, en Sudamérica.
+      Su cuerpo alto y plano le ayuda a esconderse entre las plantas acuáticas.
+      El papá y la mamá cuidan juntos los huevos y las crías.
+  pet.oscar_fish:
+    label: pez óscar
+    summary: Pez de acuario grande y listo
+    info: |
+      El óscar es un pez grande del río Amazonas, en Sudamérica, que puede medir más de 30 centímetros.
+      Es listo y aprende a reconocer a la persona que le da de comer.
+      Le gusta mover las piedras y las plantas de su pecera.
+  pet.dove_pet:
+    label: paloma
+    summary: Ave blanca y tranquila que arrulla
+    info: |
+      Las palomas son aves tranquilas y mansas que arrullan suavemente.
+      Una paloma de mascota puede volverse tan mansa que se posa en tu mano.
+      Las palomas blancas representan el amor y la paz.
+  pet.quail_pet:
+    label: codorniz
+    summary: Ave diminuta que vive en el suelo
+    info: |
+      La codorniz china es una de las codornices más pequeñas del mundo: cabe en la mano de un niño.
+      Vive en el suelo y prefiere correr que volar.
+      Sus polluelos pueden corretear poco después de salir del cascarón.
+  pet.mynah_bird:
+    label: miná
+    summary: Ave negra que habla
+    info: |
+      El miná religioso viene de los bosques del sur y el sudeste de Asia.
+      Es una de las aves que mejor hablan y puede imitar la voz humana con mucha claridad.
+      En la cabeza tiene unas tiras de piel desnuda de color amarillo brillante.
+  pet.tortoise_pet:
+    label: tortuga de tierra
+    summary: Reptil terrestre y lento con caparazón abombado
+    info: |
+      La tortuga mediterránea viene del sur de Europa.
+      Come plantas como el diente de león y el trébol.
+      En invierno hiberna, y puede vivir más de 50 años.
+  pet.ball_python:
+    label: pitón bola
+    summary: Serpiente tranquila que se enrolla como una bola
+    info: |
+      La pitón bola viene de África occidental y central.
+      Cuando se asusta, se enrolla en una bola apretada con la cabeza escondida adentro.
+      Es tranquila y normalmente mide entre 1 y 1,5 metros de largo.
+  pet.blue_tongue_skink:
+    label: eslizón de lengua azul
+    summary: Lagarto con una lengua azul brillante
+    info: |
+      El eslizón de lengua azul viene de Australia.
+      Cuando se asusta, abre mucho la boca y saca su lengua azul brillante.
+      Tiene las patas cortas, así que avanza culebreando, un poco como una serpiente.
+  pet.crested_gecko:
+    label: gecko crestado
+    summary: Gecko con crestas como pestañas
+    info: |
+      El gecko crestado viene de Nueva Caledonia, un grupo de islas en el océano Pacífico.
+      Encima de los ojos tiene crestas puntiagudas como pestañas, y dedos pegajosos con los que trepa por el vidrio.
+      Los científicos creían que se había extinguido hasta que lo volvieron a encontrar en 1994.
+  pet.frilled_lizard:
+    label: lagarto de gorguera
+    summary: Lagarto con un gran collar de piel alrededor del cuello
+    info: |
+      El lagarto de gorguera vive en el norte de Australia y en Nueva Guinea.
+      Cuando se asusta, abre un gran collar de piel alrededor del cuello y sisea.
+      Si eso no funciona, sale corriendo en dos patas.
+  pet.red_eared_slider:
+    label: tortuga de orejas rojas
+    summary: Tortuga de agua con rayas rojas en la cabeza
+    info: |
+      La tortuga de orejas rojas debe su nombre a la raya roja que tiene detrás de cada ojo.
+      Vive en estanques y ríos de América del Norte y toma el sol sobre los troncos.
+      Cuando algo la asusta, se desliza rápido del tronco al agua.
+  pet.electric_eel:
+    label: anguila eléctrica
+    summary: Pez que da descargas eléctricas
+    info: |
+      La anguila eléctrica vive en los ríos de Sudamérica y, aunque se llama así, no es una anguila de verdad.
+      Puede dar una descarga eléctrica tan fuerte que tumbaría a un caballo.
+      Tiene que subir a la superficie para respirar aire.
+  pet.discus_fish:
+    label: pez disco
+    summary: Pez de acuario redondo y colorido
+    info: |
+      El pez disco es un pez redondo y plano del río Amazonas.
+      Sus colores y dibujos son tan bonitos que lo llaman el «rey del acuario».
+      Las crías se alimentan de una baba especial que sale de la piel de sus papás.
+  pet.moon_jellyfish:
+    label: medusa luna
+    summary: Medusa transparente con cuatro anillos
+    info: |
+      La medusa luna tiene un cuerpo transparente con forma de sombrilla y cuatro anillos en el centro.
+      No tiene cerebro, ni corazón, ni huesos.
+      Su picadura es tan débil que la gente casi no la siente.
+  pet.sea_horse_pet:
+    label: caballito de mar
+    summary: Pececito que nada en posición vertical
+    info: |
+      El caballito de mar es un pez que nada en posición vertical.
+      Se agarra de las plantas y los corales con su cola enroscada.
+      El papá lleva los huevos en una bolsa en la panza hasta que nacen las crías.
+  pet.mandarin_fish:
+    label: pez mandarín
+    summary: Pez diminuto de arrecife con remolinos de colores
+    info: |
+      El pez mandarín es un pez pequeño de los arrecifes del océano Pacífico: mide solo unos 6 centímetros.
+      Es uno de los poquísimos animales cuyo color azul viene de un pigmento azul de verdad.
+      En lugar de escamas, está cubierto de una baba apestosa que mantiene alejados a sus enemigos.

@@ -37,6 +37,9 @@ class AppLocalizationsCa extends AppLocalizations {
   String get badgePurchased => 'Comprada';
 
   @override
+  String get badgeNew => 'Nou';
+
+  @override
   String get badgePaidDeck => 'Baralla de pagament';
 
   @override
@@ -380,6 +383,128 @@ class AppLocalizationsCa extends AppLocalizations {
   String get styleVanGoghDesc => 'Pinzellades postimpressionistes en remolí';
 
   @override
+  String get styleVectorFlat => 'Formes geomètriques';
+
+  @override
+  String get styleVectorFlatDesc => 'Formes planes nítides amb contorns clars';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc => 'Pintura opaca i mat en colors intensos';
+
+  @override
+  String get styleWatercolorWet => 'Aquarel·la humida';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Colors que s\'escampen suaument sobre el paper moll';
+
+  @override
+  String get styleWatercolorInkLine => 'Tinta i aquarel·la';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Línies fines de tinta amb tocs lleugers d\'aquarel·la';
+
+  @override
+  String get styleEtching => 'Aiguaforta';
+
+  @override
+  String get styleEtchingDesc =>
+      'Línies gravades fines, com en una estampa antiga';
+
+  @override
+  String get styleLinocut => 'Linogravat';
+
+  @override
+  String get styleLinocutDesc =>
+      'Formes tallades i atrevides impreses en pocs colors';
+
+  @override
+  String get styleCrayon => 'Cera de colors';
+
+  @override
+  String get styleCrayonDesc => 'Traços de cera, com en un dibuix d\'infant';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Fet de triangles de colors plans';
+
+  @override
+  String get styleClaymation => 'Plastilina';
+
+  @override
+  String get styleClaymationDesc => 'Modelat amb plastilina tova';
+
+  @override
+  String get styleStickerCollage => 'Col·lage d\'adhesius';
+
+  @override
+  String get styleStickerCollageDesc => 'Adhesius retallats amb vora blanca';
+
+  @override
+  String get stylePressedFlowers => 'Flors premsades';
+
+  @override
+  String get stylePressedFlowersDesc => 'Fet de pètals i fulles seques';
+
+  @override
+  String get stylePaperSculptureLayered => 'Retall de paper';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Capes de paper retallat amb ombres suaus';
+
+  @override
+  String get stylePolishPoster => 'Cartell retro';
+
+  @override
+  String get stylePolishPosterDesc => 'Cartellisme atrevit de mitjan segle XX';
+
+  @override
+  String get styleChalkboard => 'Pissarra';
+
+  @override
+  String get styleChalkboardDesc => 'Dibuix amb guix sobre una pissarra fosca';
+
+  @override
+  String get styleBlueprint => 'Plànol tècnic';
+
+  @override
+  String get styleBlueprintDesc => 'Línies tècniques blanques sobre fons blau';
+
+  @override
+  String get styleIllumination => 'Manuscrit il·luminat';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Pintura medieval de llibres amb fulla d\'or';
+
+  @override
+  String get styleRackham => 'Tinta de conte de fades';
+
+  @override
+  String get styleRackhamDesc =>
+      'Línies de tinta delicades i aiguades suaus com als llibres de contes antics';
+
+  @override
+  String get styleMoebius => 'Còmic de línia';
+
+  @override
+  String get styleMoebiusDesc => 'Línies de còmic netes i colors plans vius';
+
+  @override
+  String get styleHiroshige => 'Xilografia';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Gravat japonès de paisatge amb degradats suaus';
+
+  @override
   String get langAr => 'Àrab';
 
   @override
@@ -429,4 +554,78 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get langZhCN => 'Xinès';
+
+  @override
+  String get allDecksTitle => 'Totes les baralles';
+
+  @override
+  String get allDecksSubtitle =>
+      'Totes les baralles, també les que s\'afegeixin més endavant';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ja tens $count baralles, te les hem descomptat',
+      one: 'Ja tens 1 baralla, te l\'hem descomptada',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'La compra desbloqueja totes les baralles, també les que s\'afegeixin més endavant — tots els idiomes i tots els estils. Aquesta combinació s\'afegirà a la pantalla d\'inici.';
+
+  @override
+  String get langBg => 'Búlgar';
+
+  @override
+  String get langDa => 'Danès';
+
+  @override
+  String get langHr => 'Croat';
+
+  @override
+  String get langIt => 'Italià';
+
+  @override
+  String get langNb => 'Noruec';
+
+  @override
+  String get langNl => 'Neerlandès';
+
+  @override
+  String get langPl => 'Polonès';
+
+  @override
+  String get langRo => 'Romanès';
+
+  @override
+  String get langSk => 'Eslovac';
+
+  @override
+  String get langSl => 'Eslovè';
+
+  @override
+  String get langSr => 'Serbi';
+
+  @override
+  String get langSv => 'Suec';
+
+  @override
+  String get langUk => 'Ucraïnès';
+
+  @override
+  String get settingsTitle => 'Configuració';
+
+  @override
+  String get statsToggle => 'Estadístiques d\'ús anònimes';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Ajuden a millorar l\'app. Sense compte, sense identificador, res del que escrius. Si les desactives, s\'esborra el que encara no s\'ha enviat.';
+
+  @override
+  String get rateApp => 'Valora l\'app';
 }

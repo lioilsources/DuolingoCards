@@ -36,6 +36,9 @@ class AppLocalizationsKn extends AppLocalizations {
   String get badgePurchased => 'ಖರೀದಿಸಲಾಗಿದೆ';
 
   @override
+  String get badgeNew => 'ಹೊಸದು';
+
+  @override
   String get badgePaidDeck => 'ಪಾವತಿಸಿದ ಡೆಕ್';
 
   @override
@@ -377,6 +380,127 @@ class AppLocalizationsKn extends AppLocalizations {
   String get styleVanGoghDesc => 'ಪೋಸ್ಟ್-ಇಂಪ್ರೆಷನಿಸ್ಟ್ ಸುಳಿಯುವ ಗೆರೆಗಳು';
 
   @override
+  String get styleVectorFlat => 'ಜ್ಯಾಮಿತೀಯ ಆಕಾರಗಳು';
+
+  @override
+  String get styleVectorFlatDesc => 'ಸ್ವಚ್ಛ ರೇಖೆಗಳಿರುವ ಸ್ಪಷ್ಟ ಸಮತಟ್ಟಾದ ಆಕಾರಗಳು';
+
+  @override
+  String get styleGouache => 'ಗ್ವಾಶ್';
+
+  @override
+  String get styleGouacheDesc => 'ದಟ್ಟ ಬಣ್ಣಗಳಲ್ಲಿ ಅಪಾರದರ್ಶಕ ಮ್ಯಾಟ್ ಬಣ್ಣ';
+
+  @override
+  String get styleWatercolorWet => 'ಒದ್ದೆ ಜಲವರ್ಣ';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'ಒದ್ದೆ ಕಾಗದದ ಮೇಲೆ ಮೃದುವಾಗಿ ಹರಡುವ ಬಣ್ಣಗಳು';
+
+  @override
+  String get styleWatercolorInkLine => 'ಶಾಯಿ ಮತ್ತು ಜಲವರ್ಣ';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'ಹಗುರ ಬಣ್ಣದ ಲೇಪನದೊಂದಿಗೆ ಸೂಕ್ಷ್ಮ ಶಾಯಿ ರೇಖೆಗಳು';
+
+  @override
+  String get styleEtching => 'ಎಚ್ಚಿಂಗ್';
+
+  @override
+  String get styleEtchingDesc => 'ಹಳೆಯ ಮುದ್ರಣದಂತೆ ಸೂಕ್ಷ್ಮವಾಗಿ ಕೆತ್ತಿದ ರೇಖೆಗಳು';
+
+  @override
+  String get styleLinocut => 'ಲಿನೋಕಟ್';
+
+  @override
+  String get styleLinocutDesc =>
+      'ಕೆಲವೇ ಬಣ್ಣಗಳಲ್ಲಿ ಮುದ್ರಿಸಿದ ದಪ್ಪ ಕೆತ್ತಿದ ಆಕಾರಗಳು';
+
+  @override
+  String get styleCrayon => 'ಕ್ರೇಯಾನ್';
+
+  @override
+  String get styleCrayonDesc => 'ಮಗುವಿನ ಚಿತ್ರದಂತೆ ಮೇಣದ ಕ್ರೇಯಾನ್ ಗೆರೆಗಳು';
+
+  @override
+  String get styleLowPoly => 'ಲೋ ಪಾಲಿ';
+
+  @override
+  String get styleLowPolyDesc => 'ಸಮತಟ್ಟಾದ ಬಣ್ಣದ ತ್ರಿಕೋನಗಳಿಂದ ರಚಿಸಲಾಗಿದೆ';
+
+  @override
+  String get styleClaymation => 'ಜೇಡಿಮಣ್ಣು';
+
+  @override
+  String get styleClaymationDesc => 'ಮೃದುವಾದ ಪ್ಲಾಸ್ಟಿಸಿನ್‌ನಿಂದ ರೂಪಿಸಲಾಗಿದೆ';
+
+  @override
+  String get styleStickerCollage => 'ಸ್ಟಿಕ್ಕರ್ ಕೊಲಾಜ್';
+
+  @override
+  String get styleStickerCollageDesc =>
+      'ಬಿಳಿ ಅಂಚುಗಳಿರುವ ಕತ್ತರಿಸಿದ ಸ್ಟಿಕ್ಕರ್‌ಗಳು';
+
+  @override
+  String get stylePressedFlowers => 'ಒತ್ತಿದ ಹೂವುಗಳು';
+
+  @override
+  String get stylePressedFlowersDesc => 'ಒಣಗಿದ ದಳಗಳು ಮತ್ತು ಎಲೆಗಳಿಂದ ಮಾಡಲಾಗಿದೆ';
+
+  @override
+  String get stylePaperSculptureLayered => 'ಕಾಗದದ ಕತ್ತರಿಕೆ';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'ಮೃದು ನೆರಳುಗಳೊಂದಿಗೆ ಕತ್ತರಿಸಿದ ಕಾಗದದ ಪದರಗಳು';
+
+  @override
+  String get stylePolishPoster => 'ರೆಟ್ರೋ ಪೋಸ್ಟರ್';
+
+  @override
+  String get stylePolishPosterDesc => '20ನೇ ಶತಮಾನದ ಮಧ್ಯದ ದಪ್ಪ ಪೋಸ್ಟರ್ ಕಲೆ';
+
+  @override
+  String get styleChalkboard => 'ಚಾಕ್‌ಬೋರ್ಡ್';
+
+  @override
+  String get styleChalkboardDesc => 'ಗಾಢ ಹಲಗೆಯ ಮೇಲೆ ಸೀಮೆಸುಣ್ಣದ ಚಿತ್ರ';
+
+  @override
+  String get styleBlueprint => 'ಬ್ಲೂಪ್ರಿಂಟ್';
+
+  @override
+  String get styleBlueprintDesc => 'ನೀಲಿ ಮೇಲೆ ಬಿಳಿ ತಾಂತ್ರಿಕ ರೇಖೆಗಳು';
+
+  @override
+  String get styleIllumination => 'ಸಚಿತ್ರ ಹಸ್ತಪ್ರತಿ';
+
+  @override
+  String get styleIlluminationDesc => 'ಚಿನ್ನದ ತಗಡಿನೊಂದಿಗೆ ಮಧ್ಯಕಾಲೀನ ಪುಸ್ತಕ ಕಲೆ';
+
+  @override
+  String get styleRackham => 'ಕಥೆಪುಸ್ತಕದ ಶಾಯಿ';
+
+  @override
+  String get styleRackhamDesc =>
+      'ಹಳೆಯ ಕಥೆಪುಸ್ತಕಗಳಂತೆ ನಾಜೂಕಾದ ಶಾಯಿ ರೇಖೆಗಳು ಮತ್ತು ಮಂದ ಬಣ್ಣಲೇಪ';
+
+  @override
+  String get styleMoebius => 'ಕಾಮಿಕ್ ರೇಖಾಚಿತ್ರ';
+
+  @override
+  String get styleMoebiusDesc =>
+      'ಸ್ವಚ್ಛ ಕಾಮಿಕ್ ರೇಖೆಗಳು ಮತ್ತು ಪ್ರಕಾಶಮಾನ ಸಮತಟ್ಟಾದ ಬಣ್ಣಗಳು';
+
+  @override
+  String get styleHiroshige => 'ಮರದ ಕಟ್ಟಿಗೆ ಮುದ್ರಣ';
+
+  @override
+  String get styleHiroshigeDesc => 'ಮೃದುವಾದ ಬಣ್ಣ ಇಳಿಜಾರಿನ ಜಪಾನೀ ಭೂದೃಶ್ಯ ಮುದ್ರಣ';
+
+  @override
   String get langAr => 'ಅರೇಬಿಕ್';
 
   @override
@@ -426,4 +550,77 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get langZhCN => 'ಚೈನೀಸ್';
+
+  @override
+  String get allDecksTitle => 'ಎಲ್ಲಾ ಡೆಕ್‌ಗಳು';
+
+  @override
+  String get allDecksSubtitle => 'ನಂತರ ಸೇರಿಸಿದವುಗಳು ಸೇರಿದಂತೆ ಪ್ರತಿ ಡೆಕ್';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'ನಿಮ್ಮ ಬಳಿ ಈಗಾಗಲೇ $count ಡೆಕ್‌ಗಳಿವೆ, ಅವುಗಳನ್ನು ಕಡಿತಗೊಳಿಸಿದ್ದೇವೆ',
+      one: 'ನಿಮ್ಮ ಬಳಿ ಈಗಾಗಲೇ 1 ಡೆಕ್ ಇದೆ, ಅದನ್ನು ಕಡಿತಗೊಳಿಸಿದ್ದೇವೆ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'ಖರೀದಿಯು ನಂತರ ಸೇರಿಸಿದವುಗಳು ಸೇರಿದಂತೆ ಎಲ್ಲಾ ಡೆಕ್‌ಗಳನ್ನು ತೆರೆಯುತ್ತದೆ — ಪ್ರತಿ ಭಾಷೆ ಮತ್ತು ಪ್ರತಿ ಶೈಲಿ. ಈ ಸಂಯೋಜನೆ ನಿಮ್ಮ ಮುಖಪುಟ ಪರದೆಗೆ ಸೇರುತ್ತದೆ.';
+
+  @override
+  String get langBg => 'ಬಲ್ಗೇರಿಯನ್';
+
+  @override
+  String get langDa => 'ಡ್ಯಾನಿಷ್';
+
+  @override
+  String get langHr => 'ಕ್ರೊಯೇಷಿಯನ್';
+
+  @override
+  String get langIt => 'ಇಟಾಲಿಯನ್';
+
+  @override
+  String get langNb => 'ನಾರ್ವೇಜಿಯನ್';
+
+  @override
+  String get langNl => 'ಡಚ್';
+
+  @override
+  String get langPl => 'ಪೋಲಿಷ್';
+
+  @override
+  String get langRo => 'ರೊಮೇನಿಯನ್';
+
+  @override
+  String get langSk => 'ಸ್ಲೋವಾಕ್';
+
+  @override
+  String get langSl => 'ಸ್ಲೋವೇನಿಯನ್';
+
+  @override
+  String get langSr => 'ಸರ್ಬಿಯನ್';
+
+  @override
+  String get langSv => 'ಸ್ವೀಡಿಷ್';
+
+  @override
+  String get langUk => 'ಉಕ್ರೇನಿಯನ್';
+
+  @override
+  String get settingsTitle => 'ಸೆಟ್ಟಿಂಗ್‌ಗಳು';
+
+  @override
+  String get statsToggle => 'ಅನಾಮಧೇಯ ಬಳಕೆಯ ಅಂಕಿಅಂಶಗಳು';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ಆ್ಯಪ್ ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಖಾತೆ ಇಲ್ಲ, ಗುರುತಿಸುವಿಕೆ ಇಲ್ಲ, ನೀವು ಟೈಪ್ ಮಾಡಿದ್ದು ಏನೂ ಇಲ್ಲ. ಆಫ್ ಮಾಡಿದರೆ ಇನ್ನೂ ಕಳುಹಿಸದ ಮಾಹಿತಿ ಅಳಿಸಲಾಗುತ್ತದೆ.';
+
+  @override
+  String get rateApp => 'ಆ್ಯಪ್‌ಗೆ ರೇಟ್ ಮಾಡಿ';
 }

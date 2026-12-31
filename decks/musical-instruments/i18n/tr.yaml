@@ -1,0 +1,214 @@
+lang: tr
+pivot: false
+title: Müzik Aletleri
+cards:
+  instrument.piano:
+    label: piyano
+    summary: Klavyeli · çekiçler ve teller
+    info: |
+      Bir tuşa bastığında, keçeden küçük bir çekiç piyanonun içindeki bir tele vurur.
+      Kuyruklu piyanonun 200'den fazla teli ve 88 tuşu vardır.
+      Piyano 1700 civarında İtalya'da icat edildi ve tam adı olan pianoforte "hafif-güçlü" anlamına gelir.
+  instrument.violin:
+    label: keman
+    summary: Telli · yayla çalınır
+    info: |
+      Keman, ailesinin en küçük ve en ince sesli çalgısıdır.
+      Yayına at kuyruğu kılı gerilir ve kıllar telleri kavrasın diye yapışkan reçineyle ovulur.
+      Yaklaşık 300 yıl önce İtalya'da yapılmış bazı kemanlar dünyanın en değerli çalgıları arasındadır.
+  instrument.cello:
+    label: viyolonsel
+    summary: Telli · yayla çalınır
+    info: |
+      Viyolonsel aşağı yukarı yedi yaşındaki bir çocuk boyundadır, bu yüzden çalan kişi oturur ve onu dizlerinin arasında tutar.
+      Altındaki metal bir çubuk yere dayanır ve onu sabit tutar.
+      Tam adı violoncello'dur, bu da İtalyancada "küçük büyük viyola" anlamına gelir.
+  instrument.double_bass:
+    label: kontrbas
+    summary: Telli · yaylı çalgıların en kalın seslisi
+    info: |
+      Kontrbas, keman ailesinin en büyük çalgısıdır ve çoğu yetişkinden uzundur.
+      Çalan kişi ayakta durur ya da tepesine uzanabilmek için yüksek bir tabureye oturur.
+      Cazda teller genellikle yayla çalınmak yerine parmaklarla çekilir.
+  instrument.acoustic_guitar:
+    label: gitar
+    summary: Telli · parmakla çalınır
+    info: |
+      Gitarın genellikle parmaklarınla çektiğin ya da vurduğun altı teli vardır.
+      İçi boş tahta gövde ve yuvarlak delik, tellerin sesini yükseltir.
+      Bir teli saptaki metal perdelerden birine bastırmak notayı inceltir.
+  instrument.electric_guitar:
+    label: elektro gitar
+    summary: Telli · amfiye bağlanır
+    info: |
+      Elektro gitarın gövdesi doludur, bu yüzden elektrik olmadan çok sessiz çalar.
+      Tellerin altındaki, manyetik kapsül denen küçük mıknatıslar tellerin titreşimini elektrik sinyaline dönüştürür.
+      Bir kablo bu sinyali, onu yükselten bir amfiye taşır.
+  instrument.harp:
+    label: arp
+    summary: Telli · parmaklarla çalınır
+    info: |
+      Konser arpının yaklaşık 47 teli vardır ve onu çalan kişiden daha uzundur.
+      Arpçı doğru notayı hızla bulabilsin diye bazı teller kırmızıya boyanmıştır.
+      Arp en eski çalgılardan biridir: insanlar binlerce yıl önce Eski Mısır'da arp çalıyordu.
+  instrument.flute:
+    label: flüt
+    summary: Tahta üflemeli · bir deliğin üstünden üflenir
+    info: |
+      Flüt, tıpkı bir şişenin ağzının üstünden üfler gibi, küçük bir deliğin üstünden üflenerek çalınır.
+      Genellikle metalden yapılır, ama yine de tahta üflemeli çalgılar ailesindendir.
+      Bulunmuş en eski flütler kuş kemiğinden yapılmıştır ve 35.000 yıldan daha eskidir.
+  instrument.clarinet:
+    label: klarnet
+    summary: Tahta üflemeli · tek kamış
+    info: |
+      Klarnetin ağızlığında, üflediğinde titreyen ince bir kamış vardır.
+      Genellikle siyah tahtadan yapılır ve çok sayıda parlak anahtarı vardır.
+      Klarnet 300 yıldan biraz daha uzun zaman önce Almanya'da icat edildi.
+  instrument.saxophone:
+    label: saksofon
+    summary: Tahta üflemeli · pirinçten yapılır
+    info: |
+      Saksofon pirinçten yapılır, ama sesi bir kamıştan çıktığı için tahta üflemeli bir çalgıdır.
+      Adolphe Sax adında Belçikalı bir adam tarafından icat edildi ve adını ondan aldı.
+      Cazın en sevilen çalgılarından biridir.
+  instrument.trumpet:
+    label: trompet
+    summary: Bakır üflemeli · üç piston
+    info: |
+      Trompet, dudaklarını ağızlığın içinde titreştirerek çalınır.
+      Üç pistonu vardır; onlara basınca hava fazladan borulardan geçer ve nota değişir.
+      Bir trompeti açıp düzeltsen, borusu neredeyse bir buçuk metre uzunluğunda olurdu.
+  instrument.trombone:
+    label: trombon
+    summary: Bakır üflemeli · sürgülü
+    info: |
+      Trombonun pistonu yoktur; çalan kişi bunun yerine uzun bir sürgüyü ileri geri iter.
+      Sürgüyü dışarı çekmek boruyu uzatır ve notayı kalınlaştırır.
+      Sürgü yumuşakça kaydığı için trombon bir notadan ötekine kayarak geçebilir.
+  instrument.french_horn:
+    label: korno
+    summary: Bakır üflemeli · daire şeklinde kıvrılmış
+    info: |
+      Kornonun borusu daire şeklinde kıvrılmıştır ve düzeltilse neredeyse 4 metre uzunluğunda olurdu.
+      Geniş kalağı arkaya doğru bakar ve çalan kişi bir elini onun içinde tutar.
+      Avcıların eskiden birbirlerine seslenmek için üfledikleri boynuzlardan gelir.
+  instrument.tuba:
+    label: tuba
+    summary: Bakır üflemeli · en büyüğü ve en kalın seslisi
+    info: |
+      Tuba, bakır üflemeli çalgıların en büyüğü ve en kalın seslisidir.
+      Büyük bir tubanın borusu 5 metreden uzun olabilir; tutulabilmesi için kıvrılmıştır.
+      Kalağı dosdoğru tavana bakar.
+  instrument.drum_kit:
+    label: bateri
+    summary: Vurmalı · tek davulcu, eller ve ayaklar
+    info: |
+      Bateri, tek bir davulcunun çaldığı bir davul ve zil takımıdır.
+      Davulcu iki eliyle bagetlerle çalar ve ayaklarıyla pedallara basar.
+      Öndeki büyük bas davul bir ayak pedalıyla çalınır.
+  instrument.timpani:
+    label: timpani
+    summary: Vurmalı · nota çalan davullar
+    info: |
+      Timpaniler yuvarlak bakır kazanları olan büyük davullardır, bu yüzden onlara kazan davul da denir.
+      Çoğu davulun aksine gerçek notalar çalarlar.
+      Çalan kişi ayak pedalıyla davul derisini gerer ya da gevşetir, böylece nota incelir ya da kalınlaşır.
+  instrument.xylophone:
+    label: ksilofon
+    summary: Vurmalı · tahta çubuklar
+    info: |
+      Ksilofonda tokmaklarla vurulan tahta çubuklar vardır.
+      Kısa çubuklar ince, uzun çubuklar kalın notalar çalar.
+      Adı Yunancadan gelir ve "tahta sesi" anlamına gelir.
+  instrument.triangle:
+    label: üçgen
+    summary: Vurmalı · bükülmüş çelik çubuk
+    info: |
+      Üçgen, üçgen şeklinde bükülmüş, bir köşesi açık bırakılmış çelik bir çubuktur.
+      Metal bir tokmakla vurulduğunda serbestçe çınlayabilsin diye bir ipe asılıdır.
+      Küçük olmasına rağmen parlak çınlaması bütün orkestranın üstünden duyulur.
+  instrument.tambourine:
+    label: tef
+    summary: Vurmalı · sallanır ya da vurulur
+    info: |
+      Tef, kenarına metal zilcikler takılmış küçük, yuvarlak bir davuldur.
+      Şıkırdaması için sallayabilir ya da elinle vurabilirsin.
+      Birçok ülkedeki insanlar binlerce yıldır buna benzer davullar çalıyor.
+  instrument.maracas:
+    label: marakas
+    summary: Vurmalı · sallanır
+    info: |
+      Marakaslar tohum, boncuk ya da küçük taşlarla dolu çıngıraklardır.
+      Latin Amerika'dan gelirler; orada ilk önce kurutulmuş su kabaklarından yapılmışlardır.
+      Genellikle çift olarak, her elde bir tane çalınırlar.
+  instrument.accordion:
+    label: akordeon
+    summary: Serbest dilli · körük sıkılır
+    info: |
+      Akordeon, körüğü sıkılıp çekilerek çalınır; körük havayı küçük metal dillerin üzerinden geçirir.
+      Bir yanında piyano tuşları, öbür yanında düğmeler vardır.
+      Sıkılarak çalındığı için İngilizcede ona bazen "sıkıştırma kutusu" denir.
+  instrument.bagpipes:
+    label: gayda
+    summary: Tahta üflemeli · havayla dolu bir torba
+    info: |
+      Çalan kişi bir torbaya hava üfler ve sesin kesilmemesi için onu koluyla sıkar.
+      Uzun dem boruları hep aynı notayı çalar, nağme borusu ise ezgiyi çalar.
+      Gayda en çok İskoçya'dan bilinir, ama Çekya da dahil birçok ülkede çalınır.
+  instrument.banjo:
+    label: banço
+    summary: Telli · davul gibi bir gövde
+    info: |
+      Bançonun davul gibi deriyle kaplı yuvarlak bir gövdesi vardır; bu ona parlak, tınlayan bir ses verir.
+      Amerika'da köleleştirilmiş Afrikalıların yaptığı çalgılardan doğmuştur.
+      Birçok bançonun beş teli vardır ve beşinci tel ötekilerden kısadır.
+  instrument.sitar:
+    label: sitar
+    summary: Telli · Hindistan'dan
+    info: |
+      Sitar Hindistan'dan gelir; uzun bir sapı ve su kabağından yapılmış yuvarlak bir gövdesi vardır.
+      Bazı telleri hiç çekilmez: öteki teller çalarken kendi kendilerine vızıldarlar.
+      Çalan kişi telleri, bir parmağına taktığı telden bir mızrapla çeker.
+  instrument.djembe:
+    label: cembe
+    summary: Vurmalı · Batı Afrika'dan
+    info: |
+      Cembe, Batı Afrika'dan gelen kadeh biçiminde bir davuldur ve çıplak ellerle çalınır.
+      Gövdesi tek parça tahtadan oyulur, üstü de keçi derisiyle kaplanır.
+      Ortasına vurmak derin bir ses, kenarına vurmak ise keskin bir şaklama çıkarır.
+  instrument.koto:
+    label: koto
+    summary: Telli · Japonya'dan
+    info: |
+      Koto, Japonya'nın ulusal çalgısıdır ve aşağı yukarı bir yetişkin boyu uzunluğundadır.
+      Yerde düz yatar ve genellikle 13 teli vardır.
+      Her tel, çalan kişinin notasını değiştirmek için oynatabildiği küçük bir köprünün üzerinde durur.
+  instrument.balalaika:
+    label: balalayka
+    summary: Telli · Rusya'dan
+    info: |
+      Balalayka Rusya'dan gelir ve üçgen biçimli bir gövdesi vardır.
+      Yalnızca üç teli vardır.
+      Balalaykaların elde tutulan küçüğünden yerde duran kocaman basına kadar pek çok boyu vardır.
+  instrument.pan_flute:
+    label: Pan flütü
+    summary: Tahta üflemeli · bir sıra boru
+    info: |
+      Pan flütü, birbirine bağlanmış farklı uzunlukta borulardan oluşan bir sıradır.
+      Bir borunun ağzının üstünden üflersin; uzun borular kalın, kısa borular ince notalar çalar.
+      Adını, onu çalan çobanların Yunan tanrısı Pan'dan alır.
+  instrument.gong:
+    label: gong
+    summary: Vurmalı · asılı metal disk
+    info: |
+      Gong, bir çerçeveye asılan ve yumuşak bir tokmakla vurulan büyük bir metal disktir.
+      Gonglar Doğu ve Güneydoğu Asya'dan gelir.
+      Tek bir vuruştan sonra büyük bir gong uzun süre uğuldamaya devam edebilir.
+  instrument.pipe_organ:
+    label: org
+    summary: Klavyeli · borulardan geçen hava
+    info: |
+      Org, bütün müzik aletlerinin en büyüğüdür ve sesini borularından üflenen hava çıkarır.
+      Orgcu elleriyle klavyeleri, ayaklarıyla da bir sıra pedalı çalar.
+      En büyük orgların on binlerce borusu vardır ve en uzun borular yaklaşık 10 metre olabilir.

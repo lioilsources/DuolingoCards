@@ -1,214 +1,354 @@
 lang: tr
 pivot: false
-title: Yaban Hayvanları
+title: Vahşi Hayvanlar
 cards:
-  animal.aardvark:
-    label: hrábac
-    summary: Afrika'da yaşayan geceli bir böcek yiyici hayvan.
-    info: |-
-      Kapsky hrabaşı活着的 Tubulidentata 目中的唯一物种，没有近亲。
-      夜行性的生活方式、强壮的爪子和粘性的舌头是捕食蚂蚁和白蚁的一种适应能力。
-      它废弃的地洞被数十种其他动物使用。
-      非洲名称意为地猪。
-  animal.armadillo:
-    label: kaplumbağa
-    summary: Kostütlü küçük memeli.
-    info: Devitli kaplumbağı kemikten yapılmış bir kabukla örtülüdür ve bu özellikle diğer hayvanlardan ayrılır.
-  animal.baboon:
-    label: guvern
-    summary: Karakteristik burun yapısıyla tanınan sosyal afrikalı primat
-    info: Guvercinler Afrika'nın çayır bölgelerini ve kayalık alanları terkedilmiş büyük memeli hayvanlardır. Sosyal bir yaşam tarzı sürerken hiyerarşili gruplarda yaşarlarken sesleriyle ve jestleri ile iletişim kururları. Erkek guvernin dişiye göre daha büyüktür.Guvenrin her yemeği yerken Mısır'da tapınılan kutsal varlıklar olarak kabul edilir.
+  animal.lion:
+    label: aslan
+    summary: Afrika savanı · etçil
+    info: |
+      Aslanlar, sürü hâlinde yaşayan tek kedigillerdir.
+      Erkeğin büyük bir yelesi vardır ve kükremesi yaklaşık 8 kilometre öteden duyulur.
+      Avlanmanın çoğunu dişi aslanlar yapar.
+  animal.elephant:
+    label: fil
+    summary: Afrika savanı · otçul
+    info: |
+      Afrika fili, karada yaşayan en büyük hayvandır.
+      Hortumu, burnu ile üst dudağının birleşmesidir; onunla nefes alır, koku alır, su içer ve bir şeyleri tutup kaldırır.
+      Kocaman kulakları serin kalmasına yardım eder.
+  animal.giraffe:
+    label: zürafa
+    summary: Afrika savanı · otçul
+    info: |
+      Zürafa, boyu 5,5 metreye kadar ulaşan, dünyanın en uzun boylu hayvanıdır.
+      Boynunda tıpkı bizimki gibi yedi kemik vardır ama her biri çok uzundur.
+      Uzun, koyu renkli diliyle dikenli ağaçlardan yaprak koparır.
+  animal.zebra:
+    label: zebra
+    summary: Afrika savanı · otçul
+    info: |
+      Zebra, siyah beyaz çizgili yabani bir attır.
+      Çizgileri tıpatıp aynı olan iki zebra yoktur.
+      Zebralar sürü hâlinde yaşar ve çoğu zaman gnularla birlikte otlar.
+  animal.wolf:
+    label: kurt
+    summary: Avrupa, Asya, Kuzey Amerika · etçil
+    info: |
+      Kurtlar sürü denen aile grupları hâlinde yaşar ve birlikte avlanır.
+      Uzak mesafelerden birbirleriyle anlaşmak için ulurlar.
+      Bütün evcil köpekler, insanların çok uzun zaman önce evcilleştirdiği kurtlardan gelir.
   animal.bear:
     label: ayı
-    summary: Yoğun tüylü bir etçil yaratığıdır.
-    info: Karamel ayı Avrupa ve Asya'nın en büyük karasallık memeli hayvanıdır; kiloya kadar ulaşabilirler.
-  animal.beaver:
-    label: avrupabobrı
-    summary: Barajları yapıp bataklık ekoloji sistemleri yapan büyük memeli.
-    info: Avrupa bobrı büyük dalga ve çamur kullanarak barajlar yapar; bu da birçok hayvanın yaşadığı göletler oluşturur. Yassı bir pullu kuyruklu, büyük turuncu kesici dişli suya dayanıklı tüylüdür.
-  animal.bison:
-    label: bisyon
-    summary: Karakteristik tüylü bir gerdana sahip büyük bir Avrupa memelisi.
-    info: Amerikan Bison'u Kuzey Amerika'nın en ağır karasal hayvanıdır. 19. yüzyılda tahmini olarak 30 ila 60 milyon olan popülasyondan binin altına düşmüştür ama koruma projeleri sayesinde yaklaşık yarım milyona çıkmıştır.
-  animal.buffalo:
-    label: afrikalı gavi
-    summary: '''Big five''te yer alan büyük afrikalı sığınsı benzeri bir canlıdır.'
-    info: Afrika'nın en tehlikeli memelilerinden biri olan afrikalı gavialar 'The Big Five' olarak bilinen hayatta kalma listesinin parçasıdır. Yüzlerce ila binlere kadar bireyi içeren sürü içinde yaşlar; ortak savunmalarla hattâ kurtarılmış kaplanları bile sürükleyebilir. Sürüden ayrı yaşayan yaşlı erkekleri ise özellikle öngörülemeyen davranışlardaki agressifliğiyle tanınırlar.
-  animal.camel:
-    label: Kamçı
-    summary: Çöldeki hayvanların beslenmesinde önemli rol oynamanın yanında
-    info: Tekeli boynuzlu kamaşırı çöl yaşamına tamamen uyum sağlamıştır ve yastığındaki yağ depolarında su değil yağı saklar ki bu da onun için bir enerji kaynakıdır.
-  animal.capybara:
-    label: kapibira
-    summary: Dünyanın en büyük sırtlanıdır.
-    info: Kapibara dünyadaki en büyük hayvanlardan biri olan Hydrochoerus hydrochaeris türüdür ve yetişkinlerinin kilosu genellikle 35 ile 60 arasında değişir.
-  animal.cheetah:
-    label: Leopard
-    summary: En yüksek hıza sahip olan yarasa değil ama bir memeli olarak en hızlı kara canavarıdır.
-    info: Je leopard en hızlı karasal hayvandır ve üç saniyede sıfırdan saatte 100 kilometreye kadar hızlanabilir.
-  animal.chimpanzee:
-    label: şimpanse
-    summary: İnsana en yakın canlı akraba olan akıllı maymun.
-    info: Ortalama şimpansımızla yaklaşık olarak %98,7 ortak genetik kodumuzu paylaşan bizim en yakın hayvan akrabamızdır. Şimpansiler termite avlamada dal gibi araçları kullanırlar ayrıca işaret dili temelini öğrenilebilirler.
-  animal.coyote:
-    label: çakıl
-    summary: Yaban hayatı ile şehirlere kadar geniş alanları kaplayan adapte olmuş çakallar.
-    info: Çakalın benzeridir ama koyunu yemeyen bir hayvan olarak bilinir.
-  animal.deer:
-    label: geyi̇k
-    summary: Akıllı bir otçul memeli hayvan
-    info: Orman geyiği Avrupa'nın en yaygın büyük geyik türüdür.
-  animal.elephant:
-    label: Fil
-    summary: En büyük karasal memeli, chobiti ve büyük kulakları ile tanınır.
-    info: Afrikalı fil, dünyadaki en büyük karasal memelidir. Chobitini nefes almak, içmek, koklama ve yemeği tutmak için kullanır. Fil, yaşlı dişinin önderliğindeki bir sürüde yaşar ve iyi hafızalarıyla tanınır.
-  animal.fennec_fox:
-    label: fener
-    summary: En küçük köpek familyasına mensubu olan bir yaban maymunudur.
-    info: Feneğin kulakları büyük olup ısı散发 ve iyi işitme için kullanılırken böceklerden su alarak hayatta kalır.
-  animal.fox:
-    label: Yılan
-    summary: Zeki küçük soylu köpeğin kıllı kuyruğu vardır.
-    info: Kırmızı yarasa dünyada en yaygın olan soylu köpek türüdür ve harika bir uyum sağlayıcıdır; ormanlarda, bozkırlarda ve şehirlerde yaşayabilir.
-  animal.gazelle:
-    label: geyik
-    summary: Afrika ve Asya çayırları için uzun boylu hızlı bir antilopot.
-    info: |-
-      Thomson'ın Gazeliği Afrika'nın en yaygın geyiklerinden biridir.
-      Saatte 80 kilometreden fazla hıza ulaşabilir ve avcılara sinyal olarak karakteristik sıçramalar yapar.
-      Çok büyük kavaklar içinde yaşayarak leopardların, aslanların ve hiyen köpeklerinin temel av kaynağıdır.
-  animal.giant_anteater:
-    label: forman
-    summary: Uzun buruna sahip yapışkan diline sahip olan dişi olmayan memeli.
-    info: Büyük bir formanın en büyük türüdür ve Orta ve Güney Amerika'da yaşar. Dişleri yoktur; kovuşturmak için güçlü pençlerini kullanır ve yapışkan diliyle böcek toplar. Günde yaklaşık olarak bin yirmibeş adet karıncayı yer.
-  animal.giant_panda:
-    label: 大熊猫
-    summary: Çin'de bulunan tamamıyla bambusa beslenen siyah-beyaz renkteki ayıy
-    info: Büyük panda Çin'in güneybatısının endemic bir hayvanıdır ve dünya genelinde doğanın korunması sembolüdür. Beslenmesinin yaklaşık yüzde 99’unda bambusu yer alır; ancak anatomi olarak et yiyendir. Bambuş gövdelerini tutmak için el bileğinden çıkan ekstra kemikle dördüncü parmağına benzer şekilde altıncı parmasına sahiptir. Yalnızca dünyada yaşayan yaklaşık bin sekiz yüz adet野生大熊猫 vardır.
-  animal.giraffe:
-    label: Geyik
-    summary: Çok uzun boylu ve uzun boylu en uzun karasal hayvan.
-    info: Geyik, dünyadaki en uzun karasal hayvandır; erkekler beş metreyi aşan yüksekliğe ulaşabilir. Uzun boynu, beslenmesinin ana kaynaklarından olan akasya yapraklarına ulaşmalarını sağlar.
-  animal.gorilla:
-    label: gorila
-    summary: Yeryüzündeki en büyük primatlar, ekvatöryal Afrika'dan gelen bu hayvanların genetik yapısı bizimkiyle çok benzerdir.
-    info: Gorilalar dişilerle birlikte en büyük memeli primatlardır ve erkeklerin kilosu hatta 450'e kadar çıkabilir.
+    summary: Avrupa, Asya, Kuzey Amerika · hepçil
+    info: |
+      Boz ayı karadaki en büyük etçillerden biridir ama bol bol orman meyvesi, kök ve bal da yer.
+      Sonbaharda yiyebildiği kadar yer, sonra bütün kışı ininde uyuyarak geçirir.
+      Yavruları kışın ortasında inde doğar.
+  animal.tiger:
+    label: kaplan
+    summary: Asya ormanları · etçil
+    info: |
+      Kaplan, dünyanın en büyük yabani kedisidir.
+      Çizgileri uzun otların arasında saklanmasına yardım eder ve çizgileri aynı olan iki kaplan yoktur.
+      Çoğu kedinin aksine kaplanlar suyu sever ve iyi yüzer.
   animal.hippopotamus:
-    label: hippopotam
-    summary: Afrika'nın büyük bir yarım su memeli canavarıdır.
-    info: Afrika'dan gelen bu büyük yarı-su canlısı dişili olarak üçüncü sıradadır çünkü fillerden sonra en çok yer kaplayan hayvanlardandır. Güneşli günlerde soğuk sularda dinlenerek kendini aşırı ısıdan korurken geceleyin karaya çıkarak otla beslenir.
-  animal.hyena:
-    label: Hidra
-    summary: Afrikalı hidralar genellikle yaban hayatı ile karıştırılır.
-    info: Leoparın avladığını sandıktayız ama aslında büyük bir kısmı kendisi avlar; bu hayvan Afrika çayırları için tipiktir.
-  animal.jaguar:
-    label: Panthra Onça
-    summary: Amerika'nın en büyük kedigili memeli haydutudur.
-    info: Yak elişi dünyanın üçüncü en büyük kedigilleridir ve birlikte hem Kuzey'den hem de Güney'e kadar tüm Amerikalarda yaşayan tek büyük yılandır. Leoparın tersine, içlerinde küçük noktalara sahiptir. Uzun mesafe yüzmesini bilir; balık tutmayı sever ayrıca kapibarılar gibi hayvanları avlamaktan da zevk alır.
+    label: su aygırı
+    summary: Afrika nehirleri · otçul
+    info: |
+      Su aygırı sıcak günü nehirlerde ve göllerde geçirir, geceleri ot yemek için dışarı çıkar.
+      Kocaman ve ağırdır, bu yüzden yüzmek yerine dipte yürür ya da zıplayarak ilerler.
+      Derisi, onu güneşten koruyan kırmızımsı bir sıvı salgılar.
+  animal.rhinoceros:
+    label: gergedan
+    summary: Afrika savanı · otçul
+    info: |
+      Beyaz gergedanın, bizim saçımız ve tırnaklarımızla aynı maddeden yapılmış iki boynuzu vardır.
+      Adı beyaz olsa da rengi gridir.
+      İyi göremez ama koku alma ve işitme duyuları çok güçlüdür.
+  animal.gorilla:
+    label: goril
+    summary: Afrika yağmur ormanları · otçul
+    info: |
+      Goril, dünyanın en büyük insansı maymunudur.
+      Yetişkin erkeğe sırtındaki gümüş grisi tüyler yüzünden "gümüş sırt" denir.
+      Goriller çoğunlukla yaprak, sap ve meyve yer; her gece uyumak için yeni bir yuva yaparlar.
+  animal.chimpanzee:
+    label: şempanze
+    summary: Afrika yağmur ormanları · hepçil
+    info: |
+      Şempanze, hayvanlar arasında bugün yaşayan en yakın akrabamızdır.
+      Şempanzeler alet kullanır; örneğin çubuklarla termitleri yuvalarından çıkarırlar.
+      Büyük gruplar hâlinde yaşar ve birbirleriyle seslerle, yüz ifadeleriyle ve hareketlerle anlaşırlar.
   animal.kangaroo:
     label: kanguru
-    summary: Gücün ayaklarda oturan bir avustralyalı memeli.
-    info: Tüylü koyunlar arasında en büyük olan kırmızı kanguru Avustralya'nın en yüksek sıçrayan hayvanıdır ve yaklaşık sekiz ila dokuz metre uzağa atlayabilir.
+    summary: Avustralya · otçul
+    info: |
+      Kızıl kanguru en büyük kangurudur; güçlü arka bacaklarıyla zıplar, dengesini uzun kuyruğuyla sağlar.
+      Tek bir sıçrayışta yaklaşık 8 metre atlayabilir.
+      Yavru kanguru annesinin kesesinde büyür.
   animal.koala:
-    label: köle
-    summary: Eukaflottan beslenen Avusturalyalı yarasada
-    info: Köle bir ayı değil ama yarasa tipi memeli hayvanıdır ve genellikle toksik olan eukaflot yapraklarını tüketir çünkü Avustralya kanunları tarafından korunan özel sindirim sistemine sahiptir.
+    label: koala
+    summary: Avustralya · otçul
+    info: |
+      Koala, Avustralya'da okaliptüs ağaçlarında yaşar ve onların yapraklarından başka neredeyse hiçbir şey yemez.
+      Günün çoğunu, 20 saate kadar uyuyarak geçirir.
+      Ayı değildir: keseli bir hayvandır ve yavrusu bir kesede büyür.
+  animal.giant_panda:
+    label: panda
+    summary: Çin'in dağ ormanları · otçul
+    info: |
+      Dev panda Çin'in dağ ormanlarında yaşar ve neredeyse yalnızca bambu yer.
+      Her günün yaklaşık yarısını yemek yiyerek geçirir.
+      Yeni doğmuş panda pembe, kör ve minicik, bir kedi yavrusundan çok daha küçüktür.
+  animal.cheetah:
+    label: çita
+    summary: Afrika savanı · etçil
+    info: |
+      Çita karadaki en hızlı hayvandır; kısa bir süre için saatte 100 kilometreden fazla hızla koşabilir.
+      Gözlerinden gözyaşı gibi aşağı inen siyah çizgiler, güneşin gözünü almasını engeller.
+      Aslan ve kaplanın aksine kükreyemez ama mırlayabilir ve cıvıldayabilir.
   animal.leopard:
-    label: leopard
-    summary: Körelmeyi engelleme amaçlı olarak ağaçta konumlandırılan bir felid.
-    info: Leopar en yaygın büyük kedi türüdür ve nadiren ağaca çıkar; avını köpeklerin ya da aslanların ulaşamayacağı yerlere taşır.
-  animal.lion:
-    label: Aslan
-    summary: Afrika savanlarında yaşayan büyük kedi türü.
-    info: Aslan, özellikle Sahara'nın güneyindeki Afrika savanlarında yaşayan büyük kedi türlerindendir. Sürüsüne 'prides' denir; dişiler birlikte avlar, erkeğin dikkat çeken sakalı ise rakipleri korkutmak için kullanılır. Aslan genellikle 'hayvanların kralı' olarak bilinir.
-  animal.lynx:
-    label: Kurt
-    summary: Uçlarında tüyler olan kulaklı orta boy bir yaban kedisi.
-    info: Yaban kedisi olarak bilinen Rüyas Ostrovitza Avrupa'nın en büyük yaban kedisidir.
-  animal.mandrill:
-    label: manzır
-    summary: En renkli primat olan manzırın mavilikirmizi yüzlü görünüşü vardır.
-    info: Manzır, Afrika'nın ekvatöryal yağmur ormanlarında yaşayan en büyük yaşlı dünya maymunudur; erkekler parlak mavi ve kırmızı bir yüz masası ile öne çıkarlar ki bu sosyal statüyü gösterir.
-  animal.meerkat:
-    label: sürikan
-    summary: Kalahari çölü'nde dik durarak hareket eden küçük toplumsal bir memelidir.
-    info: Suriyaka Afrika'nın güneyinde yaşayan bir memeli hayvan türüdür. Sürüler halinde yaşarlar ve sabırlı bir sosyal yapıya sahiptirler; her zaman sürünün üyesinden birisi yüksek yerde dikkatle beklemektedir.
+    label: leopar
+    summary: Afrika ve Asya · etçil
+    info: |
+      Leopar çok iyi tırmanır ve çoğu zaman ağaç dallarında dinlenir.
+      Aslanlar ve sırtlanlar almasın diye avını ağacın yukarısına taşır.
+      Benekleri küçük güllere benzer ve rozet diye adlandırılır.
+  animal.jaguar:
+    label: jaguar
+    summary: Orta ve Güney Amerika · etçil
+    info: |
+      Jaguar, Amerika kıtalarının en büyük kedisidir.
+      Isırığı o kadar güçlüdür ki bir kaplumbağanın kabuğunu kırabilir.
+      Suyu sever ve sık sık nehirlerde avlanır, hatta kayman bile yakalar.
+  animal.hyena:
+    label: sırtlan
+    summary: Afrika savanı · etçil
+    info: |
+      Benekli sırtlan, dişilerin yönettiği büyük gruplar hâlinde yaşar.
+      Yalnızca leş yiyen bir hayvan değil, usta bir avcıdır; güçlü çeneleri kemikleri kırabilir.
+      Çıkardığı sesler kahkahaya benzer, bu yüzden ona gülen sırtlan da denir.
+  animal.buffalo:
+    label: Afrika mandası
+    summary: Afrika savanı · otçul
+    info: |
+      Afrika mandası savanda büyük sürüler hâlinde yaşar.
+      Kıvrık boynuzları başının ortasında birleşir ve sert bir kalkan oluşturur.
+      Aslanlar saldırınca sürü bir arada durur ve üyelerini korur.
+  animal.bison:
+    label: bizon
+    summary: Kuzey Amerika çayırları · otçul
+    info: |
+      Amerika bizonu Kuzey Amerika'nın en ağır kara hayvanıdır.
+      Gür bir yelesi ve omuzlarında büyük bir hörgücü vardır.
+      Çok eskiden milyonlarca bizon dev sürüler hâlinde çayırlarda dolaşırdı.
   animal.moose:
-    label: elk
-    summary: En büyük elkindir.
-    info: Elklerin en büyüğüdür ve erkekleri boyun ucunda iki metre yüksekliğe ulaşır ayrıca geniş yelpaze şeklinde boynuzları vardır. Kafasını suyun altına daldırmak için yeraltındaki bitkilere ulaşmak amacıyla mükemmel bir yüzücü ve dalışçıdır.
+    label: sığın
+    summary: Kuzey ormanları · otçul
+    info: |
+      Sığın dünyanın en büyük geyiğidir.
+      Erkeğin kocaman, yassı boynuzları vardır; bunlar her kış düşer ve ilkbaharda yeniden çıkar.
+      İyi yüzer ve göllerdeki su bitkilerini yer.
+  animal.deer:
+    label: geyik
+    summary: Avrupa ormanları · otçul
+    info: |
+      Kızıl geyik, Avrupa'nın en büyük geyiklerinden biridir.
+      Yalnızca erkeklerin boynuzları vardır; bu boynuzlar her yıl düşer ve yeniden çıkar.
+      Sonbaharda erkek geyikler ne kadar güçlü olduklarını göstermek için yüksek sesle böğürür.
+  animal.fox:
+    label: tilki
+    summary: Ormanlar, tarlalar ve şehirler · hepçil
+    info: |
+      Kızıl tilkinin gür bir kuyruğu vardır; uyurken bir battaniye gibi ona sarılır.
+      Kulakları o kadar iyi duyar ki karın altında kıpırdayan bir fareyi bile işitebilir.
+      Ormanlarda ve tarlalarda, hatta büyük şehirlerde yaşar.
+  animal.raccoon:
+    label: rakun
+    summary: Kuzey Amerika · hepçil
+    info: |
+      Rakunun gözlerinin çevresinde siyah bir maske, çizgili bir kuyruğu vardır.
+      Ön patileri çok becerikli olduğu için kutuları, hatta kapıları açabilir.
+      Yiyeceğini geceleri arar, bazen çöp kutularında.
+  animal.otter:
+    label: su samuru
+    summary: Nehirler ve kıyılar · etçil
+    info: |
+      Su samurları çok iyi yüzer; kürkleri gür ve su geçirmezdir.
+      Balık, yengeç ve kabuklu deniz hayvanları yerler.
+      Deniz samurları sırtüstü yüzerek uyur ve bazen birbirlerinden ayrılıp sürüklenmemek için el ele tutuşur.
+  animal.beaver:
+    label: kunduz
+    summary: Nehirler ve göller · otçul
+    info: |
+      Kunduz, hiç durmadan uzayan güçlü, turuncu ön dişleri olan iri bir kemirgendir.
+      Dişleriyle ağaç keser; dallardan ve çamurdan setler ve yuvalar yapar.
+      Yassı, pullu kuyruğu yüzerken kürek gibi çalışır.
+  animal.meerkat:
+    label: mirket
+    summary: Güney Afrika · böcekçil
+    info: |
+      Mirketler Güney Afrika'nın kurak topraklarında gruplar hâlinde yaşar.
+      Öbürleri yiyecek ararken bir mirket arka ayaklarının üstünde dikilip nöbet tutar.
+      Bir tehlike görürse uyarı sesi çıkarır ve hepsi yuvaya koşar.
+  animal.warthog:
+    label: siğilli domuz
+    summary: Afrika savanı · hepçil
+    info: |
+      Siğilli domuz, büyük kıvrık azı dişleri ve yüzünde yumruları olan bir Afrika yaban domuzudur.
+      Ot yerken çoğu zaman ön dizlerinin üstüne çöker.
+      Koşarken ince kuyruğunu bir bayrak gibi dimdik havaya kaldırır.
+  animal.wildebeest:
+    label: gnu
+    summary: Afrika savanı · otçul
+    info: |
+      Gnu, iri bir Afrika antilobudur.
+      Her yıl bir milyondan fazla gnu taze ot bulmak için Serengeti'yi boydan boya geçer.
+      Yavrusu doğduktan yalnızca birkaç dakika sonra ayağa kalkıp koşabilir.
+  animal.baboon:
+    label: babun
+    summary: Afrika · hepçil
+    info: |
+      Babunlar, çoğunlukla yerde, büyük gruplar hâlinde yaşayan iri maymunlardır.
+      Uzun, köpeğe benzeyen yüzleri ve keskin dişleri vardır.
+      Otlardan ve meyvelerden böceklere kadar neredeyse her şeyi yerler.
+  animal.orangutan:
+    label: orangutan
+    summary: Borneo ve Sumatra · hepçil
+    info: |
+      Orangutan, Borneo'nun ve Sumatra'nın yağmur ormanlarında yaşayan, uzun kızıl tüylü bir insansı maymundur.
+      Neredeyse bütün hayatını ağaçlarda geçirir; kolları bacaklarından çok daha uzundur.
+      Adı Malay dilinde "orman insanı" demektir.
+  animal.camel:
+    label: deve
+    summary: Çöller · otçul
+    info: |
+      Bu devenin tek hörgücü vardır ve ona hecin devesi denir.
+      Hörgücü su değil yağ doludur; yiyecek az olduğunda ona enerji verir.
+      Günlerce su içmeden dayanabilir; uzun kirpikleri gözlerine kum kaçmasını engeller.
+  animal.polar_bear:
+    label: kutup ayısı
+    summary: Kuzey Kutbu · etçil
+    info: |
+      Kutup ayısı karadaki en büyük etçildir ve Kuzey Kutbu'nun deniz buzunda yaşar.
+      Kalın beyaz kürkünün altındaki derisi siyahtır; bu, güneşin sıcaklığını emmesine yardım eder.
+      Fok avlar ve çok iyi yüzer.
+  animal.reindeer:
+    label: ren geyiği
+    summary: Kuzey Kutbu tundrası · otçul
+    info: |
+      Ren geyikleri soğuk kuzeyde yaşar; hem erkeklerinin hem dişilerinin boynuzu vardır.
+      Geniş toynakları kar ayakkabısı gibi çalışır ve yiyecek bulmak için karı eşelemelerine yardım eder.
+      Kuzey Amerika'da onlara karibu denir.
+  animal.gazelle:
+    label: ceylan
+    summary: Afrika savanı · otçul
+    info: |
+      Thomson ceylanı, yanında siyah bir şerit olan küçük, hızlı bir antiloptur.
+      Saatte yaklaşık 80 kilometre hızla koşabilir ve çitadan kaçmak için birden yön değiştirir.
+      Tehlikedeyken çoğu zaman dimdik bacaklarla havaya yükseğe sıçrar.
+  animal.lynx:
+    label: vaşak
+    summary: Avrupa ve Asya ormanları · etçil
+    info: |
+      Avrasya vaşağı Avrupa'nın en büyük yabani kedisidir.
+      Kulaklarının ucunda siyah püsküller, ucu siyah kısa bir kuyruğu vardır.
+      İri, tüylü patileri derin karda yürümesine yardım eder.
+  animal.wolverine:
+    label: ayı sansarı
+    summary: Kuzey ormanları · etçil
+    info: |
+      Ayı sansarı küçük bir ayıya benzer ama gelincikgillerin karada yaşayan en büyük üyesidir.
+      Kuzeyin soğuk ormanlarında ve dağlarında yaşar.
+      Boyuna göre çok güçlüdür ve derin karda uzun mesafeler kat edebilir.
+  animal.coyote:
+    label: kır kurdu
+    summary: Kuzey Amerika · hepçil
+    info: |
+      Kır kurdu, Kuzey Amerika'da yaşayan, köpeğin yabani bir akrabasıdır.
+      Kurttan küçüktür ve büyük, sivri kulakları vardır.
+      Çöllerde, ormanlarda, hatta büyük şehirlerde yaşayabilir ve ulumasıyla ünlüdür.
+  animal.snow_leopard:
+    label: kar leoparı
+    summary: Orta Asya dağları · etçil
+    info: |
+      Kar leoparı Orta Asya'nın yüksek dağlarında yaşar.
+      Koyu benekli, gür, açık gri kürkü kayaların ve karın arasında saklanmasına yardım eder.
+      Isınmak için uzun, kalın kuyruğuna sarılır.
+  animal.wild_boar:
+    label: yaban domuzu
+    summary: Avrupa ve Asya ormanları · hepçil
+    info: |
+      Yaban domuzu, çiftlik domuzunun yabani atasıdır.
+      Kök, solucan ve meşe palamudu bulmak için burnuyla toprağı eşeler.
+      Yavrularının tüylerinde, ormanda saklanmalarına yardım eden açık renkli çizgiler vardır.
+  animal.giant_anteater:
+    label: karıncayiyen
+    summary: Orta ve Güney Amerika · böcekçil
+    info: |
+      Dev karıncayiyenin dişleri yoktur ama çok uzun, yapışkan bir dili vardır.
+      Bir günde binlerce karınca ve termit yalayabilir.
+      Güçlü pençeleriyle termit tümseklerini kırıp açar.
+  animal.tapir:
+    label: tapir
+    summary: Güneydoğu Asya ormanları · otçul
+    info: |
+      Malaya tapiri önden ve arkadan siyah, ortadan beyazdır; bu yüzden geceleri ormanda zor görünür.
+      Kısa, esnek burnu yaprak tutmak için küçük bir hortum gibi çalışır.
+      Tapir yavruları biraz karpuza benzer şekilde benekli ve çizgilidir.
   animal.okapi:
     label: okapi
-    summary: Kongodaki ormanda yaşayan, bacakları çizgili geyiği andırarak dikkat çeken okapidir.
-    info: Okapi ilk kez bilimsel olarak 1901 yılında tanımlandı ve bu da doğanın en son büyük memeli hayvanlarından biridir. Görünüşüyle zebrayla karışık gibi görünen ama aslında geyik ile genetik açıdan çok yakın olan okapiler yalnızca Kongo Demokratik Cumhuriyetindeki yağmur ormanlarında yaşarlar.
-  animal.orangutan:
-    label: oranjit
-    summary: Borneo ve Sumatrada yaşarlar.
-    info: Oranjin tanrı yalnız yaşayan en büyük maymun türüdür ve yaşamının çoğunu ağacın tepesinde geçirirler.
-  animal.otter:
-    label: Çöle
-    summary: Temiz akarsuların kenarında yaşayıp oynak hareketli yabanıl mamallardır.
-    info: Riviera çölgede yaşayan tamamen suya uyum sağlamış bir memeli hayvanıdır. Yüzmesini kolaylaştıran sert tüylü pelinleri vardır ve nefesi tutabilirler.
-  animal.polar_bear:
-    label: buz ayıs
-    summary: Arktika'da yaşayan en büyük kara yırtıcı hayvanı.
-    info: Buz ayısı kutupsal bölgenin en büyük karasal yırtıcısıdır ve ekosistemin doruk avcıları arasındadır.
-  animal.porcupine:
-    label: dikenfare
-    summary: Sert savunma dişleriyle kaplı büyük bir kemirgedir.
-    info: Kamış faresi binlerce sivri ve boş iğne şeklinde türe dönmüş kıllar ile korunan bir kemirgenedir.
-  animal.raccoon:
-    label: Ayıcık
-    summary: Maskeli, gece aktifliği gösteren bir memelidir.
-    info: Kuzey Amerika'dan gelen Kızıl Ayı, Avrupa'ya sokularak bugün burada yaygınlaşmıştır. Yiyecek yiymeden önce sanki yıkıyor gibi görünür ama aslında bu davranışla ayaklarının hassasiyetini artırır. Her şey yenir bir hayvan olup yoğun nüfuslu şehirlere bile adapte olmuştur.
-  animal.reindeer:
-    label: so
-    summary: Tundra bölgelerine özgü memeli; her cinsiyetinin üzerinde yarasa var.
-    info: Polar sobu, Kuzey Amerika'da, Avrupada ve Asi'ya yayılmış olan bir bozkırda yaşayan tek gergedan kuşağıdır ki hem erkeklerde hem de dişilerinde sadece bu hayvanın ayakları vardır. Bu hayvandan binlerce kilometerlik göçebelere sahiptir. Sám topluluklar tarafından geliri elde etmek amacıyla yetiştirilmesi gerekli olurken, soğuk iklimlere uyum sağlamıştır.
-  animal.rhinoceros:
-    label: Gergedan
-    summary: Burun üzerinde tek ya da çift boynuzlu güçlü bir hayvan.
-    info: |-
-      Beyaz gergedan fillerin ardından kara toprak memeli olarak ikinci sıradadır.
-      Kökten değil keratinden yapılmıştır ve insan fingernail ile aynı maddedir.
-      Pilülük nedeniyle yanlış bir fikri olan iyi etkinlikleri için tehdit altındalar.
+    summary: Kongo yağmur ormanları · otçul
+    info: |
+      Okapi, Afrika'da Kongo'nun yağmur ormanlarında yaşar.
+      Bacaklarında zebra gibi çizgiler vardır ama en yakın akrabası zürafadır.
+      Zürafa gibi, dallardan yaprak koparmak için uzun bir dili vardır.
+  animal.aardvark:
+    label: yer domuzu
+    summary: Afrika · böcekçil
+    info: |
+      Yer domuzu, uzun burunlu, büyük kulaklı ve güçlü kuyruklu bir Afrika hayvanıdır.
+      Geceleri pençeleriyle termit tümseklerini kazar ve böcekleri uzun, yapışkan diliyle yalar.
+      Afrikaans dilindeki adı "toprak domuzu" demektir.
   animal.sloth:
-    label: kutrubacak
-    summary: Tropikal ormanlarda bitişik olarak yaşayan yavaş hareketli kutrubağa.
-    info: Kutrupağakuyruklu bir memeli olup dengeyi kaybedene kadar ağaca tutunabilir ve ölümden sonra bile sarkmaya devam edebilir.
-  animal.snow_leopard:
-    label: beyazyama
-    summary: Orta Asyanın yüksek dağlarındaki ender bir büyük kedidir.
-    info: '{"info":"Beyaz yamaları ile tanınan bu hayvan Orta Asya dağlarında yaşayan nadir bir büyük kedidir."}'
-  animal.tapir:
-    label: tavşan
-    summary: Kısacık buruna sahip büyük otobur hayvan; tapirozla ve ata ilişkindir.
-    info: Tapirozunların ve atların soyundan gelen ilkel tekayaklı bir memeli olmasına rağmen bu çok açıktır değil. Tropikal yağmur ormanlarında yaşamaktadırlar Kuzey ve Güney Amerika ile Güneydoğu Asya'da. Kısa esnek burunu dalları tutmak için kullanılır yapraklara.
-  animal.tiger:
-    label: pantera
-    summary: Tiger world's largest big cat species.
-    info: Bengalas panterası dünyadaki en büyük yaban kedisi olarak bilinir.
-  animal.warthog:
-    label: Bradaviçnatı Afrikalı Yabanısı
-    summary: Yüzünde güçlü dişli ve bıyıklı Afrikanın yabanıl hali.
-    info: Afrika'da yaşayan ve evcilin Afrika yabanisi ile ilişkilendirilen Prase Bradavičnaté bir geyik memeli hayvanıdır. Erkeklerinin yüzünde çıkıntılar olan dikenleri vardır ki bu da onlara savunma amaçlı yardımcı olurken kullanılır.
-  animal.wild_boar:
-    label: boar
-    summary: Domestic pigs' ancestors
-    info: Boar European jilebi türüdür ve tüm yabanıl hindiba soylarıdırın atasıdır.
-  animal.wildebeest:
-    label: gazzella
-    summary: En büyük karaları göçe katılan Afrika memelisi
-    info: Gazelle pakunu dünyadaki en büyük karasal göçlerden birine tanıklık eder; her yıl yaklaşık bir milyon hayvan Serengueti ve Maasi Mara arasında geçiş yapar.
-  animal.wolf:
-    label: Kurt
-    summary: Ev köpeğinin atası olan yabanıl bir psovit memeli.
-    info: Köpek (Canis lupus) en büyük yabanıl psovit memeli ve ev köpeğinin atasıdır. Sosyal bir hiyerarşiyle av yapan ve avlayan bir sürüde yaşar. Teritoriyu işaretlemek ve sürüyü toplamak için havlamalarıyla iletişim kurar.
-  animal.wolverine:
-    label: Yaban Sincabı
-    summary: Boreal ormanlarda yaşıyan güçlü ve öfke dolusu bir sincap.
-    info: Yaban sincabı karaçam ve çayır gibi soğuk bölgelerde yaşayan en büyük karasu kuşağı memeli hayvanıdır. Küçük bedenine rağmen olağanüstü güçlüdür ve saldırgan olup bir ayı avından uzaklaştırabilir.
-  animal.zebra:
-    label: Zebr
-    summary: Siyah-beyaz çizgili Afrika köpekboynuzu türü.
-    info: Zebr, at ile akraba olan Afrika köpekboynuzu türlerinden biridir. Her bir bireyin çizgileri benzersizdir, bu da insan parmak izine benzer şekilde avcıları kandırmakta kullanılır.
+    label: tembel hayvan
+    summary: Orta ve Güney Amerika · otçul
+    info: |
+      Tembel hayvan neredeyse bütün hayatını yağmur ormanı ağaçlarında baş aşağı asılı geçirir.
+      O kadar yavaş hareket eder ki kürkünde minik yeşil algler büyür.
+      Ağacından yalnızca haftada bir kez kadar, tuvaletini yapmak için iner.
+  animal.capybara:
+    label: kapibara
+    summary: Güney Amerika · otçul
+    info: |
+      Kapibara dünyanın en büyük kemirgenidir.
+      Güney Amerika'da nehirlerin ve göllerin yakınında yaşar ve çok iyi yüzer.
+      O kadar sakindir ki kuşlar ve başka hayvanlar sık sık sırtına oturur.
+  animal.armadillo:
+    label: armadillo
+    summary: Amerika kıtaları · böcekçil
+    info: |
+      Armadillo, zırh gibi sert, kemikli plakalarla kaplıdır.
+      Güçlü pençeleriyle böcek bulmak için toprağı kazar.
+      Nefesini birkaç dakika tutabilir ve bir derenin dibinden yürüyerek karşıya geçebilir.
+  animal.fennec_fox:
+    label: çöl tilkisi
+    summary: Sahra Çölü · hepçil
+    info: |
+      Çöl tilkisi dünyanın en küçük tilkisidir ve Sahra Çölü'nde yaşar.
+      Kocaman kulakları kumun altındaki böcekleri duymasına ve vücudundaki sıcağı dışarı atmasına yardım eder.
+      Tabanlarındaki tüyler onu sıcak kumdan korur.
+  animal.mandrill:
+    label: mandril
+    summary: Orta Afrika yağmur ormanları · hepçil
+    info: |
+      Mandril dünyanın en büyük maymunudur.
+      Erkeğin burnu parlak kırmızı, yanakları mavidir; renkleri ne kadar parlaksa o kadar güçlüdür.
+      Mandriller Orta Afrika'nın yağmur ormanlarında büyük gruplar hâlinde yaşar.
+  animal.porcupine:
+    label: oklukirpi
+    summary: Afrika ve İtalya · otçul
+    info: |
+      Tepeli oklukirpi, uzun ve sivri oklarla kaplı iri bir kemirgendir.
+      Tehlikedeyken oklarını kabartır, takırdatır ve geri geri saldırganın üstüne koşar.
+      Oklarını fırlatamaz ama oklar kolayca çıkar ve düşmanın vücuduna saplanır.

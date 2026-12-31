@@ -130,10 +130,13 @@ com.ol1n.duolingocards.deck.animals_reptiles
 com.ol1n.duolingocards.deck.animals_sea
 com.ol1n.duolingocards.deck.animals_wild
 com.ol1n.duolingocards.deck.body_parts
+com.ol1n.duolingocards.deck.construction_machines
 com.ol1n.duolingocards.deck.emotions
+com.ol1n.duolingocards.deck.dinosaurs
 com.ol1n.duolingocards.deck.food_fruits
 com.ol1n.duolingocards.deck.food_vegetables
 com.ol1n.duolingocards.deck.weather
+com.ol1n.duolingocards.deck.cars_iconic
 ```
 
 Free decks — nothing to create: `numbers-1-10`, `colors-basic`,
@@ -153,9 +156,30 @@ Regenerate with `python3 tools/play_graphics.py` and
 
 ## Data safety
 
-Declare **no data collected and no data shared**. There is no analytics SDK,
+Until the first Play build with Ol1n Pass (built with `RC_ANDROID_KEY`):
+declare **no data collected and no data shared**. There is no analytics SDK,
 no crash reporting and no ad network in the build; the only network traffic is
 downloading deck images from GitHub Pages, which is not tied to a user.
+
+From the first build with Ol1n Pass: the app talks to RevenueCat (a service
+provider checking purchases) under a random Pass ID it creates itself, not a
+device or advertising ID. Declare **data collected: yes, shared: no**:
+
+- Personal info → **User IDs** (the random Pass ID) and Financial info →
+  **Purchase history**: collected, not shared (processor), required, purpose
+  **App functionality** only.
+- Encrypted in transit: **yes**. Deletion requests: **yes**, by email to
+  `business@olin.now`.
+
+Families: RevenueCat is not an ads SDK, the ID is not a device identifier,
+and it serves only purchase fulfilment; the Pass paywall offers no sign-in
+(`kidsMode: true`). Statistics stay off on Android as below.
+
+This stays true with the anonymous usage statistics of the iOS, macOS and
+desktop builds: **the Android app never starts them** (Families policy, see
+Target audience). `startTelemetry` returns before `Telemetry.init` on Android,
+`release-android.yml` gets no statistics key, and `test/telemetry_test.dart`
+checks both. Do not change this answer unless that rule changes.
 
 Answer the follow-ups: no data collected → the questionnaire ends. Purchases
 are processed by Google and we never receive payment data.
@@ -171,8 +195,11 @@ a PEGI 3 / ESRB Everyone rating.
 
 Age groups: all, including under 13. Because children are in the audience,
 Play applies its Families policy — which the app already satisfies: no ads, no
-analytics, no data collection, no external links inside the app apart from the
-report-a-card e-mail.
+analytics, no external links inside the app apart from the report-a-card
+e-mail; the only data collected is the random Ol1n Pass ID and purchase
+history for purchase checking (Data safety above). The anonymous statistics other platforms send are off on
+Android by design (`docs/telemetry.md`, "Where it runs"); the Play listing
+text ("no tracking, no analytics") is therefore accurate for the Android app.
 
 ## Uploading a build to internal testing
 

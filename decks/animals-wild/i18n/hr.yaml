@@ -1,204 +1,354 @@
 lang: hr
 pivot: false
-title: ""
+title: Divlje životinje
 cards:
-  animal.aardvark:
-    label: ""
-    summary: ""
-    info: ""
-  animal.armadillo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.baboon:
-    label: ""
-    summary: ""
-    info: ""
-  animal.bear:
-    label: ""
-    summary: ""
-    info: ""
-  animal.beaver:
-    label: ""
-    summary: ""
-    info: ""
-  animal.bison:
-    label: ""
-    summary: ""
-    info: ""
-  animal.buffalo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.camel:
-    label: ""
-    summary: ""
-    info: ""
-  animal.capybara:
-    label: ""
-    summary: ""
-    info: ""
-  animal.cheetah:
-    label: ""
-    summary: ""
-    info: ""
-  animal.chimpanzee:
-    label: ""
-    summary: ""
-    info: ""
-  animal.coyote:
-    label: ""
-    summary: ""
-    info: ""
-  animal.deer:
-    label: ""
-    summary: ""
-    info: ""
-  animal.elephant:
-    label: ""
-    summary: ""
-    info: ""
-  animal.fennec_fox:
-    label: ""
-    summary: ""
-    info: ""
-  animal.fox:
-    label: ""
-    summary: ""
-    info: ""
-  animal.gazelle:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giant_anteater:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giant_panda:
-    label: ""
-    summary: ""
-    info: ""
-  animal.giraffe:
-    label: ""
-    summary: ""
-    info: ""
-  animal.gorilla:
-    label: ""
-    summary: ""
-    info: ""
-  animal.hippopotamus:
-    label: ""
-    summary: ""
-    info: ""
-  animal.hyena:
-    label: ""
-    summary: ""
-    info: ""
-  animal.jaguar:
-    label: ""
-    summary: ""
-    info: ""
-  animal.kangaroo:
-    label: ""
-    summary: ""
-    info: ""
-  animal.koala:
-    label: ""
-    summary: ""
-    info: ""
-  animal.leopard:
-    label: ""
-    summary: ""
-    info: ""
   animal.lion:
-    label: ""
-    summary: ""
-    info: ""
-  animal.lynx:
-    label: ""
-    summary: ""
-    info: ""
-  animal.mandrill:
-    label: ""
-    summary: ""
-    info: ""
-  animal.meerkat:
-    label: ""
-    summary: ""
-    info: ""
-  animal.moose:
-    label: ""
-    summary: ""
-    info: ""
-  animal.okapi:
-    label: ""
-    summary: ""
-    info: ""
-  animal.orangutan:
-    label: ""
-    summary: ""
-    info: ""
-  animal.otter:
-    label: ""
-    summary: ""
-    info: ""
-  animal.polar_bear:
-    label: ""
-    summary: ""
-    info: ""
-  animal.porcupine:
-    label: ""
-    summary: ""
-    info: ""
-  animal.raccoon:
-    label: ""
-    summary: ""
-    info: ""
-  animal.reindeer:
-    label: ""
-    summary: ""
-    info: ""
-  animal.rhinoceros:
-    label: ""
-    summary: ""
-    info: ""
-  animal.sloth:
-    label: ""
-    summary: ""
-    info: ""
-  animal.snow_leopard:
-    label: ""
-    summary: ""
-    info: ""
-  animal.tapir:
-    label: ""
-    summary: ""
-    info: ""
-  animal.tiger:
-    label: ""
-    summary: ""
-    info: ""
-  animal.warthog:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wild_boar:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wildebeest:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wolf:
-    label: ""
-    summary: ""
-    info: ""
-  animal.wolverine:
-    label: ""
-    summary: ""
-    info: ""
+    label: lav
+    summary: Afrička savana · mesožder
+    info: |
+      Lavovi su jedine mačke koje žive u skupinama, a one se zovu čopori.
+      Mužjak ima veliku grivu, a njegova rika čuje se na oko 8 kilometara.
+      Većinu lova obavljaju lavice.
+  animal.elephant:
+    label: slon
+    summary: Afrička savana · biljožder
+    info: |
+      Afrički slon najveća je životinja koja živi na kopnu.
+      Surla mu je nos i gornja usna zajedno, a njome diše, njuši, pije i podiže stvari.
+      Goleme uši pomažu mu da se rashladi.
+  animal.giraffe:
+    label: žirafa
+    summary: Afrička savana · biljožder
+    info: |
+      Žirafa je najviša životinja na svijetu, visoka do oko 5,5 metara.
+      Vrat joj ima sedam kralježaka, baš kao i naš, ali svaki je vrlo dug.
+      Dugim tamnim jezikom skida lišće s trnovitog drveća.
   animal.zebra:
-    label: ""
-    summary: ""
-    info: ""
+    label: zebra
+    summary: Afrička savana · biljožder
+    info: |
+      Zebra je divlji konj s crno-bijelim prugama.
+      Nijedne dvije zebre nemaju posve iste pruge.
+      Zebre žive u krdima i često pasu zajedno s gnuovima.
+  animal.wolf:
+    label: vuk
+    summary: Europa, Azija, Sjeverna Amerika · mesožder
+    info: |
+      Vukovi žive u obiteljskim skupinama koje se zovu čopori i love zajedno.
+      Zavijanjem se sporazumijevaju na velikim udaljenostima.
+      Svi kućni psi potječu od vukova koje su ljudi davno pripitomili.
+  animal.bear:
+    label: medvjed
+    summary: Europa, Azija, Sjeverna Amerika · svežder
+    info: |
+      Smeđi medvjed jedan je od najvećih kopnenih mesoždera, ali jede i mnogo bobica, korijenja i meda.
+      U jesen pojede koliko god može, a zatim prespava zimu u brlogu.
+      Mladunci mu se rađaju u brlogu usred zime.
+  animal.tiger:
+    label: tigar
+    summary: Azijske šume · mesožder
+    info: |
+      Tigar je najveća divlja mačka na svijetu.
+      Pruge mu pomažu da se sakrije u visokoj travi, a nijedna dva tigra nemaju iste pruge.
+      Za razliku od većine mačaka, tigrovi vole vodu i dobro plivaju.
+  animal.hippopotamus:
+    label: nilski konj
+    summary: Afričke rijeke · biljožder
+    info: |
+      Nilski konj vrući dan provodi u rijekama i jezerima, a noću izlazi pasti travu.
+      Golem je i težak, pa umjesto da pliva, hoda ili poskakuje po dnu.
+      Koža mu luči crvenkastu tekućinu koja ga štiti od sunca.
+  animal.rhinoceros:
+    label: nosorog
+    summary: Afrička savana · biljožder
+    info: |
+      Bijeli nosorog ima dva roga od iste tvari od koje su naša kosa i nokti.
+      Iako se zove bijeli, siv je.
+      Ne vidi dobro, ali ima izvrstan njuh i sluh.
+  animal.gorilla:
+    label: gorila
+    summary: Afričke prašume · biljožder
+    info: |
+      Gorila je najveći čovjekoliki majmun na svijetu.
+      Odraslog mužjaka zovu srebrnoleđi zbog srebrnosive dlake na leđima.
+      Gorile jedu uglavnom lišće, stabljike i plodove, a svake večeri prave novo gnijezdo za spavanje.
+  animal.chimpanzee:
+    label: čimpanza
+    summary: Afričke prašume · svežder
+    info: |
+      Čimpanza je naš najbliži živući životinjski srodnik.
+      Čimpanze se služe alatom, primjerice štapićima kojima izvlače termite iz termitnjaka.
+      Žive u velikim skupinama i sporazumijevaju se glasovima, izrazima lica i kretnjama.
+  animal.kangaroo:
+    label: klokan
+    summary: Australija · biljožder
+    info: |
+      Crveni klokan najveći je klokan i skače na snažnim stražnjim nogama, a dugim repom održava ravnotežu.
+      Jednim skokom može preskočiti oko 8 metara.
+      Mladunče klokana odrasta u majčinoj vrećici.
+  animal.koala:
+    label: koala
+    summary: Australija · biljožder
+    info: |
+      Koala živi na eukaliptima u Australiji i jede gotovo samo njihovo lišće.
+      Prespava veći dio dana, i do oko 20 sati.
+      Nije medvjed, nego tobolčar, a mladunče mu odrasta u vrećici.
+  animal.giant_panda:
+    label: panda
+    summary: Planinske šume Kine · biljožder
+    info: |
+      Velika panda živi u planinskim šumama Kine i jede gotovo samo bambus.
+      Jedući provodi otprilike pola svakog dana.
+      Novorođena panda ružičasta je, slijepa i sićušna, mnogo manja od mačića.
+  animal.cheetah:
+    label: gepard
+    summary: Afrička savana · mesožder
+    info: |
+      Gepard je najbrža kopnena životinja i nakratko može trčati brže od 100 kilometara na sat.
+      Crne crte koje mu se poput suza spuštaju od očiju pomažu mu da ga sunce ne zasljepljuje.
+      Za razliku od lavova i tigrova ne može rikati, ali zna presti i cvrkutati.
+  animal.leopard:
+    label: leopard
+    summary: Afrika i Azija · mesožder
+    info: |
+      Leopard je vješt penjač i često se odmara na granama.
+      Plijen odnosi na drvo kako mu ga lavovi i hijene ne bi mogli oteti.
+      Mrlje su mu u obliku malih ruža i zovu se rozete.
+  animal.jaguar:
+    label: jaguar
+    summary: Srednja i Južna Amerika · mesožder
+    info: |
+      Jaguar je najveća mačka u Americi.
+      Ugriz mu je toliko snažan da može probiti oklop kornjače.
+      Voli vodu i često lovi u rijekama, gdje hvata čak i kajmane.
+  animal.hyena:
+    label: hijena
+    summary: Afrička savana · mesožder
+    info: |
+      Pjegava hijena živi u velikim skupinama koje predvode ženke.
+      Vješta je lovkinja, a ne samo strvinar, a snažnim čeljustima drobi i kosti.
+      Glasanje joj zvuči kao smijeh, pa je zovu i hijena koja se smije.
+  animal.buffalo:
+    label: bivol
+    summary: Afrička savana · biljožder
+    info: |
+      Afrički bivol živi u velikim krdima na savani.
+      Zakrivljeni rogovi spajaju mu se nasred glave i tvore tvrd štit.
+      Kad napadnu lavovi, krdo se drži zajedno i brani svoje članove.
+  animal.bison:
+    label: bizon
+    summary: Sjevernoameričke prerije · biljožder
+    info: |
+      Američki bizon najteža je kopnena životinja u Sjevernoj Americi.
+      Ima čupavu grivu i veliku grbu na plećima.
+      Nekad su milijuni bizona u golemim krdima lutali prerijama.
+  animal.moose:
+    label: los
+    summary: Sjeverne šume · biljožder
+    info: |
+      Los je najveći jelen na svijetu.
+      Mužjak ima goleme, plosnate rogove koji mu svake zime otpadnu, a u proljeće ponovno izrastu.
+      Dobro pliva i u jezerima jede vodeno bilje.
+  animal.deer:
+    label: jelen
+    summary: Europske šume · biljožder
+    info: |
+      Obični jelen jedan je od najvećih jelena u Europi.
+      Rogove imaju samo mužjaci, a svake ih godine odbace i ponovno im izrastu.
+      U jesen jeleni glasno riču kako bi pokazali koliko su snažni.
+  animal.fox:
+    label: lisica
+    summary: Šume, polja i gradovi · svežder
+    info: |
+      Lisica ima čupav rep kojim se dok spava omota poput dekice.
+      Sluh joj je toliko dobar da čuje miša kako se kreće ispod snijega.
+      Živi u šumama i na poljima, pa čak i u velikim gradovima.
+  animal.raccoon:
+    label: rakun
+    summary: Sjeverna Amerika · svežder
+    info: |
+      Rakun ima crnu masku oko očiju i prugast rep.
+      Prednjim šapama vrlo je spretan, pa zna otvoriti kutije, pa čak i vrata.
+      Hranu traži noću, ponekad i u kantama za smeće.
+  animal.otter:
+    label: vidra
+    summary: Rijeke i obale · mesožder
+    info: |
+      Vidre su izvrsne plivačice gustog, vodootpornog krzna.
+      Jedu ribe, rakove i školjke.
+      Morske vidre spavaju plutajući na leđima i ponekad se drže za šape kako ih struja ne bi razdvojila.
+  animal.beaver:
+    label: dabar
+    summary: Rijeke i jezera · biljožder
+    info: |
+      Dabar je velik glodavac snažnih narančastih prednjih zuba koji mu nikad ne prestaju rasti.
+      Zubima obara stabla, a od grana i blata gradi brane i nastambe koje se zovu dabrove kućice.
+      Plosnati, ljuskavi rep služi mu kao veslo kad pliva.
+  animal.meerkat:
+    label: merkat
+    summary: Južna Afrika · kukcožder
+    info: |
+      Merkati žive u skupinama u sušnim krajevima južne Afrike.
+      Dok drugi traže hranu, jedan merkat stoji na stražnjim nogama i stražari.
+      Ako primijeti opasnost, oglasi se upozorenjem i svi pobjegnu u jazbinu.
+  animal.warthog:
+    label: bradavičasta svinja
+    summary: Afrička savana · svežder
+    info: |
+      Bradavičasta svinja afrička je divlja svinja velikih zakrivljenih kljova i kvrga na licu.
+      Kad pase travu, često kleči na prednjim koljenima.
+      Kad trči, tanki rep drži uspravno poput zastavice.
+  animal.wildebeest:
+    label: gnu
+    summary: Afrička savana · biljožder
+    info: |
+      Gnu je velika afrička antilopa.
+      Svake godine više od milijun gnuova putuje preko Serengetija u potrazi za svježom travom.
+      Mladunče može stajati i trčati već nekoliko minuta nakon rođenja.
+  animal.baboon:
+    label: pavijan
+    summary: Afrika · svežder
+    info: |
+      Pavijani su veliki majmuni koji uglavnom žive na tlu u velikim skupinama koje se zovu čopori.
+      Imaju dugo lice nalik pasjem i oštre zube.
+      Jedu gotovo sve, od trave i voća do kukaca.
+  animal.orangutan:
+    label: orangutan
+    summary: Borneo i Sumatra · svežder
+    info: |
+      Orangutan je čovjekoliki majmun duge crvenkaste dlake iz prašuma Bornea i Sumatre.
+      Gotovo cijeli život provodi na drveću, a ruke su mu mnogo dulje od nogu.
+      Ime mu na malajskom jeziku znači „čovjek iz šume”.
+  animal.camel:
+    label: deva
+    summary: Pustinje · biljožder
+    info: |
+      Ova deva ima jednu grbu i zove se dromedar.
+      Grba je puna masti, a ne vode, i daje joj energiju kad nema dovoljno hrane.
+      Danima može izdržati bez pića, a duge trepavice štite joj oči od pijeska.
+  animal.polar_bear:
+    label: polarni medvjed
+    summary: Arktik · mesožder
+    info: |
+      Polarni medvjed najveći je kopneni mesožder i živi na arktičkom morskom ledu.
+      Ispod gustog bijelog krzna koža mu je crna, što mu pomaže upijati toplinu sunca.
+      Lovi tuljane i izvrstan je plivač.
+  animal.reindeer:
+    label: sob
+    summary: Arktička tundra · biljožder
+    info: |
+      Sobovi žive na hladnom sjeveru, a rogove imaju i mužjaci i ženke.
+      Široka kopita služe im kao krplje i pomažu im da kopaju po snijegu tražeći hranu.
+      U Sjevernoj Americi zovu ih karibuima.
+  animal.gazelle:
+    label: gazela
+    summary: Afrička savana · biljožder
+    info: |
+      Thomsonova gazela mala je, brza antilopa s crnom prugom duž boka.
+      Može trčati oko 80 kilometara na sat i naglo skrenuti kako bi umaknula gepardu.
+      Kad joj prijeti opasnost, često na ukočenim nogama skače visoko u zrak.
+  animal.lynx:
+    label: ris
+    summary: Europske i azijske šume · mesožder
+    info: |
+      Euroazijski ris najveća je divlja mačka u Europi.
+      Na ušima ima crne čuperke, a rep mu je kratak i s crnim vrhom.
+      Velike krznene šape pomažu mu hodati po dubokom snijegu.
+  animal.wolverine:
+    label: žderonja
+    summary: Sjeverne šume · mesožder
+    info: |
+      Žderonja izgleda kao mali medvjed, ali je najveća kopnena životinja iz porodice kuna.
+      Živi u hladnim sjevernim šumama i planinama.
+      Za svoju veličinu vrlo je snažna i može prevaliti velike udaljenosti po dubokom snijegu.
+  animal.coyote:
+    label: kojot
+    summary: Sjeverna Amerika · svežder
+    info: |
+      Kojot je divlji srodnik psa koji živi u Sjevernoj Americi.
+      Manji je od vuka i ima velike šiljaste uši.
+      Može živjeti u pustinjama, šumama, pa čak i u velikim gradovima, a poznat je po zavijanju.
+  animal.snow_leopard:
+    label: snježni leopard
+    summary: Planine Srednje Azije · mesožder
+    info: |
+      Snježni leopard živi visoko u planinama Srednje Azije.
+      Gusto, svijetlosivo krzno s tamnim mrljama pomaže mu da se sakrije među stijenama i snijegom.
+      Da bi se zagrijao, omota se dugim, debelim repom.
+  animal.wild_boar:
+    label: divlja svinja
+    summary: Europske i azijske šume · svežder
+    info: |
+      Divlja svinja divlji je predak domaće svinje.
+      Njuškom rije po zemlji tražeći korijenje, gliste i žir.
+      Prasići imaju svijetle pruge na krznu koje im pomažu da se sakriju u šumi.
+  animal.giant_anteater:
+    label: mravojed
+    summary: Srednja i Južna Amerika · kukcožder
+    info: |
+      Veliki mravojed nema zube, ali ima vrlo dug, ljepljiv jezik.
+      U jednom danu može polizati tisuće mrava i termita.
+      Snažnim pandžama razbija termitnjake.
+  animal.tapir:
+    label: tapir
+    summary: Šume jugoistočne Azije · biljožder
+    info: |
+      Malajski tapir sprijeda je i straga crn, a u sredini bijel, pa ga je noću u šumi teško uočiti.
+      Kratak, savitljiv nos služi mu kao mala surla za hvatanje lišća.
+      Mladunci tapira imaju točkice i pruge, pomalo poput lubenice.
+  animal.okapi:
+    label: okapi
+    summary: Prašume Konga · biljožder
+    info: |
+      Okapi živi u prašumama Konga u Africi.
+      Na nogama ima pruge poput zebre, ali najbliži mu je srodnik žirafa.
+      Poput žirafe ima dug jezik kojim skida lišće s grana.
+  animal.aardvark:
+    label: afrički mravojed
+    summary: Afrika · kukcožder
+    info: |
+      Afrički mravojed afrička je životinja duge njuške, velikih ušiju i snažnog repa.
+      Noću pandžama kopa termitnjake i dugim, ljepljivim jezikom liže kukce.
+      Na afrikaansu se zove aardvark, što znači „zemljana svinja”.
+  animal.sloth:
+    label: ljenjivac
+    summary: Srednja i Južna Amerika · biljožder
+    info: |
+      Ljenjivac gotovo cijeli život provodi viseći naglavce na drveću u prašumi.
+      Kreće se tako sporo da mu u krznu rastu sitne zelene alge.
+      S drveta silazi samo otprilike jednom tjedno, kad ide na nuždu.
+  animal.capybara:
+    label: kapibara
+    summary: Južna Amerika · biljožder
+    info: |
+      Kapibara je najveći glodavac na svijetu.
+      Živi uz rijeke i jezera Južne Amerike i izvrsno pliva.
+      Toliko je mirna da joj ptice i druge životinje često sjede na leđima.
+  animal.armadillo:
+    label: pasanac
+    summary: Amerika · kukcožder
+    info: |
+      Pasanac je prekriven tvrdim koštanim pločicama, poput oklopa.
+      Snažnim pandžama kopa tražeći kukce.
+      Može zadržati dah nekoliko minuta i prehodati potok po dnu.
+  animal.fennec_fox:
+    label: pustinjska lisica
+    summary: Pustinja Sahara · svežder
+    info: |
+      Pustinjska lisica ili fenek najmanja je lisica na svijetu i živi u pustinji Sahari.
+      Goleme uši pomažu joj čuti kukce ispod pijeska i izbaciti toplinu iz tijela.
+      Krznena stopala štite je od vrućeg pijeska.
+  animal.mandrill:
+    label: mandril
+    summary: Prašume središnje Afrike · svežder
+    info: |
+      Mandril je najveći majmun na svijetu.
+      Mužjak ima jarkocrveni nos i plave obraze, a što su mu boje jarče, to je jači.
+      Mandrili žive u velikim skupinama u prašumama središnje Afrike.
+  animal.porcupine:
+    label: dikobraz
+    summary: Afrika i Italija · biljožder
+    info: |
+      Dikobraz je velik glodavac prekriven dugim, oštrim bodljama.
+      Kad mu prijeti opasnost, nakostriješi bodlje, zatrese njima i natraške se zaleti u napadača.
+      Bodlje ne može izbaciti, ali mu lako ispadaju i zabadaju se u neprijatelja.

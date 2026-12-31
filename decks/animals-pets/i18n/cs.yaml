@@ -1,415 +1,354 @@
 lang: cs
 pivot: false
-title: Domácí zvířata
+title: Domácí mazlíčci
 cards:
   pet.dog:
     label: pes
-    summary: Věrný domácí mazlíček, přítel člověka.
-    info: Pes domácí je domestikovaný vlk, nejstarší domestikované zvíře člověka. Existuje přes 400 plemen a je znám jako „nejlepší přítel člověka".
+    summary: Věrný mazlíček a náš nejstarší zvířecí přítel
+    info: |
+      Pes byl prvním zvířetem, které si člověk ochočil, a to už dávno z vlka.
+      Čich má mnohem, mnohem lepší než my.
+      Zlatý retrívr je přátelský a rád plave a aportuje.
   pet.cat:
     label: kočka
-    summary: Nezávislý domácí mazlíček s měkkými tlapkami.
-    info: Kočka domácí je šelma z čeledi kočkovitých chovaná jako mazlíček. Je známá svou hbitostí, čistotností a nezávislým charakterem.
+    summary: Hebký mazlíček, který přede
+    info: |
+      Kočky prospí většinu dne, často víc než 12 hodin.
+      Když jsou spokojené a v klidu, předou.
+      Mourovatá kočka má pruhy a mnoho mourovatých koček má na čele písmeno „M“.
   pet.rabbit:
     label: králík
-    summary: Chlupatý mazlíček s dlouhýma ušima.
-    info: Domácí králík je oblíbené chované zvíře s hebkou srstí a charakteristickýma dlouhýma ušima. Živí se senem, zeleninou a čerstvou trávou.
+    summary: Chlupatý mazlíček s dlouhýma ušima
+    info: |
+      Králík vidí skoro dokola, aniž by otočil hlavu.
+      Zuby mu rostou celý život, a proto potřebuje hodně sena na okusování.
+      Šťastný králík občas vyskočí do vzduchu a zakroutí se.
   pet.hamster:
     label: křeček
-    summary: Malý roztomilý hlodavec s vycpanými tváří.
-    info: Křeček zlatý je oblíbený domácí mazlíček. Do tváří si schovává zásoby potravy, je aktivní hlavně v noci a rád běhá v kolečku.
+    summary: Malý mazlíček, který si cpe jídlo do tváří
+    info: |
+      Křeček zlatý pochází z vyprahlých krajin Sýrie.
+      Potravu si cpe do lícních torb a odnáší si ji domů.
+      Přes den spí a v noci běhá, často i celé kilometry v kolečku.
   pet.goldfish:
     label: zlatá rybka
-    summary: Zlatooranžová rybka chovaná v akváriu.
-    info: Zlatá rybka je domestikovaný kapr chovaný v akváriích po celém světě. Existuje ve stovkách barevných variet a typů ploutví.
+    summary: Oranžová rybka do akvária nebo jezírka
+    info: |
+      Zlaté rybky jsou příbuzné kapra a v Číně je lidé chovali už před více než tisíci lety.
+      Zlatá rybka se může dožít mnoha let, někdy i víc než 20.
+      Pamatuje si věci celé měsíce, a ne jen pár vteřin, jak se říká.
   pet.parrot:
     label: papoušek
-    summary: Barevný pták schopný napodobovat lidský hlas.
-    info: Andulka vlnkovaná je nejrozšířenější druh papouška chovaný jako mazlíček. Je inteligentní, společenská a dokáže napodobovat zvuky i slova.
+    summary: Chytrý domácí pták, který napodobí slova
+    info: |
+      Papoušci jsou chytří ptáci, kteří potřebují společnost a hračky.
+      Mnoho papoušků se naučí napodobit slova a pískat melodie.
+      Malý zelený papoušek na obrázku je andulka.
   pet.turtle:
     label: želva
-    summary: Pomalé zvíře s tvrdým krunýřem.
-    info: Nádherka červenolící je populární domácí želva. Žije v akváriích s přístupem na souš, kde se hřeje pod UV lampou.
+    summary: Plaz s krunýřem chovaný doma
+    info: |
+      Tahle želva nádherná žije ve vodě, ale vylézá na kameny vyhřívat se na slunci.
+      Želva nosí krunýř celý život, protože je součástí její kostry.
+      Chované želvy se mohou dožít desítek let.
   pet.guinea_pig:
     label: morče
-    summary: Malý chlupatý hlodavec, oblíbený mazlíček pro děti.
-    info: Morče domácí je společenský hlodavec z Jižní Ameriky. Vydává pískavé zvuky, je přátelský a rád má lidskou společnost.
-
+    summary: Kulatý přátelský mazlíček, který kvičí
+    info: |
+      Morčata jsou přátelští hlodavci z Jižní Ameriky.
+      Když jsou nadšená, hlasitě kvičí, hlavně když se blíží krmení.
+      Stejně jako lidé potřebují vitamín C z čerstvé zeleniny.
   pet.mouse:
-    label: myš bílá
-    summary: Malý domestikovaný hlodavec chovaný jako mazlíček nebo laboratorní zvíře.
+    label: myš
+    summary: Drobný mazlíček s velkýma ušima a vousky
     info: |
-      Bílá domácí myš je domestikovaná forma myši domácí, šlechtěná jako laboratorní i dekorativní zvíře.
-      Je inteligentní a rychle se učí labyrinty a triky.
-      Žije 2 až 3 roky a je sociálním zvířetem; doporučuje se chovat ve skupinách.
-      Myši jsou klíčovými zvířaty v lékařském výzkumu.
-
+      Domácí myšky jsou malé, zvědavé a velmi rychlé.
+      Ve tmě si cestu ohmatávají vousky.
+      Myši mají rády společnost, a tak jsou nejšťastnější s dalšími myškami.
   pet.rat:
-    label: krysa domácí
-    summary: Inteligentní domestikovaný hlodavec, oddaný mazlíček překvapivě chytrý.
+    label: potkan
+    summary: Chytrý mazlíček, který se naučí kousky
     info: |
-      Domácí krysa je jedním z nejinteligentnějších hlodavců; naučí se reagovat na jméno a ovládat složité úkoly.
-      Je sociálně vyvinutá a tvoří silné vazby s lidmi i ostatními krysami.
-      Žije 2 až 3 roky; v Asii je symbolem důvtipu a prosperity (čínský horoskop).
-      Pomáhají odhalovat nášlapné miny v Africe díky svému čichu.
-
+      Chovaným „krysám“ se správně říká potkani; jsou chytří, přátelští a naučí se různé kousky.
+      Často se myjí, stejně jako kočky.
+      Když je někdo lechtá, smějí se pištěním, které je na náš sluch příliš vysoké.
   pet.ferret:
     label: fretka
-    summary: Hravý domestikovaný lasicovitý savec, zvídavý a mazlivý mazlíček.
+    summary: Dlouhý hravý mazlíček
     info: |
-      Fretka je domestikovaná forma tchoře bílého, domestikovaná před více než 2 500 lety k lovu zajíců.
-      Je zvídavá a hravá; typicky spí 14 až 18 hodin denně a zbytek tráví bouřlivou hrou.
-      Má charakteristický pižmový pach z mazových žláz.
-      V Česku je fretka oblíbeným neobvyklým domácím mazlíčkem.
-
+      Fretka je ochočená příbuzná tchoře.
+      Svým dlouhým a štíhlým tělem se protáhne i úzkými chodbičkami.
+      Fretky hodně spí, ale když se probudí, jsou velmi hravé.
   pet.gerbil:
     label: pískomil
-    summary: Malý pouštní hlodavec s dlouhým chlupatým ocasem.
+    summary: Malý pouštní hlodavec s dlouhým ocasem
     info: |
-      Pískomil mongolský pochází z suchých stepí Mongolska a Číny.
-      Je přizpůsoben k životu v poušti; velmi málo pije, protože výborně zpracovává vodu z potravy.
-      Žije ve skupinách a je aktivní přes den, takže je vhodný mazlíček pro sledování.
-      Rad kope tunely a potřebuje dostatek substrátu pro přirozené chování.
-
+      Pískomilové pocházejí ze suchých stepí a pouští Mongolska a Číny.
+      Hrabou si chodbičky, a když hrozí nebezpečí, varují ostatní bubnováním zadních nohou o zem.
+      Pijí jen velmi málo vody.
   pet.chinchilla:
     label: činčila
-    summary: Jihoamerický hlodavec s nejhustší srstí ze všech suchozemských savců.
+    summary: Hlodavec s nejjemnější srstí
     info: |
-      Činčila je hlodavec z And s rekordně hustou srstí; z jednoho folikulu vyrůstá 60 až 80 chlupů (u člověka jen jeden).
-      Drží se v teplotách do 25 °C; přehřátí pro ni může být smrtelné.
-      Dokáže se dožít 15 let, výjimečně přes 20 let.
-      Její srst byla historicky tak ceněna, že je druh ohrožen pytláctvím.
-
+      Činčila pochází z And v Jižní Americe.
+      Její srst patří k nejjemnějším ze všech zvířat.
+      Místo koupele ve vodě se válí v jemném prachu, aby měla srst čistou.
   pet.hedgehog:
-    label: ježek africký
-    summary: Malý bodlinatý hmyzožravec srolující se do klubíčka při ohrožení.
+    label: ježek
+    summary: Malé pichlavé zvířátko
     info: |
-      Ježek africký trpasličí je oblíbený exotický mazlíček chovaný po celém světě.
-      Má na hřbetu 5 000 až 7 000 dutých ostní z keratinu.
-      Při ohrožení se stočí do neprostupné kuličky.
-      Je noční a potřebuje kolo pro pohyb; může uběhnout až 5 km za noc.
-
+      Ježek bělobřichý z Afriky je menší než náš ježek.
+      Když se lekne, stočí se do pevné pichlavé kuličky.
+      Je čilý v noci a živí se hmyzem.
   pet.sugar_glider:
-    label: vačice létavá
-    summary: Malý australský vačnatec plachtící mezi stromy blanou podél těla.
+    label: vakoveverka
+    summary: Drobné zvířátko, které plachtí ze stromu na strom
     info: |
-      Vačice létavá je malý australský vačnatec schopný plachtění díky blaně (patagiu) napnuté mezi předníma a zadníma nohama.
-      Má velké noční oči a je velmi sociální; trpí osaměním.
-      Komunikuje štěkáním, syčením a purr zní.
-      Je noční a v zajetí potřebuje společnost.
-
+      Vakoveverka létavá je malý vačnatec z Austrálie a Nové Guineje, takový drobný příbuzný klokana.
+      Mezi předníma a zadníma nohama má napnutou kožní blánu, díky které plachtí ze stromu na strom.
+      Moc ráda mlsá sladkou mízu stromů a nektar.
   pet.bearded_dragon:
-    label: vousatý drak
-    summary: Australská ještěrka populární jako teplomilný exotický mazlíček.
+    label: agama vousatá
+    summary: Australský ještěr s ostnatým vousem
     info: |
-      Vousatý drak střední je jedním z nejpopulárnějších plazů v zajetí díky klidné povaze.
-      Jeho vousy se nafukují a tmavnou jako projev emocí nebo dominance.
-      Komunikuje mávnutím paže (arm wave) jako submisivní gesto.
-      Je všežravec; jí hmyz, zeleninu i ovoce.
-
+      Agama vousatá je ještěr z vyprahlého vnitrozemí Austrálie.
+      Když je rozrušená, nafoukne ostnatou kůži pod bradou, která může zčernat jako vousy.
+      Ráda se vyhřívá pod teplým světlem a živí se hmyzem a zeleninou.
   pet.leopard_gecko:
-    label: gekon leopardí
-    summary: Malý skvrnnatý gekon nocturní, ideální plaz pro začátečníky.
+    label: gekončík noční
+    summary: Tečkovaný gekon s tlustým ocasem
     info: |
-      Gekon leopardí pochází z pouštních oblastí Pakistánu a Afghánistánu.
-      Na rozdíl od většiny gekonů nemá přísavky na prstech; nemůže šplhat po skle.
-      Má pohyblivá víčka, což je u gekonů neobvyklé.
-      Ukládá tuk do ocasu; ocas dokáže odhodit (autotomie) a znovu mu dorůstá.
-
+      Gekončík noční, kterému chovatelé říkají leopardí gekon, pochází ze suchých skalnatých míst Pákistánu, Afghánistánu a Indie.
+      Na rozdíl od většiny gekonů má víčka a po skle šplhat neumí.
+      Do tlustého ocasu si ukládá tuk do zásoby.
   pet.corn_snake:
-    label: užovka kukuřičná
-    summary: Mírumilovný červeno-oranžový had vhodný pro začátečníky.
+    label: užovka červená
+    summary: Klidný oranžovočervený had
     info: |
-      Užovka kukuřičná pochází z jihovýchodu USA, kde žije na polích a v lesích.
-      Je nejedovatá a mírná; zřídkakdy kousne a je odolná.
-      Name dostala pravděpodobně od kukuřičných polí nebo od skvrnnatého vzoru břicha připomínajícího kukuřičné zrno.
-      Dosahuje délky přes metr a žije až 20 let v zajetí.
-
+      Užovka červená je klidný nejedovatý had ze Severní Ameriky.
+      Oranžovočervená kresba jí pomáhá splynout se spadaným listím.
+      Živí se myšmi a kořist škrtí.
   pet.axolotl:
     label: axolotl
-    summary: Mexický mloček žijící trvale ve vodě s vnějšími žábrami.
+    summary: Růžový mlok, který žije stále ve vodě
     info: |
-      Axolotl je vodní mloček z Mexika, který si zachovává larválny tvar po celý život (neotenie).
-      Má výrazné vnější žábry a charakteristický usmívající se výraz.
-      Je endemit jezera Xochimilco v Mexiku a je kriticky ohrožen.
-      Má pozoruhodnou regenerační schopnost; může obnovit končetiny i části srdce a mozku.
-
+      Axolotl mexický je mlok z jezer u města Mexika.
+      Celý život si nechává pérovité žábry a nikdy neopouští vodu.
+      Dokáže si nechat dorůst ztracenou nohu, a dokonce i části srdce.
   pet.cockatiel:
-    label: nimfa
-    summary: Malý australský papoušek s chocholkou, oblíbený pro schopnost zpěvu.
+    label: korela
+    summary: Malý papoušek s chocholkou, který píská
     info: |
-      Nimfa (korela) pochází z Austrálie, kde žije ve stepích a lesích.
-      Samci jsou výbornými imitátory: naučí se písně, melodie i lidská slova.
-      Je sociální a v zajetí velmi snadno navazuje kontakt s majitelem.
-      Žije 15 až 20 let; je třetím nejoblíbenějším chovným ptákem světa.
-
+      Korela chocholatá je malý australský papoušek s chocholkou na hlavě.
+      Oranžové skvrny na tvářích vypadají, jako by se nalíčila.
+      Korely rády pískají a některé se naučí celé melodie.
   pet.lovebird:
     label: agapornis
-    summary: Malý barevný papoušek tvořící pevné párové svazky.
+    summary: Malý papoušek, který žije v páru
     info: |
-      Agapornis (papouška neorozlučník) je malý africký papoušek proslulý silnými párovými vazbami.
-      Páry se vzájemně krmí, čistí a tráví maximum času společně; odtud název lovebird.
-      Existuje devět druhů, lišících se barvou a výskytem.
-      Samci i samice dokáží napodobovat zvuky.
-
+      Agapornisové jsou malí papoušci z Afriky.
+      Páry spolu sedí těsně u sebe a čechrají si peří, proto se jim říkalo papoušci neodlučitelní.
+      Jsou čilí a upovídaní a potřebují hodně společnosti.
   pet.budgerigar:
     label: andulka
-    summary: Nejpopulárnější klec ní pták světa, malý australský papoušek.
+    summary: Malý papoušek, oblíbený domácí mazlíček
     info: |
-      Andulka vlnkovaná je nejrozšířenějším chovným ptákem na světě po kanárkovi.
-      Divoké andulky jsou zeleno-žlutě zbarveny; barevné mutace (modré, bílé, šedé) vznikly šlechtěním.
-      Samci dokáží napodobovat lidský hlas a naučit se stovky slov.
-      Žijí 5 až 10 let a jsou sociálním zvířetem.
-
+      Divoké andulky jsou vždycky zelenožluté; modré a bílé vyšlechtili lidé.
+      Sameček mívá nad zobákem modrou kůži, takzvaný ozobí.
+      Andulky jsou veselé a upovídané a rády žijí v páru nebo ve skupině.
   pet.canary:
     label: kanárek
-    summary: Malý zpěvný ptáček šlechtěný pro hlas a jasně žluté zbarvení.
+    summary: Malý žlutý pták, který zpívá
     info: |
-      Kanárek pochází z Kanárských ostrovů a byl domestikován v 15. století španělskými dobyvatel.
-      Šlechtěním vzniklo mnoho typů: zpívající (Roller, Waterslager), barevní (červení, bílí) a tvarové.
-      Samci zpívají složité melodie; naučí se fragmenty jiných písní.
-      Historicky sloužili jako detektor oxidu uhelnatého v uhlových dolech.
-
+      Kanárci jsou slavní svým zpěvem a nejlépe zpívají samečci.
+      Pocházejí z Kanárských ostrovů, kde jsou divocí ptáci zelenožlutí.
+      Potřebují velkou klec, ve které si mohou zalétat.
   pet.betta_fish:
-    label: betta
-    summary: Barevná labyrinthová ryba s okázalými ploutvemi z jihovýchodní Asie.
+    label: bojovnice
+    summary: Pestrá rybka s dlouhými vlajícími ploutvemi
     info: |
-      Betta bojovná je labyrinthová ryba dýchající vzduch pomocí speciálního orgánu a žijící v mělkých rýžových polích Thajska.
-      Samci jsou agresivní k sobě navzájem; odtud název siamská bojovná ryba.
-      Šlechtěním vznikly okázalé formy s obrovskými splývavými ploutvemi.
-      Žije 3 až 5 let a je relativně nenáročná.
-
+      Bojovnice pestrá pochází z rýžových polí a tůní v Thajsku a okolních zemích.
+      Dva samečci by spolu bojovali, a proto každý potřebuje vlastní akvárium.
+      Umí dýchat vzduch u hladiny, takže přežije i v mělké bahnité vodě.
   pet.clownfish:
     label: klaun očkatý
-    summary: Oranžova ryba žijící v symbióze s mořskými sasankami.
+    summary: Oranžová rybka s bílými pruhy
     info: |
-      Klaun očkatý je malá mořská ryba z tropického Indo-Pacifiku žijící v symbióze s mořskými sasankami.
-      Sasanka ho chrání svými jedovými chapadly, on ji čistí a odvrací predátory.
-      Po filmovém Hledání Nema (2003) se stal ikonou mořského akvarismu.
-      Všechny klauny se rodí jako samci; dominantní jedinec se může přeměnit na samici.
-
+      Klaun žije mezi žahavými chapadly sasanky, která ho chrání před nepřáteli.
+      Před žahnutím sasanky ho chrání vrstva slizu.
+      Všichni klauni se rodí jako samečci a z největšího ve skupině se stane samička.
   pet.crayfish:
-    label: rak akvarijní
-    summary: Malý barevný sladkovodní rak v akváriu.
+    label: rak
+    summary: Malý sladkovodní příbuzný humra
     info: |
-      Akvarijní raci jsou oblíbenými obyvateli sladkovodních akvárií díky aktivnímu chování a živým barvám.
-      Modrý rak floridský (Procambarus alleni) je nejoblíbenějším druhem pro akvárium.
-      Svléká krunýř (ekdyze) při růstu; nový krunýř je zpočátku měkký.
-      Jsou užiteční jako čističi dna; konzumují řasy a zbytky potravy.
-
+      Raci jsou sladkovodní příbuzní humrů.
+      Jasně modré raky vyšlechtili chovatelé pro akvária.
+      Rak roste tak, že svlékne tvrdý krunýř a vytvoří si nový, větší.
   pet.tarantula:
-    label: ptakopysk
-    summary: Velký chlupatý pavouk exotický mazlíček pro odvážné.
+    label: sklípkan
+    summary: Velký chlupatý pavouk
     info: |
-      Ptakopysk růžový je oblíbenou tarantulou pro začátečníky díky klidné povaze.
-      Největší druh, goliáš ptakopysk, je největší pavouk na světě s délkou noh přes 30 cm.
-      Jeho jed je srovnatelný s vosím a pro zdravého dospělého člověka není nebezpečný.
-      Tarantuly mohou žít 20 až 30 let.
-
+      Sklípkan z Chile s růžovými chloupky je klidný pavouk, kterého si mnoho lidí chová doma.
+      Když se cítí ohrožený, setře si z těla svědivé chloupky.
+      Samice sklípkanů se mohou dožít víc než 20 let.
   pet.hermit_crab:
-    label: rak poustevník
-    summary: Malý korýš bydlící v vypůjčené mušli, exotický domácí mazlíček.
+    label: poustevníček
+    summary: Krab, který bydlí v cizí ulitě
     info: |
-      Rak poustevník je korýš, který nemá vlastní pevný krunýř a chrání měkký zadeček v prázdných mušlích ulitnatých.
-      Když vyroste, hledá větší mušli.
-      Suché raky poustevníky se chovají jako mazlíčci; jsou sociální a žijí ve skupinách.
-      V přírodě žijí na plážích a v přílivu tropů.
-
+      Poustevníček má měkké tělo, a tak bydlí v prázdné ulitě po plži.
+      Když vyroste, přestěhuje se do větší ulity.
+      Suchozemští poustevníčci potřebují vlhký vzduch a misku s vodou.
   pet.iguana:
     label: leguán
-    summary: Velká zelená ještěrka z tropické Ameriky oblíbená jako exotický mazlíček.
+    summary: Velký zelený ještěr s ostnatým hřebenem
     info: |
-      Leguán zelený je velká jihoamerická ještěrka dorůstající až 2 metry.
-      Je přísně býložravec; v zajetí vyžaduje rozmanitou zeleninu a UVB osvětlení.
-      Má třetí oko na temeni hlavy (parietální oko) citlivé na světlo.
-      Může žít přes 20 let v zajetí, ale je náročný na prostředí a péči.
-
+      Leguán zelený pochází z deštných pralesů Střední a Jižní Ameriky.
+      Živí se jen rostlinami: listy, květy a ovocem.
+      Může dorůst přes 1,5 metru, z čehož většinu tvoří ocas.
   pet.chameleon:
     label: chameleon
-    summary: Ještěrka měnící barvu s nezávisle pohyblivýma očima.
+    summary: Ještěr, který mění barvy
     info: |
-      Chameleon je ještěrka se schopností měnit barvu kůže pomocí chromatoforů; barvu mění jako komunikaci emocí, nikoli primárně jako kamufláž.
-      Každé oko se pohybuje nezávisle a dokáže pokrýt téměř 360 stupňů.
-      Jazyk je delší než tělo a vystřeluje rychlostí 26 km/h.
-      Žije výhradně na stromech a má kleštičkovité nožky pro uchopování větví.
-
+      Chameleoni mění barvu, aby dali najevo náladu a aby se zahřáli nebo ochladili.
+      Každým okem pohybuje zvlášť, takže se dívá dvěma směry najednou.
+      Hmyz chytá lepkavým jazykem, který je delší než jeho tělo.
   pet.degu:
-    label: degu
-    summary: Malý čilský hlodavec podobný ši nčile se sociálním chováním.
+    label: osmák degu
+    summary: Malý upovídaný hlodavec z Chile
     info: |
-      Degu je malý chilský hlodavec příbuzný morčeti a čince.
-      Je přísně diurnální (denní) a velmi sociální; trpí osaměním.
-      Je náchylný na cukrovku; v zajetí nesmí dostávat sladké ovoce.
-      Je průkopnickým modelovým organizmem pro výzkum Alzheimerovy choroby.
-
+      Osmák degu je malý hlodavec z Chile.
+      Na rozdíl od mnoha hlodavců je čilý ve dne.
+      Osmáci žijí ve skupinách a dorozumívají se spoustou různých zvuků.
   pet.prairie_dog:
     label: psoun prériový
-    summary: Společenský hlodavec kopající tunely v severoamerických préeriích.
+    summary: Hlodavec, který štěká
     info: |
-      Psoun prériový je sociální hlodavec ze severní Ameriky žijící v rozsáhlých podzemních koloniích.
-      Komunikuje sofistikovaným systémem zvuků, který vědci označují jako nejkomplexnější živočišný jazyk po člověku.
-      Název dog dostaly kvůli štěkavému varování před predátory.
-      Jejich kolonie jsou klíčovými ekosystémy pro desítky dalších druhů.
-
+      Psouni nejsou psi, ale hlodavci příbuzní veverek.
+      Žijí ve velkých podzemních „městech“ na prériích Severní Ameriky.
+      Před nebezpečím se varují štěkáním, a odtud mají své jméno.
   pet.mini_pig:
-    label: miniaturní prase
-    summary: Malé domácí prase chované jako mazlíček.
+    label: miniprasátko
+    summary: Malé prasátko chované jako mazlíček
     info: |
-      Miniaturní prasata (teacup nebo micro pigs) jsou šlechtěná malá plemena domácího prasete.
-      Jsou inteligentní, čistotná a naučí se triky jako psi.
-      Vyhýbají se sluníčku (nemají potní žlázy) a valí se v bahně pro termoregulaci.
-      Mnoho majitelů je překvapeno, když jejich prasátko vyroste větší, než prodejci slibovali.
-
+      Miniprasátka jsou menší než prasata ze statku, ale dospělé může vážit tolik jako velký pes.
+      Jsou chytrá a naučí se kousky, podobně jako psi.
+      Prasata ráda rozrývají zem rypáčkem, a proto potřebují prostor venku.
   pet.koi:
     label: kapr koi
-    summary: Dekorativní kapr se žív ými barvami chovaný v zahradních rybnících.
+    summary: Barevný kapr do zahradního jezírka
     info: |
-      Kapr koi je okrasné plemeno kapra obecného, šlechtěné v Japonsku od 17. století.
-      Existuje přes 100 barevných variací; nejcennější jedinci se prodávají za statisíce korun.
-      Dokáže se dožít přes 200 let; nejstarší známý koi (Hanako) žil 226 let.
-      V japonské kultuře symbolizuje odvahu, vytrvalost a štěstí.
-
+      Koi jsou barevní kapři, které jako první vyšlechtili v Japonsku.
+      Chovají se v zahradních jezírkách a mnozí se ochočí natolik, že žerou z ruky.
+      Kapři koi se mohou dožít mnoha desítek let.
   pet.angelfish:
-    label: skalar
-    summary: Elegantní diskovitá tropická ryba s podlouhlými ploutvemi.
+    label: skalára
+    summary: Vysoká plochá akvarijní ryba s dlouhými ploutvemi
     info: |
-      Skalar amazónský je jednou z nejoblíbenějších akvarijních ryb pro svůj elegantní trojúhelníkový tvar a dlouhé plovoucí ploutve.
-      Pochází z amazónské povodí a potřebuje teplu vodu (24 až 28 °C).
-      Je šelma a může sníst malé rybky.
-      V Japonsku byl okouzlující skalar prvním tropic kým druhem importovaným v roce 1909.
-
+      Skalára amazonská pochází z řeky Amazonky v Jižní Americe.
+      Vysoké ploché tělo jí pomáhá schovat se mezi vodními rostlinami.
+      O jikry a mladé rybky se starají oba rodiče.
   pet.oscar_fish:
     label: oskar
-    summary: Velká inteligentní cichlida z Amazonie reagující na majitele.
+    summary: Velká a chytrá akvarijní ryba
     info: |
-      Oskar paví je velká jihoamerická cichlida proslulá inteligencí a schopností rozeznat svého majitele.
-      Vyžaduje velké akvárium (minimálně 200 litrů) a pravidelné krmení živou nebo mraženou potravou.
-      Dorůstá délky přes 35 cm a žije až 15 let.
-      Nekdy se chová více jako pes než ryba; plave ke sklu, když se majitel přiblíží.
-
+      Oskar je velká ryba z Amazonky v Jižní Americe a může dorůst přes 30 centimetrů.
+      Je chytrý a pozná člověka, který ho krmí.
+      Rád v akváriu přesouvá kamínky a rostliny.
   pet.dove_pet:
-    label: holubice domácí
-    summary: Čistě bílá holubice chovaná jako mazlíček nebo pro slavnostní vypouštění.
+    label: holubice
+    summary: Mírný bílý pták, který vrká
     info: |
-      Bílá holubice je domestikovaný skalní holub šlechtěný pro čistě bílé zbarvení.
-      Je klidná a přívětivá; na rozdíl od papoušků nekouše a nepláče.
-      Používá se při svatbách, pohřbech a slavnostech po celém světě.
-      Je symbolem míru od biblické doby.
-
+      Holubice jsou klidní a mírní ptáci, kteří tiše vrkají.
+      Ochočená holubice si může sednout i na ruku.
+      Bílé holubice jsou symbolem lásky a míru.
   pet.quail_pet:
-    label: křepelka mazlíček
-    summary: Malý nenáročný pták chovaný jako pokojový mazlíček.
+    label: křepelka
+    summary: Drobný pták, který žije na zemi
     info: |
-      Japonská křepelka je drobný ptáček chovaný buď pro vejce nebo jako mazlíček.
-      Váží jen 100 gramů a je nejmenší chovanou drůbeží.
-      Samci křepelky vylupují: pí-pi-pit, samice tiše kvokají.
-      Jsou tiché a vhodné i pro byty.
-
+      Křepelka čínská patří k nejmenším křepelkám na světě a vejde se dítěti do dlaně.
+      Žije na zemi a raději běhá, než létá.
+      Kuřátka začnou pobíhat brzy po vylíhnutí.
   pet.mynah_bird:
-    label: myna
-    summary: Mluvící asijský špaček s výjimečnou schopností napodobovat hlasy.
+    label: loskuták
+    summary: Černý pták, který mluví
     info: |
-      Myna horská je pták z čeledi špakovitých proslulý jednou z nejlepších schopností mluvení ze všech ptáků.
-      Napodobuje tóny, akcenty a intonaci lidského hlasu s pozoruhodnou přesností.
-      Pochází z jihovýchodní Asie a Indie.
-      V zajetí dokáže naučit stovky slov a frází.
-
+      Loskuták posvátný pochází z lesů jižní a jihovýchodní Asie.
+      Patří k nejlepším mluvícím ptákům a lidský hlas napodobí velmi věrně.
+      Na hlavě má jasně žluté laloky holé kůže.
   pet.tortoise_pet:
     label: suchozemská želva
-    summary: Dlouhověká suchozemská želva, mazlíček na celý život.
+    summary: Pomalý plaz s klenutým krunýřem
     info: |
-      Hermannova želva je drobná jihoevropská želva populární jako mazlíček.
-      Může se dožít přes 100 let; přežívá majitele.
-      V zimě hibernuje, přičemž metabolismus téměř zastaví.
-      V Česku je chov bez povolení zakázán u některých druhů.
-
+      Želva zelenavá pochází z jižní Evropy.
+      Živí se rostlinami, třeba pampeliškami a jetelem.
+      V zimě spí zimním spánkem a může se dožít víc než 50 let.
   pet.ball_python:
     label: krajta královská
-    summary: Klidný kulatý had vinoucí se do kuličky, ideální plaz pro začátečníky.
+    summary: Klidný had, který se stočí do klubíčka
     info: |
-      Krajta královská pochází ze západní a střední Afriky, kde žije v savanách a lesích.
-      Při ohrožení se stočí do pevné kuličky (odtud ball python).
-      Dosahuje délky 120 až 150 cm a žije přes 30 let.
-      Existuje přes 8 000 barevných mutací šlechtěných v zajetí.
-
+      Krajta královská pochází ze západní a střední Afriky.
+      Když se lekne, stočí se do pevného klubka a hlavu schová dovnitř.
+      Je klidná a obvykle dorůstá délky 1 až 1,5 metru.
   pet.blue_tongue_skink:
-    label: skink modrý jazyk
-    summary: Australský ještěr s výrazně modrým jazykem sloužícím k zastrašení.
+    label: scink modrojazyký
+    summary: Ještěr s jasně modrým jazykem
     info: |
-      Skink modrojazyčný je velký australský skink s charakteristicky modrým jazykem.
-      Jazyk vyplazuje jako varování predátorům; modrá barva je odstrašující.
-      Je to neagresivní, tučné a pomalé zvíře oblíbené jako mazlíček.
-      Žije 15 až 20 let a dorůstá délky přes 50 cm.
-
+      Scink modrojazyký pochází z Austrálie.
+      Když se lekne, otevře doširoka tlamu a vyplázne jasně modrý jazyk.
+      Má krátké nohy, a tak se pohybuje vlnivě, trochu jako had.
   pet.crested_gecko:
-    label: gekon chocholatý
-    summary: Noční gekon s výraznou hřebenovitou chocholkou a velkýma očima.
+    label: pagekon řasnatý
+    summary: Gekon s hřebínky jako řasy
     info: |
-      Gekon chocholatý pochází z Nové Kaledonie a byl považován za vyhynulého až do roku 1994.
-      Dokáže skákat a je aktivní v noci.
-      Na rozdíl od jiných gekonů nevyžaduje speciální UVB osvětlení.
-      Živí se ovocem a hmyzem a v zajetí existuje široká paleta barevných mutací.
-
+      Pagekon řasnatý pochází z Nové Kaledonie, skupiny ostrovů v Tichém oceánu.
+      Nad očima má ostnaté hřebínky jako řasy a lepivé prsty, se kterými vyleze i po skle.
+      Vědci si mysleli, že vyhynul, ale v roce 1994 ho znovu objevili.
   pet.frilled_lizard:
     label: agama límcová
-    summary: Australská ještěrka rozevírající dramatický límcový záhyb jako obrana.
+    summary: Ještěr s velkým límcem kolem krku
     info: |
-      Agama límcová je australská ještěrka, která při ohrožení rozevře velký límec kolem krku, vydá syčivý zvuk a stojí na zadních nohách.
-      Límec je vyztužen prodlouženými žebry.
-      Běhá na zadních nohách jako miniaturní T-rex.
-      Je populárním objektem wildlife fotografů a symbolem Australského severního teritoria.
-
+      Agama límcová žije v severní Austrálii a na Nové Guineji.
+      Když se lekne, roztáhne kolem krku velký kožený límec a syčí.
+      Když to nepomůže, uteče po zadních nohách.
   pet.red_eared_slider:
     label: želva nádherná
-    summary: Populární sladkovodní akvarijní želva s červenými pruhy za ušima.
+    summary: Vodní želva s červenými skvrnami na hlavě
     info: |
-      Želva nádherná je původem ze severní Ameriky a je nejrozšířenějším plazem v zajetí na světě.
-      Charakteristický červený pruh za uchem ji odlišuje od podobných druhů.
-      Potřebuje jak vodní část, tak suchou plochu k hřání pod UV lampou.
-      Může žít přes 30 let; mnohé jsou vypuštěny do volné přírody, kde se stávají invazním druhem.
-
+      Želva nádherná má za každým okem červený pruh; anglicky se jí proto říká „červenouchá“.
+      Žije v rybnících a řekách Severní Ameriky a vyhřívá se na kmenech.
+      Když se lekne, rychle sklouzne z kmene do vody.
   pet.electric_eel:
-    label: úhoř elektrický
-    summary: Jihoamerická ryba generující elektrické výboje až 860 voltů.
+    label: paúhoř elektrický
+    summary: Ryba, která dává elektrické rány
     info: |
-      Úhoř elektrický není pravý úhoř, ale příbuzný kaprovitých z jihoamerické Amazonie.
-      Dokáže generovat elektrické výboje až 860 voltů k omráčení kořisti nebo obraně.
-      Dýchá vzduch a musí se pravidelně vynořovat na hladinu.
-      Většina jeho těla je tvořena elektrickými orgány z přeměněné svalové tkáně.
-
+      Paúhoř elektrický žije v řekách Jižní Ameriky a navzdory jménu to není úhoř.
+      Dokáže dát elektrickou ránu tak silnou, že by srazila i koně.
+      Dýchá vzduch, a proto musí připlouvat k hladině.
   pet.discus_fish:
-    label: skalár diskus
-    summary: Okázalá diskovitá ryba považovaná za krále tropického akvária.
+    label: terčovec
+    summary: Kulatá pestrá akvarijní ryba
     info: |
-      Diskus (Symphysodon) je velká amazónská ryba kruhového tvaru a nádherných barev.
-      Je to jedno z nejnáročnějších akvarijních ryb; vyžaduje přesnou chemii vody a teplotu 28 až 32 °C.
-      Mladé ryby se živí výměškem z kůže rodičů; je to vzácný jev u ryb.
-      Šlechtěním vznikly stovky barevných variací.
-
+      Terčovec, kterému akvaristé říkají diskus, je kulatá plochá ryba z Amazonky.
+      Jeho barvy a kresby jsou tak krásné, že se mu říká „král akvária“.
+      Mladé rybky se živí zvláštním slizem z kůže rodičů.
   pet.moon_jellyfish:
-    label: medúza měsíční
-    summary: Průsvitná bioluminescenční medúza chovaná ve speciálních akváriích.
+    label: talířovka ušatá
+    summary: Průhledná medúza se čtyřmi kroužky
     info: |
-      Medúza měsíční je jedním z nejběžnějších druhů medúz a je relativně bezpečná pro člověka.
-      Je skoro průhledná a vidíme skrz ni čtyři kruhové gonády.
-      Chov v akváriu byl donedávna velmi obtížný; dnes existují speciální kruhové nádrže (kreisel).
-      Žije 12 až 18 měsíců.
-
+      Talířovka ušatá je medúza s průhledným tělem jako deštník a se čtyřmi kroužky uprostřed.
+      Nemá mozek, srdce ani kosti.
+      Žahá tak slabě, že to člověk skoro necítí.
   pet.sea_horse_pet:
-    label: mořský koník v akváriu
-    summary: Mořský koník v mořském akváriu, exotický a fascinující.
+    label: mořský koník
+    summary: Rybka, která plave vzpřímeně
     info: |
-      Mořský koník je jedním z nejobtížnějších mořských živočichů k chovu v zajetí; vyžaduje živou potravu (artemie, misidy) a klidné prostředí.
-      Samec nosí mláďata v břišním vaku; rodí stovky mláďat najednou.
-      Žijí v párech a jsou si věrní na celý život.
-      Jsou kriticky ohroženi nelegálním sběrem pro tradiční medicínu.
-
+      Mořský koník je ryba, která plave vzpřímeně.
+      Stočeným ocáskem se drží rostlin a korálů.
+      Jikry nosí tatínek ve vaku na břiše, dokud se z nich nevylíhnou mláďata.
   pet.mandarin_fish:
-    label: mandarínka
-    summary: Nejbarevnější mořská ryba světa s psychedelickým vzorem.
+    label: mandarinka nádherná
+    summary: Drobná korálová rybka s pestrými vzory
     info: |
-      Mandarínka nádherná je malá mořská ryba z korálových útesů Indo-Pacifiku s jedním z nejnápadnějších zbarvení v živočišné říši.
-      Nemá šupiny; barvu tvoří speciální buňky s pigmentem (chromatofory) a fluorescenčními sloučeninami.
-      Živí se výhradně drobnou živou kořistí a je velmi obtížná k chovu.
-      Je chráněna mezinárodními úmluvami.
-
+      Mandarinka nádherná je malá ryba z korálových útesů Tichého oceánu, měří jen asi 6 centimetrů.
+      Patří k velmi vzácným živočichům, jejichž modrá barva pochází ze skutečného modrého barviva.
+      Místo šupin ji pokrývá páchnoucí sliz, který odhání nepřátele.

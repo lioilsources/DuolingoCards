@@ -1,11 +1,47 @@
+import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:ol1n_liveops/ol1n_liveops.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/deck_entitlement.dart';
 import '../models/store_catalog.dart';
+import '../telemetry/telemetry_dictionary.dart';
 import 'iap_service.dart';
+import 'remote_catalog_service.dart';
+import 'set_ladder.dart';
+
+/// The "All decks" offer for a user who does not own the bundle yet.
+///
+/// Every amount is the store's localized string; the app never computes one.
+class AllDecksOffer {
+  /// The tier SKU to buy.
+  final String sku;
+
+  /// Store price of [sku]. Never null: an offer the store did not return a
+  /// product for is not made at all.
+  final String price;
+
+  /// Store price of tier 0, to show struck through. Null on tier 0 itself
+  /// and whenever the store did not return tier 0's price.
+  final String? fullPrice;
+
+  /// Paid decks the user already owns, i.e. what was credited.
+  final int ownedDecks;
+
+  /// Index of the offered tier in the catalog; 0 is the full price.
+  final int tierIndex;
+
+  const AllDecksOffer({
+    required this.sku,
+    required this.price,
+    required this.fullPrice,
+    required this.ownedDecks,
+    required this.tierIndex,
+  });
+}
 
 /// Decides which decks the user may open, and which (deck, l1, l2, style)
 /// combinations sit on the home screen.
@@ -14,7 +50,9 @@ import 'iap_service.dart';
 ///
 /// - **Ownership** is per deck. A free deck is owned by everyone; a paid deck
 ///   is owned once its non-consumable IAP product has been purchased. One
-///   purchase covers every language pair and every style of that deck.
+///   purchase covers every language pair and every style of that deck. Owning
+///   any tier of the "All decks" bundle owns every paid deck, including ones
+///   added to the catalog later.
 /// - **Activation** is per (slug, l1, l2, style) quad and costs nothing. It is
 ///   only the user saying "put this combination on my home screen", so the same
 ///   deck can sit there twice in two languages.
@@ -23,17 +61,39 @@ import 'iap_service.dart';
 /// server. SharedPreferences is a cache, and [restore] re-asks the store, which
 /// is the source of truth after a reinstall.
 class EntitlementService extends ChangeNotifier {
-  static final EntitlementService _instance = EntitlementService._internal();
+  static EntitlementService _instance = EntitlementService._internal();
   factory EntitlementService() => _instance;
-  EntitlementService._internal() : _iap = IAPService();
 
-  final IAPService _iap;
+  /// Swaps the app-wide instance, before the first screen asks for it. Only the
+  /// screenshot drivers use it: App Review screenshots of products the store
+  /// cannot load yet (MISSING_METADATA) need prices from a fake store.
+  @visibleForTesting
+  static set debugInstance(EntitlementService service) => _instance = service;
+  EntitlementService._internal()
+    : _iap = IAPService(),
+      _remoteService = RemoteCatalogService();
+
+  /// A standalone instance over [backend], for tests. The app uses the
+  /// singleton, which talks to the real store through [IAPService].
+  ///
+  /// Without [remote] there is no remote catalog at all: nothing is read from
+  /// the cache and nothing is fetched, so a test never touches the network.
+  @visibleForTesting
+  EntitlementService.withBackend(
+    PurchaseBackend backend, {
+    RemoteCatalogService? remote,
+  }) : _iap = backend,
+       _remoteService = remote;
+
+  final PurchaseBackend _iap;
+  final RemoteCatalogService? _remoteService;
 
   static const String _ownedKey = 'owned_product_codes';
   static const String _deckEntitlementsKey = 'deck_entitlements';
   static const String _stylePrefsKey = 'deck_style_prefs';
   static const String _migrationKey = 'credits_migration_v2_done';
   static const String _freeSeededKey = 'free_decks_seeded_v1';
+  static const String _offeredFreeKey = 'offered_free_decks_v1';
 
   /// Styles renamed when the pipeline ids stopped naming models. Stored
   /// activation quads embed the style id, so they need rewriting or a user's
@@ -46,12 +106,36 @@ class EntitlementService extends ChangeNotifier {
     'illustrious-watercolor': 'watercolor',
   };
 
+  /// Bundled ∪ remote (see [StoreCatalog.merge]); what every check reads.
   StoreCatalog? _catalog;
+  StoreCatalog? _bundled;
+  StoreCatalog? _remote;
   SharedPreferences? _prefs;
   bool _initialized = false;
+  Future<bool>? _refreshing;
+  DateTime? _lastRefresh;
 
   final Set<String> _ownedCodes = {};
   final Set<String> _activatedKeys = {};
+
+  ValueListenable<bool>? _pass;
+  Future<void> Function()? _restorePass;
+
+  /// The user owns Ol1n Pass, which opens every paid deck while it lasts.
+  /// Never stored in the owned codes: a refunded Pass locks them again.
+  bool get hasPass => _pass?.value ?? false;
+
+  /// Makes [hasPass] a second way to own every paid deck, and [restore] part
+  /// of Restore Purchases.
+  void attachPass(
+    ValueListenable<bool> hasPass, {
+    Future<void> Function()? restore,
+  }) {
+    _pass?.removeListener(notifyListeners);
+    _pass = hasPass..addListener(notifyListeners);
+    _restorePass = restore;
+    notifyListeners();
+  }
 
   StoreCatalog? get catalog => _catalog;
 
@@ -71,7 +155,55 @@ class EntitlementService extends ChangeNotifier {
     if (cat == null) return false;
     if (cat.isFree(slug, tier: tier)) return true;
     final product = cat.productForDeck(slug);
-    return product != null && _ownedCodes.contains(product.code);
+    if (product == null) return false;
+    return hasPass || ownsAllDecks || _ownedCodes.contains(product.code);
+  }
+
+  /// Whether any tier of the "All decks" bundle is owned.
+  bool get ownsAllDecks {
+    final code = _catalog?.allDecks?.code;
+    return code != null && _ownedCodes.contains(code);
+  }
+
+  /// Paid decks bought one by one — the count the "All decks" ladder credits.
+  int get ownedPaidDeckCount =>
+      _catalog?.ownedPaidDeckCount(_ownedCodes) ?? 0;
+
+  /// The "All decks" tier to offer now, with store prices, or null when the
+  /// catalog has no bundle, the user already owns it, or the store did not
+  /// return the offered tier. Recomputed on every call, so a single-deck
+  /// purchase moves the offer one tier down without a restart.
+  AllDecksOffer? get allDecksOffer {
+    final bundle = _catalog?.allDecks;
+    if (bundle == null || ownsAllDecks || hasPass) return null;
+    final steps = <SetLadderStep>[
+      for (final t in bundle.tiers)
+        if (t.skuForCurrentPlatform() case final sku?)
+          (threshold: t.threshold, productId: sku),
+    ];
+    final owned = ownedPaidDeckCount;
+    final sku = setLadderOffer(owned, steps);
+    if (sku == null) return null;
+    final price = _iap.localizedPrice(sku);
+    if (price == null) return null;
+    final index = bundle.tiers.indexWhere((t) => t.skuForCurrentPlatform() == sku);
+    final fullSku =
+        bundle.tiers.isEmpty ? null : bundle.tiers.first.skuForCurrentPlatform();
+    return AllDecksOffer(
+      sku: sku,
+      price: price,
+      fullPrice: index > 0 && fullSku != null ? _iap.localizedPrice(fullSku) : null,
+      ownedDecks: owned,
+      tierIndex: index,
+    );
+  }
+
+  /// Start the purchase of the currently offered "All decks" tier. Like
+  /// [purchaseDeck], true only means the store sheet was presented.
+  Future<bool> purchaseAllDecks() async {
+    final offer = allDecksOffer;
+    if (offer == null) return false;
+    return _iap.buy(offer.sku);
   }
 
   bool isFree(String slug, {int tier = 1}) =>
@@ -90,11 +222,37 @@ class EntitlementService extends ChangeNotifier {
   Future<bool> purchaseDeck(String slug) async {
     final sku = _catalog?.productForDeck(slug)?.skuForCurrentPlatform();
     if (sku == null) return false;
-    return _iap.buy(sku);
+    _endPurchaseFlow('cancel');
+    _purchaseSku = sku;
+    _purchaseFlow =
+        Telemetry.flow('purchase', {'deck': telemetryDeck(slug)});
+    final started = await _iap.buy(sku);
+    if (!started) _endPurchaseFlow('error');
+    return started;
   }
 
-  /// Ask the store to replay owned non-consumables (App Store "Restore").
-  Future<void> restore() => _iap.restorePurchases();
+  /// Anonymous statistics only: the purchase in progress, ended by the
+  /// store's answer. Nothing in the app reads it.
+  TelemetryFlow? _purchaseFlow;
+  String? _purchaseSku;
+
+  void _endPurchaseFlow(String result, {String? sku}) {
+    if (sku != null && sku != _purchaseSku) return;
+    _purchaseFlow?.end(result);
+    _purchaseFlow = null;
+    _purchaseSku = null;
+  }
+
+  /// Ask the store to replay owned non-consumables (App Store "Restore"),
+  /// Ol1n Pass included.
+  Future<void> restore() async {
+    await _iap.restorePurchases();
+    try {
+      await _restorePass?.call();
+    } catch (e) {
+      debugPrint('Pass restore failed: $e');
+    }
+  }
 
   // ── Activation ────────────────────────────────────────────────────────────
 
@@ -128,7 +286,10 @@ class EntitlementService extends ChangeNotifier {
       style: style,
     ).storageKey;
     if (_activatedKeys.add(key)) {
-      await _prefs?.setStringList(_deckEntitlementsKey, _activatedKeys.toList());
+      await _prefs?.setStringList(
+        _deckEntitlementsKey,
+        _activatedKeys.toList(),
+      );
       notifyListeners();
     }
     return true;
@@ -136,7 +297,11 @@ class EntitlementService extends ChangeNotifier {
 
   /// Take (slug, l1, l2, style) off the home screen. Ownership is untouched.
   Future<void> deactivate(
-      String slug, String l1, String l2, String style) async {
+    String slug,
+    String l1,
+    String l2,
+    String style,
+  ) async {
     final key = DeckEntitlement(
       deckSlug: slug,
       sourceLang: l1,
@@ -144,25 +309,57 @@ class EntitlementService extends ChangeNotifier {
       style: style,
     ).storageKey;
     if (_activatedKeys.remove(key)) {
-      await _prefs?.setStringList(_deckEntitlementsKey, _activatedKeys.toList());
+      await _prefs?.setStringList(
+        _deckEntitlementsKey,
+        _activatedKeys.toList(),
+      );
       notifyListeners();
     }
   }
 
-  // ── First run ─────────────────────────────────────────────────────────────
+  // ── Free decks on home ────────────────────────────────────────────────────
 
   /// The catalog's free decks, in catalog order.
   List<String> get freeDeckSlugs => _catalog?.free ?? const [];
 
-  /// True on a fresh install only: nothing was ever put on home and the free
-  /// decks have not been seeded yet. A learner who later clears home keeps an
-  /// empty home — the flag stays set.
-  bool get shouldSeedFreeDecks =>
-      _prefs?.getBool(_freeSeededKey) != true && _activatedKeys.isEmpty;
+  /// Free decks never yet put on home for this user, in catalog order.
+  ///
+  /// A fresh install gets every free deck this way (first-run seeding); an
+  /// existing user gets only those the catalog made free later. A deck counts
+  /// as offered once and forever, so one the user removed stays removed.
+  List<String> get unofferedFreeSlugs =>
+      pendingFreeSlugs(freeDeckSlugs, _offered());
 
-  Future<void> markFreeDecksSeeded() async {
-    await _prefs?.setBool(_freeSeededKey, true);
+  Future<void> markFreeDeckOffered(String slug) async {
+    final offered = _offered();
+    if (!offered.add(slug)) return;
+    await _prefs?.setStringList(_offeredFreeKey, offered.toList()..sort());
   }
+
+  Set<String> _offered() =>
+      (_prefs?.getStringList(_offeredFreeKey) ?? const []).toSet();
+
+  @visibleForTesting
+  static List<String> pendingFreeSlugs(
+    List<String> free,
+    Set<String> offered,
+  ) => [
+    for (final s in free)
+      if (!offered.contains(s)) s,
+  ];
+
+  /// The offered set an install starts with when it has none recorded yet.
+  ///
+  /// Builds before the remote catalog only seeded on first run, guarded by
+  /// [_freeSeededKey]. Such an install has already been offered every free
+  /// deck it bundled — counting them as unoffered would re-add the ones the
+  /// learner removed. A fresh install starts empty, so it seeds them all.
+  @visibleForTesting
+  static Set<String> initialOffered({
+    required bool seededBefore,
+    required bool hasActivations,
+    required List<String> bundledFree,
+  }) => seededBefore || hasActivations ? bundledFree.toSet() : <String>{};
 
   /// The language pair a deck gets when it is put on home without asking:
   /// the device language as L1 (matching `es` to `es-419`), and English as L2
@@ -178,10 +375,12 @@ class EntitlementService extends ChangeNotifier {
       return null;
     }
 
-    final l1 = match(deviceLang) ??
+    final l1 =
+        match(deviceLang) ??
         match('en') ??
         (langs.isNotEmpty ? langs.first : 'en');
-    final l2 = (l1 != 'en' ? match('en') : null) ??
+    final l2 =
+        (l1 != 'en' ? match('en') : null) ??
         match('es') ??
         langs.firstWhere((l) => l != l1, orElse: () => l1);
     return (l1, l2);
@@ -208,8 +407,9 @@ class EntitlementService extends ChangeNotifier {
     final raw = _prefs?.getString(_stylePrefsKey);
     if (raw == null) return {};
     try {
-      return (jsonDecode(raw) as Map<String, dynamic>)
-          .map((k, v) => MapEntry(k, v as String));
+      return (jsonDecode(raw) as Map<String, dynamic>).map(
+        (k, v) => MapEntry(k, v as String),
+      );
     } catch (_) {
       return {};
     }
@@ -221,29 +421,111 @@ class EntitlementService extends ChangeNotifier {
   // ── Initialization ────────────────────────────────────────────────────────
 
   /// Load catalog, restore cached state, wire IAP. Safe to call repeatedly.
-  Future<void> initialize({String catalogAsset = 'assets/catalog.json'}) async {
+  ///
+  /// [catalog] replaces the bundled asset; tests pass one in.
+  Future<void> initialize({
+    String catalogAsset = 'assets/catalog.json',
+    @visibleForTesting StoreCatalog? catalog,
+  }) async {
     if (_initialized) return;
     _initialized = true;
 
     _prefs = await SharedPreferences.getInstance();
     _ownedCodes.addAll(_prefs?.getStringList(_ownedKey) ?? const []);
-    _activatedKeys
-        .addAll(_prefs?.getStringList(_deckEntitlementsKey) ?? const []);
+    _activatedKeys.addAll(
+      _prefs?.getStringList(_deckEntitlementsKey) ?? const [],
+    );
 
-    final raw = await rootBundle.loadString(catalogAsset);
-    _catalog = StoreCatalog.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    _bundled =
+        catalog ??
+        StoreCatalog.fromJson(
+          jsonDecode(await rootBundle.loadString(catalogAsset))
+              as Map<String, dynamic>,
+        );
+    _remote = _remoteService?.cached(_prefs!);
+    _catalog = StoreCatalog.merge(_bundled!, _remote);
+
+    if (_prefs?.getStringList(_offeredFreeKey) == null) {
+      await _prefs?.setStringList(
+        _offeredFreeKey,
+        initialOffered(
+          seededBefore: _prefs?.getBool(_freeSeededKey) == true,
+          hasActivations: _activatedKeys.isNotEmpty,
+          bundledFree: _bundled!.free,
+        ).toList()..sort(),
+      );
+    }
 
     await _migrateFromCredits();
 
     _iap.onProductOwned = _handleOwned;
-    _iap.onPurchaseError = (e) => debugPrint('IAP error: $e');
+    _iap.onPurchaseError = (e) {
+      debugPrint('IAP error: $e');
+      _endPurchaseFlow('error');
+      Ol1nLiveOps.review.negativeSignal('purchase');
+    };
+    _iap.onPurchaseCanceled = (sku) {
+      _endPurchaseFlow('cancel', sku: sku);
+      Ol1nLiveOps.paywallClosed();
+    };
 
     await _iap.initialize();
     if (_iap.isAvailable) {
       await _iap.loadProducts(_catalog!.skusForCurrentPlatform());
     }
     notifyListeners();
+
+    // Not awaited: home must not wait on the network. A fresh catalog lands
+    // through notifyListeners, and the store refreshes again when opened.
+    unawaited(refreshRemoteCatalog());
   }
+
+  /// Fetch the remote catalog and fold it in. Returns true when it arrived.
+  ///
+  /// Calls within [minInterval] of a successful refresh, and calls while one
+  /// is in flight, share its result instead of hitting the network again.
+  Future<bool> refreshRemoteCatalog({
+    Duration minInterval = const Duration(minutes: 5),
+  }) {
+    final inFlight = _refreshing;
+    if (inFlight != null) return inFlight;
+    final last = _lastRefresh;
+    if (last != null && DateTime.now().difference(last) < minInterval) {
+      return Future.value(true);
+    }
+    return _refreshing = _refresh().whenComplete(() => _refreshing = null);
+  }
+
+  Future<bool> _refresh() async {
+    final prefs = _prefs;
+    final bundled = _bundled;
+    final service = _remoteService;
+    if (prefs == null || bundled == null || service == null) return false;
+    final remote = await service.fetch(prefs);
+    if (remote == null) return false;
+    _lastRefresh = DateTime.now();
+    _remote = remote;
+    _catalog = StoreCatalog.merge(bundled, remote);
+    // A deck sold only by the remote catalog has a SKU the first query did not
+    // ask about; re-query so its price shows and it can be bought.
+    if (_iap.isAvailable) {
+      await _iap.loadProducts(_catalog!.skusForCurrentPlatform());
+    }
+    // A purchase replayed before its product was known found no deck to
+    // unlock; it can now.
+    for (final sku in _iap.ownedSkus) {
+      _handleOwned(sku, restored: true);
+    }
+    notifyListeners();
+    return true;
+  }
+
+  /// Published decks the remote catalog lists (cached or fresh).
+  List<CatalogDeck> get remoteDecks => _remote?.decks ?? const [];
+
+  /// Whether [slug] was published recently enough for the "New" badge.
+  bool isNewDeck(String slug, {DateTime? now}) =>
+      _catalog?.isNew(slug, now ?? DateTime.now()) ?? false;
 
   /// One-time upgrade from the credit-based model.
   ///
@@ -259,8 +541,11 @@ class EntitlementService extends ChangeNotifier {
 
     _activatedKeys
       ..clear()
-      ..addAll(migrateActivationKeys(
-          _prefs?.getStringList(_deckEntitlementsKey) ?? const []));
+      ..addAll(
+        migrateActivationKeys(
+          _prefs?.getStringList(_deckEntitlementsKey) ?? const [],
+        ),
+      );
 
     var granted = 0;
     for (final ent in ownedEntitlements) {
@@ -296,10 +581,17 @@ class EntitlementService extends ChangeNotifier {
     }).toSet();
   }
 
+  /// Record ownership of [sku]. Every "All decks" tier records the bundle's
+  /// one code, so which tier was paid for never matters afterwards — and a
+  /// restore that replays any tier unlocks everything.
   void _handleOwned(String sku, {required bool restored}) {
-    final product = _catalog?.productForSku(sku);
-    if (product == null) return;
-    if (_ownedCodes.add(product.code)) {
+    if (!restored) _endPurchaseFlow('ok', sku: sku);
+    final cat = _catalog;
+    if (cat == null) return;
+    final String? code = cat.productForSku(sku)?.code ??
+        (cat.allDecks?.tierForSku(sku) != null ? cat.allDecks!.code : null);
+    if (code == null) return;
+    if (_ownedCodes.add(code)) {
       _prefs?.setStringList(_ownedKey, _ownedCodes.toList());
       notifyListeners();
     }
@@ -308,6 +600,7 @@ class EntitlementService extends ChangeNotifier {
   @override
   void dispose() {
     // Singleton — do not cancel the IAP subscription.
+    _pass?.removeListener(notifyListeners);
     super.dispose();
   }
 }

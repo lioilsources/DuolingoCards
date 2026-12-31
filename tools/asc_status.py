@@ -22,7 +22,7 @@ GET requests are made.
 If your vault item is named something else, pass the issuer id directly and
 Bitwarden is skipped entirely:
 
-    ! python3 tools/asc_status.py --issuer 69a6de7e-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+    ! python3 tools/asc_status.py --issuer <issuer uuid>
 """
 import argparse
 import base64
@@ -36,8 +36,10 @@ import time
 import urllib.error
 import urllib.request
 
-KEY_ID = "5YH964A9M4"
-KEY_PATH = pathlib.Path.home() / "Documents" / "Apple Developer" / f"AuthKey_{KEY_ID}.p8"
+KEY_ID = os.environ.get("ASC_KEY_ID", "")
+KEY_PATH = pathlib.Path(os.environ.get(
+    "ASC_KEY_PATH",
+    pathlib.Path.home() / "Documents" / "Apple Developer" / f"AuthKey_{KEY_ID}.p8"))
 BUNDLE_ID = "com.ol1n.duolingoCards"
 API = "https://api.appstoreconnect.apple.com/v1"
 
@@ -145,6 +147,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--issuer", help="skip Bitwarden and use this issuer id")
     args = ap.parse_args()
+    if not KEY_ID:
+        sys.exit("Set ASC_KEY_ID (the App Store Connect key id).")
 
     issuer = args.issuer or issuer_from_bitwarden()
     jwt = token(issuer)

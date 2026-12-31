@@ -37,6 +37,9 @@ class AppLocalizationsMl extends AppLocalizations {
   String get badgePurchased => 'വാങ്ങിയത്';
 
   @override
+  String get badgeNew => 'പുതിയത്';
+
+  @override
   String get badgePaidDeck => 'പണമടച്ചുള്ള ഡെക്ക്';
 
   @override
@@ -381,6 +384,132 @@ class AppLocalizationsMl extends AppLocalizations {
   String get styleVanGoghDesc => 'പോസ്റ്റ്-ഇംപ്രഷനിസ്റ്റ് ചുഴി വരകൾ';
 
   @override
+  String get styleVectorFlat => 'ജ്യാമിതീയ രൂപങ്ങൾ';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'വൃത്തിയുള്ള രേഖകളോടെ മൂർച്ചയുള്ള പരന്ന രൂപങ്ങൾ';
+
+  @override
+  String get styleGouache => 'ഗ്വാഷ്';
+
+  @override
+  String get styleGouacheDesc => 'കടും നിറങ്ങളിലുള്ള അതാര്യമായ മാറ്റ് ചായം';
+
+  @override
+  String get styleWatercolorWet => 'നനഞ്ഞ ജലച്ചായം';
+
+  @override
+  String get styleWatercolorWetDesc => 'നനഞ്ഞ കടലാസിൽ മൃദുവായി പടരുന്ന നിറങ്ങൾ';
+
+  @override
+  String get styleWatercolorInkLine => 'മഷിയും ജലച്ചായവും';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'ഇളം നിറച്ചാർത്തുകളോടെ നേർത്ത മഷിവരകൾ';
+
+  @override
+  String get styleEtching => 'എച്ചിങ്';
+
+  @override
+  String get styleEtchingDesc => 'പഴയ അച്ചടി പോലെ നേർത്ത കൊത്തുവരകൾ';
+
+  @override
+  String get styleLinocut => 'ലിനോകട്ട്';
+
+  @override
+  String get styleLinocutDesc =>
+      'കുറച്ച് നിറങ്ങളിൽ അച്ചടിച്ച കരുത്തുറ്റ കൊത്തുരൂപങ്ങൾ';
+
+  @override
+  String get styleCrayon => 'ക്രയോൺ';
+
+  @override
+  String get styleCrayonDesc => 'കുട്ടിയുടെ ചിത്രം പോലെ മെഴുക് ക്രയോൺ വരകൾ';
+
+  @override
+  String get styleLowPoly => 'ലോ പോളി';
+
+  @override
+  String get styleLowPolyDesc =>
+      'പരന്ന നിറമുള്ള ത്രികോണങ്ങൾ കൊണ്ട് നിർമ്മിച്ചത്';
+
+  @override
+  String get styleClaymation => 'കളിമണ്ണ്';
+
+  @override
+  String get styleClaymationDesc =>
+      'മൃദുവായ പ്ലാസ്റ്റിസിൻ കൊണ്ട് രൂപപ്പെടുത്തിയത്';
+
+  @override
+  String get styleStickerCollage => 'സ്റ്റിക്കർ കൊളാഷ്';
+
+  @override
+  String get styleStickerCollageDesc =>
+      'വെളുത്ത അരികുകളുള്ള വെട്ടിയെടുത്ത സ്റ്റിക്കറുകൾ';
+
+  @override
+  String get stylePressedFlowers => 'അമർത്തിയ പൂക്കൾ';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'ഉണങ്ങിയ ഇതളുകളും ഇലകളും കൊണ്ട് നിർമ്മിച്ചത്';
+
+  @override
+  String get stylePaperSculptureLayered => 'പേപ്പർ കട്ടൗട്ട്';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'മൃദുവായ നിഴലുകളോടെ വെട്ടിയെടുത്ത കടലാസ് പാളികൾ';
+
+  @override
+  String get stylePolishPoster => 'റെട്രോ പോസ്റ്റർ';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'ഇരുപതാം നൂറ്റാണ്ടിന്റെ മധ്യത്തിലെ ധീരമായ പോസ്റ്റർ കല';
+
+  @override
+  String get styleChalkboard => 'ചോക്ക്ബോർഡ്';
+
+  @override
+  String get styleChalkboardDesc => 'ഇരുണ്ട ബോർഡിൽ ചോക്ക് കൊണ്ട് വരച്ച ചിത്രം';
+
+  @override
+  String get styleBlueprint => 'ബ്ലൂപ്രിന്റ്';
+
+  @override
+  String get styleBlueprintDesc => 'നീലയിൽ വെളുത്ത സാങ്കേതിക രേഖകൾ';
+
+  @override
+  String get styleIllumination => 'അലങ്കരിച്ച കൈയെഴുത്തുപ്രതി';
+
+  @override
+  String get styleIlluminationDesc => 'സ്വർണ്ണത്തകിടോടെ മധ്യകാല പുസ്തക കല';
+
+  @override
+  String get styleRackham => 'കഥാപുസ്തക മഷി';
+
+  @override
+  String get styleRackhamDesc =>
+      'പഴയ കഥാപുസ്തകങ്ങളിലെ പോലെ നേർത്ത മഷിവരകളും മങ്ങിയ നിറച്ചാർത്തുകളും';
+
+  @override
+  String get styleMoebius => 'കോമിക് രേഖാചിത്രം';
+
+  @override
+  String get styleMoebiusDesc =>
+      'വൃത്തിയുള്ള കോമിക് വരകളും തിളക്കമുള്ള പരന്ന നിറങ്ങളും';
+
+  @override
+  String get styleHiroshige => 'മരത്തടി അച്ചടി';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'മൃദുവായ നിറച്ചേർച്ചയോടെ ജാപ്പനീസ് ഭൂദൃശ്യ അച്ചടി';
+
+  @override
   String get langAr => 'അറബിക്';
 
   @override
@@ -430,4 +559,77 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get langZhCN => 'ചൈനീസ്';
+
+  @override
+  String get allDecksTitle => 'എല്ലാ ഡെക്കുകളും';
+
+  @override
+  String get allDecksSubtitle => 'പിന്നീട് ചേർത്തവ ഉൾപ്പെടെ എല്ലാ ഡെക്കുകളും';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'നിങ്ങൾക്ക് ഇതിനകം $count ഡെക്കുകൾ ഉണ്ട്, അവ കിഴിച്ചിട്ടുണ്ട്',
+      one: 'നിങ്ങൾക്ക് ഇതിനകം 1 ഡെക്ക് ഉണ്ട്, അത് കിഴിച്ചിട്ടുണ്ട്',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'വാങ്ങുന്നതോടെ പിന്നീട് ചേർക്കുന്നവ ഉൾപ്പെടെ എല്ലാ ഡെക്കുകളും തുറക്കും — എല്ലാ ഭാഷകളും എല്ലാ ശൈലികളും. ഈ സംയോജനം നിങ്ങളുടെ ഹോം സ്ക്രീനിൽ ചേർക്കും.';
+
+  @override
+  String get langBg => 'ബൾഗേറിയൻ';
+
+  @override
+  String get langDa => 'ഡാനിഷ്';
+
+  @override
+  String get langHr => 'ക്രൊയേഷ്യൻ';
+
+  @override
+  String get langIt => 'ഇറ്റാലിയൻ';
+
+  @override
+  String get langNb => 'നോർവീജിയൻ';
+
+  @override
+  String get langNl => 'ഡച്ച്';
+
+  @override
+  String get langPl => 'പോളിഷ്';
+
+  @override
+  String get langRo => 'റൊമാനിയൻ';
+
+  @override
+  String get langSk => 'സ്ലോവാക്';
+
+  @override
+  String get langSl => 'സ്ലോവേനിയൻ';
+
+  @override
+  String get langSr => 'സെർബിയൻ';
+
+  @override
+  String get langSv => 'സ്വീഡിഷ്';
+
+  @override
+  String get langUk => 'ഉക്രേനിയൻ';
+
+  @override
+  String get settingsTitle => 'ക്രമീകരണങ്ങൾ';
+
+  @override
+  String get statsToggle => 'അജ്ഞാത ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ആപ്പ് മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു. അക്കൗണ്ടില്ല, തിരിച്ചറിയൽ സൂചകമില്ല, നിങ്ങൾ ടൈപ്പ് ചെയ്യുന്നതൊന്നുമില്ല. ഓഫ് ചെയ്താൽ ഇതുവരെ അയയ്ക്കാത്തത് ഇല്ലാതാകും.';
+
+  @override
+  String get rateApp => 'ആപ്പിന് റേറ്റ് ചെയ്യുക';
 }

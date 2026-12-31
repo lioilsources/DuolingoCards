@@ -1,204 +1,354 @@
 lang: da
 pivot: false
-title: ""
+title: Husdyr
 cards:
-  farm.alpaca:
-    label: ""
-    summary: ""
-    info: ""
-  farm.barn_cat:
-    label: ""
-    summary: ""
-    info: ""
-  farm.beehive:
-    label: ""
-    summary: ""
-    info: ""
-  farm.boar:
-    label: ""
-    summary: ""
-    info: ""
-  farm.calf:
-    label: ""
-    summary: ""
-    info: ""
-  farm.carp:
-    label: ""
-    summary: ""
-    info: ""
-  farm.chicken:
-    label: ""
-    summary: ""
-    info: ""
   farm.cow:
-    label: ""
-    summary: ""
-    info: ""
-  farm.deer:
-    label: ""
-    summary: ""
-    info: ""
-  farm.donkey:
-    label: ""
-    summary: ""
-    info: ""
-  farm.duck:
-    label: ""
-    summary: ""
-    info: ""
-  farm.emu:
-    label: ""
-    summary: ""
-    info: ""
-  farm.farm_shrimp:
-    label: ""
-    summary: ""
-    info: ""
-  farm.foal:
-    label: ""
-    summary: ""
-    info: ""
-  farm.freshwater_crayfish:
-    label: ""
-    summary: ""
-    info: ""
-  farm.garden_snail:
-    label: ""
-    summary: ""
-    info: ""
-  farm.goat:
-    label: ""
-    summary: ""
-    info: ""
-  farm.goat_dairy:
-    label: ""
-    summary: ""
-    info: ""
-  farm.goose:
-    label: ""
-    summary: ""
-    info: ""
-  farm.guinea_fowl:
-    label: ""
-    summary: ""
-    info: ""
-  farm.guinea_pig_farm:
-    label: ""
-    summary: ""
-    info: ""
-  farm.highland_cattle:
-    label: ""
-    summary: ""
-    info: ""
-  farm.horse:
-    label: ""
-    summary: ""
-    info: ""
-  farm.lamb:
-    label: ""
-    summary: ""
-    info: ""
-  farm.llama:
-    label: ""
-    summary: ""
-    info: ""
-  farm.mule:
-    label: ""
-    summary: ""
-    info: ""
-  farm.mussel:
-    label: ""
-    summary: ""
-    info: ""
-  farm.ostrich:
-    label: ""
-    summary: ""
-    info: ""
-  farm.ox:
-    label: ""
-    summary: ""
-    info: ""
-  farm.oyster:
-    label: ""
-    summary: ""
-    info: ""
-  farm.peacock:
-    label: ""
-    summary: ""
-    info: ""
-  farm.pheasant:
-    label: ""
-    summary: ""
-    info: ""
+    label: ko
+    summary: Stort husdyr, der giver mælk
+    info: |
+      Den sortbrogede holstenerko er verdens mest almindelige malkeko.
+      En ko æder græs, gylper det op igen og tygger det en gang til; det kaldes at tygge drøv.
+      Af mælken laver man smør, ost og yoghurt.
   farm.pig:
-    label: ""
-    summary: ""
-    info: ""
-  farm.pigeon_farm:
-    label: ""
-    summary: ""
-    info: ""
-  farm.piglet:
-    label: ""
-    summary: ""
-    info: ""
-  farm.pony:
-    label: ""
-    summary: ""
-    info: ""
-  farm.quail:
-    label: ""
-    summary: ""
-    info: ""
-  farm.rabbit:
-    label: ""
-    summary: ""
-    info: ""
-  farm.ram:
-    label: ""
-    summary: ""
-    info: ""
-  farm.rooster:
-    label: ""
-    summary: ""
-    info: ""
-  farm.salmon:
-    label: ""
-    summary: ""
-    info: ""
+    label: gris
+    summary: Lyserødt husdyr med krølle på halen
+    info: |
+      Grise sveder næsten ikke, så de ruller sig i mudder for at køle sig af.
+      De har en fremragende lugtesans og roder i jorden med deres flade tryne.
+      Grise er kloge og kan lære deres eget navn.
   farm.sheep:
-    label: ""
-    summary: ""
-    info: ""
-  farm.sheepdog:
-    label: ""
-    summary: ""
-    info: ""
-  farm.silkworm:
-    label: ""
-    summary: ""
-    info: ""
-  farm.sow:
-    label: ""
-    summary: ""
-    info: ""
-  farm.tilapia:
-    label: ""
-    summary: ""
-    info: ""
-  farm.trout:
-    label: ""
-    summary: ""
-    info: ""
+    label: får
+    summary: Husdyr med uld
+    info: |
+      Får holdes for deres uld, mælk og kød.
+      Ulden bliver ved med at vokse, så den klippes af en gang om året, som regel om foråret.
+      Får føler sig mest trygge sammen, så de holder sig tæt i en flok.
+  farm.chicken:
+    label: høne
+    summary: Gårdfugl, der lægger æg
+    info: |
+      En høne er en hunkylling, og en god høne lægger næsten et æg om dagen.
+      Høns nedstammer fra bankivahønen, en vild fugl fra Sydøstasien.
+      Høner skraber i jorden og pikker efter frø, orme og insekter.
+  farm.goat:
+    label: ged
+    summary: Husdyr med horn og skæg
+    info: |
+      Geder er dygtige klatrere og kan stå på stejle, smalle klipper.
+      De er nysgerrige og gnaver i næsten alt, selv bark og blade.
+      De sorte pupiller i deres øjne er ikke runde, men firkantede.
+  farm.horse:
+    label: hest
+    summary: Stort, stærkt dyr, man kan ride på
+    info: |
+      Mennesker har redet på heste og brugt dem til arbejde i tusindvis af år.
+      Heste spiser græs og hø, og de kan døse, mens de står op.
+      Hestens øjne sidder på siderne af hovedet, så den kan se næsten hele vejen rundt.
+  farm.donkey:
+    label: æsel
+    summary: Flittigt dyr med lange ører
+    info: |
+      Æsler er stærke og sikre på benene, så de kan bære byrder på stejle, stenede stier.
+      De lange ører hjælper dem med at høre godt og holde sig kølige.
+      Når et æsel råber højt, siger man, at det skryder: "i-a".
+  farm.duck:
+    label: and
+    summary: Gårdfugl, der vralter og svømmer
+    info: |
+      Hvide tamænder, som pekingand, nedstammer fra den vilde gråand.
+      Fjerene er vandtætte, og svømmefødderne er skabt til at padle med.
+      Ænder vralter, fordi benene sidder langt tilbage på kroppen.
   farm.turkey:
-    label: ""
-    summary: ""
-    info: ""
-  farm.water_buffalo:
-    label: ""
-    summary: ""
-    info: ""
+    label: kalkun
+    summary: Stor gårdfugl, der klukker højt
+    info: |
+      Kalkunhanen breder halen ud som en vifte og klukker højt for at imponere hønerne.
+      Kalkuner stammer fra Nordamerika.
+      I USA spiser mange familier kalkun til Thanksgiving.
+  farm.rabbit:
+    label: kanin
+    summary: Pelset dyr med lange ører
+    info: |
+      Tamkaniner nedstammer fra den vilde europæiske kanin.
+      Fortænderne holder aldrig op med at vokse, så kaniner skal have masser af hø at tygge på.
+      Kaniner med hængende ører kaldes vædderkaniner.
+  farm.rooster:
+    label: hane
+    summary: Hankylling, der galer
+    info: |
+      En hane er en hankylling.
+      Han galer højt, tit ved daggry, for at fortælle de andre, at her er det ham, der bestemmer.
+      Han har en stor rød kam på hovedet og lange, skinnende halefjer.
+  farm.goose:
+    label: gås
+    summary: Stor hvid gårdfugl, der snadrer
+    info: |
+      Tamgæs nedstammer fra den vilde grågås.
+      De er gode vagter, fordi de snadrer og hvæser højt, når der kommer en fremmed.
+      De bløde dun bruges til at fylde dyner og puder.
+  farm.guinea_fowl:
+    label: perlehøne
+    summary: Prikket gårdfugl fra Afrika
+    info: |
+      Perlehøns kommer fra Afrika og har grå fjer med hvide prikker over det hele.
+      De larmer meget og skriger højt, når de opdager fare.
+      Landmænd kan godt lide dem, fordi de spiser flåter, insekter og andre skadedyr.
+  farm.quail:
+    label: vagtel
+    summary: Lille gårdfugl med små æg
+    info: |
+      Japanske vagtler er små fugle, der holdes på gårde for deres æg og kød.
+      Æggene er bittesmå og dækket af brune pletter.
+      En ung vagtel begynder at lægge æg, når den kun er omkring to måneder gammel.
+  farm.llama:
+    label: lama
+    summary: Uldent dyr fra Sydamerika med lang hals
+    info: |
+      Lamaer kommer fra Andesbjergene i Sydamerika.
+      Folk holder dem for ulden og for at bære byrder på bjergstier.
+      Når en lama bliver irriteret, kan den finde på at spytte.
+  farm.alpaca:
+    label: alpaka
+    summary: Lamaens bløde fætter
+    info: |
+      Alpakaen er mindre end en lama og holdes mest for sin bløde, varme uld.
+      Den kommer fra de høje Andesbjerge i Sydamerika.
+      Alpakaer lever i flokke og nynner stille til hinanden.
   farm.yak:
-    label: ""
-    summary: ""
-    info: ""
+    label: yak
+    summary: Lodden okse fra de høje bjerge
+    info: |
+      Yakken lever i de høje, kolde bjerge i Tibet og Himalaya.
+      Dens lange, tykke pels holder den varm i frostvejr.
+      Folk bruger yakker til at bære byrder og holder dem for mælk, kød og uld.
+  farm.ox:
+    label: okse
+    summary: Stærkt dyr, der trækker plove og vogne
+    info: |
+      En okse er en voksen handyr af kvæg, som er oplært til at arbejde.
+      Okser arbejder tit to og to, spændt sammen med et åg af træ.
+      Før traktorerne kom, klarede okserne meget af det tunge arbejde på gårdene.
+  farm.mule:
+    label: muldyr
+    summary: Krydsning mellem en hest og et æsel
+    info: |
+      Et muldyr har et æsel som far og en hest som mor.
+      Det er stort og stærkt som en hest og sikkert på benene som et æsel.
+      Muldyr får næsten aldrig selv unger.
+  farm.pony:
+    label: pony
+    summary: Lille, robust hest
+    info: |
+      En pony er en lille slags hest.
+      Shetlandsponyen kommer fra øerne nord for Skotland og har en tyk pels mod vind og kulde.
+      Ponyer er meget stærke i forhold til deres størrelse.
+  farm.lamb:
+    label: lam
+    summary: Fåreunge
+    info: |
+      Et lam er et ungt får.
+      Det kan rejse sig og gå kort tid efter, at det er født.
+      Lam drikker deres mors mælk og elsker at løbe og hoppe sammen.
+  farm.piglet:
+    label: pattegris
+    summary: Griseunge
+    info: |
+      En pattegris er en griseunge.
+      En so kan få over ti pattegrise på én gang.
+      Hver pattegris lærer hurtigt, hvilken patte på moren der er dens egen.
+  farm.calf:
+    label: kalv
+    summary: Ungen af en ko
+    info: |
+      En kalv er en kos unge.
+      Den kan rejse sig inden for omkring en time efter fødslen.
+      I starten drikker den kun mælk, og efter nogle uger begynder den at smage på græsset.
+  farm.foal:
+    label: føl
+    summary: Hesteunge
+    info: |
+      Et føl er en hesteunge.
+      Det kan stå og gå få timer efter fødslen.
+      Benene er så lange, at det må sprede dem vidt ud for at nå ned til græsset.
+  farm.peacock:
+    label: påfugl
+    summary: Fugl med en kæmpe vifte af halefjer
+    info: |
+      Påfugle holdes tit i parker og på store landsteder.
+      Påfuglehannens lange halefjer falder af efter sommeren og vokser ud igen hvert år.
+      Om natten sover påfuglene højt oppe i træerne.
+  farm.pheasant:
+    label: fasan
+    summary: Kobberfarvet fugl med lang hale
+    info: |
+      Mange fasaner opdrættes på gårde og sættes derefter ud i naturen.
+      Hannen er kobbergylden med rødt ansigt; hunnen er helt brun.
+      Fasaner er mest på jorden, men de flyver pludselig op, når de bliver forskrækkede.
+  farm.emu:
+    label: emu
+    summary: Høj fugl, der opdrættes i Australien
+    info: |
+      Emuer opdrættes i Australien og andre lande for deres kød, læder og olie.
+      Emuæg er store og mørkegrønne.
+      Emuer kan ikke flyve, men de løber hurtigt på deres lange ben.
+  farm.ostrich:
+    label: struds
+    summary: Kæmpestor fugl, der holdes på gårde
+    info: |
+      Strudse opdrættes for kød, læder og fjer, for eksempel i Sydafrika.
+      Ét strudseæg vejer omtrent lige så meget som 20 hønseæg.
+      Strudse har kun to tæer på hver fod.
+  farm.deer:
+    label: dådyr
+    summary: Plettet hjort, der holdes på gårde
+    info: |
+      Dådyret har en rødbrun pels med hvide pletter.
+      Kun hannen får gevir; det er bredt og fladt, og han smider det hvert forår.
+      Dådyr holdes i hjortefarme og dyrehaver.
+  farm.boar:
+    label: orne
+    summary: Hangris med stødtænder
+    info: |
+      En orne er en hangris.
+      En voksen orne har skarpe stødtænder, der bliver ved med at vokse.
+      Landmænd holder en orne, så den kan blive far til pattegrisene.
+  farm.barn_cat:
+    label: kat
+    summary: Kat, der fanger mus på gården
+    info: |
+      Mange gårde holder katte til at fange mus og rotter i lader og stalde.
+      Gårdkatte lever det meste af deres liv udendørs.
+      Katte ser godt i svagt lys, så de jager helst i skumringen og om natten.
+  farm.sheepdog:
+    label: hyrdehund
+    summary: Hund, der vogter får
+    info: |
+      Border collien er en af verdens bedste hyrdehunde.
+      Den samler fårene og driver dem derhen, hvor hyrden vil have dem, og lytter efter fløjt og råb.
+      Border collier er meget kloge og fulde af energi.
+  farm.beehive:
+    label: bistade
+    summary: Hjem af træ til honningbier
+    info: |
+      Et bistade er et hjem til honningbier, lavet af en biavler.
+      Ét bistade kan rumme titusindvis af bier og kun én dronning.
+      Bierne gemmer honningen i tavler af voks inde i trærammerne.
+  farm.silkworm:
+    label: silkeorm
+    summary: Larve, der spinder silke
+    info: |
+      Silkeormen er larven til silkesommerfuglen, og den spiser morbærblade.
+      Den spinder en kokon af én meget lang silketråd, som man vikler af for at lave silke.
+      Silke blev først lavet i Kina for flere tusind år siden.
+  farm.garden_snail:
+    label: snegl
+    summary: Langsomt dyr, der bærer sit hus
+    info: |
+      Vinbjergsneglen er en af de største landsnegle i Europa.
+      Den bærer sit hus på ryggen og gemmer sig inden i det, når det er tørt, eller når der er fare.
+      I Frankrig tilbereder og spiser man snegle som en ret, der hedder escargots.
+  farm.freshwater_crayfish:
+    label: krebs
+    summary: Lille hummerlignende dyr fra floder og åer
+    info: |
+      En krebs ligner en lille hummer og lever i ferskvand.
+      Om dagen gemmer den sig under sten, og om natten kommer den frem for at finde føde.
+      Med et hurtigt slag med halen kan den skyde baglæns gennem vandet.
+  farm.trout:
+    label: ørred
+    summary: Plettet fisk fra køligt, rent vand
+    info: |
+      Regnbueørreden har en lyserød stribe langs siden og masser af små sorte pletter.
+      Den lever i køligt, rent vand.
+      Den er en af de mest almindelige fisk i fiskeopdræt.
+  farm.salmon:
+    label: laks
+    summary: Sølvfarvet fisk, der svømmer fra floder til havet
+    info: |
+      Atlanterhavslaks klækkes i floder, svømmer ud i havet for at vokse og vender tilbage til deres flod for at gyde.
+      På vej op ad floden kan laks springe op ad vandfald.
+      I dag kommer det meste af den laks, vi spiser, fra havbrug.
+  farm.tilapia:
+    label: tilapia
+    summary: Ferskvandsfisk, der opdrættes i varme lande
+    info: |
+      Tilapia kommer fra Afrika og lever i varmt ferskvand.
+      De vokser hurtigt og spiser mest planter og alger, så de er lette at opdrætte.
+      Moren holder sine æg og unger i sikkerhed inde i munden.
+  farm.carp:
+    label: karpe
+    summary: Stor fisk, der opdrættes i damme
+    info: |
+      Karpen er en stor fisk, der lever i damme og langsomme floder.
+      Den leder efter føde på den mudrede bund med små skægtråde ved munden.
+      I Centraleuropa har man opdrættet karper i damme i flere hundrede år.
+  farm.farm_shrimp:
+    label: reje
+    summary: Lille havdyr, der opdrættes som mad
+    info: |
+      Hvidbenede rejer opdrættes i damme ved havet, mest i Asien og Latinamerika.
+      En reje har ti ben og meget lange følehorn.
+      Levende rejer er næsten gennemsigtige, og de bliver lyserøde, når de koges.
+  farm.oyster:
+    label: østers
+    summary: Havdyr med en ru skal
+    info: |
+      En østers lever inde i en ru skal og sidder fast på klipper, reb eller andre skaller.
+      Den lever af at filtrere bittesmå madstykker ud af havvandet.
+      Østersfarme hjælper med at holde havet rent, fordi østers filtrerer masser af vand hver dag.
+  farm.mussel:
+    label: blåmusling
+    summary: Havdyr med blåsort skal
+    info: |
+      Blåmuslingen lever i store klynger på sten og reb i havet.
+      Den holder fast med seje tråde, som den selv laver.
+      Muslingeopdrættere dyrker dem på lange reb, der hænger ned i vandet.
+  farm.pigeon_farm:
+    label: due
+    summary: Fugl, der holdes i et dueslag
+    info: |
+      Mennesker har holdt duer i tusindvis af år, som mad, til sport og til at bringe beskeder.
+      Duer bor i et dueslag og flyver altid hjem til det.
+      Brevduer kan finde hjem fra flere hundrede kilometers afstand.
+  farm.guinea_pig_farm:
+    label: marsvin
+    summary: Lille gnaver fra Andesbjergene
+    info: |
+      Marsvin kommer fra Andesbjergene i Sydamerika.
+      Folk dér har holdt dem i tusindvis af år, mest som mad.
+      De er hverken svin eller fra havet; de er gnavere.
+  farm.water_buffalo:
+    label: vandbøffel
+    summary: Stort asiatisk husdyr, der elsker vand
+    info: |
+      Vandbøflen er et stort, stærkt dyr fra Asien, som elsker at ligge i vand og mudder.
+      Landmænd bruger den til at pløje rismarker og holder den for mælkens skyld.
+      Noget mozzarella er lavet af bøffelmælk.
+  farm.goat_dairy:
+    label: malkeged
+    summary: Ged, der holdes for mælkens skyld
+    info: |
+      Malkegeder holdes for deres mælk, som man drikker og laver ost og yoghurt af.
+      En malkeged malkes som regel to gange om dagen.
+      Gedeunger kaldes kid.
+  farm.highland_cattle:
+    label: højlandsko
+    summary: Lodden ko fra Skotland
+    info: |
+      Skotsk højlandskvæg kommer fra Skotlands kolde, blæsende bakker.
+      Den lange, lodne pels holder dem varme, og en pandelok hænger ned over øjnene.
+      Både tyrene og køerne har lange horn.
+  farm.ram:
+    label: vædder
+    summary: Hanfår med snoede horn
+    info: |
+      En vædder er et hanfår, og mange væddere har store, snoede horn.
+      Om efteråret stormer vædderne mod hinanden og støder hovederne sammen for at se, hvem der er stærkest.
+      Deres tykke kranier beskytter dem mod stødene.
+  farm.sow:
+    label: so
+    summary: Grisemor
+    info: |
+      En so er en grisemor.
+      Hun får tit over ti pattegrise ad gangen.
+      Hun lægger sig på siden og grynter for at kalde pattegrisene hen og drikke hendes mælk.

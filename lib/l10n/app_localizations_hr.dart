@@ -37,6 +37,9 @@ class AppLocalizationsHr extends AppLocalizations {
   String get badgePurchased => 'Kupljeno';
 
   @override
+  String get badgeNew => 'Novo';
+
+  @override
   String get badgePaidDeck => 'Plaćeni špil';
 
   @override
@@ -381,6 +384,125 @@ class AppLocalizationsHr extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpresionistički vrtložni potezi';
 
   @override
+  String get styleVectorFlat => 'Geometrijski oblici';
+
+  @override
+  String get styleVectorFlatDesc => 'Oštri ravni oblici s čistim obrisima';
+
+  @override
+  String get styleGouache => 'Gvaš';
+
+  @override
+  String get styleGouacheDesc => 'Pokrivna mat boja u jakim tonovima';
+
+  @override
+  String get styleWatercolorWet => 'Mokra akvarela';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Boje koje se nježno razlijevaju po vlažnom papiru';
+
+  @override
+  String get styleWatercolorInkLine => 'Tuš i akvarel';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Fine linije tuša s laganim akvarelnim lazurama';
+
+  @override
+  String get styleEtching => 'Bakropis';
+
+  @override
+  String get styleEtchingDesc => 'Fine ugravirane linije kao na staroj grafici';
+
+  @override
+  String get styleLinocut => 'Linorez';
+
+  @override
+  String get styleLinocutDesc => 'Snažni urezani oblici otisnuti u malo boja';
+
+  @override
+  String get styleCrayon => 'Voštane bojice';
+
+  @override
+  String get styleCrayonDesc => 'Voštani potezi kao na dječjem crtežu';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Sastavljeno od ravno obojenih trokuta';
+
+  @override
+  String get styleClaymation => 'Plastelin';
+
+  @override
+  String get styleClaymationDesc => 'Oblikovano od mekog plastelina';
+
+  @override
+  String get styleStickerCollage => 'Kolaž od naljepnica';
+
+  @override
+  String get styleStickerCollageDesc => 'Izrezane naljepnice s bijelim rubom';
+
+  @override
+  String get stylePressedFlowers => 'Prešano cvijeće';
+
+  @override
+  String get stylePressedFlowersDesc => 'Izrađeno od sušenih latica i listova';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papirnati izrez';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Slojevi izrezanog papira s mekim sjenama';
+
+  @override
+  String get stylePolishPoster => 'Retro plakat';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Smjela plakatna grafika iz sredine 20. stoljeća';
+
+  @override
+  String get styleChalkboard => 'Školska ploča';
+
+  @override
+  String get styleChalkboardDesc => 'Crtež kredom na tamnoj ploči';
+
+  @override
+  String get styleBlueprint => 'Tehnički nacrt';
+
+  @override
+  String get styleBlueprintDesc => 'Bijele tehničke linije na plavoj podlozi';
+
+  @override
+  String get styleIllumination => 'Iluminirani rukopis';
+
+  @override
+  String get styleIlluminationDesc => 'Srednjovjekovna knjižna slika sa zlatom';
+
+  @override
+  String get styleRackham => 'Bajkoviti tuš';
+
+  @override
+  String get styleRackhamDesc =>
+      'Nježne linije tuša i prigušene lazure kao u starim knjigama bajki';
+
+  @override
+  String get styleMoebius => 'Strip crtež';
+
+  @override
+  String get styleMoebiusDesc => 'Čiste stripovske linije i jarke ravne boje';
+
+  @override
+  String get styleHiroshige => 'Drvorez';
+
+  @override
+  String get styleHiroshigeDesc => 'Japanski krajolik s mekim prijelazima boja';
+
+  @override
   String get langAr => 'Arapski';
 
   @override
@@ -430,4 +552,78 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get langZhCN => 'Kineski';
+
+  @override
+  String get allDecksTitle => 'Svi paketi';
+
+  @override
+  String get allDecksSubtitle => 'Svaki paket, i oni dodani kasnije';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Već imaš $count paketa, odbili smo ih',
+      few: 'Već imaš $count paketa, odbili smo ih',
+      one: 'Već imaš $count paket, odbili smo ga',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Kupnjom se otključavaju svi paketi, i oni dodani kasnije — svi jezici i svi stilovi. Ova kombinacija bit će dodana na tvoj početni zaslon.';
+
+  @override
+  String get langBg => 'Bugarski';
+
+  @override
+  String get langDa => 'Danski';
+
+  @override
+  String get langHr => 'Hrvatski';
+
+  @override
+  String get langIt => 'Talijanski';
+
+  @override
+  String get langNb => 'Norveški';
+
+  @override
+  String get langNl => 'Nizozemski';
+
+  @override
+  String get langPl => 'Poljski';
+
+  @override
+  String get langRo => 'Rumunjski';
+
+  @override
+  String get langSk => 'Slovački';
+
+  @override
+  String get langSl => 'Slovenski';
+
+  @override
+  String get langSr => 'Srpski';
+
+  @override
+  String get langSv => 'Švedski';
+
+  @override
+  String get langUk => 'Ukrajinski';
+
+  @override
+  String get settingsTitle => 'Postavke';
+
+  @override
+  String get statsToggle => 'Anonimna statistika korištenja';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Pomaže poboljšati aplikaciju. Bez računa, bez identifikatora, ništa što upisuješ. Isključivanjem se briše ono što još nije poslano.';
+
+  @override
+  String get rateApp => 'Ocijeni aplikaciju';
 }

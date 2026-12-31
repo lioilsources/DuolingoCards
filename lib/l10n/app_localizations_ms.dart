@@ -37,6 +37,9 @@ class AppLocalizationsMs extends AppLocalizations {
   String get badgePurchased => 'Dibeli';
 
   @override
+  String get badgeNew => 'Baharu';
+
+  @override
   String get badgePaidDeck => 'Dek berbayar';
 
   @override
@@ -374,6 +377,133 @@ class AppLocalizationsMs extends AppLocalizations {
   String get styleVanGoghDesc => 'Sapuan berpusar pasca-impresionis';
 
   @override
+  String get styleVectorFlat => 'Bentuk geometri';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Bentuk rata yang tajam dengan garis luar yang bersih';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc => 'Cat matte legap dalam warna yang berani';
+
+  @override
+  String get styleWatercolorWet => 'Cat air basah';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Warna yang meresap lembut pada kertas basah';
+
+  @override
+  String get styleWatercolorInkLine => 'Dakwat & cat air';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Garisan dakwat halus dengan sapuan warna yang ringan';
+
+  @override
+  String get styleEtching => 'Goresan etsa';
+
+  @override
+  String get styleEtchingDesc => 'Garisan ukiran halus, seperti cetakan lama';
+
+  @override
+  String get styleLinocut => 'Cetakan linoleum';
+
+  @override
+  String get styleLinocutDesc =>
+      'Bentuk ukiran tebal yang dicetak dalam beberapa warna';
+
+  @override
+  String get styleCrayon => 'Krayon';
+
+  @override
+  String get styleCrayonDesc =>
+      'Calitan krayon berlilin, seperti lukisan kanak-kanak';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Dibina daripada segi tiga berwarna rata';
+
+  @override
+  String get styleClaymation => 'Tanah liat';
+
+  @override
+  String get styleClaymationDesc => 'Dibentuk daripada plastisin yang lembut';
+
+  @override
+  String get styleStickerCollage => 'Kolaj pelekat';
+
+  @override
+  String get styleStickerCollageDesc =>
+      'Pelekat yang digunting dengan tepi putih';
+
+  @override
+  String get stylePressedFlowers => 'Bunga kering tekan';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Dibuat daripada kelopak dan daun kering';
+
+  @override
+  String get stylePaperSculptureLayered => 'Keratan kertas';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Lapisan kertas yang digunting dengan bayang lembut';
+
+  @override
+  String get stylePolishPoster => 'Poster retro';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Seni poster berani pertengahan abad ke-20';
+
+  @override
+  String get styleChalkboard => 'Papan hitam';
+
+  @override
+  String get styleChalkboardDesc => 'Lukisan kapur pada papan gelap';
+
+  @override
+  String get styleBlueprint => 'Pelan biru';
+
+  @override
+  String get styleBlueprintDesc => 'Garisan teknikal putih pada latar biru';
+
+  @override
+  String get styleIllumination => 'Manuskrip berhias';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Seni buku zaman pertengahan dengan emas kerepek';
+
+  @override
+  String get styleRackham => 'Dakwat cerita dongeng';
+
+  @override
+  String get styleRackhamDesc =>
+      'Garisan dakwat halus dan sapuan lembut seperti dalam buku dongeng lama';
+
+  @override
+  String get styleMoebius => 'Lukisan komik';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Garisan komik yang kemas dan warna rata yang terang';
+
+  @override
+  String get styleHiroshige => 'Cetakan blok kayu';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Cetakan pemandangan Jepun dengan kecerunan lembut';
+
+  @override
   String get langAr => 'Arab';
 
   @override
@@ -423,4 +553,76 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get langZhCN => 'Cina';
+
+  @override
+  String get allDecksTitle => 'Semua dek';
+
+  @override
+  String get allDecksSubtitle => 'Setiap dek, termasuk yang ditambah kemudian';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Anda sudah memiliki $count dek, kami telah menolaknya',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Pembelian membuka semua dek, termasuk yang ditambah kemudian — setiap bahasa dan setiap gaya. Gabungan ini akan ditambah ke skrin utama anda.';
+
+  @override
+  String get langBg => 'Bulgaria';
+
+  @override
+  String get langDa => 'Denmark';
+
+  @override
+  String get langHr => 'Croatia';
+
+  @override
+  String get langIt => 'Itali';
+
+  @override
+  String get langNb => 'Norway';
+
+  @override
+  String get langNl => 'Belanda';
+
+  @override
+  String get langPl => 'Poland';
+
+  @override
+  String get langRo => 'Romania';
+
+  @override
+  String get langSk => 'Slovakia';
+
+  @override
+  String get langSl => 'Slovenia';
+
+  @override
+  String get langSr => 'Serbia';
+
+  @override
+  String get langSv => 'Sweden';
+
+  @override
+  String get langUk => 'Ukraine';
+
+  @override
+  String get settingsTitle => 'Tetapan';
+
+  @override
+  String get statsToggle => 'Statistik penggunaan tanpa nama';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Membantu menambah baik apl. Tiada akaun, tiada pengecam, tiada apa-apa yang anda taip. Mematikannya memadam apa yang belum dihantar.';
+
+  @override
+  String get rateApp => 'Nilaikan apl';
 }

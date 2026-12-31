@@ -37,6 +37,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get badgePurchased => 'خریدا گیا';
 
   @override
+  String get badgeNew => 'نیا';
+
+  @override
   String get badgePaidDeck => 'ادائیگی والا ڈیک';
 
   @override
@@ -379,6 +382,127 @@ class AppLocalizationsUr extends AppLocalizations {
   String get styleVanGoghDesc => 'پوسٹ امپریشنسٹ گھومتے اسٹروک';
 
   @override
+  String get styleVectorFlat => 'جیومیٹرک شکلیں';
+
+  @override
+  String get styleVectorFlatDesc => 'صاف خاکوں کے ساتھ تیز اور سپاٹ شکلیں';
+
+  @override
+  String get styleGouache => 'گواش';
+
+  @override
+  String get styleGouacheDesc => 'گہرے رنگوں میں مبہم میٹ رنگ';
+
+  @override
+  String get styleWatercolorWet => 'گیلا آبی رنگ';
+
+  @override
+  String get styleWatercolorWetDesc => 'گیلے کاغذ پر نرمی سے پھیلتے رنگ';
+
+  @override
+  String get styleWatercolorInkLine => 'روشنائی اور آبی رنگ';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'ہلکے رنگوں کی تہوں کے ساتھ باریک روشنائی کی لکیریں';
+
+  @override
+  String get styleEtching => 'اینچنگ';
+
+  @override
+  String get styleEtchingDesc => 'پرانی چھپائی جیسی باریک کندہ لکیریں';
+
+  @override
+  String get styleLinocut => 'لینوکٹ';
+
+  @override
+  String get styleLinocutDesc =>
+      'چند رنگوں میں چھپی ہوئی نمایاں تراشی ہوئی شکلیں';
+
+  @override
+  String get styleCrayon => 'کریون';
+
+  @override
+  String get styleCrayonDesc => 'بچے کی ڈرائنگ جیسے موم کے کریون کے سٹروک';
+
+  @override
+  String get styleLowPoly => 'لو پولی';
+
+  @override
+  String get styleLowPolyDesc => 'سپاٹ رنگ کے مثلثوں سے بنا';
+
+  @override
+  String get styleClaymation => 'مٹی';
+
+  @override
+  String get styleClaymationDesc => 'نرم پلاسٹیسین سے بنایا ہوا';
+
+  @override
+  String get styleStickerCollage => 'سٹیکر کولاج';
+
+  @override
+  String get styleStickerCollageDesc => 'سفید کناروں والے کٹے ہوئے سٹیکر';
+
+  @override
+  String get stylePressedFlowers => 'دبائے ہوئے پھول';
+
+  @override
+  String get stylePressedFlowersDesc => 'خشک پنکھڑیوں اور پتوں سے بنا';
+
+  @override
+  String get stylePaperSculptureLayered => 'کاغذ کی کٹائی';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'نرم سایوں کے ساتھ کٹے ہوئے کاغذ کی تہیں';
+
+  @override
+  String get stylePolishPoster => 'ریٹرو پوسٹر';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'بیسویں صدی کے وسط کا جرأت مندانہ پوسٹر آرٹ';
+
+  @override
+  String get styleChalkboard => 'چاک بورڈ';
+
+  @override
+  String get styleChalkboardDesc => 'گہرے تختے پر چاک سے بنی تصویر';
+
+  @override
+  String get styleBlueprint => 'بلیو پرنٹ';
+
+  @override
+  String get styleBlueprintDesc => 'نیلے پر سفید تکنیکی لکیریں';
+
+  @override
+  String get styleIllumination => 'مزین مخطوطہ';
+
+  @override
+  String get styleIlluminationDesc =>
+      'سنہری ورق کے ساتھ قرونِ وسطیٰ کا کتابی فن';
+
+  @override
+  String get styleRackham => 'پریوں کی کہانی کی روشنائی';
+
+  @override
+  String get styleRackhamDesc =>
+      'پرانی کہانیوں کی کتابوں جیسی نازک روشنائی کی لکیریں اور ہلکے رنگ';
+
+  @override
+  String get styleMoebius => 'کامک لائن آرٹ';
+
+  @override
+  String get styleMoebiusDesc => 'صاف کامک لکیریں اور چمکدار سپاٹ رنگ';
+
+  @override
+  String get styleHiroshige => 'لکڑی کی چھاپ';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'نرم رنگوں کے اتار چڑھاؤ کے ساتھ جاپانی منظر کی چھاپ';
+
+  @override
   String get langAr => 'عربی';
 
   @override
@@ -428,4 +552,77 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get langZhCN => 'چینی';
+
+  @override
+  String get allDecksTitle => 'تمام ڈیک';
+
+  @override
+  String get allDecksSubtitle => 'بعد میں شامل ہونے والے ڈیک سمیت ہر ڈیک';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'آپ کے پاس پہلے ہی $count ڈیک ہیں، ہم نے انہیں منہا کر دیا ہے',
+      one: 'آپ کے پاس پہلے ہی 1 ڈیک ہے، ہم نے اسے منہا کر دیا ہے',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'خریداری سے بعد میں شامل ہونے والے ڈیک سمیت تمام ڈیک کھل جاتے ہیں — ہر زبان اور ہر انداز۔ یہ امتزاج آپ کی ہوم اسکرین میں شامل ہو جائے گا۔';
+
+  @override
+  String get langBg => 'بلغاری';
+
+  @override
+  String get langDa => 'ڈینش';
+
+  @override
+  String get langHr => 'کروشیائی';
+
+  @override
+  String get langIt => 'اطالوی';
+
+  @override
+  String get langNb => 'نارویجن';
+
+  @override
+  String get langNl => 'ڈچ';
+
+  @override
+  String get langPl => 'پولش';
+
+  @override
+  String get langRo => 'رومانوی';
+
+  @override
+  String get langSk => 'سلوواک';
+
+  @override
+  String get langSl => 'سلووینیائی';
+
+  @override
+  String get langSr => 'سربیائی';
+
+  @override
+  String get langSv => 'سویڈش';
+
+  @override
+  String get langUk => 'یوکرینی';
+
+  @override
+  String get settingsTitle => 'ترتیبات';
+
+  @override
+  String get statsToggle => 'گمنام استعمال کے اعداد و شمار';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ایپ کو بہتر بنانے میں مدد کرتے ہیں۔ کوئی اکاؤنٹ نہیں، کوئی شناخت کنندہ نہیں، آپ کا لکھا ہوا کچھ نہیں۔ بند کرنے سے وہ حذف ہو جاتا ہے جو ابھی بھیجا نہیں گیا۔';
+
+  @override
+  String get rateApp => 'ایپ کو ریٹ کریں';
 }

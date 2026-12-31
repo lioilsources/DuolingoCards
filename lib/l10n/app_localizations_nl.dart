@@ -37,6 +37,9 @@ class AppLocalizationsNl extends AppLocalizations {
   String get badgePurchased => 'Gekocht';
 
   @override
+  String get badgeNew => 'Nieuw';
+
+  @override
   String get badgePaidDeck => 'Betaalde set';
 
   @override
@@ -378,6 +381,131 @@ class AppLocalizationsNl extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpressionistische wervelende streken';
 
   @override
+  String get styleVectorFlat => 'Geometrische vormen';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Scherpe vlakke vormen met strakke contouren';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc => 'Dekkende matte verf in felle kleuren';
+
+  @override
+  String get styleWatercolorWet => 'Nat aquarel';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Kleuren die zacht uitvloeien op nat papier';
+
+  @override
+  String get styleWatercolorInkLine => 'Inkt en aquarel';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Fijne inktlijnen met lichte aquarelwassingen';
+
+  @override
+  String get styleEtching => 'Ets';
+
+  @override
+  String get styleEtchingDesc =>
+      'Fijne gegraveerde lijnen, als op een oude prent';
+
+  @override
+  String get styleLinocut => 'Linosnede';
+
+  @override
+  String get styleLinocutDesc =>
+      'Krachtige uitgesneden vormen gedrukt in weinig kleuren';
+
+  @override
+  String get styleCrayon => 'Waskrijt';
+
+  @override
+  String get styleCrayonDesc => 'Waskrijtstrepen, als in een kindertekening';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Opgebouwd uit egaal gekleurde driehoeken';
+
+  @override
+  String get styleClaymation => 'Klei';
+
+  @override
+  String get styleClaymationDesc => 'Gemodelleerd van zachte plasticine';
+
+  @override
+  String get styleStickerCollage => 'Stickercollage';
+
+  @override
+  String get styleStickerCollageDesc => 'Uitgeknipte stickers met witte rand';
+
+  @override
+  String get stylePressedFlowers => 'Gedroogde bloemen';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Gemaakt van gedroogde bloemblaadjes en bladeren';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papierknipsel';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Lagen geknipt papier met zachte schaduwen';
+
+  @override
+  String get stylePolishPoster => 'Retroposter';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Gedurfde posterkunst uit het midden van de 20e eeuw';
+
+  @override
+  String get styleChalkboard => 'Krijtbord';
+
+  @override
+  String get styleChalkboardDesc => 'Krijttekening op een donker bord';
+
+  @override
+  String get styleBlueprint => 'Blauwdruk';
+
+  @override
+  String get styleBlueprintDesc => 'Witte technische lijnen op blauw';
+
+  @override
+  String get styleIllumination => 'Verlucht manuscript';
+
+  @override
+  String get styleIlluminationDesc => 'Middeleeuwse boekkunst met bladgoud';
+
+  @override
+  String get styleRackham => 'Sprookjesinkt';
+
+  @override
+  String get styleRackhamDesc =>
+      'Fijne inktlijnen en gedempte lavering als in oude sprookjesboeken';
+
+  @override
+  String get styleMoebius => 'Stripteken';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Strakke striplijnen en heldere vlakke kleuren';
+
+  @override
+  String get styleHiroshige => 'Houtsnede';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Japanse landschapsprent met zachte kleurovergangen';
+
+  @override
   String get langAr => 'Arabisch';
 
   @override
@@ -427,4 +555,77 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get langZhCN => 'Chinees';
+
+  @override
+  String get allDecksTitle => 'Alle sets';
+
+  @override
+  String get allDecksSubtitle => 'Alle sets, ook de later toegevoegde';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Je hebt al $count sets, die hebben we in mindering gebracht',
+      one: 'Je hebt al 1 set, die hebben we in mindering gebracht',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Met de aankoop ontgrendel je alle sets, ook de later toegevoegde — alle talen en alle stijlen. Deze combinatie wordt aan je beginscherm toegevoegd.';
+
+  @override
+  String get langBg => 'Bulgaars';
+
+  @override
+  String get langDa => 'Deens';
+
+  @override
+  String get langHr => 'Kroatisch';
+
+  @override
+  String get langIt => 'Italiaans';
+
+  @override
+  String get langNb => 'Noors';
+
+  @override
+  String get langNl => 'Nederlands';
+
+  @override
+  String get langPl => 'Pools';
+
+  @override
+  String get langRo => 'Roemeens';
+
+  @override
+  String get langSk => 'Slowaaks';
+
+  @override
+  String get langSl => 'Sloveens';
+
+  @override
+  String get langSr => 'Servisch';
+
+  @override
+  String get langSv => 'Zweeds';
+
+  @override
+  String get langUk => 'Oekraïens';
+
+  @override
+  String get settingsTitle => 'Instellingen';
+
+  @override
+  String get statsToggle => 'Anonieme gebruiksstatistieken';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Helpen de app te verbeteren. Geen account, geen identificatie, niets wat je typt. Uitschakelen verwijdert wat nog niet is verzonden.';
+
+  @override
+  String get rateApp => 'Beoordeel de app';
 }

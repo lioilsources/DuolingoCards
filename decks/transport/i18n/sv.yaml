@@ -1,0 +1,214 @@
+lang: sv
+pivot: false
+title: Transportmedel
+cards:
+  transport.bicycle:
+    label: cykel
+    summary: Väg · trampkraft
+    info: |
+      Den första cykeln, som byggdes i Tyskland 1817, hade inga pedaler: man sparkade sig fram med fötterna mot marken.
+      När du trampar överför en kedja rörelsen till bakhjulet.
+      En cykel behöver inget bränsle alls, bara dina ben.
+  transport.kick_scooter:
+    label: sparkcykel
+    summary: Väg · fotkraft
+    info: |
+      På en sparkcykel står man upp och skjuter den framåt med ena foten.
+      För att stanna trycker man ner foten på bromsen över bakhjulet.
+      Barn har åkt på hemgjorda sparkcyklar av trä i mer än 100 år.
+  transport.motorbike:
+    label: motorcykel
+    summary: Väg · motor
+    info: |
+      Den första motorcykeln byggdes i Tyskland 1885, och den var mest gjord av trä.
+      För att svänga lutar föraren hela motorcykeln åt sidan.
+      Motorcyklister har alltid hjälm för att skydda huvudet.
+  transport.bus:
+    label: buss
+    summary: Väg · kollektivtrafik
+    info: |
+      Ordet ”buss” kommer från det latinska ordet ”omnibus”, som betyder ”för alla”.
+      En enda buss kan ta lika många människor som dussintals bilar, så det blir mindre trängsel på gatorna.
+      Vissa långa bussar kan vika sig på mitten, så att de kommer runt snäva hörn.
+  transport.double_decker_bus:
+    label: dubbeldäckare
+    summary: Väg · två våningar
+    info: |
+      En dubbeldäckare har två våningar med säten, den ena ovanpå den andra.
+      I London måste nya dubbeldäckare kunna luta sig långt åt sidan utan att välta.
+      Bästa utsikten har man från främsta sätet på övervåningen.
+  transport.fire_engine:
+    label: brandbil
+    summary: Väg · utryckning
+    info: |
+      En brandbil har med sig en egen vattentank och en pump som sprutar ut vattnet genom långa slangar.
+      När tanken är tom kan den pumpa upp vatten från en brandpost eller till och med från en damm.
+      Med den långa stegen kan brandmännen nå höga fönster.
+  transport.ambulance:
+    label: ambulans
+    summary: Väg · utryckning
+    info: |
+      En ambulans kör sjuka och skadade människor snabbt till sjukhuset.
+      Inuti är den som ett pyttelitet sjukhus, med en bår, syrgas och mediciner.
+      På många ambulanser står ordet spegelvänt på motorhuven, så att bilförarna kan läsa det i sina backspeglar.
+  transport.police_car:
+    label: polisbil
+    summary: Väg · utryckning
+    info: |
+      En polisbil har blinkande ljus och en hög siren, så att andra förare vet att de ska flytta sig.
+      Poliser patrullerar också på motorcyklar, cyklar, hästar och båtar.
+      Om det är nödläge ringer man polisen och ber om hjälp.
+  transport.tractor:
+    label: traktor
+    summary: Bondgård · dragkraft
+    info: |
+      En traktor har jättestora bakhjul med djupa mönster, så att den får grepp på mjuka, leriga åkrar.
+      Den drar plogar, vagnar och många andra jordbruksmaskiner.
+      Tjeckiska Zetortraktorer har tillverkats i Brno sedan 1946.
+  transport.lorry:
+    label: lastbil
+    summary: Väg · varor
+    info: |
+      En stor lastbil har två delar: dragbilen med motorn längst fram och en lång släpvagn bakom.
+      I Europa får en sådan lastbil vara upp till 16,5 meter lång, längre än en stadsbuss.
+      Lastbilar kör ut mat och varor till nästan varenda affär.
+  transport.auto_rickshaw:
+    label: tuktuk
+    summary: Väg · tre hjul
+    info: |
+      En tuktuk är en liten taxi med tre hjul som är väldigt vanlig i Indien och Thailand.
+      Den har fått sitt namn efter motorns ”tuk-tuk-tuk”-ljud.
+      Ordet ”riksha” kommer från japanskan och betyder ”en vagn som dras av en människa”.
+  transport.horse_carriage:
+    label: hästvagn
+    summary: Väg · hästkraft
+    info: |
+      Innan det fanns bilar reste folk i vagnar som drogs av hästar.
+      De första bilarna kallades till och med ”hästlösa vagnar”.
+      Motorer mäts fortfarande i ”hästkrafter”, ett ord som hittades på för att jämföra ångmaskiner med hästar.
+  transport.snowmobile:
+    label: snöskoter
+    summary: Snö · band och skidor
+    info: |
+      En snöskoter styrs med två skidor fram och drivs framåt av ett gummiband bak.
+      Det breda bandet fördelar vikten, så att den inte sjunker ner i djup snö.
+      Fjällräddare använder snöskotrar för att snabbt nå fram till människor på vintern.
+  transport.tram:
+    label: spårvagn
+    summary: Räls · stad
+    info: |
+      En spårvagn går på räls som ligger i gatan och får sin ström från en ledning ovanför.
+      Den första elektriska spårvagnslinjen öppnade i Berlin 1881.
+      Innan dess drogs spårvagnar av hästar.
+  transport.steam_locomotive:
+    label: ånglok
+    summary: Räls · ångkraft
+    info: |
+      Ett ånglok eldar med kol för att koka vatten, och ångan trycker på kolvarna som får hjulen att snurra.
+      Det snabbaste ångloket någonsin, Mallard, kom upp i 203 kilometer i timmen år 1938.
+      De vita molnen det puffar ut är ånga, inte rök.
+  transport.high_speed_train:
+    label: snabbtåg
+    summary: Räls · väldigt snabbt
+    info: |
+      Snabbtåg kör passagerare i ungefär 300 kilometer i timmen.
+      Den första höghastighetsbanan öppnade i Japan 1964.
+      Den långa nosen på ett japanskt tåg formades som en kungsfiskares näbb, så att tåget skulle låta mindre när det körde in i tunnlar.
+  transport.metro_train:
+    label: tunnelbana
+    summary: Räls · under jorden
+    info: |
+      Ett tunnelbanetåg går i tunnlar under staden, så det fastnar aldrig i trafiken.
+      Världens första underjordiska järnväg öppnade i London 1863.
+      Tunnelbanan i Prag har gått sedan 1974.
+  transport.cable_car:
+    label: linbana
+    summary: Luft · vajer
+    info: |
+      En linbanekabin hänger i en tjock stålvajer högt ovanför marken.
+      Kabinen har ingen motor: en stor motor i stationen drar vajern.
+      Linbanor tar sig uppför berg som är alldeles för branta för en väg.
+  transport.aeroplane:
+    label: flygplan
+    summary: Luft · vingar och jetmotorer
+    info: |
+      Ett stort passagerarflygplan flyger ungefär 10 kilometer upp, högre än toppen av Mount Everest.
+      Bröderna Wright gjorde den första motorflygningen 1903, och den varade bara i 12 sekunder.
+      Vingarna är välvda så att luften som strömmar förbi lyfter planet uppåt.
+  transport.helicopter:
+    label: helikopter
+    summary: Luft · rotor
+    info: |
+      En helikopter kan lyfta rakt upp, stå still i luften och till och med flyga baklänges.
+      Den lilla rotorn på stjärten hindrar kroppen från att snurra runt.
+      Leonardo da Vinci ritade en flygande skruvmaskin för mer än 500 år sedan.
+  transport.hot_air_balloon:
+    label: varmluftsballong
+    summary: Luft · varm luft
+    info: |
+      Varm luft är lättare än sval luft, så en ballong full av varm luft stiger uppåt.
+      De första passagerarna år 1783 var ett får, en anka och en tupp.
+      En ballong går inte att styra, den åker dit vinden blåser den.
+  transport.airship:
+    label: luftskepp
+    summary: Luft · lättare än luft
+    info: |
+      Ett luftskepp svävar eftersom det är fyllt med en gas som är lättare än luft.
+      Det berömda luftskeppet Hindenburg var 245 meter långt, mer än dubbelt så långt som en fotbollsplan.
+      Dagens luftskepp använder helium, en gas som inte kan brinna.
+  transport.glider:
+    label: segelflygplan
+    summary: Luft · ingen motor
+    info: |
+      Ett segelflygplan har ingen motor alls.
+      Det dras upp i luften av ett flygplan eller en vinsch och glider sedan på uppåtstigande varm luft, som en fågel som seglar.
+      De väldigt långa, smala vingarna hjälper det att glida långt utan att tappa mycket höjd.
+  transport.dog_sled:
+    label: hundsläde
+    summary: Snö · hundkraft
+    info: |
+      En hundsläde glider över snön på två smala medar och dras av ett spann hundar, till exempel huskyer.
+      Ledarhundarna längst fram lyssnar på förarens rop och väljer vägen.
+      År 1925 bar hundspann medicin tvärs över det frusna Alaska för att rädda de sjuka barnen i staden Nome.
+  transport.ferry:
+    label: färja
+    summary: Vatten · bilar och människor
+    info: |
+      En färja tar människor, och ofta också bilar och lastbilar, över en flod, en sjö eller havet.
+      Bilarna kör rakt in på ett stort däck inne i fartyget.
+      I Prag är små färjor en del av kollektivtrafiken och korsar floden Moldau.
+  transport.sailing_boat:
+    label: segelbåt
+    summary: Vatten · vindkraft
+    info: |
+      En segelbåt drivs framåt av vinden i seglet.
+      Den kan inte segla rakt mot vinden, så den kryssar i sicksack för att komma ditåt.
+      Ett segel fungerar lite som en flygplansvinge som står på högkant.
+  transport.canoe:
+    label: kanot
+    summary: Vatten · paddel
+    info: |
+      En kanot är en öppen båt som man paddlar med en paddel som har ett blad.
+      Den äldsta båt som någonsin har hittats är en kanot som urholkades ur en trädstam för ungefär 10 000 år sedan.
+      En kajak ser likadan ut, men den är täckt upptill och dess paddel har två blad.
+  transport.monorail:
+    label: monorail
+    summary: Räls · en enda balk
+    info: |
+      En monorail går längs en enda balk i stället för två räler, oftast högt ovanför gatan.
+      Monorailen i Wuppertal i Tyskland hänger under sin balk och har gått sedan 1901.
+      Många monorailer rullar på gummidäck, så de låter mindre än vanliga tåg.
+  transport.seaplane:
+    label: sjöflygplan
+    summary: Luft och vatten · flottörer
+    info: |
+      Ett sjöflygplan har flottörer i stället för hjul, så det lyfter från och landar på vatten.
+      Det första sjöflygplanet flög i Frankrike 1910.
+      På platser med många sjöar eller öar fungerar sjöflygplan som flygande taxibilar.
+  transport.cargo_ship:
+    label: containerfartyg
+    summary: Vatten · varor
+    info: |
+      De största containerfartygen är ungefär 400 meter långa, längre än Eiffeltornet är högt.
+      Metallcontainrarna är alla lika stora, så de passar också på lastbilar och tåg.
+      Många saker i våra affärer har åkt fartyg en del av vägen.

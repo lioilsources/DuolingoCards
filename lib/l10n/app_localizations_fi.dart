@@ -37,6 +37,9 @@ class AppLocalizationsFi extends AppLocalizations {
   String get badgePurchased => 'Ostettu';
 
   @override
+  String get badgeNew => 'Uusi';
+
+  @override
   String get badgePaidDeck => 'Maksullinen pakka';
 
   @override
@@ -379,6 +382,133 @@ class AppLocalizationsFi extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpressionistiset pyörteiset vedot';
 
   @override
+  String get styleVectorFlat => 'Geometriset muodot';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Teräviä tasaisia muotoja selkeillä ääriviivoilla';
+
+  @override
+  String get styleGouache => 'Guassi';
+
+  @override
+  String get styleGouacheDesc => 'Peittävää mattaväriä voimakkain sävyin';
+
+  @override
+  String get styleWatercolorWet => 'Märkä akvarelli';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Värit leviävät pehmeästi kosteaan paperiin';
+
+  @override
+  String get styleWatercolorInkLine => 'Muste ja akvarelli';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Hienoja mustelinjoja ja kevyitä vesivärilaveerauksia';
+
+  @override
+  String get styleEtching => 'Syövytys';
+
+  @override
+  String get styleEtchingDesc =>
+      'Hienoja kaiverrettuja viivoja kuin vanhassa vedoksessa';
+
+  @override
+  String get styleLinocut => 'Linoleikkaus';
+
+  @override
+  String get styleLinocutDesc =>
+      'Rohkeita leikattuja muotoja painettuna harvoilla väreillä';
+
+  @override
+  String get styleCrayon => 'Vahaliitu';
+
+  @override
+  String get styleCrayonDesc => 'Vahaliidun vetoja kuin lapsen piirroksessa';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc =>
+      'Rakennettu tasaisesti sävytetyistä kolmioista';
+
+  @override
+  String get styleClaymation => 'Muovailuvaha';
+
+  @override
+  String get styleClaymationDesc => 'Muotoiltu pehmeästä muovailuvahasta';
+
+  @override
+  String get styleStickerCollage => 'Tarrakollaasi';
+
+  @override
+  String get styleStickerCollageDesc => 'Irtileikatut tarrat valkoisin reunoin';
+
+  @override
+  String get stylePressedFlowers => 'Puristetut kukat';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Tehty kuivatuista terälehdistä ja lehdistä';
+
+  @override
+  String get stylePaperSculptureLayered => 'Paperileike';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Kerroksia leikattua paperia pehmeine varjoineen';
+
+  @override
+  String get stylePolishPoster => 'Retrojuliste';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Voimakasta julistetaidetta 1900-luvun puolivälistä';
+
+  @override
+  String get styleChalkboard => 'Liitutaulu';
+
+  @override
+  String get styleChalkboardDesc =>
+      'Liituvalla piirretty kuva tummalle taululle';
+
+  @override
+  String get styleBlueprint => 'Sinikopio';
+
+  @override
+  String get styleBlueprintDesc =>
+      'Valkoisia teknisiä viivoja sinisellä pohjalla';
+
+  @override
+  String get styleIllumination => 'Valaistu käsikirjoitus';
+
+  @override
+  String get styleIlluminationDesc => 'Keskiaikaista kirjataidetta kultalehdin';
+
+  @override
+  String get styleRackham => 'Satukirjan piirros';
+
+  @override
+  String get styleRackhamDesc =>
+      'Hienovaraisia mustelinjoja ja vaimeita lavueerauksia vanhojen satukirjojen tapaan';
+
+  @override
+  String get styleMoebius => 'Sarjakuvaviiva';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Selkeitä sarjakuvaviivoja ja kirkkaita tasaisia värejä';
+
+  @override
+  String get styleHiroshige => 'Puupiirros';
+
+  @override
+  String get styleHiroshigeDesc => 'Japanilainen maisemavedos pehmein sävyin';
+
+  @override
   String get langAr => 'Arabia';
 
   @override
@@ -428,4 +558,77 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get langZhCN => 'Kiina';
+
+  @override
+  String get allDecksTitle => 'Kaikki pakat';
+
+  @override
+  String get allDecksSubtitle => 'Kaikki pakat, myös myöhemmin lisättävät';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Sinulla on jo $count pakkaa, olemme vähentäneet ne hinnasta',
+      one: 'Sinulla on jo 1 pakka, olemme vähentäneet sen hinnasta',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Ostos avaa kaikki pakat, myös myöhemmin lisättävät — kaikki kielet ja kaikki tyylit. Tämä yhdistelmä lisätään aloitusnäyttöösi.';
+
+  @override
+  String get langBg => 'Bulgaria';
+
+  @override
+  String get langDa => 'Tanska';
+
+  @override
+  String get langHr => 'Kroatia';
+
+  @override
+  String get langIt => 'Italia';
+
+  @override
+  String get langNb => 'Norja';
+
+  @override
+  String get langNl => 'Hollanti';
+
+  @override
+  String get langPl => 'Puola';
+
+  @override
+  String get langRo => 'Romania';
+
+  @override
+  String get langSk => 'Slovakia';
+
+  @override
+  String get langSl => 'Slovenia';
+
+  @override
+  String get langSr => 'Serbia';
+
+  @override
+  String get langSv => 'Ruotsi';
+
+  @override
+  String get langUk => 'Ukraina';
+
+  @override
+  String get settingsTitle => 'Asetukset';
+
+  @override
+  String get statsToggle => 'Anonyymit käyttötilastot';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Auttavat parantamaan sovellusta. Ei tiliä, ei tunnistetta, ei mitään kirjoittamaasi. Kun kytket pois, vielä lähettämättömät tiedot poistetaan.';
+
+  @override
+  String get rateApp => 'Arvioi sovellus';
 }

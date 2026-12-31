@@ -1,0 +1,289 @@
+# musical-instruments - 30 musical instruments for kids 4-10.
+# Every card shows one instrument alone, with no player: no hands, no people,
+# so the picture is the instrument's shape and nothing else. Generic types, no
+# brands. The brass and the bowed strings are the hard case, because FLUX draws
+# every horn and every fiddle alike: each brief spells out the silhouette
+# (trombone slide, coiled French horn, upright tuba, three trumpet valves) and
+# the cello and double bass stand next to a wooden chair so their size reads.
+# Dropped as look-alikes: ukulele (a small guitar), recorder (a plain clarinet),
+# snare drum (part of the drum kit), castanets and harmonica (too small to read
+# without a player), didgeridoo (a plain tube at thumbnail size). No viola.
+slug: musical-instruments
+version: 1
+tier: 1
+brief_attrs: ["(professional product photography:1.3)", "(entire instrument in frame:1.2)", "(accurate proportions:1.2)", "(highly detailed:1.1)"]
+styles:
+  - photo
+  - linocut
+default_style: photo
+
+cards:
+  - key: instrument.piano
+    hint: grand piano, the large concert piano with a lid that opens like a wing
+    image: instrument.piano.png
+    brief:
+      subject: black grand piano with its lid propped open
+      attrs: [long curved wing-shaped body, lid raised on a prop stick, black and white keyboard at the front, three legs, three-quarter view, whole piano in frame]
+      setting: [empty concert stage, wooden floor, warm spotlight]
+      avoid: [text, logos, brand names, people, hands, piano stool]
+
+  - key: instrument.violin
+    hint: violin, the small four-string instrument held under the chin and played with a bow
+    image: instrument.violin.png
+    brief:
+      subject: wooden violin lying next to its bow
+      attrs: [small glossy orange-brown body with a narrow waist, two f-shaped sound holes, four strings, black fingerboard, curled scroll at the top, thin bow with pale horsehair beside it, top view]
+      setting: [dark red velvet cloth on a wooden table, soft daylight]
+      avoid: [text, logos, people, hands, case]
+
+  - key: instrument.cello
+    hint: cello, the large bowed string instrument played sitting down, held between the knees
+    image: instrument.cello.png
+    brief:
+      subject: wooden cello standing upright on its metal endpin beside a wooden chair
+      attrs: [large glossy brown body with a narrow waist, two f-shaped sound holes, four strings, curled scroll rising a little above the top of the chair back, thin metal spike under the body touching the floor, front view, whole cello and chair in frame]
+      setting: [empty rehearsal room, wooden floor, soft window light]
+      avoid: [text, logos, people, hands, bow]
+
+  - key: instrument.double_bass
+    hint: double bass, the biggest bowed string instrument, taller than a grown-up
+    image: instrument.double_bass.png
+    brief:
+      subject: very large wooden double bass standing upright on the floor beside a wooden chair
+      attrs: [huge brown body with sloping shoulders, two f-shaped sound holes, four thick strings, very long neck, curled scroll far above the top of the chair back, bass about twice as tall as the chair, front view, whole bass and chair in frame]
+      setting: [empty jazz club stage, wooden floor, warm light]
+      avoid: [text, logos, people, hands, bow]
+
+  - key: instrument.acoustic_guitar
+    hint: acoustic guitar, the wooden six-string guitar with a round sound hole
+    image: instrument.acoustic_guitar.png
+    brief:
+      subject: wooden acoustic guitar
+      attrs: [pale spruce top, figure-eight body, round sound hole in the middle, six strings, long neck with metal frets, tuning pegs on the head, front view, whole guitar in frame]
+      setting: [leaning against a plain white wall, wooden floor, soft daylight]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: instrument.electric_guitar
+    hint: electric guitar, the solid-body guitar that plugs into an amplifier (generic, no brand)
+    image: instrument.electric_guitar.png
+    brief:
+      subject: bright red solid-body electric guitar on a stand
+      attrs: [thin solid body with two pointed horns, no sound hole, metal pickups under the strings, volume knobs, white pickguard, six strings, coiled black cable plugged in, front view, whole guitar in frame]
+      setting: [dark music stage, small amplifier in the background, coloured stage lights]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: instrument.harp
+    hint: concert harp, the tall triangular frame with many strings, plucked with the fingers
+    image: instrument.harp.png
+    brief:
+      subject: tall golden concert harp
+      attrs: [tall triangular frame, curved neck at the top, carved column on one side, many long vertical strings, a few red strings among them, pedals at the base, side view, whole harp in frame]
+      setting: [empty concert hall stage, dark background, warm spotlight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.flute
+    hint: flute, the silver side-blown flute of the orchestra (not a recorder)
+    image: instrument.flute.png
+    brief:
+      subject: silver concert flute lying horizontally
+      attrs: [long thin shiny silver tube, small mouth hole near one end, rows of round silver keys along the tube, no bell, side view, whole flute in frame]
+      setting: [dark blue velvet cloth, soft studio light]
+      avoid: [text, logos, people, hands, case]
+
+  - key: instrument.clarinet
+    hint: clarinet, the black woodwind with a single reed and a flared bell
+    image: instrument.clarinet.png
+    brief:
+      subject: black wooden clarinet standing upright on its bell
+      attrs: [straight black tube, silver keys and rings, mouthpiece with a reed at the top, small flared bell at the bottom, front view, whole clarinet in frame]
+      setting: [plain light grey studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.saxophone
+    hint: saxophone, the curved golden woodwind shaped like a letter J
+    image: instrument.saxophone.png
+    brief:
+      subject: shiny golden alto saxophone on a stand
+      attrs: [J-shaped curved brass body, upturned bell at the bottom, many round keys with pearl buttons, bent neck with a black mouthpiece, side view, whole saxophone in frame]
+      setting: [dark jazz club, warm spotlight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.trumpet
+    hint: trumpet, the small brass instrument with three valves, highest of the brass
+    image: instrument.trumpet.png
+    brief:
+      subject: shiny brass trumpet lying on its side
+      attrs: [small compact body, three upright piston valves with round finger buttons in a row, tubing folded once into a long flat oval loop, small mouthpiece at one end, medium flared bell pointing forward, side view, whole trumpet in frame]
+      setting: [plain warm white studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.trombone
+    hint: trombone, the brass instrument with a long sliding tube instead of valves
+    image: instrument.trombone.png
+    brief:
+      subject: brass trombone lying horizontally
+      attrs: [long straight U-shaped slide extended forward, two long parallel straight tubes, no valves, large bell pointing forward above the slide, mouthpiece at the back, very long narrow shape, side view, whole trombone in frame]
+      setting: [plain light studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.french_horn
+    hint: French horn, the round coiled brass instrument with a wide bell
+    image: instrument.french_horn.png
+    brief:
+      subject: brass French horn
+      attrs: [round body of thin tubing coiled into a circle, three rotary valves with curved levers in the middle of the coil, very wide flared bell sweeping out to one side, small mouthpiece, front view, whole horn in frame]
+      setting: [plain dark green studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.tuba
+    hint: tuba, the biggest and lowest brass instrument, held upright with the bell pointing up
+    image: instrument.tuba.png
+    brief:
+      subject: huge brass tuba standing upright on the floor
+      attrs: [very large tall body of thick wide tubing, enormous bell pointing straight up at the top, large valves on the side, big oval loops of tubing, about as tall as the back of the wooden chair beside it, front view, whole tuba in frame]
+      setting: [empty rehearsal room, wooden chair, wooden floor, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.drum_kit
+    hint: drum kit, the set of drums and cymbals played by one drummer
+    image: instrument.drum_kit.png
+    brief:
+      subject: drum kit set up on a stage
+      attrs: [large bass drum on its side in front with a foot pedal, snare drum, tom drums on top, shiny brass cymbals on tall stands, hi-hat cymbals, empty drum stool, three-quarter view, whole kit in frame]
+      setting: [dark music stage, coloured stage lights]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: instrument.timpani
+    hint: timpani, the big copper kettle drums of the orchestra
+    image: instrument.timpani.png
+    brief:
+      subject: large copper timpani kettle drum
+      attrs: [big round polished copper bowl, white drumhead stretched over the top, metal tuning screws around the rim, pedal at the base, three short legs, pair of soft felt mallets resting on top, three-quarter view, whole drum in frame]
+      setting: [empty orchestra stage, wooden floor, warm light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.xylophone
+    hint: xylophone, the row of wooden bars struck with mallets
+    image: instrument.xylophone.png
+    brief:
+      subject: wooden concert xylophone on a frame
+      attrs: [rows of polished wooden bars from long to short, metal resonator tubes hanging under the bars, wooden frame on wheels, two mallets with round heads lying on the bars, three-quarter view, whole xylophone in frame]
+      setting: [bright music classroom, plain wall, soft daylight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.triangle
+    hint: triangle, the steel bar bent into a triangle and struck with a metal beater
+    image: instrument.triangle.png
+    brief:
+      subject: shiny steel triangle hanging from a string
+      attrs: [thin round steel bar bent into a triangle, one corner left open, hanging from a short loop of string, thin metal beater beside it, front view, whole triangle in frame]
+      setting: [plain dark blue studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.tambourine
+    hint: tambourine, the hand drum with metal jingles around its rim
+    image: instrument.tambourine.png
+    brief:
+      subject: wooden tambourine lying flat
+      attrs: [round wooden frame, white skin stretched over one side, pairs of small shiny metal jingle discs set in slots around the rim, three-quarter view, whole tambourine in frame]
+      setting: [plain warm yellow studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.maracas
+    hint: maracas, the pair of rattles filled with seeds or beads, shaken in the hands
+    image: instrument.maracas.png
+    brief:
+      subject: pair of brightly painted maracas
+      attrs: [two round egg-shaped rattle heads on short wooden handles, colourful painted stripes and dots, lying crossed, top view]
+      setting: [plain sandy-coloured studio background, soft warm light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.accordion
+    hint: accordion, the squeezebox with bellows, a keyboard on one side and buttons on the other
+    image: instrument.accordion.png
+    brief:
+      subject: red piano accordion with its bellows half open
+      attrs: [folded pleated bellows in the middle, piano keyboard on the right side, many small round buttons on the left side, shiny red and chrome body, leather straps, front view, whole accordion in frame]
+      setting: [plain wooden table, soft daylight]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: instrument.bagpipes
+    hint: bagpipes, the instrument with an air bag and drone pipes, played in Scotland and many other countries
+    image: instrument.bagpipes.png
+    brief:
+      subject: Scottish bagpipes lying on a wooden bench
+      attrs: [soft tartan-covered air bag, long blowpipe, chanter pipe with finger holes hanging down, black wooden drone pipes with ivory-coloured rings and tassels, three-quarter view, whole bagpipes in frame]
+      setting: [green Scottish hillside, overcast daylight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.banjo
+    hint: banjo, the string instrument with a round drum-like body
+    image: instrument.banjo.png
+    brief:
+      subject: banjo
+      attrs: [round body like a drum with a pale white skin head, shiny metal rim with many brackets, long thin wooden neck, five strings, one short string with a peg halfway up the neck, front view, whole banjo in frame]
+      setting: [leaning against a wooden porch wall, warm afternoon light]
+      avoid: [text, logos, brand names, people, hands]
+
+  - key: instrument.sitar
+    hint: sitar, the long-necked Indian string instrument with a round gourd body
+    image: instrument.sitar.png
+    brief:
+      subject: Indian sitar lying on a rug
+      attrs: [large round pumpkin-shaped gourd body, very long wide hollow wooden neck, curved metal frets, many strings and tuning pegs along the neck, second small round gourd at the top, ornate carved inlay, side view, whole sitar in frame]
+      setting: [colourful patterned Indian rug, warm light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.djembe
+    hint: djembe, the goblet-shaped West African hand drum
+    image: instrument.djembe.png
+    brief:
+      subject: carved wooden djembe drum
+      attrs: [goblet shape with a wide round top and a narrow waist, carved dark wood, goatskin head stretched over the top, woven rope tuning laced down the sides, front view, whole drum in frame]
+      setting: [sandy ground in a West African village, warm golden light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.koto
+    hint: koto, the long Japanese zither with thirteen strings and movable bridges, lying on the floor
+    image: instrument.koto.png
+    brief:
+      subject: Japanese koto lying flat on a tatami floor
+      attrs: [very long gently arched wooden body, many parallel strings running the full length, row of small white bridges shaped like upside-down Y standing under the strings in a diagonal line, three-quarter view, whole koto in frame]
+      setting: [traditional Japanese room, tatami mats, paper sliding doors, soft daylight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.balalaika
+    hint: balalaika, the Russian string instrument with a triangular body and three strings
+    image: instrument.balalaika.png
+    brief:
+      subject: Russian balalaika
+      attrs: [flat triangular wooden body, small round sound hole, three strings, long thin neck, painted folk flowers on the body, front view, whole balalaika in frame]
+      setting: [leaning against a log cabin wall, soft daylight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.pan_flute
+    hint: pan flute, the row of pipes of different lengths tied together, blown across the top
+    image: instrument.pan_flute.png
+    brief:
+      subject: bamboo pan flute standing upright, its pipes vertical like small organ pipes
+      attrs: [row of bamboo pipes from long to short tied side by side, open tops in a straight line, bottom edge sloping like a staircase, woven cord binding, front view, whole pan flute in frame]
+      setting: [plain warm beige studio background, soft light]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.gong
+    hint: gong, the large hanging metal disc struck with a soft mallet
+    image: instrument.gong.png
+    brief:
+      subject: large bronze gong hanging in a wooden frame
+      attrs: [big round flat bronze disc with a raised boss in the centre, hammered surface, hanging by cords from a carved dark wooden frame, padded mallet leaning on the frame, front view, whole gong and frame in frame]
+      setting: [quiet temple courtyard, soft daylight]
+      avoid: [text, logos, people, hands]
+
+  - key: instrument.pipe_organ
+    hint: pipe organ, the huge church organ with rows of tall metal pipes
+    image: instrument.pipe_organ.png
+    brief:
+      subject: large church pipe organ
+      attrs: [tall wall of shiny silver metal pipes arranged from tall to short, carved wooden case, wooden console below with several keyboards stacked in steps, rows of round stop knobs, wooden pedalboard at the floor, front view, whole organ in frame]
+      setting: [inside a stone church, tall arched windows, soft daylight]
+      avoid: [text, logos, people, hands]

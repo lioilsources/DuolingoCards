@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
+import 'package:ol1n_liveops/ol1n_liveops.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../config/support_config.dart';
@@ -131,6 +133,15 @@ class _FeedbackFormState extends State<_FeedbackForm> {
 
     if (!mounted) return;
     setState(() => _sending = false);
+
+    // Only the issue type and the channel; the comment and the card never
+    // reach the statistics.
+    Telemetry.track('card_report', {
+      'issue': _issueType.name,
+      'via': launched ? 'mail' : 'clipboard',
+    });
+    // Something was wrong with a card: no review prompt for a while.
+    Ol1nLiveOps.review.negativeSignal('card_report');
 
     if (launched) {
       Navigator.of(context).pop();

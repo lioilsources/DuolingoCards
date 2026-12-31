@@ -1,204 +1,354 @@
 lang: sk
 pivot: false
-title: ""
+title: Počasie
 cards:
-  weather.aurora:
-    label: ""
-    summary: ""
-    info: ""
-  weather.avalanche:
-    label: ""
-    summary: ""
-    info: ""
-  weather.blizzard:
-    label: ""
-    summary: ""
-    info: ""
-  weather.breezy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.clear:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cold:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dew:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drizzle:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drought:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dust_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.flood:
-    label: ""
-    summary: ""
-    info: ""
-  weather.foggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.freezing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frost_flowers:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frosty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.gloomy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hailing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.haze:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_shimmer:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heatwave:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hot:
-    label: ""
-    summary: ""
-    info: ""
-  weather.humid:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hurricane:
-    label: ""
-    summary: ""
-    info: ""
-  weather.ice_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.icy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.misty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.monsoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.muggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.overcast:
-    label: ""
-    summary: ""
-    info: ""
-  weather.partly_cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainbow:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sandstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.shower:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sleet:
-    label: ""
-    summary: ""
-    info: ""
-  weather.slush:
-    label: ""
-    summary: ""
-    info: ""
-  weather.snowy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.stormy:
-    label: ""
-    summary: ""
-    info: ""
   weather.sunny:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunrise:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunset:
-    label: ""
-    summary: ""
-    info: ""
-  weather.thunderstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.tornado:
-    label: ""
-    summary: ""
-    info: ""
-  weather.typhoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.waterspout:
-    label: ""
-    summary: ""
-    info: ""
-  weather.whiteout:
-    label: ""
-    summary: ""
-    info: ""
+    label: slnečno
+    summary: Jasné slnko a modrá obloha
+    info: |
+      Za slnečného dňa svieti slnko a oblakov je málo alebo nie sú vôbec.
+      Opaľovací krém a čiapka chránia pokožku pred spálením.
+      Nikdy sa nepozeraj priamo do slnka, lebo si môžeš poškodiť oči.
+  weather.rainy:
+    label: daždivo
+    summary: Kvapky vody padajúce z oblakov
+    info: |
+      Dážď padá, keď sa drobné kvapôčky v oblaku spoja a sú priťažké na to, aby sa vznášali.
+      Rastliny a zvieratá potrebujú dážď na život.
+      V daždivý deň ťa gumáky a dáždnik ochránia, aby si nezmokol.
+  weather.snowy:
+    label: sneženie
+    summary: Biele snehové vločky padajúce z neba
+    info: |
+      Sneh padá, keď je v oblakoch taká zima, že voda zamrzne na ľadové kryštáliky.
+      Každá snehová vločka má šesť ramien alebo šesť strán.
+      Čerstvý sneh je skvelý na stavanie snehuliaka.
+  weather.cloudy:
+    label: oblačno
+    summary: Na oblohe je veľa oblakov
+    info: |
+      Oblaky tvoria drobné kvapôčky vody alebo kúsky ľadu, ktoré sa vznášajú vo vzduchu.
+      Za oblačného dňa zakrývajú veľkú časť oblohy a z času na čas schovajú slnko.
+      Biele nadýchané oblaky zvyčajne znamenajú suché počasie, tmavosivé môžu priniesť dážď.
   weather.windy:
-    label: ""
-    summary: ""
-    info: ""
+    label: veterno
+    summary: Silný pohyb vzduchu, ktorý ohýba stromy
+    info: |
+      Vietor je vzduch, ktorý sa pohybuje.
+      Nevidíš ho, ale vidíš, ako ohýba stromy a rozfúkava lístie.
+      Veterný deň je dobrý na púšťanie šarkana.
+  weather.foggy:
+    label: hmlisto
+    summary: Hustý oblak pri samej zemi
+    info: |
+      Hmla je oblak, ktorý leží priamo na zemi.
+      V hustej hmle vidíš iba kúsok pred seba.
+      Autá si zapínajú hmlovky, aby ich ostatní videli.
+  weather.stormy:
+    label: búrlivé počasie
+    summary: Tmavé oblaky, silný vietor a lejak
+    info: |
+      Búrlivé počasie prináša tmavé oblaky, silný vietor a výdatný dážď.
+      Často ho sprevádza hrmenie a blesky.
+      Počas búrky je najbezpečnejšie zostať doma.
+  weather.rainbow:
+    label: dúha
+    summary: Pestrý oblúk na oblohe po daždi
+    info: |
+      Dúha sa objaví, keď slnečné svetlo presvieti cez dažďové kvapky.
+      Kvapky rozložia biele svetlo na farby, od červenej na vonkajšej strane po fialovú na vnútornej.
+      Aby si ju videl, musíš mať slnko za chrbtom a dážď pred sebou.
+  weather.hailing:
+    label: krupobitie
+    summary: Ľadové guľôčky padajúce z búrkového oblaku
+    info: |
+      Krúpy sú ľadové guľôčky, ktoré rastú vo veľkých búrkových oblakoch.
+      Zvyčajne padajú počas letných búrok.
+      Veľké krúpy môžu poškodiť autá, strechy a úrodu.
+  weather.thunderstorm:
+    label: búrka
+    summary: Hrmenie, blesky a výdatný dážď
+    info: |
+      Búrka vzniká z obrovského, vysokého oblaku.
+      Hrom je zvuk, ktorý vydáva blesk.
+      Keď počuješ hrmieť, je čas ísť dnu.
+  weather.lightning:
+    label: blesk
+    summary: Jasný elektrický záblesk na oblohe
+    info: |
+      Blesk je obrovská elektrická iskra medzi oblakom a zemou alebo medzi oblakmi.
+      Na okamih je horúcejší ako povrch Slnka.
+      Počítaj sekundy medzi zábleskom a hromom: každé tri sekundy znamenajú asi kilometer vzdialenosti.
+  weather.frosty:
+    label: inovať
+    summary: Biele ľadové kryštáliky na tráve ráno
+    info: |
+      Inovať vzniká počas studených, jasných nocí, keď teplota klesne pod 0 °C.
+      Voda zo vzduchu zamrzne na drobné biele kryštáliky na tráve, listoch a autách.
+      Zvyčajne sa roztopí, keď všetko zohreje ranné slnko.
+  weather.icy:
+    label: poľadovica
+    summary: Ľad na cestách a chodníkoch, veľmi šmykľavo
+    info: |
+      Pri poľadovici pokrýva cesty a chodníky tenká vrstva ľadu.
+      Ľad je veľmi šmykľavý, a tak ľudia chodia pomaly a autá jazdia opatrne.
+      Cesty sa posýpajú štrkom alebo soľou, aby boli bezpečnejšie.
+  weather.humid:
+    label: vlhko
+    summary: Teplý vzduch plný vodnej pary
+    info: |
+      Vlhký vzduch obsahuje veľa neviditeľnej vodnej pary.
+      Keď je vlhko, pot ťažko vysychá, a tak sa cítiš lepkavý.
+      V dažďových pralesoch je vlhko po celý rok.
+  weather.hot:
+    label: horúco
+    summary: Veľmi vysoká teplota a silné slnko
+    info: |
+      V horúci deň slnko silno páli a vzduch je teplý aj v tieni.
+      Pi veľa vody a nos čiapku.
+      Okolo poludnia, keď slnko páli najviac, sa snaž zostať v tieni.
+  weather.cold:
+    label: chladno
+    summary: Nízka teplota, pri ktorej sa trasieš
+    info: |
+      Keď je chladno, vidíš svoj dych ako malý obláčik.
+      Je to preto, že teplý vlhký vzduch, ktorý vydychuješ, sa v studenom vzduchu zmení na drobné kvapôčky.
+      Kabát, čiapka, šál a rukavice ťa udržia v teple.
+  weather.tornado:
+    label: tornádo
+    summary: Krútiaci sa stĺp vzduchu od oblaku k zemi
+    info: |
+      Tornádo je rýchlo sa krútiaci stĺp vzduchu, ktorý siaha z búrkového oblaku až k zemi.
+      Jeho vietor je najsilnejší zo všetkých búrok na Zemi.
+      Najviac tornád sa vyskytuje v Spojených štátoch.
+  weather.hurricane:
+    label: hurikán
+    summary: Obrovská krútiaca sa búrka z teplého oceánu
+    info: |
+      Hurikán je obrovská krútiaca sa búrka, ktorá vzniká nad teplými morami.
+      V strede je pokojné, jasné miesto, ktoré sa volá oko.
+      Jeho vietor fúka rýchlosťou 119 km/h aj viac a dokáže vyvrátiť stromy a zbúrať domy.
+  weather.blizzard:
+    label: fujavica
+    summary: Snehová búrka so silným ľadovým vetrom
+    info: |
+      Fujavica je snehová búrka s veľmi silným vetrom.
+      Pre víriaci sneh nevidno takmer nič.
+      Počas fujavice je najbezpečnejšie zostať doma.
+  weather.heatwave:
+    label: vlna horúčav
+    summary: Veľa veľmi horúcich dní za sebou
+    info: |
+      Vlna horúčav je obdobie, keď je niekoľko dní oveľa teplejšie ako zvyčajne.
+      Je vyčerpávajúca pre ľudí, zvieratá aj rastliny.
+      Pi veľa vody a vyhýbaj sa poludňajšiemu slnku.
+  weather.drought:
+    label: sucho
+    summary: Dlhý čas bez dažďa
+    info: |
+      Sucho nastane, keď veľmi dlho neprší.
+      Zem vysychá a praská a rastliny vädnú.
+      Rieky a jazerá sa zmenšujú a na farmách môže chýbať voda.
+  weather.flood:
+    label: povodeň
+    summary: Voda zaplavuje zem, ktorá je zvyčajne suchá
+    info: |
+      Povodeň nastane, keď voda zaplaví zem, ktorá je normálne suchá.
+      Môže prísť po veľmi výdatných dažďoch alebo keď sa naraz roztopí veľa snehu.
+      Nikdy nechoď ani sa nehraj v povodňovej vode, lebo môže byť hlboká a prúdiť rýchlo.
+  weather.sandstorm:
+    label: piesočná búrka
+    summary: Silný púštny vietor plný piesku
+    info: |
+      Pri piesočnej búrke silný vietor dvíha piesok z púšte a ženie ho ďalej.
+      Piesok štípe do kože a dostáva sa do očí.
+      Ťavy majú dlhé mihalnice a vedia zavrieť nozdry, aby sa im dnu piesok nedostal.
+  weather.partly_cloudy:
+    label: polojasno
+    summary: Trochu oblakov a trochu slnka
+    info: |
+      Keď je polojasno, na oblohe sú oblaky, ale aj kúsky modrej.
+      Slnko sa stále schováva za oblaky a znova vykúka.
+      Je to veľmi časté počasie.
+  weather.overcast:
+    label: zamračené
+    summary: Obloha celá zakrytá sivými oblakmi
+    info: |
+      Keď je zamračené, sivé oblaky zakrývajú celú oblohu.
+      Slnko vôbec nevidno.
+      Možno ešte neprší, ale deň vyzerá pochmúrne.
+  weather.sleet:
+    label: dážď so snehom
+    summary: Dážď a sneh padajú spolu
+    info: |
+      Dážď so snehom je zmes dažďa a napoly roztopeného snehu.
+      Padá, keď má vzduch okolo 0 °C.
+      Je mokrý a studený a všetko zmení na čľapkanicu.
+  weather.drizzle:
+    label: mrholenie
+    summary: Veľmi slabý dážď z drobných kvapiek
+    info: |
+      Mrholenie je veľmi slabý dážď z drobných kvapiek.
+      Kvapky sú také malé, že sa skôr vznášajú, ako padajú.
+      Mrholenie môže trvať celé hodiny a pomaly premočí oblečenie.
+  weather.shower:
+    label: prehánka
+    summary: Krátky, náhly dážď
+    info: |
+      Prehánka je dážď, ktorý náhle začne a dosť skoro prestane.
+      Padá z jedného veľkého oblaku, ktorý prechádza nad hlavou.
+      Potom často znova vykukne slnko a môžeš uvidieť dúhu.
+  weather.sunrise:
+    label: východ slnka
+    summary: Slnko ráno vychádza
+    info: |
+      Pri východe slnka sa slnko objaví nad obzorom a začína sa deň.
+      Vychádza na východe.
+      V lete slnko vychádza skoro a v zime neskoro.
+  weather.sunset:
+    label: západ slnka
+    summary: Slnko večer zapadá
+    info: |
+      Pri západe slnka slnko zapadne za obzor a deň sa končí.
+      Zapadá na západe.
+      Obloha sa často sfarbí naoranžovo, naružovo a načerveno.
+  weather.aurora:
+    label: polárna žiara
+    summary: Svietiace farebné svetlá na nočnej oblohe
+    info: |
+      Polárna žiara sú svietiace závesy svetla na nočnej oblohe, často zelené.
+      Objaví sa, keď drobné častice zo Slnka narazia do vzduchu vysoko nad Zemou.
+      Najlepšie ju vidno na ďalekom severe, napríklad v Nórsku, na Islande alebo v Kanade.
+  weather.misty:
+    label: opar
+    summary: Riedka hmla, v ktorej všetko vyzerá jemne
+    info: |
+      Opar je ako hmla, ale riedky.
+      V opare ešte vidíš veci vzdialené viac ako kilometer, v hmle už nie.
+      Často leží skoro ráno v dolinách a nad riekami.
+  weather.freezing:
+    label: mráz
+    summary: Teplota pod 0 °C
+    info: |
+      Mráz znamená, že teplota je pod 0 °C.
+      Voda sa mení na ľad, mláky zamŕzajú a zo striech visia cencúle.
+      Teplo sa obleč a chráň najmä prsty na rukách a nohách a uši.
+  weather.muggy:
+    label: dusno
+    summary: Horúci, vlhký a lepkavý vzduch
+    info: |
+      Keď je dusno, je zároveň horúco aj vlhko.
+      Vzduch je ťažký a ty sa potíš a si unavený.
+      Často býva dusno tesne pred letnou búrkou.
+  weather.breezy:
+    label: vánok
+    summary: Príjemný jemný vietor
+    info: |
+      Vánok je jemný vietor.
+      Šuští lístím a trochu ti rozvieva vlasy.
+      V horúcom dni vánok príjemne chladí.
+  weather.gloomy:
+    label: pochmúrno
+    summary: Tmavosivá obloha a slabé svetlo
+    info: |
+      Za pochmúrneho dňa visia nízko tmavosivé oblaky a svetla je málo.
+      Aj na poludnie môže byť šero.
+      Je to dobrý deň na knihu a teplý nápoj.
+  weather.clear:
+    label: jasno
+    summary: Obloha úplne bez oblakov
+    info: |
+      Keď je jasno, na oblohe nie je ani jeden oblak.
+      Cez deň je žiarivo modrá a v noci vidno veľa hviezd.
+      Jasné noci bývajú chladnejšie, pretože nie sú oblaky, ktoré by udržali teplo.
+  weather.dew:
+    label: rosa
+    summary: Drobné kvapky vody na tráve ráno
+    info: |
+      Rosa sú drobné kvapky vody, ktoré sa cez noc objavia na tráve a listoch.
+      Nie je to dážď: vzniká z vodnej pary vo vzduchu, ktorá sa dotkne chladnej zeme.
+      Keď skoro ráno prejdeš trávou, zmokne ti obuv.
+  weather.avalanche:
+    label: lavína
+    summary: Sneh rútiaci sa dolu horou
+    info: |
+      Lavína vznikne, keď sa obrovské množstvo snehu náhle zosunie dolu horou.
+      Rúti sa veľmi rýchlo a je veľmi nebezpečná.
+      Lyžiari a horolezci si pred cestou do hôr overia varovania.
+  weather.typhoon:
+    label: tajfún
+    summary: Obrovská krútiaca sa búrka v Ázii
+    info: |
+      Tajfún je rovnaký druh búrky ako hurikán, ale vzniká v severozápadnej časti Tichého oceánu.
+      Môže priniesť veľmi silný vietor a výdatný dážď napríklad do Japonska, na Filipíny a do Číny.
+      Rovnako ako hurikán má v strede pokojné oko.
+  weather.monsoon:
+    label: monzún
+    summary: Obdobie výdatných dažďov v južnej Ázii
+    info: |
+      Monzún je vietor, ktorý mení smer podľa ročných období.
+      V lete prináša dlhé obdobie dažďov do krajín, ako je India.
+      Tamojší roľníci potrebujú monzúnový dážď na pestovanie ryže.
+  weather.dust_storm:
+    label: prachová búrka
+    summary: Vietor, ktorý nesie obrovský oblak prachu
+    info: |
+      Pri prachovej búrke silný vietor dvíha jemný prach zo suchej zeme vysoko do vzduchu.
+      Prach môže zakryť oblohu a sfarbiť svetlo naoranžovo alebo nahnedo.
+      Vyskytuje sa na suchých miestach, kde nie sú rastliny, ktoré by pôdu udržali.
+  weather.haze:
+    label: smogový opar
+    summary: Mliečny vzduch, v ktorom je diaľka rozmazaná
+    info: |
+      Opar tvoria drobné čiastočky prachu, dymu alebo znečistenia, ktoré sa vznášajú vo vzduchu.
+      Obloha pre ne vyzerá mliečne a vzdialené veci sú rozmazané.
+      Často býva nad veľkými mestami za horúcich, bezvetrných dní.
+  weather.frost_flowers:
+    label: ľadové kvety
+    summary: Ľadové vzory na studenom okne
+    info: |
+      Ľadové kvety sú vzory z ľadu, ktoré vyzerajú ako papraď alebo pierka.
+      Vznikajú na veľmi studenom okne, keď na skle zamrzne vodná para.
+      Roztopia sa, len čo sa v izbe oteplí.
+  weather.ice_storm:
+    label: mrznúci dážď
+    summary: Dážď, ktorý všetko pokryje ľadom
+    info: |
+      Mrznúci dážď zamrzne, hneď ako sa dotkne studenej zeme.
+      Stromy, autá a elektrické vedenia pokryje hrubá vrstva priehľadného ľadu.
+      Ľad je taký ťažký, že sa konáre môžu lámať.
+  weather.heat_lightning:
+    label: blýskanie na časy
+    summary: Vzdialené záblesky bez hromu
+    info: |
+      Blýskanie na časy sú záblesky svetla z búrky, ktorá je veľmi ďaleko.
+      Búrka je taká vzdialená, že hrom nepočuť.
+      Často ho vidno počas teplých letných nocí.
+  weather.waterspout:
+    label: vodná smršť
+    summary: Krútiaci sa stĺp vzduchu nad vodou
+    info: |
+      Vodná smršť je ako tornádo, ale nad morom alebo jazerom.
+      Je to krútiaci sa stĺp vzduchu, ktorý siaha z oblaku až k vode.
+      Lode by sa jej mali vyhýbať zďaleka.
+  weather.whiteout:
+    label: biela tma
+    summary: Sneh taký hustý, že všetko vyzerá biele
+    info: |
+      Pri bielej tme sneh a oblaky spôsobia, že všetko vyzerá úplne biele.
+      Nedá sa rozoznať, kde končí zem a kde začína obloha.
+      Ľahko sa dá zablúdiť, a tak ľudia čakajú, kým to prejde.
+  weather.heat_shimmer:
+    label: chvenie vzduchu
+    summary: Vzduch sa chveje nad horúcou cestou
+    info: |
+      V horúci deň sa vzduch tesne nad zemou veľmi zohreje.
+      Horúci vzduch láme svetlo, a tak sa zdá, že veci za ním sa chvejú.
+      Horúca cesta môže dokonca vyzerať, akoby bola pokrytá vodou.
+  weather.slush:
+    label: čľapkanica
+    summary: Mokrý, napoly roztopený sneh
+    info: |
+      Čľapkanica je sneh, ktorý sa začal topiť.
+      Je mokrá, sivá a kašovitá a strieka, keď cez ňu prechádzajú autá.
+      Premočí topánky, a tak sú najlepšie gumáky.

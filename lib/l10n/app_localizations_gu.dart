@@ -36,6 +36,9 @@ class AppLocalizationsGu extends AppLocalizations {
   String get badgePurchased => 'ખરીદેલ';
 
   @override
+  String get badgeNew => 'નવું';
+
+  @override
   String get badgePaidDeck => 'પેઇડ ડેક';
 
   @override
@@ -376,6 +379,123 @@ class AppLocalizationsGu extends AppLocalizations {
   String get styleVanGoghDesc => 'પોસ્ટ-ઇમ્પ્રેશનિસ્ટ ઘૂમરાતા લસરકા';
 
   @override
+  String get styleVectorFlat => 'ભૌમિતિક આકારો';
+
+  @override
+  String get styleVectorFlatDesc => 'સ્વચ્છ રેખાઓ સાથે તીક્ષ્ણ સપાટ આકારો';
+
+  @override
+  String get styleGouache => 'ગૌઆશ';
+
+  @override
+  String get styleGouacheDesc => 'ઘેરા રંગોમાં અપારદર્શક મેટ રંગ';
+
+  @override
+  String get styleWatercolorWet => 'ભીનું જળરંગ';
+
+  @override
+  String get styleWatercolorWetDesc => 'ભીના કાગળ પર હળવેથી ફેલાતા રંગો';
+
+  @override
+  String get styleWatercolorInkLine => 'શાહી અને જળરંગ';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'હળવા રંગના લેપ સાથે બારીક શાહીની રેખાઓ';
+
+  @override
+  String get styleEtching => 'એચિંગ';
+
+  @override
+  String get styleEtchingDesc => 'જૂના છાપકામ જેવી બારીક કોતરેલી રેખાઓ';
+
+  @override
+  String get styleLinocut => 'લિનોકટ';
+
+  @override
+  String get styleLinocutDesc => 'થોડા રંગોમાં છપાયેલા બોલ્ડ કોતરેલા આકારો';
+
+  @override
+  String get styleCrayon => 'ક્રેયોન';
+
+  @override
+  String get styleCrayonDesc => 'બાળકના ચિત્ર જેવા મીણિયા ક્રેયોનના લસરકા';
+
+  @override
+  String get styleLowPoly => 'લો પોલી';
+
+  @override
+  String get styleLowPolyDesc => 'સપાટ રંગના ત્રિકોણોથી બનેલું';
+
+  @override
+  String get styleClaymation => 'માટી';
+
+  @override
+  String get styleClaymationDesc => 'નરમ પ્લાસ્ટિસિનમાંથી ઘડેલું';
+
+  @override
+  String get styleStickerCollage => 'સ્ટિકર કોલાજ';
+
+  @override
+  String get styleStickerCollageDesc => 'સફેદ કિનારી સાથે કાપેલા સ્ટિકર';
+
+  @override
+  String get stylePressedFlowers => 'દબાવેલા ફૂલો';
+
+  @override
+  String get stylePressedFlowersDesc => 'સૂકી પાંખડીઓ અને પાંદડાંમાંથી બનેલું';
+
+  @override
+  String get stylePaperSculptureLayered => 'કાગળની કટઆઉટ';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'નરમ પડછાયા સાથે કાપેલા કાગળના સ્તરો';
+
+  @override
+  String get stylePolishPoster => 'રેટ્રો પોસ્ટર';
+
+  @override
+  String get stylePolishPosterDesc => 'વીસમી સદીના મધ્યની બોલ્ડ પોસ્ટર કળા';
+
+  @override
+  String get styleChalkboard => 'ચોકબોર્ડ';
+
+  @override
+  String get styleChalkboardDesc => 'ઘેરા પાટિયા પર ચોકથી દોરેલું ચિત્ર';
+
+  @override
+  String get styleBlueprint => 'બ્લુપ્રિન્ટ';
+
+  @override
+  String get styleBlueprintDesc => 'વાદળી પર સફેદ તકનીકી રેખાઓ';
+
+  @override
+  String get styleIllumination => 'સચિત્ર હસ્તપ્રત';
+
+  @override
+  String get styleIlluminationDesc => 'સોનાના વરખ સાથે મધ્યયુગીન પુસ્તક કળા';
+
+  @override
+  String get styleRackham => 'પરીકથાની શાહી';
+
+  @override
+  String get styleRackhamDesc =>
+      'જૂની પરીકથાઓના પુસ્તકો જેવી નાજુક શાહીની રેખાઓ અને મંદ રંગલેપ';
+
+  @override
+  String get styleMoebius => 'કોમિક રેખાચિત્ર';
+
+  @override
+  String get styleMoebiusDesc => 'સ્વચ્છ કોમિક રેખાઓ અને ચળકતા સપાટ રંગો';
+
+  @override
+  String get styleHiroshige => 'લાકડાનું છાપકામ';
+
+  @override
+  String get styleHiroshigeDesc => 'નરમ રંગ-ઢાળ સાથે જાપાની લેન્ડસ્કેપ છાપ';
+
+  @override
   String get langAr => 'અરબી';
 
   @override
@@ -425,4 +545,77 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get langZhCN => 'ચાઇનીઝ';
+
+  @override
+  String get allDecksTitle => 'બધા ડેક';
+
+  @override
+  String get allDecksSubtitle => 'પછીથી ઉમેરાયેલા ડેક સહિત દરેક ડેક';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'તમારી પાસે પહેલેથી $count ડેક છે, અમે તે બાદ કર્યા છે',
+      one: 'તમારી પાસે પહેલેથી 1 ડેક છે, અમે તે બાદ કર્યો છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'ખરીદીથી પછીથી ઉમેરાયેલા ડેક સહિત બધા ડેક ખુલી જાય છે — દરેક ભાષા અને દરેક શૈલી. આ સંયોજન તમારી હોમ સ્ક્રીન પર ઉમેરાશે.';
+
+  @override
+  String get langBg => 'બલ્ગેરિયન';
+
+  @override
+  String get langDa => 'ડેનિશ';
+
+  @override
+  String get langHr => 'ક્રોએશિયન';
+
+  @override
+  String get langIt => 'ઇટાલિયન';
+
+  @override
+  String get langNb => 'નોર્વેજિયન';
+
+  @override
+  String get langNl => 'ડચ';
+
+  @override
+  String get langPl => 'પોલિશ';
+
+  @override
+  String get langRo => 'રોમાનિયન';
+
+  @override
+  String get langSk => 'સ્લોવાક';
+
+  @override
+  String get langSl => 'સ્લોવેનિયન';
+
+  @override
+  String get langSr => 'સર્બિયન';
+
+  @override
+  String get langSv => 'સ્વીડિશ';
+
+  @override
+  String get langUk => 'યુક્રેનિયન';
+
+  @override
+  String get settingsTitle => 'સેટિંગ્સ';
+
+  @override
+  String get statsToggle => 'અનામી વપરાશ આંકડા';
+
+  @override
+  String get statsToggleSubtitle =>
+      'એપ સુધારવામાં મદદ કરે છે. કોઈ ખાતું નથી, કોઈ ઓળખકર્તા નથી, તમે લખેલું કંઈ નહીં. બંધ કરવાથી હજી મોકલાયેલું નથી તે ભૂંસાઈ જાય છે.';
+
+  @override
+  String get rateApp => 'એપને રેટ કરો';
 }

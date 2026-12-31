@@ -37,6 +37,9 @@ class AppLocalizationsRo extends AppLocalizations {
   String get badgePurchased => 'Cumpărat';
 
   @override
+  String get badgeNew => 'Nou';
+
+  @override
   String get badgePaidDeck => 'Pachet cu plată';
 
   @override
@@ -382,6 +385,129 @@ class AppLocalizationsRo extends AppLocalizations {
   String get styleVanGoghDesc => 'Tușe postimpresioniste în vârtejuri';
 
   @override
+  String get styleVectorFlat => 'Forme geometrice';
+
+  @override
+  String get styleVectorFlatDesc => 'Forme plate clare, cu contururi curate';
+
+  @override
+  String get styleGouache => 'Gută';
+
+  @override
+  String get styleGouacheDesc => 'Vopsea mată opacă, în culori intense';
+
+  @override
+  String get styleWatercolorWet => 'Acuarelă umedă';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Culori care se întind lin pe hârtia umedă';
+
+  @override
+  String get styleWatercolorInkLine => 'Tuș și acuarelă';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Linii fine de tuș cu lavis ușor de culoare';
+
+  @override
+  String get styleEtching => 'Acvaforte';
+
+  @override
+  String get styleEtchingDesc => 'Linii gravate fine, ca într-o stampă veche';
+
+  @override
+  String get styleLinocut => 'Linogravură';
+
+  @override
+  String get styleLinocutDesc =>
+      'Forme tăiate îndrăzneț, tipărite în puține culori';
+
+  @override
+  String get styleCrayon => 'Creioane cerate';
+
+  @override
+  String get styleCrayonDesc => 'Trăsături cerate, ca într-un desen de copil';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Construit din triunghiuri cu umbrire plată';
+
+  @override
+  String get styleClaymation => 'Plastilină';
+
+  @override
+  String get styleClaymationDesc => 'Modelat din plastilină moale';
+
+  @override
+  String get styleStickerCollage => 'Colaj de autocolante';
+
+  @override
+  String get styleStickerCollageDesc => 'Autocolante decupate cu margine albă';
+
+  @override
+  String get stylePressedFlowers => 'Flori presate';
+
+  @override
+  String get stylePressedFlowersDesc => 'Făcut din petale și frunze uscate';
+
+  @override
+  String get stylePaperSculptureLayered => 'Decupaj din hârtie';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Straturi de hârtie decupată cu umbre fine';
+
+  @override
+  String get stylePolishPoster => 'Afiș retro';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Artă de afiș îndrăzneață de la mijlocul secolului XX';
+
+  @override
+  String get styleChalkboard => 'Tablă cu cretă';
+
+  @override
+  String get styleChalkboardDesc => 'Desen în cretă pe o tablă neagră';
+
+  @override
+  String get styleBlueprint => 'Plan tehnic';
+
+  @override
+  String get styleBlueprintDesc => 'Linii tehnice albe pe fond albastru';
+
+  @override
+  String get styleIllumination => 'Manuscris iluminat';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Arta medievală a cărții, cu foiță de aur';
+
+  @override
+  String get styleRackham => 'Tuș de poveste';
+
+  @override
+  String get styleRackhamDesc =>
+      'Linii delicate de tuș și lavis estompat, ca în vechile cărți de povești';
+
+  @override
+  String get styleMoebius => 'Linie de benzi desenate';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Linii curate de benzi desenate și culori plate vii';
+
+  @override
+  String get styleHiroshige => 'Xilogravură';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Stampă japoneză de peisaj cu degradeuri line';
+
+  @override
   String get langAr => 'Arabă';
 
   @override
@@ -431,4 +557,79 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get langZhCN => 'Chineză';
+
+  @override
+  String get allDecksTitle => 'Toate pachetele';
+
+  @override
+  String get allDecksSubtitle =>
+      'Toate pachetele, inclusiv cele adăugate mai târziu';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ai deja $count de pachete, le-am scăzut din preț',
+      few: 'Ai deja $count pachete, le-am scăzut din preț',
+      one: 'Ai deja 1 pachet, l-am scăzut din preț',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Achiziția deblochează toate pachetele, inclusiv cele adăugate mai târziu — toate limbile și toate stilurile. Această combinație va fi adăugată pe ecranul tău principal.';
+
+  @override
+  String get langBg => 'Bulgară';
+
+  @override
+  String get langDa => 'Daneză';
+
+  @override
+  String get langHr => 'Croată';
+
+  @override
+  String get langIt => 'Italiană';
+
+  @override
+  String get langNb => 'Norvegiană';
+
+  @override
+  String get langNl => 'Olandeză';
+
+  @override
+  String get langPl => 'Poloneză';
+
+  @override
+  String get langRo => 'Română';
+
+  @override
+  String get langSk => 'Slovacă';
+
+  @override
+  String get langSl => 'Slovenă';
+
+  @override
+  String get langSr => 'Sârbă';
+
+  @override
+  String get langSv => 'Suedeză';
+
+  @override
+  String get langUk => 'Ucraineană';
+
+  @override
+  String get settingsTitle => 'Setări';
+
+  @override
+  String get statsToggle => 'Statistici de utilizare anonime';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Ajută la îmbunătățirea aplicației. Fără cont, fără identificator, nimic din ce scrii. Dezactivarea șterge ce nu a fost încă trimis.';
+
+  @override
+  String get rateApp => 'Evaluează aplicația';
 }

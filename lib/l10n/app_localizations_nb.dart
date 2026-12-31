@@ -37,6 +37,9 @@ class AppLocalizationsNb extends AppLocalizations {
   String get badgePurchased => 'Kjøpt';
 
   @override
+  String get badgeNew => 'Ny';
+
+  @override
   String get badgePaidDeck => 'Betalt kortstokk';
 
   @override
@@ -378,6 +381,125 @@ class AppLocalizationsNb extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpresjonistiske virvlende strøk';
 
   @override
+  String get styleVectorFlat => 'Geometriske former';
+
+  @override
+  String get styleVectorFlatDesc => 'Skarpe, flate former med rene konturer';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc => 'Dekkende matt maling i sterke farger';
+
+  @override
+  String get styleWatercolorWet => 'Våt akvarell';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Farger som flyter mykt utover vått papir';
+
+  @override
+  String get styleWatercolorInkLine => 'Tusj og akvarell';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Fine tusjlinjer med lette akvarelllaseringer';
+
+  @override
+  String get styleEtching => 'Radering';
+
+  @override
+  String get styleEtchingDesc => 'Fine graverte linjer, som i et gammelt trykk';
+
+  @override
+  String get styleLinocut => 'Linosnitt';
+
+  @override
+  String get styleLinocutDesc => 'Kraftige utskårne former trykt i få farger';
+
+  @override
+  String get styleCrayon => 'Fargekritt';
+
+  @override
+  String get styleCrayonDesc => 'Voksaktige kritstrøk, som i en barnetegning';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Bygget av flatt fargelagte trekanter';
+
+  @override
+  String get styleClaymation => 'Modellervoks';
+
+  @override
+  String get styleClaymationDesc => 'Formet av myk modellervoks';
+
+  @override
+  String get styleStickerCollage => 'Klistremerkecollage';
+
+  @override
+  String get styleStickerCollageDesc => 'Utklipte klistremerker med hvit kant';
+
+  @override
+  String get stylePressedFlowers => 'Pressede blomster';
+
+  @override
+  String get stylePressedFlowersDesc => 'Laget av tørkede kronblader og blader';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papirklipp';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Lag av utklipt papir med myke skygger';
+
+  @override
+  String get stylePolishPoster => 'Retroplakat';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Dristig plakatkunst fra midten av 1900-tallet';
+
+  @override
+  String get styleChalkboard => 'Tavle';
+
+  @override
+  String get styleChalkboardDesc => 'Kritttegning på en mørk tavle';
+
+  @override
+  String get styleBlueprint => 'Blåkopi';
+
+  @override
+  String get styleBlueprintDesc => 'Hvite tekniske linjer på blå bunn';
+
+  @override
+  String get styleIllumination => 'Illuminert manuskript';
+
+  @override
+  String get styleIlluminationDesc => 'Middelaldersk bokkunst med bladgull';
+
+  @override
+  String get styleRackham => 'Eventyrtusj';
+
+  @override
+  String get styleRackhamDesc =>
+      'Fine tusjlinjer og dempede lavering som i gamle eventyrbøker';
+
+  @override
+  String get styleMoebius => 'Tegneserielinjer';
+
+  @override
+  String get styleMoebiusDesc => 'Rene tegneserielinjer og klare flate farger';
+
+  @override
+  String get styleHiroshige => 'Tresnitt';
+
+  @override
+  String get styleHiroshigeDesc => 'Japansk landskapstrykk med myke overganger';
+
+  @override
   String get langAr => 'Arabisk';
 
   @override
@@ -427,4 +549,78 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get langZhCN => 'Kinesisk';
+
+  @override
+  String get allDecksTitle => 'Alle kortstokker';
+
+  @override
+  String get allDecksSubtitle =>
+      'Alle kortstokker, også de som legges til senere';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Du har allerede $count kortstokker, vi har trukket dem fra',
+      one: 'Du har allerede 1 kortstokk, vi har trukket den fra',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Kjøpet låser opp alle kortstokker, også de som legges til senere — alle språk og alle stiler. Denne kombinasjonen legges til startskjermen din.';
+
+  @override
+  String get langBg => 'Bulgarsk';
+
+  @override
+  String get langDa => 'Dansk';
+
+  @override
+  String get langHr => 'Kroatisk';
+
+  @override
+  String get langIt => 'Italiensk';
+
+  @override
+  String get langNb => 'Norsk';
+
+  @override
+  String get langNl => 'Nederlandsk';
+
+  @override
+  String get langPl => 'Polsk';
+
+  @override
+  String get langRo => 'Rumensk';
+
+  @override
+  String get langSk => 'Slovakisk';
+
+  @override
+  String get langSl => 'Slovensk';
+
+  @override
+  String get langSr => 'Serbisk';
+
+  @override
+  String get langSv => 'Svensk';
+
+  @override
+  String get langUk => 'Ukrainsk';
+
+  @override
+  String get settingsTitle => 'Innstillinger';
+
+  @override
+  String get statsToggle => 'Anonym bruksstatistikk';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Hjelper oss å forbedre appen. Ingen konto, ingen identifikator, ingenting du skriver. Slår du den av, slettes det som ikke er sendt ennå.';
+
+  @override
+  String get rateApp => 'Vurder appen';
 }

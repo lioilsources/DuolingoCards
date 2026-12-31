@@ -1,210 +1,353 @@
 lang: tr
 pivot: false
-title: Vücut Bölümleri
+title: Vücudun Bölümleri
 cards:
-  body.ankle:
-    label: ayak bileği
-    summary: Ayak ile bacak arasındaki bağlantıyı sağlayan en çok sakatlanabilen eklemdir.
-    info: Eğek kemikleriyle oluşan bir eklemle ayak bileği bacağa bağlanır ve bu ekleme diz yarısı denir. Ayakkabıyı yukarı aşağı hareket ettirmeyi sağlar ayrıca hafif yan yönlü hareketlerde etkin rol oynar.
-  body.arm:
-    label: braz
-    summary: Omuzdan bileğe kadar olan üst ekle.
-    info: Brazo omuzdan elin içine kadar uzanan üst ekstremiteti ifade eder ve üç bölümden oluşur; dirsekten sonra gelen kısım olan alt kol ile önkol ve elle birlikte meydana gelir.
-  body.back:
-    label: göğüs
-    summary: Kasların en büyük grubunu oluşturan vücutta torak kısım.
-    info: Göbekler boyunundan kalçalara kadar olan gövsün arka kısmıdır ve kaslar tarafından çevrelenmiş bir omurga ile oluşur. Bel ağrıları işe gitmeme durumlarının en yaygın sebeplerinden biridir.
-  body.belly_button:
-    label: navel
-    summary: '''Karaciyer'' olarak da bilinebilen navel doğumu takiben bebek ile anne arasındaki bağlantıyı sağlayan omfaloarterinin kestiği noktadaki deride oluşan kalıcı bir izdir.'
-    info: Navel (omfalos), bilinen ismiyle 'karın ortasındaki iz', embriyonun anneden besin alması için bağlandığı karaciğeri taşıyan organ olan umblikal sinir hattının kesildiği yerdeki yara iyileşmesidir ve bu yüzden herkesinde farklı şekillerdedir ya çukurludur veya dışarıya doğru çıkıntılıdır.
-  body.bone:
-    label: isnekemikleri
-    summary: Isne oluşturan bağışıklık sistemi organıdır
-    info: |-
-      Osteoblastlar ve mineral tuzlardan oluşan birleşik dokudur
-      Yetişkin insan iskeletinde 206 kemik bulunurken çocukta yaklaşık olarak daha fazla vardır çünkü birçok kemik büyümeye bağlı olarak kaynaşır
-      İçiliği ise kan hücrelerini üretir
-  body.brain:
-    label: beyin
-    summary: Vücut kontrol merkezi; evrendeki en karmaşık yapı.
-    info: İnsansal beyni yaklaşık olarak 1,4 kilogramdır ve sekiz buçuk milyar nöron içerir. İki yarım küreye ayrılır; sol taraf vücudun sağ tarafından sorumludur ve tam tersi geçerlidir. Vücudu sadece yüzde iki oluşturmasına rağmen toplam enerjinin yüzde elliğini kullanır.
-  body.calf:
-    label: bacak üstü
-    summary: Diz ile ayak bileği arasında olan alt bacakın arkası.
-    info: Göbek kası adlı ana bacak kası diz ile ayak bileği arasındaki alt bacağın arkalısının bir parçasıdır ve topuğu kaldırma ve zıplarken itme yeteneğini sağlar.
-  body.cheek:
-    label: yüz
-    summary: Duyguları ifade etmek için kırmızılaştığı yandan gelen sert doku.
-    info: Yüz kasları, yüz üzerindeki kemikleri ve yağ dokusunu içerirken duygusal tepkilere yanıt olarak kızarıyor olabilirler.
-  body.chest:
-    label: gövs
-    summary: Kalbin ve akciğerlerin yer aldığı vücudun öne dönük bölümüdür.
-    info: Göğüs kafesi iskeletinin kabuk kısmı olan ve omurga ile sternum tarafından sınırlanan gövdenin ön kısmıdır. Kalp ve akciğer gibi hayati organları korur. Göğüste on iki çift kürek kemikleriyle birlikte sternumu ve torakal vertebra grubunu içerir.
-  body.chin:
-    label: beyaz
-    summary: Alt dudak altında yer alan gözlemeye uygun olan yüz bölgesidir.
-    info: Çene altı, yüzün en aşağı kısmını oluşturur ve genellikle çenedir. İnsanlarda belirgin bir bıyık varlığı hayvanlar aleminde benzersizdir çünkü diğer maymun soyuna mensup canlıların bu özelliği yoktur. Neden bizim böyle bir şey olduğumuzu bilimsel tartışmalara konusu halini koruyor.
-  body.ear:
-    label: kulak
-    summary: Başın yan tarafındaki işitme duyu organıdır.
-    info: Kulak ses dalgalarını alır ve bunları sinirsel sinyallere çevirerek beynin işitmeye özel bölümlerine gönderir. Ayrıca dengeyi sağlayan iç kulak sistemi de içerir.
-  body.elbow:
-    label: dirsek
-    summary: Dirsek kolü eğen eklemdir isim okşu kelimesinden gelmektedir
-    info: El bileği dış kısmındaki eklem olan dirsek üst kol ve 전臂 arasındaki bağlantıyı sağlar. Kolun bükülmesine, uzamasına ve 전臂in döndürülmesini mümkün kılar İlginç bir detay ise dirsekte dokunsal hücreler bulunmamaktadır Dirşeğe vurmak ulnar sinirinin yolunu keserek tipik karınca hissi yaratmaktadır
-  body.eye:
-    label: göz
-    summary: Renkli iris ile görüyü sağlayan duygu organı.
-    info: İnsan gözü yaklaşık 10 milyon renk tonunu ayırt edebilir. Retina, sisli hava görüşü için çubukları ve renkli görüş için kamerayı içerir.
-  body.eyebrow:
-    label: Kas
-    summary: Her gözün üzerine uzanan tüylü bant şeklinde yapıdır.
-    info: Kaşlar gözün üst kapağının üzerindeki tırnaklardan oluşan bir şerittir ve non-verbal iletişim için çok önemlidir çünkü duyguları ifade etmek amacıyla hareket ettirebiliriz. Fonksiyonel olarak bu saçların amacı yağmur ya da terden dolayı gözlere su girmemesini sağlamaktadır.
-  body.eyelash:
-    label: bıyık
-    summary: Kıvrılmış bilye şeklindeki kalıcı tüylerdir.
-    info: Beyaz etrafındaki kıllar gözleri tozdan ve yabancı cisimlerden korur. Yetişkin bir insanın üst kaşında yaklaşık olarak yüz ila iki buçuk kıl vardır; altta ise yirmi beş ila yetmiş dört tanesinden oluşmaktadır.
-  body.finger:
-    label: el parmağı
-    summary: Her elle beş el vardır.
-    info: El parmakları beş eldeki birer yapıdır ve her birinde üç boğum bulunur.
-  body.foot:
-    label: ayak (diz)
-    summary: Üzerine ayak basarak yürüdüğümüz bacak alt kısmı.
-    info: Ayak diz, vücudun tüm ağırlığını taşır ve iki bacaklı yürüyüşü sağlar. 26 kemikten, 33 eklem ve 100'den fazla kas, tendon ve bağdan oluşur.
-  body.forehead:
-    label: alın
-    summary: Kaşların üzerinde bulunan kemik yapısıdır.
-    info: Alın kalça üstü ve saç hattı altındaki başın ön kısmıdır. Duygular ifade edilirken en belirgin bölgelerden biridir; alın kıvrılması endişeyi gösterir. Birçok kültürde alında sembolik işaretlerin bulunması anlamlıdır (yemin veya toplumsal sınıf). Sinirolobide beynindeki frontal lob karar verme ile ilgilidir.
-  body.hair:
-    label: saçlar
-    summary: Baş derisindeki lifler
-    info: |-
-      Saçlar kıranın altında yer alan saçı kökte büyüyen keratin lifleridir
-      Ortalama olarak bir insan başı üzerinde yaklaşık 100 bin saç teli vardır ve günde ortalama 50 ila 100 tel dökülür
-      Aylık olarak yaklaşık 1,25 santimetre uzunluğunda büyür
-  body.hand:
-    label: el
-    summary: Beş parmakla biten kol kısmı.
-    info: İnsan eli, karşıt hareket yapabilen başparmağa sahip olan çok yönlü bir araçtır. Yazma, çizme veya dikme gibi ince motor becerilerine olanak tanır.
   body.head:
     label: baş
-    summary: Beyin ve duyu organlarının yer aldığı vücudun üst kısmı.
-    info: Başın içinde beynimiz, gözlerimiz, kulaklarımız, burcumuz ve ağzımız bulunur. Beyin başta yer alır ve tüm bedeni yöneten merkezdendir; ayrıca duyuları işler.
-  body.heart:
-    label: kalp
-    summary: Kanı vücudun tamamında sürekli pompalayan kas.
-    info: Kalp, elin avuç büyüklüğünde bir boşluklu kas yapısına sahiptir ve dakikada yaklaşık olarak 70 kez çarpmaktadır. Hayat boyu kanı Dünya'nın üç turuna eşdeğer mesafede pompolar.
-  body.heel:
-    label: pat
-    summary: Ayak dibinin arkasıdır.
-    info: Aykabın arka alt kısmı olan pata kemikleri ayak tabanının en büyük kemiğidir ve dururken vücudun çoğunu taşır.
-  body.hip:
-    label: kalça
-    summary: Pantiliğin çevresindeki alan; bedenin yükünü taşıyan en büyük eklem.
-    info: Kalça eklemini içeren bu bölge bacak kemeri ile kalçayı birleştiriyor ve yürüme sırasında vücudun kilosunu taşıyan küresel bir eklem oluşturuyor.
-  body.jaw:
-    label: çene
-    summary: Ağızda alt dişleri tutan yüzün altında bulunan hareket etmeye elverişli bir yapıdır.
-    info: Çene (alt çenedir), kafatasının tek hareket edebilen kemidir ve yemeklerini emniyetle sindirmenize olanak tanırken konuşmanızı da sağlar. TMK'dan bahsediyoruz ya da temporomandibular eklem olarak bilinen bu eklemler vücudun en karmaşık eklemleri arasında yer alırlar.
-  body.kidney:
-    label: beyin
-    summary: Kandaki zararlıları süzen ve idrar oluşturan ikişerli iç salgı bezi.
-    info: Böbrekler, karın boşluğunun arka kısmında yer alan fasulye şeklindeki çift organlardır. Günlük olarak yaklaşık 180 litre kanı süzerler ve 1 ila 2 litre idrar üretirler. Her bir böbrekte milyondan fazla süzme üniteye sahiptir; bu üniteler nefron adını alır.
-  body.knee:
-    label: diz
-    summary: Kalça ile baldırı bağlayan vücutta en büyük mevcut.
-    info: Bacak ortasındaki bu eklemlerden biridir ve vücudun en karmaşık eklemidir.
-  body.leg:
-    label: bacak
-    summary: Kalçadan bilekeye kadar olan alt eklemler.
-    info: Bacak alt ekstremitenin kalça ile ayak arasındaki kısmıdır ve iki bacağın üzerinde yürüme için uyum sağlamıştır; vücudun en güçlü kaslarını içerir ki bunlar dört başlı femoristır. Femur iskelet sisteminde yer alan bedendeki en uzun ve en dayanıklı kemiktir.
-  body.lip:
-    label: dudağı
-    summary: Ağza girişin etli kenarıdır.
-    info: Dudaklar ağzı çevreleyen iki adet yumuşak kas dokusundan biridir ve birçok sinir ucuna sahiptirler bu yüzden oldukça hassastırlar.
-  body.liver:
-    label: karaciğer
-    summary: Vücudun en büyük iç органдыr; organizmanın kimyasal laboratuvarıdır.
-    info: 'Karaciğer en büyük iç орган ve yaklaşık olarak 1,5 kilogramı tartarlar. Yaklaşık 500 fonksiyon yerine getirirler: kan filtreleme, safra üretimi, protein sentezi ve glikojen depolama gibi görevleri vardır. Yalnızca karaciğer dokusundan tamamen yeniden üretilmesi mümkün olan tek organdır. Aşırı alkol veya toksi̇nlere maruz kalma sili̱ndirmeli hasarı yani siroz oluşumuna neden olabilir.'
-  body.lung:
-    label: Akkıyer
-    summary: Göğüste havadan oksijeni emmek için kullanılan iki parçalı içorgan.
-    info: Akciğerler göğüs boşluğunda yer alan ve yüzey alanı yaklaşık olarak 70 metrekare olan binlerce akine ile oluşan çift organlardır. Yetişkin bir insan dakikada oniki ila yirmilik aralıkta nefes alır; her nefeste beş yüz santimetreden hava çeker. Sağ akciğer solundakinden daha büyüktür çünkü kalp solda bulunan kısmını kaplar.
-  body.mouth:
-    label: ağız
-    summary: Yemek yeme, içme ve konuşma için yüzdeki açılım.
-    info: Ağız sindirim sürecini başlatır – dişler besini parçalar, tükürük bu işlemi çözer. Aynı zamanda dil ve iletişim için temel araçtır.
-  body.muscle:
-    label: kas
-    summary: Vücudu hareket ettirmek için gerilebilen doku.
-    info: Bir kas lifi dar bir dokudur; bu doku vücut hareketini sağlar. İnsan vücudunda yaklaşık olarak 600 kasa sahiptir ki bunların çoğu bedenin yüzde 40'ını oluştururlar.
-  body.nail:
-    label: tırnağı
-    summary: Parmakların sonundaki sert keratin kaplama.
-    info: Tırnaklar her parmak ucunda bulunan sert kerecinin bir tabakasıdır ve hassas uçları korurken küçük nesneleri tutmada yardımcı olurlar.
-  body.neck:
-    label: boyun
-    summary: Baş ile bedeni bağlayan bölgeyi oluşturur; hayati önem taşıyan damarlara ev sahipliği yapmaktadır.
-    info: Boyunun boyuna ve göğüse kadar uzanan kısmıdır ve yedi boynuz omur içerir. Hayati öneme sahip yapılar buradan geçer ki bunlar damarlar, yutak, hava borusu ve medulla'dır. Ayrıca başı dönme ve eğmeye olanak tanıyan bir kas grubunu da barındırır.
+    summary: Beynimiz başımızın içindedir.
+    info: |
+      Beynin başının içindedir, yüzün de başının ön tarafındadır.
+      "Evet" demek için başını aşağı yukarı, "hayır" demek için iki yana sallarsın.
+      Bisiklete ya da scooter'a binerken kask başını korur.
+  body.hand:
+    label: el
+    summary: Bir şeyleri ellerimizle tutarız.
+    info: |
+      Her elde dört parmak ve bir başparmak vardır.
+      Ellerinle bir şeyleri tutar, resim çizer, yapı kurar ve el sallarsın.
+      Yemekten önce ve tuvaletten sonra ellerini sabunla yıka.
+  body.foot:
+    label: ayak
+    summary: Ayaklarımızın üstünde dururuz.
+    info: |
+      Ayakta dururken, yürürken ve zıplarken bütün vücudunu ayakların taşır.
+      Her ayağın önünde beş parmak, arkasında bir topuk vardır.
+      Çocukların ayakları hızlı büyür, bu yüzden sık sık daha büyük ayakkabıya ihtiyaç duyarlar.
+  body.eye:
+    label: göz
+    summary: Gözlerimizle görürüz.
+    info: |
+      Gözlerin sayesinde renkleri, şekilleri ve hareketi görürsün.
+      Ortadaki siyah nokta göz bebeğidir; karanlıkta büyür, parlak ışıkta küçülür.
+      Asla doğrudan güneşe bakma, çünkü gözlerine zarar verebilir.
+  body.ear:
+    label: kulak
+    summary: Kulaklarımızla duyarız.
+    info: |
+      Kulakların sesleri yakalar ve beynine gönderir.
+      Her kulağın derinlerinde dengeni korumana yardım eden minicik bir bölüm vardır.
+      Çok yüksek ses işitme duyuna zarar verebilir, bu yüzden ses çok yüksekken kulaklarını kapat.
   body.nose:
     label: burun
-    summary: Yüzün ortasında bulunan koku ve nefes almanın organdır.
-    info: Burun, içilen havayı süzer, ısıtır ve nemlendirir. Bir trilyondan fazla farklı kokuyu ayırt edebilir ve hafıza ile duygularla yakından ilişkilidir.
-  body.palm:
-    label: el makası
-    summary: Parmaklar ile bileği arasındaki bölge
-    info: Elmacı parmaklar ile bileğin arasında elde iç yüzeyidir ve çok yoğun bir dokunma alıcısı ağını içerir (Meyer hücreleri). El macında kıllar veya ter bezlerinin yoktur.
+    summary: Burnumuzla koku alırız.
+    info: |
+      Burnunla nefes alır ve koku alırsın.
+      İçindeki minik tüyler ve yapışkan sümük tozu ve mikropları yakalar.
+      Koku alma duyun yiyeceklerin tadını almana da yardım eder; bu yüzden nezleyken yemeklerin tadı daha az gelir.
+  body.mouth:
+    label: ağız
+    summary: Ağzımızla yer ve konuşuruz.
+    info: |
+      Ağzınla yer, içer, konuşur, şarkı söyler ve gülümsersin.
+      İçinde dişlerin ve dilin vardır.
+      Tükürük yiyecekleri yumuşatır, böylece kolayca yutarsın.
+  body.heart:
+    label: kalp
+    summary: Kalp kanı bütün vücuda pompalar.
+    info: |
+      Kalbin, göğsünün içinde, yaklaşık yumruğun büyüklüğünde güçlü bir kastır.
+      Gece gündüz hiç durmadan atar ve kanı bütün vücuduna pompalar.
+      Koşunca ya da zıplayınca daha hızlı atar.
+  body.arm:
+    label: kol
+    summary: Bir şeyleri kollarımızla kaldırır ve taşırız.
+    info: |
+      Her kol omzundan eline kadar uzanır; ortasında dirseğin vardır.
+      Kollarınla kaldırır, taşır, fırlatır ve sarılırsın.
+      Tırmanmak ve oyun oynamak kol kaslarını güçlendirir.
+  body.leg:
+    label: bacak
+    summary: Bacaklarımızla yürür ve koşarız.
+    info: |
+      Yürürken, koşarken, zıplarken ve merdiven çıkarken seni bacakların taşır.
+      Her bacakta bir uyluk, bir diz, bir baldır ve bir ayak vardır.
+      Bacaklarını dizlerinden ve kalçalarından bükersin.
+  body.knee:
+    label: diz
+    summary: Diz, bacağın bükülmesini sağlar.
+    info: |
+      Diz, bacağının ortasındaki eklemdir.
+      Oturmak, diz çökmek, zıplamak ve bisiklete binmek için bacağını bükmeni sağlar.
+      Paten ya da scooter kullanırken dizlikler dizini korur.
+  body.elbow:
+    label: dirsek
+    summary: Dirsek, kolun bükülmesini sağlar.
+    info: |
+      Dirsek, kolunun ortasındaki eklemdir.
+      Yemek yemek, dişlerini fırçalamak ve top atmak için kolunu bükmeni sağlar.
+      Dirseğinin arkasındaki o hassas noktayı bir yere çarparsan kolun karıncalanır.
   body.shoulder:
     label: omuz
-    summary: En fazla hareket kapasitesine sahip olan el ile躯体 arasındaki bağlayan eklemdir.
-    info: Omuz eklemi vücudun tüm eklemleri arasında en geniş hareket aralığına sahiptir ve kol ile gövdenin birleştiği yerdedir. Bu küresel birleştirmeli kemik yapısıdır; omzun çıkık kısmı humerus başı ile scapula yarım kabuk hali oluştururken oluşmaktadır. Omuzun kararsızlığı onu çıkığa meylettiren özelliğidir.
-  body.skin:
-    label: dermis
-    summary: Vücudu saran yapıdır.
-    info: Deri insan vücudunun en büyük organsıdır ve yaklaşık olarak 2 metrekarelik alanı kaplar. Vücudun enfeksiyonlara karşı korumak, ultraviyole radyasyona direnç göstermek, vücut sıcaklığını düzenlemek, dokunuş hissini almak ve vitamin D sentezlemeyi sağlamaktır. Yüzey tabakanın hücrelerinin yenilenmesi yaklaşık iki ila dört hafta sürerken her santimetrenin karesinde bir milyondan fazla mikrobun yaşadığı bilinen yerdir.
-  body.spine:
-    label: omurga
-    summary: Omgrua ,iskeletoni destekleyen ve miyi koruyan 33 omurgadan oluşmaktadır.
-    info: Omurga kafayı pelve ile birleştiren ve iskeletin ana destek hattı olan 33 omurcuktan oluşan kolondır.Omurilik koruyup vücut desteğini sağlar. Omurlar arasında darbe emici etkisi bulunan intervertebral diskler yer alır.Doğal eğrilikleri ise dik yürüyüş için uyumludur.
+    summary: Kol vücuda omuzdan bağlanır.
+    info: |
+      Omzun, kolunun vücuduna bağlandığı yerdir.
+      Kolunu, öteki bütün eklemlerden daha geniş, kocaman bir daire çizerek çevirmeni sağlar.
+      Sırt çantanı omuzlarında taşırsın.
+  body.neck:
+    label: boyun
+    summary: Boyun başı taşır.
+    info: |
+      Boynun başını taşır; onu çevirmeni, sallamanı ve yukarı bakmanı sağlar.
+      İçinden hava akciğerlerine, yiyecek de midene iner.
+      Zürafanın boynunda da seninki kadar kemik vardır: yedi tane.
+  body.chest:
+    label: göğüs
+    summary: Kalp ve akciğerler göğsün içindedir.
+    info: |
+      Göğsün, vücudunun boynunla karnın arasındaki ön kısmıdır.
+      İçinde kaburgaların kalbini ve akciğerlerini korur.
+      Derin nefes aldığında göğsün genişler.
+  body.back:
+    label: sırt
+    summary: Okul çantamızı sırtımızda taşırız.
+    info: |
+      Sırtın, vücudunun boynundan poposuna kadar bütün arka tarafıdır.
+      Ortasından aşağı omurgan uzanır.
+      Çantanı iki omzunda taşımak ve dik oturmak sırtına iyi gelir.
   body.stomach:
     label: karın
-    summary: Göğüs altında bulunan躯体前部；通俗地也指胃。
-    info: 'Karın göğüs kafesinin altındaki vücut kısmıdır ve karında sindirim organları yer alır: mide, bağırsaklar, karaciğer, pankreas ve dalak gibi yapılar bulunur.'
-  body.temple:
-    label: Tempora
-    summary: Çeneye yakın olan başın yanal kısmında bulunan yumuşak bölgedir.
-    info: Temporal bölge kulak önündeki ve yan tarafındaki çene kemeri üzerindeki alandır. Anatomik olarak daha yumuşaktır çünkü bu alan squamosal temporal iskelet parçasıdır; darbelere karşı hassastır. Temporal damarlar kalbin atımına eşlik ederken hissedilebilir şekilde çarpıntı yapabilirler.
-  body.thigh:
-    label: bacak üst kısmı
-    summary: Kalçadan başlayıp diz ile biten bölge; vücudunda bulunan en büyük kas gruplarını barındırmaktadır.
-    info: Büyük diz kemiği kalça ve dizi eklemleri arasında yer alır. Vücudun en güçlü kas grubunu içerir ki bu da bacak hareketlerini desteklemeye yardımcı olurlar.
-  body.throat:
-    label: boğaz
-    summary: Ağızdan gıda borusuna bağlayan boşluk.
-    info: Boğaz burun ve ağza bağlı olan yolu temsil eder; hem havayı hem de besini taşıyan ortak bir yol sağlar. İmmün sistem için önemli olan tonsiller boğazı korurken yabancı cisimlerin nefese karışmasını engelleyen gag refleksi ile işlev görür.
+    summary: Acıkınca karnımız guruldar.
+    info: |
+      Karnın, vücudunun göğsünün altındaki yumuşak ön kısmıdır.
+      İçinde yiyecekler, vücudun kullanabilsin diye parçalanır.
+      Acıktığında karnın guruldayabilir.
+  body.hip:
+    label: kalça
+    summary: Kalçalarımız belimizin hemen altındadır.
+    info: |
+      Kalçaların, vücudunun iki yanında, bacaklarının bağlandığı yerdedir.
+      Kalça eklemleri yürümeni, koşmanı, tekme atmanı ve oturmanı sağlar.
+      Ellerini beline koyduğunda, ellerin belinin hemen altında, kalçalarının üstünde durur.
+  body.finger:
+    label: parmak
+    summary: Parmağımızla bir şeyi gösteririz.
+    info: |
+      Her elde bir başparmak ve dört parmak vardır: işaret parmağı, orta parmak, yüzük parmağı ve serçe parmak.
+      Parmaklarınla bir şeyi gösterir, yazar, sayar ve küçük şeyleri alırsın.
+      Parmak uçların dokunmayı çok iyi hisseder.
   body.thumb:
     label: başparmak
-    summary: Kısa ve güçlü elleki başlık; başlığın karşı duruş hali hayati öneme sahiptir.
-    info: Baş parmak elin kısalıp kalın olan ilk ve karşı konum alabilen parmaktır. Baş parmağın karşı koyma hareketi insanlar için araçla manevra yapmayı mümkün kılan temel bir adapasyondur. Bu özellik evrimsel süreçte gelişmiş olup yalnızca maymunlarda bulunmuştur.
+    summary: Başparmak yukarı "aferin" demektir!
+    info: |
+      Başparmak, elinin yanındaki kısa, kalın parmaktır.
+      Öteki bütün parmaklarına dokunabilir; bu da kalem ya da kaşık tutmana yardım eder.
+      Yukarı kaldırılmış başparmak "aferin" ya da "tamam" demektir.
   body.toe:
-    label: ayak parması
-    summary: Ayağın üzerindeki beş parmdan bir tanesini ifade eder.
-    info: Ayak parmağı ayaktaki beş parmaktan biridir. Ayak başparmakları yürüme sırasında denge ve itiş için çok önemlidirler çünkü vücut ağırlığının büyük kısmını taşırlar. İnsanların ayak başparmakları maymunlardan farklı olarak karşı konum alamazlar.
+    label: ayak parmağı
+    summary: Her ayağımızda beş parmak vardır.
+    info: |
+      Her ayakta beş parmak vardır; başparmak en büyükleridir.
+      Ayak parmakların ayakta dururken ve yürürken dengeni korumana yardım eder.
+      Onları oynatabilirsin ama el parmakların kadar iyi kavrayamazlar.
+  body.wrist:
+    label: bilek
+    summary: Saatimizi bileğimize takarız.
+    info: |
+      Bilek, elini koluna bağlar.
+      Elinin bükülmesini, dönmesini ve el sallamasını sağlar.
+      Birçok insan saatini bileğine takar.
+  body.ankle:
+    label: ayak bileği
+    summary: Ayak bileği ayağı bacağa bağlar.
+    info: |
+      Ayak bileği ayağını bacağına bağlar.
+      Ayağının uzanmasını, bükülmesini ve dönmesini sağlar; böylece engebeli yerlerde yürüyebilirsin.
+      Ayak bileğini burkarsan şişebilir ve ağrıyabilir.
+  body.heel:
+    label: topuk
+    summary: Topuk ayağın arkasındadır.
+    info: |
+      Topuk, ayağının yuvarlak arka kısmıdır.
+      Yürürken yere genellikle önce topuğun değer.
+      Hemen üstünde Aşil tendonu denen güçlü bir kiriş vardır.
+  body.palm:
+    label: avuç içi
+    summary: Avuçlarımızla alkışlarız.
+    info: |
+      Avuç içi, elinin iç tarafıdır.
+      Üstündeki çizgiler ve kıvrımlar elinin bükülmesine ve kavramasına yardım eder.
+      Avuçlarınla alkışlar, çak yapar ve el sallarsın.
+  body.forehead:
+    label: alın
+    summary: Alnımız kaşlarımızın üstündedir.
+    info: |
+      Alnın, yüzünün kaşlarının üstünde ve saçlarının altında kalan kısmıdır.
+      Çok düşündüğünde ya da endişelendiğinde kırışır.
+      Bir yetişkin ateşin var mı diye bakmak için alnına dokunabilir.
+  body.chin:
+    label: çene ucu
+    summary: Çenemizin ucu ağzımızın altındadır.
+    info: |
+      Çene ucu, yüzünün en alt kısmıdır ve alt dudağının altındadır.
+      Alt çene kemiğinin ön tarafıdır.
+      Düşünürken belki çeneni elinin üstüne dayarsın.
+  body.cheek:
+    label: yanak
+    summary: Üşüyünce yanaklarımız pembeleşir.
+    info: |
+      Yanakların, yüzünün gözlerinin altındaki yumuşak yanlarıdır.
+      Gülümsediğinde yuvarlaklaşır, üşüdüğünde ya da utandığında pembeleşebilirler.
+      Onları bir balon gibi havayla şişirebilirsin.
   body.tongue:
     label: dil
-    summary: Tat alma, çiğneme ve konuşma işlevleri yerine getiren ağzın içindeki kas yapıdır.
-    info: 'Dil diliyor ve konuşmaya yardımcı olmak için dil tutamacı ile kaplı bir kas dokusundandır (yaklaşık 10 bin). Dil beş temel tat algılama yeteneğine sahiptir: tatlı, tuzlusu, ekşi, acılı ve umami. Konuşma netliğini sağlar ve yemek emme işlemini destekler.'
+    summary: Yiyeceklerin tadını dilimizle alırız.
+    info: |
+      Dilin, ağzının içindeki güçlü bir kastır.
+      Tatlı, tuzlu, ekşi ve acı tatları alır; konuşmana ve yutmana da yardım eder.
+      Üstü, tat tomurcuklarını taşıyan minik kabarcıklarla kaplıdır.
   body.tooth:
     label: diş
-    summary: Yemekleri sindirmeye yardım etmek amacıyla ağza yerleştirilmiş sert yapılardan meydana gelmiştir.
-    info: Diş, en sert dokusu olan florid ile diyeşim ve pulp odasından oluşan bir yapıdır. İnsanlar kalıcı çenede genellikle otuz iki dişe sahiptirler. Florid kaybedildiğinde yeniden oluşmaz bu yüzden korunma ön plana çıkar. En eski insan dişi fosillerinin yaşı yaklaşık olarak iki milyon yıldır ki bunlara da evrim sürecini anlamak için yardımcı olurlar.
+    summary: Dişlerimizle ısırır ve çiğneriz.
+    info: |
+      Dişler yiyeceklerini ısırır ve çiğner.
+      Çocukların 20 süt dişi vardır; bunlar düşer ve yerlerine kalıcı dişler çıkar.
+      Sağlıklı kalmaları için dişlerini günde iki kez fırçala.
+  body.lip:
+    label: dudaklar
+    summary: Dudaklarımızla gülümseriz.
+    info: |
+      Dudakların, ağzının yumuşak, pembe kenarlarıdır.
+      Konuşmana, yemek yemene, ıslık çalmana ve gülümsemene yardım eder; öpücük de onlarla verilir.
+      Soğuk ve rüzgârlı havada kuruyup çatlayabilirler.
+  body.eyebrow:
+    label: kaş
+    summary: Kaşlarımız gözlerimizin üstündedir.
+    info: |
+      Kaşların, gözlerinin üstündeki tüy çizgileridir.
+      Terin ve yağmurun gözlerine akmasını engellemeye yardım eder.
+      Duyguları da gösterirler: şaşırınca kalkar, kızınca çatılırlar.
+  body.hair:
+    label: saç
+    summary: Başımızda saç çıkar.
+    info: |
+      Başında ve vücudunun çoğu yerinde kıl çıkar ama avuçlarında ve ayak tabanlarında çıkmaz.
+      Saçın başını sıcak tutar ve güneşten korur.
+      Saç hiç durmadan uzar, bu yüzden saçımızı kestiririz.
+  body.nail:
+    label: tırnak
+    summary: Tırnaklar el ve ayak parmaklarımızda çıkar.
+    info: |
+      Tırnaklar, el ve ayak parmaklarının uçlarındaki sert örtülerdir.
+      Parmak uçlarını korur, kaşınmana ve bir şeyleri almana yardım ederler.
+      Hep uzadıkları için kesilmeleri gerekir; el tırnakları ayak tırnaklarından daha hızlı uzar.
+  body.brain:
+    label: beyin
+    summary: Beynimizle düşünürüz.
+    info: |
+      Beynin başının içindedir ve kafatasın onu korur.
+      Yaptığın her şeyi o yönetir: düşünmeyi, hareket etmeyi, hissetmeyi ve hatırlamayı.
+      Sen uyurken bile çalışmaya devam eder.
+  body.lung:
+    label: akciğerler
+    summary: Akciğerlerimizle nefes alırız.
+    info: |
+      Göğsünde, kalbinin iki yanında birer tane olmak üzere iki akciğerin vardır.
+      Nefes aldığında havayla dolar ve vücudunun ihtiyaç duyduğu oksijeni alırlar.
+      Nefes verdiğinde kullanılmış havayı dışarı iterler.
+  body.liver:
+    label: karaciğer
+    summary: Karaciğer yiyecekleri sindirmemize yardım eder.
+    info: |
+      Karaciğer, karnının sağ tarafında, kaburgalarının altında duran büyük, kırmızımsı kahverengi bir organdır.
+      Yiyecekleri sindirmene yardım eder ve kanını zararlı maddelerden temizler.
+      Vücudunun içindeki en büyük organdır.
+  body.kidney:
+    label: böbrek
+    summary: Böbrekler kanımızı temizler.
+    info: |
+      Fasulye biçiminde iki böbreğin vardır; sırtına yakın, kaburgalarının hemen altındadırlar.
+      Kanını temizler; atıkları ve fazla suyu çişe dönüştürürler.
+      Yeterince su içmek onların iyi çalışmasına yardım eder.
+  body.spine:
+    label: omurga
+    summary: Omurga sırtımızı dik tutar.
+    info: |
+      Omurgan, sırtının ortasından aşağı uzanan, omur denen küçük kemiklerden oluşan uzun bir sütundur.
+      Seni dik tutar; eğilmeni ve dönmeni sağlar.
+      Beyninle vücudun arasında mesaj taşıyan omuriliği de korur.
+  body.bone:
+    label: kemik
+    summary: Kemikler vücudumuzu ayakta tutar.
+    info: |
+      Kemikler sert ve güçlüdür; hepsi birlikte iskeletini oluşturur.
+      Bir yetişkinin 206 kemiği vardır.
+      Süt, peynir ve bol bol koşturmak kemiklerinin güçlü kalmasına yardım eder.
+  body.muscle:
+    label: kas
+    summary: Kaslar hareket etmemizi sağlar.
+    info: |
+      Kaslar kemiklerini çekerek hareket etmeni sağlar.
+      Vücudunda 600'den fazla kas vardır.
+      Spor ve oyun kaslarını güçlendirir.
+  body.skin:
+    label: deri
+    summary: Deri bütün vücudumuzu kaplar.
+    info: |
+      Deri bütün vücudunu kaplar ve vücudunun en büyük organıdır.
+      Mikropların ve suyun içeri girmesini engeller; dokunuşu, sıcağı ve soğuğu hissetmeni sağlar.
+      Güneş kremi onu güneş yanığından korur.
+  body.throat:
+    label: boğaz
+    summary: Yiyecekleri boğazımızdan yutarız.
+    info: |
+      Boğazın, boynunun içinde, ağzının arkasındaki geçittir.
+      Yiyecek ve içecek oradan midene, hava da akciğerlerine iner.
+      Nezle olduğunda boğazın ağrıyabilir.
+  body.calf:
+    label: baldır
+    summary: Baldır, bacağın dizin altındaki arka kısmıdır.
+    info: |
+      Baldır, bacağının dizin altında kalan yumuşak, kaslı arka kısmıdır.
+      Kasları topuğunu kaldırır; böylece yürüyebilir, zıplayabilir ve parmak uçlarında durabilirsin.
+  body.thigh:
+    label: uyluk
+    summary: Uyluk, bacağın üst kısmıdır.
+    info: |
+      Uyluk, bacağının kalçanla dizin arasındaki üst kısmıdır.
+      İçinde vücudunun en uzun kemiği olan uyluk kemiği vardır.
+      Güçlü kasları topa vurmana, tırmanmana ve bisiklet pedalı çevirmene yardım eder.
+  body.belly_button:
+    label: göbek
+    summary: Göbek, karnın ortasındadır.
+    info: |
+      Göbek, karnının ortasındaki küçük çukur ya da tümsektir.
+      Sen doğmadan önce orada seni annene bağlayan ve sana besin getiren bir kordon vardı.
+      Doğduktan sonra kordon kesildi; göbek ondan geriye kalandır.
+  body.temple:
+    label: şakak
+    summary: Şakaklar başın iki yanındadır.
+    info: |
+      Şakakların, başının iki yanında, gözlerinle kulaklarının arasındaki düz kısımlardır.
+      Çiğnerken şakağının altında bir kasın hareket ettiğini hissedebilirsin.
+      Oradaki kemik incedir; bu da kask takmak için bir neden daha.
+  body.jaw:
+    label: çene
+    summary: Çiğnerken çenemiz hareket eder.
+    info: |
+      Çenelerin, dişlerini taşıyan kemiklerdir.
+      Alt çene, başındaki hareket edebilen tek kemiktir.
+      Çiğnerken ve konuşurken yukarı, aşağı ve iki yana hareket eder.
+  body.eyelash:
+    label: kirpik
+    summary: Kirpikler gözlerimizi korur.
+    info: |
+      Kirpikler, göz kapaklarının kenarlarındaki kısa, kıvrık tüylerdir.
+      Gözlerine toz, kum ve minik böcekler kaçmasını önlemeye yardım ederler.
+      Gözüne bir şey yaklaşınca, göz kapakların onu korumak için kırpılıp kapanır.
   body.vein:
-    label: atardamar
-    summary: Oksijensizleşmiş kanı göze alarak kalbin yanına taşıyan bir damartır.
-    info: Atardamarlar kalbe kanı geri döndüren damarlardır ve atardamarlara göre ters akışı engellemek için kapılara sahiptirler.
-  body.wrist:
-    label: El Bileği
-    summary: Bilek eklemi el ile ön kol arasında bağlantı kurar.
-    info: Eldivenin bileği el ile önlleğe bağlayan sekiz küçük kemikten oluşan bölgedir. Eldiveli dört yönde hareket ettirmeyi sağlar ayrıca dönme olanağı verir. El bileğini daraltan bir kanal olan karparnal tünel aşırı kullanım sonucu carpenter's tunnel sendromuna neden olabilir.
+    label: damar
+    summary: Toplardamarlar kanı kalbe geri taşır.
+    info: |
+      Toplardamarlar kanı kalbine geri taşıyan borulardır.
+      Bileğinde ya da dirseğinin iç tarafında onları çoğu zaman derinin altında ince mavi çizgiler olarak görebilirsin.
+      İçlerindeki kan aslında koyu kırmızıdır; yalnızca deriden mavi görünür.

@@ -36,6 +36,9 @@ class AppLocalizationsPa extends AppLocalizations {
   String get badgePurchased => 'ਖਰੀਦਿਆ';
 
   @override
+  String get badgeNew => 'ਨਵਾਂ';
+
+  @override
   String get badgePaidDeck => 'ਭੁਗਤਾਨ ਵਾਲਾ ਡੈੱਕ';
 
   @override
@@ -376,6 +379,123 @@ class AppLocalizationsPa extends AppLocalizations {
   String get styleVanGoghDesc => 'ਪੋਸਟ-ਇੰਪ੍ਰੈਸ਼ਨਿਸਟ ਘੁੰਮਦੀਆਂ ਲਕੀਰਾਂ';
 
   @override
+  String get styleVectorFlat => 'ਜਿਓਮੈਟ੍ਰਿਕ ਆਕਾਰ';
+
+  @override
+  String get styleVectorFlatDesc => 'ਸਾਫ਼ ਰੇਖਾਵਾਂ ਵਾਲੇ ਤਿੱਖੇ ਸਮਤਲ ਆਕਾਰ';
+
+  @override
+  String get styleGouache => 'ਗੁਆਸ਼';
+
+  @override
+  String get styleGouacheDesc => 'ਗੂੜ੍ਹੇ ਰੰਗਾਂ ਵਿੱਚ ਅਪਾਰਦਰਸ਼ੀ ਮੈਟ ਰੰਗ';
+
+  @override
+  String get styleWatercolorWet => 'ਗਿੱਲਾ ਜਲ-ਰੰਗ';
+
+  @override
+  String get styleWatercolorWetDesc => 'ਗਿੱਲੇ ਕਾਗਜ਼ ਉੱਤੇ ਨਰਮੀ ਨਾਲ ਫੈਲਦੇ ਰੰਗ';
+
+  @override
+  String get styleWatercolorInkLine => 'ਸਿਆਹੀ ਅਤੇ ਜਲ-ਰੰਗ';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'ਹਲਕੇ ਰੰਗਾਂ ਦੀ ਪਰਤ ਨਾਲ ਬਾਰੀਕ ਸਿਆਹੀ ਦੀਆਂ ਲਕੀਰਾਂ';
+
+  @override
+  String get styleEtching => 'ਐਚਿੰਗ';
+
+  @override
+  String get styleEtchingDesc => 'ਪੁਰਾਣੀ ਛਾਪ ਵਰਗੀਆਂ ਬਾਰੀਕ ਉੱਕਰੀਆਂ ਲਕੀਰਾਂ';
+
+  @override
+  String get styleLinocut => 'ਲਿਨੋਕੱਟ';
+
+  @override
+  String get styleLinocutDesc => 'ਥੋੜ੍ਹੇ ਰੰਗਾਂ ਵਿੱਚ ਛਪੇ ਗੂੜ੍ਹੇ ਉੱਕਰੇ ਆਕਾਰ';
+
+  @override
+  String get styleCrayon => 'ਕ੍ਰੇਅਨ';
+
+  @override
+  String get styleCrayonDesc => 'ਬੱਚੇ ਦੀ ਡਰਾਇੰਗ ਵਰਗੇ ਮੋਮ ਦੇ ਕ੍ਰੇਅਨ ਦੇ ਸਟ੍ਰੋਕ';
+
+  @override
+  String get styleLowPoly => 'ਲੋ ਪੌਲੀ';
+
+  @override
+  String get styleLowPolyDesc => 'ਸਮਤਲ ਰੰਗ ਦੇ ਤਿਕੋਣਾਂ ਤੋਂ ਬਣਿਆ';
+
+  @override
+  String get styleClaymation => 'ਮਿੱਟੀ';
+
+  @override
+  String get styleClaymationDesc => 'ਨਰਮ ਪਲਾਸਟਿਸਿਨ ਤੋਂ ਬਣਾਇਆ';
+
+  @override
+  String get styleStickerCollage => 'ਸਟਿੱਕਰ ਕੋਲਾਜ';
+
+  @override
+  String get styleStickerCollageDesc => 'ਚਿੱਟੇ ਕਿਨਾਰਿਆਂ ਵਾਲੇ ਕੱਟੇ ਹੋਏ ਸਟਿੱਕਰ';
+
+  @override
+  String get stylePressedFlowers => 'ਦਬਾਏ ਹੋਏ ਫੁੱਲ';
+
+  @override
+  String get stylePressedFlowersDesc => 'ਸੁੱਕੀਆਂ ਪੱਤੀਆਂ ਅਤੇ ਪੱਤਿਆਂ ਤੋਂ ਬਣਿਆ';
+
+  @override
+  String get stylePaperSculptureLayered => 'ਕਾਗਜ਼ ਦੀ ਕਟਾਈ';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'ਨਰਮ ਪਰਛਾਵਿਆਂ ਵਾਲੀਆਂ ਕੱਟੇ ਕਾਗਜ਼ ਦੀਆਂ ਪਰਤਾਂ';
+
+  @override
+  String get stylePolishPoster => 'ਰੈਟਰੋ ਪੋਸਟਰ';
+
+  @override
+  String get stylePolishPosterDesc => '20ਵੀਂ ਸਦੀ ਦੇ ਮੱਧ ਦੀ ਦਲੇਰ ਪੋਸਟਰ ਕਲਾ';
+
+  @override
+  String get styleChalkboard => 'ਚਾਕਬੋਰਡ';
+
+  @override
+  String get styleChalkboardDesc => 'ਗੂੜ੍ਹੇ ਬੋਰਡ ਉੱਤੇ ਚਾਕ ਨਾਲ ਡਰਾਇੰਗ';
+
+  @override
+  String get styleBlueprint => 'ਬਲੂਪ੍ਰਿੰਟ';
+
+  @override
+  String get styleBlueprintDesc => 'ਨੀਲੇ ਉੱਤੇ ਚਿੱਟੀਆਂ ਤਕਨੀਕੀ ਲਕੀਰਾਂ';
+
+  @override
+  String get styleIllumination => 'ਸਜਾਈ ਹੋਈ ਹੱਥ-ਲਿਖਤ';
+
+  @override
+  String get styleIlluminationDesc => 'ਸੋਨੇ ਦੇ ਵਰਕ ਨਾਲ ਮੱਧਕਾਲੀ ਕਿਤਾਬੀ ਕਲਾ';
+
+  @override
+  String get styleRackham => 'ਪਰੀ-ਕਹਾਣੀ ਦੀ ਸਿਆਹੀ';
+
+  @override
+  String get styleRackhamDesc =>
+      'ਪੁਰਾਣੀਆਂ ਪਰੀ-ਕਹਾਣੀਆਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਰਗੀਆਂ ਨਾਜ਼ੁਕ ਸਿਆਹੀ ਦੀਆਂ ਲਕੀਰਾਂ ਅਤੇ ਫਿੱਕੇ ਰੰਗ';
+
+  @override
+  String get styleMoebius => 'ਕਾਮਿਕ ਰੇਖਾ-ਚਿੱਤਰ';
+
+  @override
+  String get styleMoebiusDesc => 'ਸਾਫ਼ ਕਾਮਿਕ ਲਕੀਰਾਂ ਅਤੇ ਚਮਕਦਾਰ ਸਮਤਲ ਰੰਗ';
+
+  @override
+  String get styleHiroshige => 'ਲੱਕੜ ਦੀ ਛਾਪ';
+
+  @override
+  String get styleHiroshigeDesc => 'ਨਰਮ ਰੰਗ-ਢਲਾਣ ਵਾਲੀ ਜਪਾਨੀ ਦ੍ਰਿਸ਼ ਛਾਪ';
+
+  @override
   String get langAr => 'ਅਰਬੀ';
 
   @override
@@ -425,4 +545,78 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get langZhCN => 'ਚੀਨੀ';
+
+  @override
+  String get allDecksTitle => 'ਸਾਰੇ ਡੈੱਕ';
+
+  @override
+  String get allDecksSubtitle => 'ਬਾਅਦ ਵਿੱਚ ਜੋੜੇ ਗਏ ਡੈੱਕਾਂ ਸਮੇਤ ਹਰ ਡੈੱਕ';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'ਤੁਹਾਡੇ ਕੋਲ ਪਹਿਲਾਂ ਹੀ $count ਡੈੱਕ ਹਨ, ਅਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਘਟਾ ਦਿੱਤਾ ਹੈ',
+      one: 'ਤੁਹਾਡੇ ਕੋਲ ਪਹਿਲਾਂ ਹੀ 1 ਡੈੱਕ ਹੈ, ਅਸੀਂ ਉਸਨੂੰ ਘਟਾ ਦਿੱਤਾ ਹੈ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'ਖਰੀਦ ਨਾਲ ਬਾਅਦ ਵਿੱਚ ਜੋੜੇ ਗਏ ਡੈੱਕਾਂ ਸਮੇਤ ਸਾਰੇ ਡੈੱਕ ਖੁੱਲ੍ਹ ਜਾਂਦੇ ਹਨ — ਹਰ ਭਾਸ਼ਾ ਅਤੇ ਹਰ ਸ਼ੈਲੀ। ਇਹ ਸੁਮੇਲ ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ ਉੱਤੇ ਜੋੜਿਆ ਜਾਵੇਗਾ।';
+
+  @override
+  String get langBg => 'ਬਲਗੇਰੀਅਨ';
+
+  @override
+  String get langDa => 'ਡੈਨਿਸ਼';
+
+  @override
+  String get langHr => 'ਕ੍ਰੋਏਸ਼ੀਅਨ';
+
+  @override
+  String get langIt => 'ਇਤਾਲਵੀ';
+
+  @override
+  String get langNb => 'ਨਾਰਵੇਜੀਅਨ';
+
+  @override
+  String get langNl => 'ਡੱਚ';
+
+  @override
+  String get langPl => 'ਪੋਲਿਸ਼';
+
+  @override
+  String get langRo => 'ਰੋਮਾਨੀਅਨ';
+
+  @override
+  String get langSk => 'ਸਲੋਵਾਕ';
+
+  @override
+  String get langSl => 'ਸਲੋਵੇਨੀਅਨ';
+
+  @override
+  String get langSr => 'ਸਰਬੀਅਨ';
+
+  @override
+  String get langSv => 'ਸਵੀਡਿਸ਼';
+
+  @override
+  String get langUk => 'ਯੂਕਰੇਨੀ';
+
+  @override
+  String get settingsTitle => 'ਸੈਟਿੰਗਾਂ';
+
+  @override
+  String get statsToggle => 'ਗੁਮਨਾਮ ਵਰਤੋਂ ਅੰਕੜੇ';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ਐਪ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਪਛਾਣਕਰਤਾ ਨਹੀਂ, ਤੁਹਾਡੇ ਟਾਈਪ ਕੀਤੇ ਵਿੱਚੋਂ ਕੁਝ ਨਹੀਂ। ਬੰਦ ਕਰਨ ਨਾਲ ਜੋ ਹਾਲੇ ਭੇਜਿਆ ਨਹੀਂ ਗਿਆ ਉਹ ਮਿਟ ਜਾਂਦਾ ਹੈ।';
+
+  @override
+  String get rateApp => 'ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ';
 }

@@ -36,6 +36,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get badgePurchased => '購入済み';
 
   @override
+  String get badgeNew => '新着';
+
+  @override
   String get badgePaidDeck => '有料デッキ';
 
   @override
@@ -371,6 +374,120 @@ class AppLocalizationsJa extends AppLocalizations {
   String get styleVanGoghDesc => 'うねるような後期印象派の筆づかい';
 
   @override
+  String get styleVectorFlat => 'フラットベクター';
+
+  @override
+  String get styleVectorFlatDesc => 'くっきりした平面と整った輪郭';
+
+  @override
+  String get styleGouache => 'ガッシュ';
+
+  @override
+  String get styleGouacheDesc => '鮮やかな色の不透明でマットな絵の具';
+
+  @override
+  String get styleWatercolorWet => 'にじみ水彩';
+
+  @override
+  String get styleWatercolorWetDesc => '濡れた紙にやわらかく広がる色';
+
+  @override
+  String get styleWatercolorInkLine => 'ペン淡彩';
+
+  @override
+  String get styleWatercolorInkLineDesc => '細いペン線とうすい水彩';
+
+  @override
+  String get styleEtching => 'エッチング';
+
+  @override
+  String get styleEtchingDesc => '古い版画のような細い線';
+
+  @override
+  String get styleLinocut => 'リノカット';
+
+  @override
+  String get styleLinocutDesc => '少ない色で刷った力強い彫りの形';
+
+  @override
+  String get styleCrayon => 'クレヨン';
+
+  @override
+  String get styleCrayonDesc => '子どもの絵のようなクレヨンのタッチ';
+
+  @override
+  String get styleLowPoly => 'ローポリ';
+
+  @override
+  String get styleLowPolyDesc => '平らな三角形で組み立てた形';
+
+  @override
+  String get styleClaymation => 'ねんど';
+
+  @override
+  String get styleClaymationDesc => 'やわらかい粘土でつくった形';
+
+  @override
+  String get styleStickerCollage => 'ステッカーコラージュ';
+
+  @override
+  String get styleStickerCollageDesc => '白いふちの切り抜きステッカー';
+
+  @override
+  String get stylePressedFlowers => '押し花';
+
+  @override
+  String get stylePressedFlowersDesc => '乾かした花びらと葉でつくった絵';
+
+  @override
+  String get stylePaperSculptureLayered => '切り絵';
+
+  @override
+  String get stylePaperSculptureLayeredDesc => '切った紙を重ねたやわらかな陰影';
+
+  @override
+  String get stylePolishPoster => 'レトロポスター';
+
+  @override
+  String get stylePolishPosterDesc => '20世紀半ばの大胆なポスターアート';
+
+  @override
+  String get styleChalkboard => '黒板アート';
+
+  @override
+  String get styleChalkboardDesc => '暗い黒板にチョークで描いた絵';
+
+  @override
+  String get styleBlueprint => '青写真';
+
+  @override
+  String get styleBlueprintDesc => '青地に白い製図の線';
+
+  @override
+  String get styleIllumination => '装飾写本';
+
+  @override
+  String get styleIlluminationDesc => '金箔をあしらった中世の本の絵';
+
+  @override
+  String get styleRackham => 'おとぎ話のペン画';
+
+  @override
+  String get styleRackhamDesc => '昔の童話の本のような繊細なペン線と淡い色';
+
+  @override
+  String get styleMoebius => 'コミック線画';
+
+  @override
+  String get styleMoebiusDesc => 'すっきりした漫画の線と明るいベタ塗り';
+
+  @override
+  String get styleHiroshige => '木版画';
+
+  @override
+  String get styleHiroshigeDesc => 'やわらかなグラデーションの日本の風景版画';
+
+  @override
   String get langAr => 'アラビア語';
 
   @override
@@ -420,4 +537,76 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get langZhCN => '中国語';
+
+  @override
+  String get allDecksTitle => 'すべてのデッキ';
+
+  @override
+  String get allDecksSubtitle => '今後追加されるデッキも含むすべて';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'すでに$count個のデッキをお持ちなので、その分を差し引きました',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      '購入すると、今後追加されるものも含めてすべてのデッキが、すべての言語とスタイルで使えるようになります。この組み合わせはホーム画面に追加されます。';
+
+  @override
+  String get langBg => 'ブルガリア語';
+
+  @override
+  String get langDa => 'デンマーク語';
+
+  @override
+  String get langHr => 'クロアチア語';
+
+  @override
+  String get langIt => 'イタリア語';
+
+  @override
+  String get langNb => 'ノルウェー語';
+
+  @override
+  String get langNl => 'オランダ語';
+
+  @override
+  String get langPl => 'ポーランド語';
+
+  @override
+  String get langRo => 'ルーマニア語';
+
+  @override
+  String get langSk => 'スロバキア語';
+
+  @override
+  String get langSl => 'スロベニア語';
+
+  @override
+  String get langSr => 'セルビア語';
+
+  @override
+  String get langSv => 'スウェーデン語';
+
+  @override
+  String get langUk => 'ウクライナ語';
+
+  @override
+  String get settingsTitle => '設定';
+
+  @override
+  String get statsToggle => '匿名の利用統計';
+
+  @override
+  String get statsToggleSubtitle =>
+      'アプリの改善に役立ちます。アカウントも識別子も、入力した内容も含みません。オフにすると未送信の分も削除されます。';
+
+  @override
+  String get rateApp => 'アプリを評価';
 }

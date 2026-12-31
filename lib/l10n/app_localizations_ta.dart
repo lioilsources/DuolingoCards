@@ -37,6 +37,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get badgePurchased => 'வாங்கப்பட்டது';
 
   @override
+  String get badgeNew => 'புதியது';
+
+  @override
   String get badgePaidDeck => 'கட்டண டெக்';
 
   @override
@@ -379,6 +382,133 @@ class AppLocalizationsTa extends AppLocalizations {
   String get styleVanGoghDesc => 'பின்-இம்ப்ரஷனிச சுழல் கோடுகள்';
 
   @override
+  String get styleVectorFlat => 'வடிவியல் வடிவங்கள்';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'தெளிவான விளிம்புகளுடன் கூர்மையான தட்டையான வடிவங்கள்';
+
+  @override
+  String get styleGouache => 'குவாஷ்';
+
+  @override
+  String get styleGouacheDesc => 'அடர் வண்ணங்களில் ஒளிபுகா மேட் வண்ணம்';
+
+  @override
+  String get styleWatercolorWet => 'ஈர நீர்வண்ணம்';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'ஈரக் காகிதத்தில் மென்மையாகப் பரவும் வண்ணங்கள்';
+
+  @override
+  String get styleWatercolorInkLine => 'மையும் நீர்வண்ணமும்';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'இலேசான வண்ணப் பூச்சுடன் நுண்ணிய மைக்கோடுகள்';
+
+  @override
+  String get styleEtching => 'எட்சிங்';
+
+  @override
+  String get styleEtchingDesc => 'பழைய அச்சு போன்ற நுண்ணிய செதுக்கிய கோடுகள்';
+
+  @override
+  String get styleLinocut => 'லினோகட்';
+
+  @override
+  String get styleLinocutDesc =>
+      'சில வண்ணங்களில் அச்சிடப்பட்ட துணிச்சலான செதுக்கிய வடிவங்கள்';
+
+  @override
+  String get styleCrayon => 'கிரேயான்';
+
+  @override
+  String get styleCrayonDesc =>
+      'குழந்தையின் ஓவியம் போன்ற மெழுகு கிரேயான் கீறல்கள்';
+
+  @override
+  String get styleLowPoly => 'லோ பாலி';
+
+  @override
+  String get styleLowPolyDesc => 'தட்டையான நிற முக்கோணங்களால் உருவானது';
+
+  @override
+  String get styleClaymation => 'களிமண்';
+
+  @override
+  String get styleClaymationDesc =>
+      'மென்மையான பிளாஸ்டிசினால் வடிவமைக்கப்பட்டது';
+
+  @override
+  String get styleStickerCollage => 'ஸ்டிக்கர் படத்தொகுப்பு';
+
+  @override
+  String get styleStickerCollageDesc =>
+      'வெள்ளை விளிம்புடன் வெட்டிய ஸ்டிக்கர்கள்';
+
+  @override
+  String get stylePressedFlowers => 'அழுத்திய மலர்கள்';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'உலர்ந்த இதழ்கள் மற்றும் இலைகளால் செய்யப்பட்டது';
+
+  @override
+  String get stylePaperSculptureLayered => 'காகித வெட்டுருவம்';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'மென்மையான நிழல்களுடன் வெட்டிய காகித அடுக்குகள்';
+
+  @override
+  String get stylePolishPoster => 'ரெட்ரோ சுவரொட்டி';
+
+  @override
+  String get stylePolishPosterDesc =>
+      '20ஆம் நூற்றாண்டின் நடுப்பகுதியின் துணிச்சலான சுவரொட்டிக் கலை';
+
+  @override
+  String get styleChalkboard => 'சாக்போர்டு';
+
+  @override
+  String get styleChalkboardDesc => 'அடர் பலகையில் சுண்ணக்கட்டி ஓவியம்';
+
+  @override
+  String get styleBlueprint => 'புளூபிரின்ட்';
+
+  @override
+  String get styleBlueprintDesc => 'நீலத்தில் வெள்ளை தொழில்நுட்பக் கோடுகள்';
+
+  @override
+  String get styleIllumination => 'அலங்கரிக்கப்பட்ட கையெழுத்துப் பிரதி';
+
+  @override
+  String get styleIlluminationDesc => 'தங்க இலையுடன் இடைக்கால புத்தகக் கலை';
+
+  @override
+  String get styleRackham => 'தேவதைக் கதை மை ஓவியம்';
+
+  @override
+  String get styleRackhamDesc =>
+      'பழைய தேவதைக் கதை நூல்கள் போன்ற மென்மையான மைக்கோடுகளும் மங்கலான வண்ணத் தீட்டலும்';
+
+  @override
+  String get styleMoebius => 'காமிக் கோட்டோவியம்';
+
+  @override
+  String get styleMoebiusDesc =>
+      'தெளிவான காமிக் கோடுகளும் பளிச்சென்ற தட்டையான வண்ணங்களும்';
+
+  @override
+  String get styleHiroshige => 'மரக்கட்டை அச்சு';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'மென்மையான வண்ணச் சரிவுகளுடன் ஜப்பானிய நிலக்காட்சி அச்சு';
+
+  @override
   String get langAr => 'அரபு';
 
   @override
@@ -428,4 +558,79 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get langZhCN => 'சீனம்';
+
+  @override
+  String get allDecksTitle => 'அனைத்து டெக்குகளும்';
+
+  @override
+  String get allDecksSubtitle =>
+      'பின்னர் சேர்க்கப்படுபவை உட்பட ஒவ்வொரு டெக்கும்';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'உங்களிடம் ஏற்கனவே $count டெக்குகள் உள்ளன, அவற்றைக் கழித்துவிட்டோம்',
+      one: 'உங்களிடம் ஏற்கனவே 1 டெக் உள்ளது, அதைக் கழித்துவிட்டோம்',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'வாங்குவதால் பின்னர் சேர்க்கப்படுபவை உட்பட அனைத்து டெக்குகளும் திறக்கும் — ஒவ்வொரு மொழியும் ஒவ்வொரு பாணியும். இந்தக் கலவை உங்கள் முகப்புத் திரையில் சேர்க்கப்படும்.';
+
+  @override
+  String get langBg => 'பல்கேரியன்';
+
+  @override
+  String get langDa => 'டேனிஷ்';
+
+  @override
+  String get langHr => 'குரோஷியன்';
+
+  @override
+  String get langIt => 'இத்தாலியன்';
+
+  @override
+  String get langNb => 'நார்வேஜியன்';
+
+  @override
+  String get langNl => 'டச்சு';
+
+  @override
+  String get langPl => 'போலிஷ்';
+
+  @override
+  String get langRo => 'ருமேனியன்';
+
+  @override
+  String get langSk => 'ஸ்லோவாக்';
+
+  @override
+  String get langSl => 'ஸ்லோவேனியன்';
+
+  @override
+  String get langSr => 'செர்பியன்';
+
+  @override
+  String get langSv => 'ஸ்வீடிஷ்';
+
+  @override
+  String get langUk => 'உக்ரேனியன்';
+
+  @override
+  String get settingsTitle => 'அமைப்புகள்';
+
+  @override
+  String get statsToggle => 'பெயரற்ற பயன்பாட்டுப் புள்ளிவிவரங்கள்';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ஆப்பை மேம்படுத்த உதவும். கணக்கு இல்லை, அடையாளக் குறி இல்லை, நீங்கள் தட்டச்சு செய்தது எதுவும் இல்லை. அணைத்தால் இன்னும் அனுப்பப்படாதவை நீக்கப்படும்.';
+
+  @override
+  String get rateApp => 'ஆப்பை மதிப்பிடுங்கள்';
 }

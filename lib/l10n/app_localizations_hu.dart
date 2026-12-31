@@ -37,6 +37,9 @@ class AppLocalizationsHu extends AppLocalizations {
   String get badgePurchased => 'Megvásárolva';
 
   @override
+  String get badgeNew => 'Új';
+
+  @override
   String get badgePaidDeck => 'Fizetős pakli';
 
   @override
@@ -378,6 +381,129 @@ class AppLocalizationsHu extends AppLocalizations {
   String get styleVanGoghDesc => 'Posztimpresszionista örvénylő vonások';
 
   @override
+  String get styleVectorFlat => 'Geometrikus formák';
+
+  @override
+  String get styleVectorFlatDesc => 'Éles, lapos formák tiszta kontúrokkal';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc => 'Fedő, matt festék erőteljes színekben';
+
+  @override
+  String get styleWatercolorWet => 'Nedves akvarell';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Színek, amelyek lágyan szétfolynak a nedves papíron';
+
+  @override
+  String get styleWatercolorInkLine => 'Tus és akvarell';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Finom tusvonalak könnyű akvarell lazúrokkal';
+
+  @override
+  String get styleEtching => 'Rézkarc';
+
+  @override
+  String get styleEtchingDesc =>
+      'Finom, metszett vonalak, mint egy régi nyomaton';
+
+  @override
+  String get styleLinocut => 'Linómetszet';
+
+  @override
+  String get styleLinocutDesc =>
+      'Merész, kivágott formák kevés színnel nyomtatva';
+
+  @override
+  String get styleCrayon => 'Zsírkréta';
+
+  @override
+  String get styleCrayonDesc => 'Viaszos krétavonások, mint egy gyerekrajzon';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Egyszínű háromszögekből építve';
+
+  @override
+  String get styleClaymation => 'Gyurma';
+
+  @override
+  String get styleClaymationDesc => 'Puha gyurmából formázva';
+
+  @override
+  String get styleStickerCollage => 'Matricakollázs';
+
+  @override
+  String get styleStickerCollageDesc => 'Kivágott matricák fehér széllel';
+
+  @override
+  String get stylePressedFlowers => 'Préselt virágok';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Szárított szirmokból és levelekből készítve';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papírkivágás';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Kivágott papírrétegek lágy árnyékokkal';
+
+  @override
+  String get stylePolishPoster => 'Retró plakát';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Merész plakátművészet a 20. század közepéről';
+
+  @override
+  String get styleChalkboard => 'Krétatábla';
+
+  @override
+  String get styleChalkboardDesc => 'Krétarajz sötét táblán';
+
+  @override
+  String get styleBlueprint => 'Kékmásolat';
+
+  @override
+  String get styleBlueprintDesc => 'Fehér műszaki vonalak kék alapon';
+
+  @override
+  String get styleIllumination => 'Iluminált kézirat';
+
+  @override
+  String get styleIlluminationDesc => 'Középkori könyvművészet aranylevéllel';
+
+  @override
+  String get styleRackham => 'Mesekönyv-illusztráció';
+
+  @override
+  String get styleRackhamDesc =>
+      'Finom tusvonalak és visszafogott lavírozás régi meseköteteken';
+
+  @override
+  String get styleMoebius => 'Képregényvonal';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Tiszta képregényes vonalak és élénk, lapos színek';
+
+  @override
+  String get styleHiroshige => 'Fametszet';
+
+  @override
+  String get styleHiroshigeDesc => 'Japán tájkép lágy színátmenetekkel';
+
+  @override
   String get langAr => 'Arab';
 
   @override
@@ -427,4 +553,77 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get langZhCN => 'Kínai';
+
+  @override
+  String get allDecksTitle => 'Minden csomag';
+
+  @override
+  String get allDecksSubtitle => 'Minden csomag, a később hozzáadottak is';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Már van $count csomagod, jóváírtuk őket',
+      one: 'Már van 1 csomagod, jóváírtuk',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'A vásárlás minden csomagot feloldja, a később hozzáadottakat is — minden nyelvet és minden stílust. Ez a kombináció felkerül a kezdőképernyődre.';
+
+  @override
+  String get langBg => 'Bolgár';
+
+  @override
+  String get langDa => 'Dán';
+
+  @override
+  String get langHr => 'Horvát';
+
+  @override
+  String get langIt => 'Olasz';
+
+  @override
+  String get langNb => 'Norvég';
+
+  @override
+  String get langNl => 'Holland';
+
+  @override
+  String get langPl => 'Lengyel';
+
+  @override
+  String get langRo => 'Román';
+
+  @override
+  String get langSk => 'Szlovák';
+
+  @override
+  String get langSl => 'Szlovén';
+
+  @override
+  String get langSr => 'Szerb';
+
+  @override
+  String get langSv => 'Svéd';
+
+  @override
+  String get langUk => 'Ukrán';
+
+  @override
+  String get settingsTitle => 'Beállítások';
+
+  @override
+  String get statsToggle => 'Névtelen használati statisztika';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Segít az alkalmazás fejlesztésében. Nincs fiók, nincs azonosító, semmi, amit beírsz. Kikapcsoláskor törlődik, ami még nem lett elküldve.';
+
+  @override
+  String get rateApp => 'Értékeld az appot';
 }

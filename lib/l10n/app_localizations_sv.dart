@@ -37,6 +37,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get badgePurchased => 'Köpt';
 
   @override
+  String get badgeNew => 'Ny';
+
+  @override
   String get badgePaidDeck => 'Betald kortlek';
 
   @override
@@ -378,6 +381,127 @@ class AppLocalizationsSv extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpressionistiska virvlande drag';
 
   @override
+  String get styleVectorFlat => 'Geometriska former';
+
+  @override
+  String get styleVectorFlatDesc => 'Skarpa platta former med rena konturer';
+
+  @override
+  String get styleGouache => 'Gouache';
+
+  @override
+  String get styleGouacheDesc => 'Täckande matt färg i starka toner';
+
+  @override
+  String get styleWatercolorWet => 'Våtakvarell';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Färger som mjukt flyter ut på vått papper';
+
+  @override
+  String get styleWatercolorInkLine => 'Tusch och akvarell';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Fina tuschlinjer med lätta akvarelllaveringar';
+
+  @override
+  String get styleEtching => 'Etsning';
+
+  @override
+  String get styleEtchingDesc =>
+      'Fina graverade linjer, som i ett gammalt tryck';
+
+  @override
+  String get styleLinocut => 'Linoleumsnitt';
+
+  @override
+  String get styleLinocutDesc => 'Kraftfulla skurna former tryckta i få färger';
+
+  @override
+  String get styleCrayon => 'Oljekrita';
+
+  @override
+  String get styleCrayonDesc => 'Vaxiga kritstreck, som i en barnteckning';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Uppbyggd av plant skuggade trianglar';
+
+  @override
+  String get styleClaymation => 'Lera';
+
+  @override
+  String get styleClaymationDesc => 'Formad av mjuk modellera';
+
+  @override
+  String get styleStickerCollage => 'Klistermärkeskollage';
+
+  @override
+  String get styleStickerCollageDesc => 'Utklippta klistermärken med vit kant';
+
+  @override
+  String get stylePressedFlowers => 'Pressade blommor';
+
+  @override
+  String get stylePressedFlowersDesc => 'Gjord av torkade kronblad och blad';
+
+  @override
+  String get stylePaperSculptureLayered => 'Pappersklipp';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Lager av klippt papper med mjuka skuggor';
+
+  @override
+  String get stylePolishPoster => 'Retroaffisch';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Djärv affischkonst från mitten av 1900-talet';
+
+  @override
+  String get styleChalkboard => 'Griffeltavla';
+
+  @override
+  String get styleChalkboardDesc => 'Kritteckning på en mörk tavla';
+
+  @override
+  String get styleBlueprint => 'Ritning';
+
+  @override
+  String get styleBlueprintDesc => 'Vita tekniska linjer på blått';
+
+  @override
+  String get styleIllumination => 'Illuminerat manuskript';
+
+  @override
+  String get styleIlluminationDesc => 'Medeltida bokkonst med bladguld';
+
+  @override
+  String get styleRackham => 'Sagobokstusch';
+
+  @override
+  String get styleRackhamDesc =>
+      'Fina tuschlinjer och dämpade laveringar som i gamla sagoböcker';
+
+  @override
+  String get styleMoebius => 'Seriestil';
+
+  @override
+  String get styleMoebiusDesc => 'Rena serielinjer och klara platta färger';
+
+  @override
+  String get styleHiroshige => 'Träsnitt';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Japanskt landskapstryck med mjuka övergångar';
+
+  @override
   String get langAr => 'Arabiska';
 
   @override
@@ -427,4 +551,78 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get langZhCN => 'Kinesiska';
+
+  @override
+  String get allDecksTitle => 'Alla kortlekar';
+
+  @override
+  String get allDecksSubtitle =>
+      'Alla kortlekar, även de som läggs till senare';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Du har redan $count kortlekar, vi har dragit av dem',
+      one: 'Du har redan 1 kortlek, vi har dragit av den',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Köpet låser upp alla kortlekar, även de som läggs till senare — alla språk och alla stilar. Den här kombinationen läggs till på din startskärm.';
+
+  @override
+  String get langBg => 'Bulgariska';
+
+  @override
+  String get langDa => 'Danska';
+
+  @override
+  String get langHr => 'Kroatiska';
+
+  @override
+  String get langIt => 'Italienska';
+
+  @override
+  String get langNb => 'Norska';
+
+  @override
+  String get langNl => 'Nederländska';
+
+  @override
+  String get langPl => 'Polska';
+
+  @override
+  String get langRo => 'Rumänska';
+
+  @override
+  String get langSk => 'Slovakiska';
+
+  @override
+  String get langSl => 'Slovenska';
+
+  @override
+  String get langSr => 'Serbiska';
+
+  @override
+  String get langSv => 'Svenska';
+
+  @override
+  String get langUk => 'Ukrainska';
+
+  @override
+  String get settingsTitle => 'Inställningar';
+
+  @override
+  String get statsToggle => 'Anonym användningsstatistik';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Hjälper oss att förbättra appen. Inget konto, ingen identifierare, inget du skriver. Stänger du av den raderas det som ännu inte skickats.';
+
+  @override
+  String get rateApp => 'Betygsätt appen';
 }

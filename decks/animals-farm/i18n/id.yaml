@@ -2,246 +2,353 @@ lang: id
 pivot: false
 title: Hewan Ternak
 cards:
-  farm.alpaca:
-    label: alpaka
-    summary: Hewan kerabat llama yang lebih kecil dan dibesarkan untuk wolnya.
-    info: Alpaca adalah hewan berkaki empat dari kelompok unta liar di Amerika Selatan dengan bulu halus sangat terkenal karena kualitasnya tinggi—hangat, anti-alergenik serta bahkan lebih lembut daripada bahan kasimir. Terdapat dua jenis utama yaitu huacayas berbulu bergelombang atau suriyas memiliki tekstur seperti sutra.
-  farm.barn_cat:
-    label: Kucing gudang
-    summary: Seekor kucing domestik yang dipelihara di pertanian sebagai pemburu hama pengerat.
-    info: Kucing gudang adalah seekor kucing rumahan hidup dalam lingkungan agraris tempat ia berburu tikus dan kelelawar untuk mengendalikan populasi mereka serta melindungi persediaan bahan bakaran ternak maupun biji-bijian dari kerontangan oleh binatang pengeret ini. Kucing jenis ini biasanya kurang terbiasa bersosialisasi dengan manusia dibandingkan kucing peliharaan pada umumnya.
-  farm.beehive:
-    label: kotak sarang lebah
-    summary: Konstruksi kayu yang berfungsi sebagai tempat tinggal buatan bagi lebah madu.
-    info: Kotak sarang adalah rumah buatan untuk koloni lebah Apis melliferum dan menggantikan lubang pohon di mana lebah liar hidup. Satu koloni biasanya terdiri dari sekitar 50 hingga 80 ribu ekor lebah. Setiap tahunnya setiap koloni dapat memproduksi antara 20 sampai 30 kilogram madu.
-  farm.boar:
-    label: babi jantan
-    summary: Jantan babi liar atau ternak.
-    info: Babi jantan adalah individu betina yang tidak dikasiro dari spesies babi rumahan maupun hutan (sus scrofa). Di peternakan mereka dipelihara untuk reproduksi dan sperma digunakan dalam inseminasi buatan. Babi jantan liar memiliki gading besar serta bersifat sangat defensif secara aggresif.
-  farm.calf:
-    label: anak sapi
-    summary: Anakan kerbau atau sapi hingga usia satu tahun.
-    info: Sapi anak adalah bayi ternak dari kelahirannya sampai dipisahkan dari induhnya atau berusia setahun. Bayi sapinya biasanya bisa bangkit dengan cepat karena naluri ibunya yang kuat. Anak-anak sapi yang dibesarkan untuk produksi susu sering kali diperpisah lebih awal dari sang ibu. Daging anakan sapi disebut veal dan dianggap sebagai hidangan istimewa dalam banyak jenis kuliner Eropa.
-  farm.carp:
-    label: karper
-    summary: Ikan air tawar besar yang merupakan hidangan Natal tradisional di Ceko.
-    info: Karper biasa adalah ikan terbesar yang dipelihara dalam kolam cekoslowakia dan tak pernah dilepaskan dari liburan Natal di negara tersebut. Ia didomestifikasi pada abad pertengahan khususnya di Bohemia dengan sistem tambakan Trebon sebagai contoh utama. Karper omnivora ini berkembang biak cepat serta bisa mencapai berat lebih dari 30 kilogram.
-  farm.chicken:
-    label: ayam
-    summary: Burung ternak penghasil telur.
-    info: Ayam adalah jenis unggas yang paling umum di dunia. Mereka bertelur dan dipelihara untuk dagingnya; terdapat lebih dari 25 miliar ekor.
   farm.cow:
     label: sapi
-    summary: Hewan ternak besar yang menghasilkan susu.
-    info: Sapi domestik dibesarkan untuk daging dan susunya. Salah satu sumber makanan utama di seluruh dunia; sapi perah dapat menghasilkan hingga 20–30 liter susu setiap hari.
-  farm.deer:
-    label: rusa ternak
-    summary: Rusa atau rusa merah yang dipelihara di peternakan untuk daging liar.
-    info: Di Ceko, daanek ataupun rusa dipelihara dalam kebun binatang serta pertanian guna menghasilkan makanan dari satwa liar ini.Daanek lebih kecil daripada eland biasa dengan tanduk unik bergerigi.Rantai tanduknya berganti setiap tahun secara alami.Masakan hasil pembiakaannya menjadi pilihan sehat sebagai pengganti daging sapi.
-  farm.donkey:
-    label: keledai
-    summary: Hewan kerja telinga dengan langkah yang dapat diandalkan.
-    info: Keledai adalah keledai liar Afrika yang telah terdomestikasi dan selama berabad-abad digunakan sebagai hewan kerja. Ia tangguh, dapat dipercaya, serta mampu membawa beban berat.
-  farm.duck:
-    label: itik
-    summary: Burung air dengan paruh datar yang dipelihara di peternakan.
-    info: Itik rumahan adalah unggas yang dipelihara untuk daging dan telur. Ia dapat berenang dengan baik karena memiliki selaput antara jari-jarinya dan mengeluarkan suara karakteristik seperti 'kwak'.
-  farm.emu:
-    label: ternak burung cenderawas
-    summary: Burung cenderawasa yang dipelihara untuk minyak, daging dan kulit di Australia.
-    info: Di Australia, orang mempelihara burung cendrawas meja ternaknya karena nilai ekonominya berupa daging, minyak dari gembelnya—yang digunakan dalam kecantikan—and juga kulitnya sendiri. Minyak ini memiliki sifat anti-inflamasi sehingga banyak dimanfaatkannya baik pada pengobatan tradisional maupun moderen saat ini; usaha peternakan jenis unggas langka tersebut semakin berkembang pesat hingga mencapai Amerika Serikat serta Eropa.
-  farm.farm_shrimp:
-    label: udang tambak
-    summary: Udang laut yang dibudidayakan secara intensif di kolam pesisir.
-    info: Lebih dari setengah udang dunia berasal dari budidaya jenis Litopenaeus vannamei ini karena pertumbuhan cepat dan adaptabilitasnya tinggi terhadap lingkungan berbeda-beda seperti air payau maupun air tawar.
-  farm.foal:
-    label: anak kuda
-    summary: Anakan kuda di bawah usia satu tahun yang dapat berdiri dalam beberapa jam setelah lahir.
-    info: Anak kuda adalah bayi hingga umur satu tahun pertamanya. Dalam waktu hanya beberapa jam sesudah dilahirkan mereka sudah bisa bangkit dan mulai menyusu air susu ibunya sendiri.
-  farm.freshwater_crayfish:
-    label: udang sungai
-    summary: Korupung air tawar yang dipelihara sebagai makanan enak.
-    info: |-
-      Udang sungai dulu sangat umum di Ceko tetapi hampir punah karena wabah penyakit dan pencemaran air.
-      Sekarang dia dibudi daya dalam peternakan khusus.
-      Dia adalah penunjuk kebersihan air—hanya hidup di aliran air bersih.
-      Pada abad kesembilan belas ekspor udang dari Ceko menuju Prancis dan Jerman merupakan bisnis besar.
-  farm.garden_snail:
-    label: snail garden
-    summary: Cacing tanah besar yang dimakan di kuliner Prancis sebagai escargot.
-    info: Snail gardener adalah cacing daratan terbesar di Eropa dan merupakan hidangan penyetan berharga dalam masakannya disebut escargot. Ia menghabiskan musim dingin dengan menyembunyikan dirinya serta menutup kerangnya menggunakan membran hibernasi bernama 'hibernacula'. Budidayanya dikenal sebagai heliciculture dilakukan di negara-negara seperti Perancis, Italia, maupun lainnya.
-  farm.goat:
-    label: kambing
-    summary: Hewan ternak berjumbai yang menghasilkan susu enak.
-    info: Kambing domestik dipelihara untuk diambil susunya, dagingnya, dan bulunya. Hewan ini sangat adaptif dan mampu bertahan hidup dengan berbagai jenis tumbuhan termasuk daerah kering.
-  farm.goat_dairy:
-    label: kambing perah
-    summary: Hewan ternak yang dipelihara untuk menghasilkan susu digunakan dalam pembuatan keju dan yogurt.
-    info: |-
-      Domba jantan telah dijinakan lebih dari sepuluh ribu tahun silam dan merupakan salah satu binatang peternakan terluas tersebar.
-      Susu dombai tinggi nutrisi serta mudah dicerna dibanding suku sapi; cocok bagi orang dengan ketidakcukupan lactose intolerance
-      Keju seperti Keferre atau Fetta juga dapat dibuat menggunakan bahan dasar ini.
-  farm.goose:
-    label: orang mandarin
-    summary: Burung unggas besar yang dipelihara untuk dagingnya, bulu sayap dan bulunya.
-    info: Orang Mandarinkaya berasal dari bebek liar lebih dari tiga ribu tahun lalu. Ini adalah salah satu hewan ternak pertama; di Roma kuno mereka menjaga Kapiol.Capitole. Mereka sangat dicari karena hati beku, daging panggang tetapi juga foie gras. Bulu bebek digunakan sebagai alat tulis tradisional.
-  farm.guinea_fowl:
-    label: burung puyuh
-    summary: Burung dari Afrika yang dipelihara untuk daging dan sebagai pengusir ular.
-    info: |-
-      Puyuh berdasi berasal dari Afrika tempat ia hidup liar di sabana.
-      Pada peternakan dia sangat bernilai karena mampu mengamati lingkungan sekitarnya dengan suaranya yang keras sehingga dapat memperingatkan kehadiran buaya atau manusia asing.
-      Ia memiliki bulu abu-abu bertotol putih serta kepala merah-biru tanpa bulu.
-      Dagingnya mirip rasa burung berkicau.
-  farm.guinea_pig_farm:
-    label: tupai guinea
-    summary: Tupai guinea dipelihara untuk diambil dagingnya atau sebagai hewan peliharanan.
-    info: |-
-      Keluarga tupai guinea berasal dari Pegunungan Andes yang telah dikembangbiakkan oleh suku Inkas lebih dari tiga ribu tahun lalu sebagai sumber protein ternak.
-      Hingga sekarang masih menjadi bagian penting dalam kuliner tradisionil negara-negara seperti Perú dan Kolombia dengan nama 'cuy'.
-      Pada wilayah Eropa serta Utara Benua Amerika ia juga sangat diminati karena sering digunakan anak-anak sebagai temannya.
-  farm.highland_cattle:
-    label: sapi Skotland Tinggi
-    summary: Sapi berambut cokelat panjang dengan tanduk besar dari Skotlandia.
-    info: Highland Skotlandia adalah ras sapi tua yang dibesarkan di lingkungan keras pegunungan Skotlandia. Rambutnya yang panjang dan bercorak merah memberinya perlindungan terhadap kelembapan serta dingin. Ia lebih kuat dan kurang rentan pada penyakit jika dibandingkan jenis lain.
-  farm.horse:
-    label: kuda
-    summary: Hewan ternak kuat yang digunakan untuk berkuda dan bekerja.
-    info: Kuda domestik (Equus ferus caballus) selama berabad-abad menjadi penting dalam transportasi, pertanian, dan perang. Kini hewan ini juga dikembangbiakkan untuk olahraga dan rekreasi.
-  farm.lamb:
-    label: anak domba
-    summary: Anakan domba yang berusia kurang dari satu tahun dan menjadi simbol musim semi serta ketidakbersalah.
-    info: Anak domba adalah anakan hewan ternak dengan usia di bawah setahun. Ia lahir dalam kelompok kecil atau secara tunggal dan mulai memperoleh susu ibunya beberapa hari pertama hidupnya. Dalam agama Kristen anak domba melambangkan kesucian jiwa manusia maupun Yesus sebagai Sang Kambing Suci.
-  farm.llama:
-    label: lama
-    summary: Mamalia dari kelompok unta di Amerika Selatan yang dipelihara untuk wol dan sebagai binatang bawaan.
-    info: Alpaka adalah mamalia berbulu halus dari kawasan pegunungan Andes yang telah dibudidayakan oleh suku Inkas lebih dari lima ribu tahun silam. Hewan ini menjadi pengguna utama dalam kekaisaran Andes karena mampu membawa beban seberat sampai dengan sepertiga bobot tubuhnya sendiri. Bulunya sangat bernilai tinggi akibat sifat isolasi termal alaminya.
-  farm.mule:
-    label: mule
-    summary: Hibrid sterilen antara keledai dan onta dengan ketangguhan serta daya tahan luar biasa.
-    info: Sebuah melek adalah hibrid hasil persilangan antara seekor betina kuda atau jantan unggas yang disebut 'klisen' dan onta ('donky'), sedangkan perkawinan berlawanan dinamakan 'mul'. Ia tidak subur tetapi sangat tangguh, kuat, dan penuh stamina. Mele memiliki kemampuan navigasi di medan alami yang baik dan lebih hati-hati dibandingkan kuda secara umum.
-  farm.mussel:
-    label: kerang
-    summary: Kerang laut yang dapat dimakan dibudidayakan di lautan dengan tali.
-    info: Lautan kerang adalah spesies moluska dua cangkul yang banyak dipelihara dalam tambak-tambak di pesisir Atlantik Eropa. Ia dibudidayakan pada talinya atau raknya dan hidup berdasarkan pasang surut air laut. Kerang ini menyaring air sehingga menjadi produk ramah lingkungan dengan karbon rendah.
-  farm.ostrich:
-    label: burung unta ternak
-    summary: Burung unta yang dipelihara untuk dagingnya, bulunya dan kulitnya.
-    info: |-
-      Unta adalah dua kakinya tercepat di dunia dan dibudidayakan pada peternakan karena daging, bulu serta kulitnya.
-      Daging burung unta berwarna merah seperti sapi tetapi dengan kadar lemak dan kolesterol lebih rendah.
-      kulit dari unta sangat dicari dalam industri peralatan mewah.
-  farm.ox:
-    label: banteng
-    summary: Sapi jantan yang dikastrasi menjadi hewan tarikan pertanian terpenting secara historis.
-    info: Seekor sapi adalah binatang ternak betina atau jantan dewasa yang telah dikastras untuk digunakan dalam pekerjaan berat di bidang agraria dan perkebunan. Selama ribuan tahun ia merupakan sumber tenaga utamanya bagi petani dari seluruh dunia karena kekuatan serta kesabarannya melewati tanah pada masa awal pengembangan sistem pertanian tradisionil.
-  farm.oyster:
-    label: kerang budidaya
-    summary: Cacing laut yang dibudidayakan di lautan pesisir menggunakan tali atau kandang.
-    info: |-
-      Kerang dipelihara dalam air teritorial pantai dengan cara menggantungnya pada talinya atau memasukkannya ke dalam keranjang jaring;
-      dewasa setelah usia antara 3 hingga 5 tahun.
-      Ia menyaring dan membantu membersihan lingkungan maritim dari polusi,
-      sedangkan jenis berlian seperti kerang mutiara adalah sumber alami permata.
-  farm.peacock:
-    label: merak merah
-    summary: Burung jantan yang dipelihara di kebun dan ladang untuk dekorasi.
-    info: Merak adalah burung endemik India dengan ekor berwarna mengkilap dari spesies Pavo crisatus. Jantannya membuka lebih dari serATUS buluh indah menjadi payung megah saat menarik betina. Suarnya sangat keras dan nyaring.
-  farm.pheasant:
-    label: bebek peternak
-    summary: Bebek yang dipelihara di pertanian dan dilepaskan untuk berburu.
-    info: Beberapa bebek betina dibudidayakan secara intensif karena dagingnya yang enak digunakan dalam hidangan mewah.
+    summary: Hewan ternak besar penghasil susu
+    info: |
+      Sapi Holstein yang hitam putih adalah sapi perah paling umum di dunia.
+      Sapi makan rumput, lalu mengeluarkannya lagi dari perut dan mengunyahnya ulang; ini disebut memamah biak.
+      Susunya dipakai untuk membuat mentega, keju, dan yoghurt.
   farm.pig:
     label: babi
-    summary: Hewan ternak berwarna merah muda dengan hidung rawan.
-    info: Babi domestik adalah hewan ternak cerdas yang dipelihara untuk dagingnya. Babi omnivora dan dapat mengingat tugas-tugas kompleks.
-  farm.pigeon_farm:
-    label: merpati piara
-    summary: Merpati yang dipelihara untuk dagingnya (sprootje merpati) atau balapan terbang.
-    info: Merpati rumah adalah bentuk merpati batu yang telah dijinakkan melalui seleksi alami dan pemuliaan menghasilkan berbagai jenis dengan ciri unggul tertentu seperti kecepatannya dalam menempuh jarak panjang secara cepat hingga mencapai lebih dari seratus lima puluh kilometer per jam.
-  farm.piglet:
-    label: anak babi
-    summary: Anakan dari hewan babi yang biasanya berwarna merah muda dan aktif.
-    info: |-
-      Babi anakan adalah bayi babi domestik dalam minggu-minggu pertama kehidupannya.
-      Bayi-bayinya sangat kecil saat lahir tetapi berkembang dengan cepat.
-      Betina beterbangan menghasilkan sekitar sepuluh sampai dua belas anak per kelahiran.
-  farm.pony:
-    label: ponik
-    summary: Kuda berkaki pendek yang populer untuk dikendarai anak-anak.
-    info: Poni adalah jenis kecil dari hewan kudan dengan tinggi maksimal sekitar 14,2 hasta di bagian bahu atau kurang lebih setara 147 sentimeter. Poni Selandia merupakan varietas terkecil dan berasal dari pulau-pulau Skotlandia bernama Shetlands. Mereka memiliki tubuh kuat serta tahan pada kondisi buruk.
-  farm.quail:
-    label: burung puyuh Jepang
-    summary: Burung kecil yang dibudidayakan untuk telur dan daging.
-    info: |-
-      Puyuh Jepang adalah jenis burung puyuh piaraan yang dipeliharan secara intensif karena telurya maupun dagingnya.
-      Pembawa betina bertelur hampir setiap hari; telor-telor ini dihargai tinggi dalam banyak kuliner.
-      Mereka mencapai masa dewasa dengan cepat—telah mulai bertelur pada usia enam minggu saja.
-      Di Jepang mereka juga dikembangkan sebagai burung berkicau, dimana budaya pemeliharannya sudah menjadi bagian dari warisan lama.
-  farm.rabbit:
-    label: kelinci
-    summary: Kelinci rumahan dipelihara untuk dagingnya, bulunya atau sebagai hewan peliharaan.
-    info: |-
-      Kerbau kelinci telah dijinakkan pada abad pertengahan dari spesies liar Oryctolagus europaeus.
-      Ia memiliki lebih dari lima puluh ras yang tercatat dengan perbedaan ukuran tubuh dan warnanya serta jenis rambut.
-      Pembibing betina dapat melahirkan antara empat sampai dua belas anak dalam satu kali keguguran setiap tahunnya.
-      Di Eropa, kerbau ini merupakan binatang piara ketiga favorit sesudah anjing dan kucing.
-  farm.ram:
-    label: domba betina
-    summary: Hewan yang merupakan induk dari spesies Ovis orientalis dengan ciri khas tidak memiliki atau hanya sedikit memilikinya.
-    info: Betina adalah hewan dewasa dari jenis kelamin perempuan dalam populasi ini dan biasanya lebih kecil ukurannya dibandingkan individu lainnya di habitat alami mereka seperti pegunungan tinggi Asia Tengah.
-  farm.rooster:
-    label: jantan ayam
-    summary: Jantan ayam domestik yang mengumandangkan fajar dengan berkokok.
-    info: Ayam jantan adalah laki-lakinya unggas rumah tangga dan bisa diidentifikasi dari bulunya yang warna-warni serta adanya karang hidungnya. Berkokok merupakan bentuk perilaku territorial dan tidak hanya dilakukan saat matahari mulai naik tetapi juga sewaktu-waktunya.
-  farm.salmon:
-    label: salmon
-    summary: Ikan laut besar yang berenang ke sungai untuk bertelur dan secara luas dipelihara di tambak.
-    info: Salmón adalah ikan anadroma—ia berkembang biak di lautan tetapi kembali ke aliran air tempat ia dilahirkan saat mencapainya dewasa seksual melalui migrasi intensifnya menuju daerah reproduksi spesifik dalam jumlah banyak setiap tahun.
+    summary: Hewan ternak merah muda berekor keriting
+    info: |
+      Babi hampir tidak berkeringat, jadi ia berguling di lumpur supaya tubuhnya dingin.
+      Penciumannya sangat tajam, dan ia menggali tanah dengan moncongnya yang pipih.
+      Babi itu pintar dan bisa belajar mengenali namanya sendiri.
   farm.sheep:
     label: domba
-    summary: Hewan ternak berbulu yang menghasilkan wol dan susu.
-    info: Domba rumah dijinakkan untuk wol, daging, dan susunya. Mereka hidup dalam kawanan dan merupakan salah satu hewan pertama yang dikembangbiakkan manusia.
+    summary: Hewan ternak berbulu wol
+    info: |
+      Domba dipelihara untuk diambil wol, susu, dan dagingnya.
+      Wolnya terus tumbuh, jadi dicukur setahun sekali, biasanya pada musim semi.
+      Domba merasa paling aman bila bersama-sama, jadi mereka berkumpul rapat dalam kawanan.
+  farm.chicken:
+    label: ayam betina
+    summary: Unggas ternak yang bertelur
+    info: |
+      Ayam betina yang rajin bisa bertelur hampir setiap hari.
+      Ayam berasal dari ayam hutan merah, burung liar dari Asia Tenggara.
+      Ayam mengais-ngais tanah dan mematuk biji, cacing, dan serangga.
+  farm.goat:
+    label: kambing
+    summary: Hewan ternak bertanduk dan berjanggut
+    info: |
+      Kambing pandai memanjat dan bisa berdiri di batu yang curam dan sempit.
+      Ia suka ingin tahu dan menggigit-gigit hampir apa saja, bahkan kulit kayu dan daun.
+      Pupil matanya yang hitam tidak bulat, tetapi berbentuk persegi panjang.
+  farm.horse:
+    label: kuda
+    summary: Hewan besar dan kuat untuk ditunggangi
+    info: |
+      Sejak ribuan tahun lalu, manusia menunggangi kuda dan memakainya untuk bekerja.
+      Kuda makan rumput dan jerami, dan bisa tidur ayam sambil berdiri.
+      Matanya ada di samping kepala, jadi ia bisa melihat hampir ke segala arah.
+  farm.donkey:
+    label: keledai
+    summary: Hewan pekerja keras bertelinga panjang
+    info: |
+      Keledai kuat dan langkahnya mantap, jadi ia bisa membawa beban di jalan setapak yang curam dan berbatu.
+      Telinganya yang panjang membantunya mendengar dengan baik dan menjaga tubuhnya tetap sejuk.
+      Suara keledai yang keras berbunyi "hi-hoo".
+  farm.duck:
+    label: bebek
+    summary: Unggas ternak yang berjalan megal-megol dan berenang
+    info: |
+      Bebek ternak putih, seperti bebek peking, berasal dari itik mallard liar.
+      Bulunya tahan air, dan kakinya yang berselaput cocok untuk mengayuh di air.
+      Bebek berjalan megal-megol karena kakinya terletak jauh di belakang tubuhnya.
+  farm.turkey:
+    label: kalkun
+    summary: Unggas ternak besar yang bersuara "glu-glu"
+    info: |
+      Kalkun jantan mengembangkan ekornya dan bersuara "glu-glu" untuk memikat betina.
+      Kalkun berasal dari Amerika Utara.
+      Di Amerika Serikat, banyak keluarga makan kalkun pada Hari Thanksgiving.
+  farm.rabbit:
+    label: kelinci
+    summary: Hewan berbulu lebat bertelinga panjang
+    info: |
+      Kelinci ternak dan peliharaan berasal dari kelinci liar Eropa.
+      Gigi depannya terus tumbuh, jadi ia perlu banyak jerami untuk dikunyah.
+      Kelinci yang telinganya terkulai disebut kelinci lop.
+  farm.rooster:
+    label: ayam jantan
+    summary: Ayam jantan yang berkokok
+    info: |
+      Ayam jantan juga disebut ayam jago.
+      Ia berkokok keras, sering saat subuh, untuk memberi tahu bahwa tempat ini miliknya.
+      Di kepalanya ada jengger merah yang besar, dan bulu ekornya panjang dan mengilap.
+  farm.goose:
+    label: angsa
+    summary: Unggas ternak putih besar yang suka berteriak
+    info: |
+      Angsa ternak berasal dari angsa greylag liar.
+      Angsa adalah penjaga yang baik, karena ia berteriak dan mendesis keras bila ada orang asing datang.
+      Bulu halusnya yang lembut dipakai untuk mengisi selimut dan bantal.
+  farm.guinea_fowl:
+    label: ayam mutiara
+    summary: Unggas ternak berbintik dari Afrika
+    info: |
+      Ayam mutiara berasal dari Afrika, dan bulunya abu-abu penuh bintik putih.
+      Ia berisik dan berteriak keras kalau melihat bahaya.
+      Petani menyukainya karena ia memakan caplak, serangga, dan hama lainnya.
+  farm.quail:
+    label: burung puyuh
+    summary: Unggas ternak kecil dengan telur mungil
+    info: |
+      Puyuh jepang adalah burung kecil yang diternakkan untuk diambil telur dan dagingnya.
+      Telurnya mungil dan penuh bintik cokelat.
+      Puyuh muda sudah mulai bertelur saat umurnya baru sekitar dua bulan.
+  farm.llama:
+    label: llama
+    summary: Hewan berbulu wol dari Amerika Selatan yang berleher panjang
+    info: |
+      Llama berasal dari Pegunungan Andes di Amerika Selatan.
+      Orang memeliharanya untuk diambil wolnya dan untuk membawa beban di jalan pegunungan.
+      Kalau sedang kesal, llama bisa meludah.
+  farm.alpaca:
+    label: alpaka
+    summary: Kerabat llama yang berbulu lebat
+    info: |
+      Alpaka lebih kecil daripada llama dan terutama dipelihara untuk wolnya yang lembut dan hangat.
+      Ia berasal dari dataran tinggi Pegunungan Andes di Amerika Selatan.
+      Alpaka hidup berkawanan dan saling bersenandung pelan.
+  farm.yak:
+    label: yak
+    summary: Lembu berbulu gondrong dari pegunungan tinggi
+    info: |
+      Yak hidup di pegunungan Tibet dan Himalaya yang tinggi dan dingin.
+      Bulunya yang panjang dan tebal membuatnya tetap hangat dalam cuaca yang membeku.
+      Orang memakai yak untuk membawa beban dan memeliharanya untuk diambil susu, daging, dan bulunya.
+  farm.ox:
+    label: lembu
+    summary: Hewan kuat yang menarik bajak dan gerobak
+    info: |
+      Lembu ini adalah sapi jantan dewasa yang dilatih untuk bekerja.
+      Lembu sering bekerja berpasangan, dihubungkan dengan kuk kayu.
+      Sebelum ada traktor, lembulah yang mengerjakan banyak pekerjaan berat di pertanian.
+  farm.mule:
+    label: bagal
+    summary: Hewan hasil kawin silang kuda dan keledai
+    info: |
+      Bapak bagal adalah keledai dan ibunya adalah kuda.
+      Ia besar dan kuat seperti kuda, dan langkahnya mantap seperti keledai.
+      Bagal hampir tidak pernah bisa punya anak sendiri.
+  farm.pony:
+    label: kuda poni
+    summary: Kuda kecil yang kekar
+    info: |
+      Kuda poni adalah jenis kuda yang bertubuh kecil.
+      Poni Shetland berasal dari pulau-pulau di utara Skotlandia dan bulunya tebal untuk melawan angin dan dingin.
+      Untuk ukurannya, kuda poni sangat kuat.
+  farm.lamb:
+    label: anak domba
+    summary: Bayi domba
+    info: |
+      Anak domba adalah domba yang masih muda.
+      Tak lama setelah lahir, ia sudah bisa berdiri dan berjalan.
+      Anak domba menyusu pada induknya dan senang berlari serta melompat bersama-sama.
+  farm.piglet:
+    label: anak babi
+    summary: Bayi babi
+    info: |
+      Anak babi adalah bayi babi.
+      Induk babi bisa melahirkan lebih dari sepuluh anak sekaligus.
+      Setiap anak babi segera tahu puting induk mana yang menjadi miliknya.
+  farm.calf:
+    label: anak sapi
+    summary: Bayi sapi
+    info: |
+      Anak sapi, atau pedet, adalah bayi sapi.
+      Sekitar satu jam setelah lahir, ia sudah bisa berdiri.
+      Mula-mula ia hanya minum susu, dan setelah beberapa minggu ia mulai mencicipi rumput.
+  farm.foal:
+    label: anak kuda
+    summary: Bayi kuda
+    info: |
+      Anak kuda adalah bayi kuda.
+      Beberapa jam setelah lahir, ia sudah bisa berdiri dan berjalan.
+      Kakinya begitu panjang sehingga ia harus mengangkangkannya lebar-lebar untuk mencapai rumput.
+  farm.peacock:
+    label: merak
+    summary: Burung dengan kipas bulu ekor yang besar
+    info: |
+      Merak sering dipelihara di taman dan di tanah perkebunan yang luas.
+      Bulu ekor merak jantan yang panjang rontok setelah musim panas dan tumbuh lagi setiap tahun.
+      Pada malam hari, merak tidur tinggi di atas pohon.
+  farm.pheasant:
+    label: burung pegar
+    summary: Burung berwarna tembaga dengan ekor panjang
+    info: |
+      Banyak pegar dibesarkan di peternakan, lalu dilepas ke alam bebas.
+      Jantannya berwarna emas tembaga dengan muka merah; betinanya cokelat polos.
+      Pegar paling banyak berada di tanah, tetapi tiba-tiba terbang kalau terkejut.
+  farm.emu:
+    label: emu
+    summary: Burung tinggi yang diternakkan di Australia
+    info: |
+      Emu diternakkan di Australia dan negara lain untuk diambil daging, kulit, dan minyaknya.
+      Telur emu besar dan berwarna hijau tua.
+      Emu tidak bisa terbang, tetapi berlari cepat dengan kakinya yang panjang.
+  farm.ostrich:
+    label: burung unta
+    summary: Burung raksasa yang diternakkan
+    info: |
+      Burung unta diternakkan untuk diambil daging, kulit, dan bulunya, misalnya di Afrika Selatan.
+      Satu telur burung unta beratnya kira-kira sama dengan 20 butir telur ayam.
+      Di setiap kakinya, burung unta hanya punya dua jari.
+  farm.deer:
+    label: rusa
+    summary: Rusa bertotol yang diternakkan
+    info: |
+      Rusa fallow berbulu cokelat kemerahan dengan totol-totol putih.
+      Hanya jantannya yang bertanduk; tanduknya lebar dan pipih, dan tanggal setiap musim semi.
+      Rusa fallow dipelihara di peternakan dan taman.
+  farm.boar:
+    label: babi jantan
+    summary: Babi jantan bertaring
+    info: |
+      Babi jantan yang dipelihara untuk kawin disebut babi pejantan.
+      Babi jantan dewasa punya taring tajam yang terus tumbuh.
+      Peternak memelihara babi pejantan untuk menjadi bapak anak-anak babi.
+  farm.barn_cat:
+    label: kucing
+    summary: Kucing yang menangkap tikus di peternakan
+    info: |
+      Banyak peternakan memelihara kucing untuk menangkap tikus di lumbung dan kandang.
+      Kucing peternakan menghabiskan sebagian besar hidupnya di luar rumah.
+      Kucing bisa melihat dengan baik dalam cahaya redup, jadi ia suka berburu saat senja dan malam hari.
   farm.sheepdog:
-    label: anjing penggembala
-    summary: Anjing yang dilatih secara khusus untuk mengatur dan melindungi gembok.
-    info: Koli Perbatasan adalah anjing penggembala terpopular; mereka dijinakkan karena kemampuan memimpin rombongan dengan pandangan mata serta perintah-perintah pelan. Mereka termasuk salah satu ras anjing pintar tertajam. Kemampuan kerja harus diturunkan dari induknya lalu dikembangkan lebih lanjut selama latihan sedari masih anak-anak. Lompatan uji coba penggembala populer merupakan olahraga menantang dalam komunitas Inggris.
+    label: anjing gembala
+    summary: Anjing yang menggiring domba
+    info: |
+      Border Collie adalah salah satu anjing gembala terbaik di dunia.
+      Ia mengumpulkan domba dan menggiringnya ke mana pun penggembala mau, sambil mendengarkan siulan dan panggilan.
+      Border Collie sangat pintar dan penuh tenaga.
+  farm.beehive:
+    label: sarang lebah
+    summary: Rumah kayu untuk lebah madu
+    info: |
+      Sarang lebah ini adalah rumah untuk lebah madu yang dibuat oleh peternak lebah.
+      Satu sarang bisa dihuni puluhan ribu lebah, tetapi hanya satu ratu.
+      Lebah menyimpan madu di sarang lilin di dalam bingkai-bingkai kayu.
   farm.silkworm:
     label: ulat sutra
-    summary: Ulat yang menghasilkan serat alami dari kumpulan benangnya.
-    info: Ultras sutera adalah ulat kupu-kupu Bombyx mori yang telah dibudidayakan di Tiongkok lebih dari 5.000 tahun lalu untuk produksi sutra. Kepalanya membentuk gundung berisi satu helai benang panjang hingga melebihi 900 meter sebagai sumber sutra alamiah ini.
-  farm.sow:
-    label: babi betina dewasa
-    summary: Babi betina yang sudah dewasa dan menjadi ibu dari anak babi.
-    info: Seekor indukan babi adalah seekor hewan betina berusia dewasa dalam spesies babi domestikasi. Ia bisa melahirkan dua kali setahun dengan rata-rata jumlah anakan sekitar sepuluh sampai empat belas ekor bayi babi. Dalam pertanian moderen terjadi perdebatan mengenai pemeliharaannya secara intensif karena kondisi kandangnya yang sempit.
-  farm.tilapia:
-    label: nil tilapia
-    summary: Ikan air tawar tropis yang secara luas dipelihara di seluruh dunia.
-    info: Nil tilapia adalah salah satu ikan ternak paling umum di dunia dengan produksi jutaan ton per tahunnya. Ia berasal dari Sungai Nil dan Danau-danau Afrika tetapi saat ini dibudidayakan hampir di semua benua karena sifat kuat, pertumbuhan cepat serta tidak memerlukan makanan mahal untuk berkembang biak.
+    summary: Ulat yang memintal sutra
+    info: |
+      Ulat sutra adalah ulat dari ngengat sutra, dan makanannya daun murbei.
+      Ia memintal kepompong dari satu helai benang sutra yang sangat panjang, yang diurai orang untuk membuat kain sutra.
+      Sutra pertama kali dibuat di Tiongkok ribuan tahun lalu.
+  farm.garden_snail:
+    label: siput
+    summary: Hewan lambat yang membawa cangkangnya
+    info: |
+      Siput anggur adalah salah satu siput darat terbesar di Eropa.
+      Ia membawa cangkang di punggungnya dan bersembunyi di dalamnya saat udara kering atau ada bahaya.
+      Di Prancis, siput dimasak dan dimakan sebagai hidangan bernama escargot.
+  farm.freshwater_crayfish:
+    label: lobster air tawar
+    summary: Hewan sungai kecil yang mirip lobster
+    info: |
+      Lobster air tawar mirip lobster kecil dan hidup di air tawar.
+      Siang hari ia bersembunyi di bawah batu, dan malam hari keluar untuk mencari makan.
+      Dengan sekali kibasan ekor, ia bisa melesat mundur di dalam air.
   farm.trout:
-    label: semanggi
-    summary: Ikan salmonida yang dipelihara di tambak dan air bebas.
-    info: |-
-      Semangginya adalah spesies dari Utara Amerika Serikat dan telah diperkenalkan ke Eropa sebagai jenis budaya perikanan.
-      Salmon sungai merupakan species alamiah Eropa hidup dalam lingkungan air bersih dengan arus kuat.
-      Kedua jenis ini sangat diminati untuk olahraga memancing maupun kuliner.
-      Budidaya semanggi memiliki tradisi lama di Ceko terutama pada daerah pegunungan.
-  farm.turkey:
-    label: turki
-    summary: Burung besar yang dipelihara untuk diambil dagingnya dan menjadi simbol perayaan Hari Rakyat Amerika.
-    info: |-
-      Turkey berasal dari Meksiko tempat suku Aztek mempeliharanya lebih dari dua ribu tahun silam.
-      Pada jantan terdapat tonjong karakteristik serta kemampuan membuka bulunya seperti payung.
-      Di AS turkey adalah makanan tradisionil pada hari rakyat atau Thankgiving Day;
-      dunia menyebutnya sebagai unggas peliharan kedua paling umum setelah ayam.
+    label: ikan trout
+    summary: Ikan bertotol dari air yang sejuk dan bersih
+    info: |
+      Trout pelangi punya garis merah muda di sisi tubuhnya dan banyak bintik hitam kecil.
+      Ia hidup di air yang sejuk dan bersih.
+      Ikan ini termasuk yang paling banyak dibudidayakan di kolam ikan.
+  farm.salmon:
+    label: ikan salmon
+    summary: Ikan perak yang berenang dari sungai ke laut
+    info: |
+      Salmon Atlantik menetas di sungai, berenang ke laut untuk tumbuh besar, lalu kembali ke sungainya untuk bertelur.
+      Saat berenang ke hulu, salmon bisa melompati air terjun.
+      Sekarang, kebanyakan salmon yang dimakan orang berasal dari budi daya di laut.
+  farm.tilapia:
+    label: ikan nila
+    summary: Ikan air tawar yang dibudidayakan di negara hangat
+    info: |
+      Ikan nila berasal dari Afrika dan hidup di air tawar yang hangat.
+      Ia tumbuh cepat dan terutama makan tumbuhan dan ganggang, jadi mudah dibudidayakan.
+      Induk betinanya menjaga telur dan anak-anaknya di dalam mulutnya.
+  farm.carp:
+    label: ikan mas
+    summary: Ikan besar yang dipelihara di kolam
+    info: |
+      Ikan mas adalah ikan besar yang hidup di kolam dan sungai yang alirannya lambat.
+      Ia mencari makan di dasar yang berlumpur dengan bantuan sungut kecil di dekat mulutnya.
+      Di Eropa Tengah, ikan mas sudah dipelihara di kolam selama ratusan tahun.
+  farm.farm_shrimp:
+    label: udang
+    summary: Hewan laut kecil yang dibudidayakan untuk dimakan
+    info: |
+      Udang vaname dibudidayakan di tambak dekat laut, terutama di Asia dan Amerika Latin.
+      Udang punya sepuluh kaki dan antena yang sangat panjang.
+      Udang hidup hampir tembus pandang, dan warnanya berubah merah muda setelah dimasak.
+  farm.oyster:
+    label: tiram
+    summary: Hewan laut bercangkang kasar
+    info: |
+      Tiram hidup di dalam cangkang yang kasar dan menempel di batu, tali, atau cangkang lain.
+      Ia makan dengan menyaring butiran makanan kecil dari air laut.
+      Budi daya tiram membantu menjaga laut tetap bersih, karena tiram menyaring banyak air setiap hari.
+  farm.mussel:
+    label: kerang biru
+    summary: Hewan laut bercangkang hitam kebiruan
+    info: |
+      Kerang biru hidup berkelompok besar di batu dan tali di laut.
+      Ia berpegangan dengan benang-benang kuat yang dibuatnya sendiri.
+      Pembudi daya kerang menumbuhkannya pada tali panjang yang digantung di air.
+  farm.pigeon_farm:
+    label: burung dara
+    summary: Burung yang dipelihara di pagupon
+    info: |
+      Sejak ribuan tahun lalu, orang memelihara burung dara untuk dimakan, untuk lomba, dan untuk membawa pesan.
+      Burung dara tinggal di pagupon dan selalu terbang pulang ke sana.
+      Merpati balap bisa menemukan jalan pulang dari jarak ratusan kilometer.
+  farm.guinea_pig_farm:
+    label: marmut
+    summary: Hewan pengerat kecil dari Pegunungan Andes
+    info: |
+      Marmut berasal dari Pegunungan Andes di Amerika Selatan.
+      Orang di sana sudah memeliharanya selama ribuan tahun, terutama untuk dimakan.
+      Dalam bahasa Inggris namanya berarti "babi Guinea", padahal ia bukan babi dan bukan dari Guinea; ia hewan pengerat.
   farm.water_buffalo:
-    label: kerbau rumah
-    summary: Kerbau besar dari Asia yang menjadi hewan tarikan utama untuk sawah padi.
-    info: Kerbaunya adalah bentuk terdomestifikasi kerbau air dan merupakan ternak penting bagi pertanian Asia. Selama berabad-abad ia membajak ladang-ladang beras serta mengangkat beban-bebean. Susunya lebih gemuk dibanding susu sapi biasa digunakan dalam pembuatan keju Mozzarella di Bufala.
-  farm.yak:
-    label: jak
-    summary: Hewan berkuku genap besar dengan bulu panjang dari dataran tinggi Tibet yang memberikan susu, daging dan tenaga tarik.
-    info: |-
-      Yak adalah bentuk terdomestifikasi hewan yak liar hidup di Dataran Tinggi Tibe pada elevasi antara 3.000 sampai 5.500 meter.
-      Ia menjadi dasar bagi ekonomi lokal Tibetan karena menyediakan produk seperti susu, daging, wol serta daya kerja sebagai ternak pengangkat beban atau penari;
-      wolnya sangat halus dan hangat untuk digunakan dalam tekstil.
+    label: kerbau
+    summary: Hewan ternak besar dari Asia yang suka air
+    info: |
+      Kerbau adalah hewan besar dan kuat dari Asia yang senang berendam di air dan lumpur.
+      Petani memakainya untuk membajak sawah dan memeliharanya untuk diambil susunya.
+      Sebagian keju mozzarella dibuat dari susu kerbau.
+  farm.goat_dairy:
+    label: kambing perah
+    summary: Kambing yang dipelihara untuk diambil susunya
+    info: |
+      Kambing perah dipelihara untuk diambil susunya, yang diminum atau dibuat menjadi keju dan yoghurt.
+      Kambing perah biasanya diperah dua kali sehari.
+      Anak kambing disebut cempe.
+  farm.highland_cattle:
+    label: sapi Highland
+    summary: Sapi berbulu gondrong dari Skotlandia
+    info: |
+      Sapi Highland berasal dari perbukitan Skotlandia yang dingin dan berangin.
+      Bulunya yang panjang dan gondrong membuatnya tetap hangat, dan poninya menjuntai menutupi mata.
+      Baik jantan maupun betina punya tanduk panjang.
+  farm.ram:
+    label: domba jantan
+    summary: Domba jantan bertanduk melingkar
+    info: |
+      Domba jantan sering punya tanduk besar yang melingkar.
+      Pada musim gugur, domba jantan saling menyeruduk dan mengadu kepala untuk melihat siapa yang terkuat.
+      Tengkoraknya yang tebal melindunginya dari benturan.
+  farm.sow:
+    label: induk babi
+    summary: Babi betina yang menjadi ibu
+    info: |
+      Induk babi adalah babi betina yang sudah punya anak.
+      Ia sering melahirkan lebih dari sepuluh anak sekaligus.
+      Ia berbaring miring dan mendengus untuk memanggil anak-anaknya menyusu.

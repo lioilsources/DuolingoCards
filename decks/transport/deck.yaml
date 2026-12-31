@@ -1,0 +1,288 @@
+# transport - 30 vehicles by road, rail, air and water for kids 4-10.
+# Vehicle types, not brands or models (cars-iconic has the models, and
+# construction-machines has the diggers, cranes and dump trucks). Water craft are
+# modern everyday boats only; historic ships live in the ships deck.
+# Emergency vehicles are described by colour, light bar and ladder, never by
+# lettering or a real agency's livery. One whole, empty vehicle per card in side
+# or three-quarter view with clean outlines, so the restyles have a clear
+# silhouette to follow. The photo base turned out the strongest set and leads;
+# blueprint lost too many light subjects against sky and water and is not listed.
+slug: transport
+version: 1
+tier: 1
+brief_attrs: ["(professional photography:1.3)", "(entire vehicle in frame:1.2)", "(clean clear silhouette:1.2)", "(accurate proportions:1.2)", "(highly detailed:1.1)"]
+styles:
+  - photo
+  - crayon
+default_style: photo
+
+cards:
+  - key: transport.bicycle
+    hint: bicycle, the two-wheeled vehicle you pedal (not a motorbike)
+    image: transport.bicycle.png
+    brief:
+      subject: parked city bicycle standing on its kickstand
+      attrs: [two large spoked wheels, diamond-shaped frame, pedals and chain, handlebars, saddle, side view, whole bicycle in frame]
+      setting: [plain park path, green lawn behind, soft daylight]
+      avoid: [text, logos, brand names, people, other bicycles]
+
+  - key: transport.kick_scooter
+    hint: kick scooter, the push scooter you ride standing and push with one foot (no engine)
+    image: transport.kick_scooter.png
+    brief:
+      subject: children's kick scooter standing upright
+      attrs: [narrow flat deck, tall T-shaped handlebar, one small wheel at the front and one at the back, rear foot brake over the back wheel, side view, whole scooter in frame]
+      setting: [plain smooth pavement, soft daylight]
+      avoid: [text, logos, brand names, people, engine, seat]
+
+  - key: transport.motorbike
+    hint: motorbike, the two-wheeled vehicle with an engine
+    image: transport.motorbike.png
+    brief:
+      subject: red road motorbike parked on its side stand
+      attrs: [fuel tank in front of the seat, visible engine between the wheels, exhaust pipe along the side, round headlight, side view, whole motorbike in frame]
+      setting: [plain empty country road, soft daylight]
+      avoid: [text, logos, brand names, people, number plate]
+
+  - key: transport.bus
+    hint: city bus, the long single-deck bus for passengers in a town
+    image: transport.bus.png
+    brief:
+      subject: modern single-deck city bus
+      attrs: [long boxy body, large side windows in one row, wide folding doors, rubber tyres, three-quarter view, whole bus in frame]
+      setting: [plain city street, soft daylight]
+      avoid: [text, logos, route numbers, advertising, people]
+
+  - key: transport.double_decker_bus
+    hint: double-decker bus, the tall bus with two floors of seats
+    image: transport.double_decker_bus.png
+    brief:
+      subject: red double-decker bus
+      attrs: [two full rows of windows one above the other, tall boxy body, upstairs and downstairs, three-quarter view, whole bus in frame]
+      setting: [plain city street, soft daylight]
+      avoid: [text, logos, route numbers, advertising, people]
+
+  - key: transport.fire_engine
+    hint: fire engine, the red fire truck with a ladder (generic, no lettering)
+    image: transport.fire_engine.png
+    brief:
+      subject: red fire engine truck
+      attrs: [long ladder folded on the roof, blue emergency light bar on the cab roof, rolled-up hoses and shiny equipment lockers on the side, chrome bumper, three-quarter view, whole truck in frame]
+      setting: [plain empty street, soft daylight]
+      avoid: [text, lettering, logos, emblems, crests, people]
+
+  - key: transport.ambulance
+    hint: ambulance, the emergency van that takes sick people to hospital (generic, no lettering)
+    image: transport.ambulance.png
+    brief:
+      subject: white ambulance van
+      attrs: [tall box-shaped back, bright red stripe along the side, blue emergency light bar on the roof, rear double doors, three-quarter view, whole van in frame]
+      setting: [plain empty street, soft daylight]
+      avoid: [text, lettering, logos, emblems, crosses, people]
+
+  - key: transport.police_car
+    hint: police car, the patrol car with flashing lights (generic, no lettering)
+    image: transport.police_car.png
+    brief:
+      subject: white police patrol car
+      attrs: [four-door saloon car, blue stripe along the side, blue light bar across the roof, three-quarter view, whole car in frame]
+      setting: [plain empty street, soft daylight]
+      avoid: [text, lettering, logos, emblems, badges, people, number plate]
+
+  - key: transport.tractor
+    hint: farm tractor, the vehicle that pulls ploughs and trailers on a farm
+    image: transport.tractor.png
+    brief:
+      subject: green farm tractor
+      attrs: [very large rear wheels with deep chunky tread, much smaller front wheels, glass cab, tall exhaust pipe in front of the cab, side view, whole tractor in frame]
+      setting: [plain ploughed field, soft daylight]
+      avoid: [text, logos, brand names, people, trailer]
+
+  - key: transport.lorry
+    hint: lorry, the big articulated truck with a tractor unit and a long trailer (semi-truck)
+    image: transport.lorry.png
+    brief:
+      subject: articulated lorry with a box trailer
+      attrs: [tractor unit with a tall cab, long plain white box trailer behind it, many wheels in pairs, side view, whole lorry in frame]
+      setting: [plain empty motorway, soft daylight]
+      avoid: [text, logos, brand names, advertising, people, number plate]
+
+  - key: transport.auto_rickshaw
+    hint: auto rickshaw (tuk-tuk), the small three-wheeled motor taxi
+    image: transport.auto_rickshaw.png
+    brief:
+      subject: yellow and green auto rickshaw tuk-tuk
+      attrs: [three wheels, one wheel at the front, curved canvas roof, open sides, driver seat at the front with handlebars, bench seat behind, three-quarter view, whole vehicle in frame]
+      setting: [plain sunny street, warm daylight]
+      avoid: [text, logos, people, number plate]
+
+  - key: transport.horse_carriage
+    hint: horse-drawn carriage, the wheeled carriage pulled by a horse
+    image: transport.horse_carriage.png
+    brief:
+      subject: black horse-drawn carriage with one brown horse
+      attrs: [four large spoked wooden wheels, folding leather hood, driver bench at the front, horse in harness, side view, whole carriage and horse in frame]
+      setting: [plain cobbled square, soft daylight]
+      avoid: [text, people, other horses]
+
+  - key: transport.snowmobile
+    hint: snowmobile, the snow vehicle with skis in front and a track behind
+    image: transport.snowmobile.png
+    brief:
+      subject: red snowmobile parked in snow
+      attrs: [two short skis at the front, rubber track under the back, long padded seat, handlebars behind a small windscreen, three-quarter view, whole snowmobile in frame]
+      setting: [plain snowy field, snow-covered pine trees in the distance, bright daylight]
+      avoid: [text, logos, brand names, people]
+
+  - key: transport.tram
+    hint: tram, the electric streetcar running on rails in the street (not a train)
+    image: transport.tram.png
+    brief:
+      subject: red and cream city tram
+      attrs: [long low carriage with rows of windows, diamond-shaped pantograph on the roof touching an overhead wire, rails set into the street, three-quarter view, whole tram in frame]
+      setting: [plain city street with tram tracks, soft daylight]
+      avoid: [text, logos, route numbers, advertising, people]
+
+  - key: transport.steam_locomotive
+    hint: steam locomotive, the old train engine that burns coal and puffs smoke
+    image: transport.steam_locomotive.png
+    brief:
+      subject: black steam locomotive puffing steam
+      attrs: [long round boiler, tall smokestack at the front, big red spoked driving wheels joined by connecting rods, driver's cab at the back, coal tender behind, side view, whole locomotive in frame]
+      setting: [plain countryside railway track, white steam cloud, soft daylight]
+      avoid: [text, numbers, logos, people]
+
+  - key: transport.high_speed_train
+    hint: high-speed train, the very fast modern electric train with a long pointed nose
+    image: transport.high_speed_train.png
+    brief:
+      subject: white high-speed train
+      attrs: [very long smooth pointed aerodynamic nose, sleek streamlined carriages, thin line of windows, pantograph on the roof, three-quarter view from the front, front carriage fully in frame]
+      setting: [plain straight railway track on an open plain, soft daylight]
+      avoid: [text, logos, numbers, people]
+
+  - key: transport.metro_train
+    hint: metro train, the underground electric train of a city (subway, tube)
+    image: transport.metro_train.png
+    brief:
+      subject: silver metro train standing at an underground station
+      attrs: [flat front with a large windscreen, two headlights, wide sliding doors, smooth metal sides, three-quarter view, front carriage fully in frame]
+      setting: [empty underground station platform, tiled tunnel wall, bright platform lights]
+      avoid: [text, signs, logos, numbers, people]
+
+  - key: transport.cable_car
+    hint: cable car, the cabin that hangs from a steel cable and goes up a mountain
+    image: transport.cable_car.png
+    brief:
+      subject: red cable car cabin hanging from a steel cable
+      attrs: [boxy cabin with large windows all round, metal hanger arm on top, wheels gripping a thick cable, side view, whole cabin in frame]
+      setting: [high above a green mountain valley, rocky peaks behind, clear blue sky]
+      avoid: [text, logos, people]
+
+  - key: transport.aeroplane
+    hint: aeroplane, the big passenger jet airliner (not a glider)
+    image: transport.aeroplane.png
+    brief:
+      subject: white passenger jet airliner flying
+      attrs: [long round body with a row of small windows, two swept-back wings, one jet engine under each wing, tall tail fin, landing gear up, side view, whole aeroplane in frame]
+      setting: [clear blue sky, a few white clouds]
+      avoid: [text, logos, airline livery, flags, other aircraft]
+
+  - key: transport.helicopter
+    hint: helicopter, the aircraft lifted by a big spinning rotor on top
+    image: transport.helicopter.png
+    brief:
+      subject: red and white helicopter hovering
+      attrs: [rounded glass cockpit bubble at the front, large main rotor blades on top, long thin tail boom with a small tail rotor, landing skids underneath, side view, whole helicopter in frame]
+      setting: [clear blue sky over green hills, soft daylight]
+      avoid: [text, logos, people, other aircraft]
+
+  - key: transport.hot_air_balloon
+    hint: hot-air balloon, the huge colourful balloon with a basket underneath
+    image: transport.hot_air_balloon.png
+    brief:
+      subject: colourful striped hot-air balloon floating
+      attrs: [huge rounded teardrop-shaped envelope with bright vertical stripes, wicker basket hanging below on ropes, small burner flame under the opening, whole balloon and basket in frame]
+      setting: [clear morning sky over green fields, soft sunrise light]
+      avoid: [text, logos, people, other balloons]
+
+  - key: transport.airship
+    hint: airship, the long cigar-shaped aircraft filled with gas (blimp, zeppelin)
+    image: transport.airship.png
+    brief:
+      subject: silver airship floating in the sky
+      attrs: [long smooth cigar-shaped body, four tail fins at the back, small passenger gondola underneath, two small propellers, side view, whole airship in frame]
+      setting: [clear blue sky, a few white clouds, soft daylight]
+      avoid: [text, logos, advertising, other aircraft]
+
+  - key: transport.glider
+    hint: glider, the engineless plane with very long thin wings (sailplane)
+    image: transport.glider.png
+    brief:
+      subject: white glider sailplane soaring
+      attrs: [very long thin straight wings, slim pointed body, clear bubble canopy, T-shaped tail, no engine and no propeller, three-quarter view from below, whole glider in frame]
+      setting: [clear blue sky with fluffy white clouds, bright daylight]
+      avoid: [text, logos, numbers, propeller, other aircraft]
+
+  - key: transport.dog_sled
+    hint: dog sled, the sled pulled over snow by a team of husky dogs (dog sledding)
+    image: transport.dog_sled.png
+    brief:
+      subject: wooden dog sled pulled by a team of husky dogs running in pairs
+      attrs: [long low sled on two thin runners, curved front bow, handlebar at the back, driver in a winter coat standing on the runners seen from behind, huskies in harness on a long towline, side view, whole sled and all dogs in frame]
+      setting: [wide snowy plain, snow-covered pine trees in the distance, bright winter daylight]
+      avoid: [text, logos, numbers, bibs, other sleds]
+
+  - key: transport.ferry
+    hint: ferry, the ship that carries cars and passengers across a stretch of water
+    image: transport.ferry.png
+    brief:
+      subject: white car ferry sailing
+      attrs: [tall white superstructure with rows of windows, wide flat car deck inside the hull, one funnel on top, bow wave at the front, side view, whole ship in frame]
+      setting: [calm blue sea, distant green coastline, clear sky]
+      avoid: [text, logos, flags, people, other ships]
+
+  - key: transport.sailing_boat
+    hint: sailing boat, the small boat pushed by the wind in its sail (a dinghy, not a big historic ship)
+    image: transport.sailing_boat.png
+    brief:
+      subject: small sailing dinghy heeling in the wind
+      attrs: [one tall white triangular mainsail, small front sail, single mast, small white hull, side view, whole boat in frame]
+      setting: [sparkling blue lake, light breeze, sunny day]
+      avoid: [text, logos, numbers on the sail, people, other boats]
+
+  - key: transport.canoe
+    hint: canoe, the narrow open boat paddled with a single-blade paddle
+    image: transport.canoe.png
+    brief:
+      subject: red open canoe resting at a lake shore
+      attrs: [long narrow open hull, both ends pointed and curving up, wooden seats across the inside, one wooden single-blade paddle laid across it, side view, whole canoe in frame]
+      setting: [calm lake shore with pebbles, pine forest behind, soft morning light]
+      avoid: [text, logos, people, other boats]
+
+  - key: transport.monorail
+    hint: monorail, the elevated train that runs along one single concrete beam (not a metro or a normal train)
+    image: transport.monorail.png
+    brief:
+      subject: short blue and white monorail train riding on a single elevated concrete beam
+      attrs: [one thick grey concrete beam on tall T-shaped pillars, train body wrapped around the top of the beam, no rails and no sleepers, rounded front, open air beneath the beam, three-quarter view from below, whole train and its beam in frame]
+      setting: [above a wide city street, modern buildings behind, clear sky, soft daylight]
+      avoid: [text, logos, numbers, advertising, people, other trains]
+
+  - key: transport.seaplane
+    hint: seaplane, the small propeller plane with floats instead of wheels that lands on water
+    image: transport.seaplane.png
+    brief:
+      subject: small red and white seaplane floating on a lake
+      attrs: [high wing above the cabin, one propeller on the nose, two long boat-shaped floats under the body instead of wheels, side view, whole plane and both floats in frame]
+      setting: [calm mountain lake, pine forest on the shore, soft daylight, reflection on the water]
+      avoid: [text, logos, numbers, people, other aircraft, boats]
+
+  - key: transport.cargo_ship
+    hint: container ship, the huge cargo ship stacked with metal containers
+    image: transport.cargo_ship.png
+    brief:
+      subject: huge container ship sailing
+      attrs: [very long dark hull, deck stacked high with colourful rectangular containers, tall white bridge tower near the back, side view, whole ship in frame]
+      setting: [open blue sea, clear sky, soft daylight]
+      avoid: [text, logos, brand names, flags, people, other ships]

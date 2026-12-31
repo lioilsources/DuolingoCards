@@ -37,6 +37,9 @@ class AppLocalizationsPl extends AppLocalizations {
   String get badgePurchased => 'Kupiona';
 
   @override
+  String get badgeNew => 'Nowość';
+
+  @override
   String get badgePaidDeck => 'Płatna talia';
 
   @override
@@ -387,6 +390,131 @@ class AppLocalizationsPl extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpresjonistyczne wirujące pociągnięcia';
 
   @override
+  String get styleVectorFlat => 'Kształty geometryczne';
+
+  @override
+  String get styleVectorFlatDesc =>
+      'Wyraziste płaskie kształty z czystymi konturami';
+
+  @override
+  String get styleGouache => 'Gwasz';
+
+  @override
+  String get styleGouacheDesc => 'Kryjąca matowa farba w mocnych kolorach';
+
+  @override
+  String get styleWatercolorWet => 'Mokry akwarel';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Kolory miękko rozpływające się po mokrym papierze';
+
+  @override
+  String get styleWatercolorInkLine => 'Tusz i akwarela';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Cienkie linie tuszu z lekkimi akwarelowymi laserunkami';
+
+  @override
+  String get styleEtching => 'Akwaforta';
+
+  @override
+  String get styleEtchingDesc => 'Cienkie rytowane linie jak na dawnej odbitce';
+
+  @override
+  String get styleLinocut => 'Linoryt';
+
+  @override
+  String get styleLinocutDesc =>
+      'Śmiałe, wycinane kształty drukowane w kilku kolorach';
+
+  @override
+  String get styleCrayon => 'Kredki woskowe';
+
+  @override
+  String get styleCrayonDesc =>
+      'Woskowe pociągnięcia kredką jak w dziecięcym rysunku';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Zbudowane z płasko cieniowanych trójkątów';
+
+  @override
+  String get styleClaymation => 'Plastelina';
+
+  @override
+  String get styleClaymationDesc => 'Ulepione z miękkiej plasteliny';
+
+  @override
+  String get styleStickerCollage => 'Kolaż z naklejek';
+
+  @override
+  String get styleStickerCollageDesc => 'Wycięte naklejki z białą obwódką';
+
+  @override
+  String get stylePressedFlowers => 'Prasowane kwiaty';
+
+  @override
+  String get stylePressedFlowersDesc => 'Z suszonych płatków i liści';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papierowa wycinanka';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Warstwy wyciętego papieru z miękkimi cieniami';
+
+  @override
+  String get stylePolishPoster => 'Plakat retro';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Odważna grafika plakatowa z połowy XX wieku';
+
+  @override
+  String get styleChalkboard => 'Tablica kredowa';
+
+  @override
+  String get styleChalkboardDesc => 'Rysunek kredą na ciemnej tablicy';
+
+  @override
+  String get styleBlueprint => 'Kalka techniczna';
+
+  @override
+  String get styleBlueprintDesc => 'Białe linie techniczne na niebieskim tle';
+
+  @override
+  String get styleIllumination => 'Iluminowany rękopis';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Średniowieczna sztuka książkowa ze złotem płatkowym';
+
+  @override
+  String get styleRackham => 'Baśniowy tusz';
+
+  @override
+  String get styleRackhamDesc =>
+      'Delikatne linie tuszu i stonowane laserunki jak w dawnych książkach z baśniami';
+
+  @override
+  String get styleMoebius => 'Kreska komiksowa';
+
+  @override
+  String get styleMoebiusDesc =>
+      'Czyste linie komiksowe i jaskrawe płaskie kolory';
+
+  @override
+  String get styleHiroshige => 'Drzeworyt';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Japoński pejzaż z miękkimi przejściami barw';
+
+  @override
   String get langAr => 'Arabski';
 
   @override
@@ -436,4 +564,79 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get langZhCN => 'Chiński';
+
+  @override
+  String get allDecksTitle => 'Wszystkie talie';
+
+  @override
+  String get allDecksSubtitle => 'Wszystkie talie, także dodane później';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Masz już $count talii, odliczyliśmy je',
+      many: 'Masz już $count talii, odliczyliśmy je',
+      few: 'Masz już $count talie, odliczyliśmy je',
+      one: 'Masz już 1 talię, odliczyliśmy ją',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Zakup odblokowuje wszystkie talie, także dodane później — każdy język i każdy styl. Ta kombinacja zostanie dodana do ekranu głównego.';
+
+  @override
+  String get langBg => 'Bułgarski';
+
+  @override
+  String get langDa => 'Duński';
+
+  @override
+  String get langHr => 'Chorwacki';
+
+  @override
+  String get langIt => 'Włoski';
+
+  @override
+  String get langNb => 'Norweski';
+
+  @override
+  String get langNl => 'Niderlandzki';
+
+  @override
+  String get langPl => 'Polski';
+
+  @override
+  String get langRo => 'Rumuński';
+
+  @override
+  String get langSk => 'Słowacki';
+
+  @override
+  String get langSl => 'Słoweński';
+
+  @override
+  String get langSr => 'Serbski';
+
+  @override
+  String get langSv => 'Szwedzki';
+
+  @override
+  String get langUk => 'Ukraiński';
+
+  @override
+  String get settingsTitle => 'Ustawienia';
+
+  @override
+  String get statsToggle => 'Anonimowe statystyki użycia';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Pomagają ulepszać aplikację. Bez konta, bez identyfikatora, nic z tego, co wpisujesz. Wyłączenie usuwa to, co jeszcze nie zostało wysłane.';
+
+  @override
+  String get rateApp => 'Oceń aplikację';
 }

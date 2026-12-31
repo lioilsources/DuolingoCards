@@ -1,15 +1,18 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:path_provider/path_provider.dart';
 
 import '../l10n/app_localizations.dart';
 import '../models/card_style.dart';
 import '../models/language_deck.dart';
 import '../services/deck_download_service.dart';
+import '../telemetry/telemetry_dictionary.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import '../services/entitlement_service.dart';
 import '../services/language_deck_service.dart';
+import '../utils/bundled_images.dart';
 import '../utils/language_names.dart';
 import '../utils/locale_direction.dart';
 import '../widgets/pronounce_button.dart';
@@ -72,6 +75,11 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
     // to the first style that can actually reach this device.
     _style = widget.deck.preferredStyle;
     widget.entitlements.addListener(_onEntitlementsChanged);
+    Telemetry.track('deck_view', {
+      'deck': telemetryDeck(widget.deck.slug),
+      'free': _isFree,
+      'owned': _ownsDeck,
+    });
     _checkAvailability();
   }
 
@@ -100,16 +108,10 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
     final slug = _deck.slug;
 
     // Images are "available locally" if they are in docsDir (CDN-downloaded) OR
-    // fully bundled as assets (e.g. colors-basic). Probe the bundle for the latter.
-    bool imagesReady =
-        await DeckDownloadService.instance.isImagesDownloaded(slug, _style);
-    if (!imagesReady && _deck.cards.isNotEmpty) {
-      try {
-        await rootBundle.load(
-            'decks/$slug/images/$_style/${_deck.cards.first.image}');
-        imagesReady = true;
-      } catch (_) {}
-    }
+    // fully bundled as assets (a free deck's default style).
+    final imagesReady =
+        await DeckDownloadService.instance.isImagesDownloaded(slug, _style) ||
+            await isFullyBundled(_deck, _style);
 
     if (mounted) {
       setState(() {
@@ -135,14 +137,20 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
 
   /// Confirm the (language pair, style) selection. [buying] switches the copy:
   /// a purchase unlocks the whole deck, an add only places one combination.
-  Future<bool> _confirmSelection({required bool buying}) async {
+  ///
+  /// [allDecks] confirms the "All decks" bundle instead of this deck, at the
+  /// offered tier's store price.
+  Future<bool> _confirmSelection({
+    required bool buying,
+    AllDecksOffer? allDecks,
+  }) async {
     final l10n = AppLocalizations.of(context);
     final styleMeta = CardStyle.of(_style);
-    final price = _ent.priceForDeck(_deck.slug);
+    final price = allDecks?.price ?? _ent.priceForDeck(_deck.slug);
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text(_deck.title(_uiLang)),
+        title: Text(allDecks != null ? l10n.allDecksTitle : _deck.title(_uiLang)),
         content: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -161,7 +169,9 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
             ),
             const SizedBox(height: 14),
             Text(
-              buying ? l10n.confirmBuyNote : l10n.confirmAddNote,
+              allDecks != null
+                  ? l10n.confirmBuyAllNote
+                  : (buying ? l10n.confirmBuyNote : l10n.confirmAddNote),
               style: TextStyle(fontSize: 13, color: Colors.grey.shade600),
             ),
           ],
@@ -191,12 +201,30 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
     if (!mounted) return;
     if (!started) {
       setState(() => _purchasing = false);
+      Telemetry.errorShown('purchase_start');
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
             content: Text(AppLocalizations.of(context).purchaseFailedToStart)),
       );
     }
     // On success the store sheet is now up; _onEntitlementsChanged finishes.
+  }
+
+  /// Buy the "All decks" bundle at the tier on offer. Owning it owns this
+  /// deck too, so [_onEntitlementsChanged] finishes the same way as [_buy].
+  Future<void> _buyAll(AllDecksOffer offer) async {
+    if (!await _confirmSelection(buying: true, allDecks: offer)) return;
+    if (!mounted) return;
+    setState(() => _purchasing = true);
+    final started = await _ent.purchaseAllDecks();
+    if (!mounted) return;
+    if (!started) {
+      setState(() => _purchasing = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+            content: Text(AppLocalizations.of(context).purchaseFailedToStart)),
+      );
+    }
   }
 
   Future<void> _add({bool confirmed = false}) async {
@@ -210,7 +238,16 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
     );
     if (!mounted) return;
     final l10n = AppLocalizations.of(context);
+    if (ok) {
+      Telemetry.track('deck_add', {
+        'deck': telemetryDeck(_deck.slug),
+        'style': telemetryStyle(_style),
+        'l2': telemetryCardLang(_l2),
+        'free': _isFree,
+      });
+    }
     if (!ok) {
+      Telemetry.errorShown('deck_not_owned');
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(l10n.deckNotPurchased)),
       );
@@ -228,6 +265,11 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
       _isDownloading = true;
       _downloadProgress = 0.0;
     });
+    final flow = Telemetry.flow('download', {
+      'deck': telemetryDeck(_deck.slug),
+      'style': telemetryStyle(_style),
+      'from': 'store',
+    });
     final success = await DeckDownloadService.instance.downloadDeck(
       _deck.slug,
       _style,
@@ -235,6 +277,7 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
         if (mounted) setState(() => _downloadProgress = p);
       },
     );
+    flow.end(success ? 'ok' : 'error');
     if (!mounted) return;
     LanguageDeckService.instance.invalidateCache(_deck.slug);
     setState(() {
@@ -244,6 +287,8 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
     if (success) {
       widget.entitlements.notifyDeckReady();
     } else {
+      Telemetry.errorShown('download');
+      Ol1nLiveOps.review.negativeSignal('download');
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(AppLocalizations.of(context).downloadFailed)),
       );
@@ -254,11 +299,13 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
     final deck = await LanguageDeckService.instance.load(_deck.slug);
     if (!mounted) return;
     Navigator.of(context).push(MaterialPageRoute(
+      settings: const RouteSettings(name: '/study'),
       builder: (_) => LanguageDeckStudyScreen(
         deck: deck,
         l1: _l1,
         l2: _l2,
         style: _style,
+        from: 'store',
       ),
     ));
   }
@@ -283,6 +330,7 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
                   l1: _l1,
                   l2: _l2,
                   onChanged: (l1, l2) => setState(() {
+                    Telemetry.feature('lang_pick');
                     _l1 = l1;
                     _l2 = l2;
                     _previewIndex = 0;
@@ -295,6 +343,7 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
                     styles: _offerableStyles,
                     selected: _style,
                     onSelected: (s) => setState(() {
+                      Telemetry.feature('style_pick');
                       _style = s;
                       // Availability is per (deck, style): the newly picked
                       // style may not be downloaded even though the old one was.
@@ -352,6 +401,9 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
               final activatedCount = _ent.ownedEntitlements
                   .where((e) => e.deckSlug == _deck.slug)
                   .length;
+              // Recomputed on every entitlement change, so buying one deck
+              // elsewhere moves this offer down a tier without a restart.
+              final allDecks = _ownsDeck ? null : _ent.allDecksOffer;
               return Padding(
                 padding: const EdgeInsets.fromLTRB(16, 10, 16, 16),
                 child: Column(
@@ -408,6 +460,14 @@ class _DeckStoreDetailScreenState extends State<DeckStoreDetailScreen> {
                         onDownload: _startDownload,
                         onOpen: _openStudyScreen,
                       ),
+                    if (allDecks != null && !_isDownloading) ...[
+                      const SizedBox(height: 8),
+                      _AllDecksOfferButton(
+                        offer: allDecks,
+                        busy: _purchasing,
+                        onBuy: () => _buyAll(allDecks),
+                      ),
+                    ],
                   ],
                 ),
               );
@@ -568,15 +628,10 @@ class _CardPreview extends StatelessWidget {
       }
     }
     return Image.asset(
-      'assets/previews/$slug/$style/$image',
+      bundledImagePath(slug, style, image),
       height: 180,
       fit: BoxFit.contain,
-      errorBuilder: (_, e, st) => Image.asset(
-        'decks/$slug/images/$style/$image',
-        height: 180,
-        fit: BoxFit.contain,
-        errorBuilder: (_, e, st) => _placeholder(),
-      ),
+      errorBuilder: (_, e, st) => _placeholder(),
     );
   }
 
@@ -773,6 +828,79 @@ class _ActionButton extends StatelessWidget {
   }
 }
 
+/// The "All decks" bundle next to this deck's own price: the offered tier's
+/// store price and, on a credited tier, tier 0's price struck through plus a
+/// line saying how many decks were credited. No amount is computed here.
+class _AllDecksOfferButton extends StatelessWidget {
+  final AllDecksOffer offer;
+  final bool busy;
+  final VoidCallback onBuy;
+
+  const _AllDecksOfferButton({
+    required this.offer,
+    required this.busy,
+    required this.onBuy,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final fullPrice = offer.fullPrice;
+    final credited = offer.tierIndex > 0 && offer.ownedDecks > 0;
+    return OutlinedButton(
+      onPressed: busy ? null : onBuy,
+      style: OutlinedButton.styleFrom(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+      ),
+      child: Row(
+        children: [
+          const Icon(Icons.collections_bookmark_outlined, size: 22),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.allDecksTitle,
+                  style: theme.textTheme.titleSmall
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
+                Text(
+                  credited
+                      ? l10n.allDecksCredited(offer.ownedDecks)
+                      : l10n.allDecksSubtitle,
+                  style: theme.textTheme.bodySmall
+                      ?.copyWith(color: theme.colorScheme.outline),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 8),
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+              if (fullPrice != null && fullPrice != offer.price)
+                Text(
+                  fullPrice,
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    decoration: TextDecoration.lineThrough,
+                    color: theme.colorScheme.outline,
+                  ),
+                ),
+              Text(
+                offer.price,
+                style: theme.textTheme.titleMedium
+                    ?.copyWith(fontWeight: FontWeight.bold),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
 
 class _ConfirmRow extends StatelessWidget {
   final IconData icon;

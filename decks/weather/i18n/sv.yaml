@@ -1,204 +1,354 @@
 lang: sv
 pivot: false
-title: ""
+title: Väder
 cards:
-  weather.aurora:
-    label: ""
-    summary: ""
-    info: ""
-  weather.avalanche:
-    label: ""
-    summary: ""
-    info: ""
-  weather.blizzard:
-    label: ""
-    summary: ""
-    info: ""
-  weather.breezy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.clear:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cold:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dew:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drizzle:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drought:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dust_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.flood:
-    label: ""
-    summary: ""
-    info: ""
-  weather.foggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.freezing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frost_flowers:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frosty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.gloomy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hailing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.haze:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_shimmer:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heatwave:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hot:
-    label: ""
-    summary: ""
-    info: ""
-  weather.humid:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hurricane:
-    label: ""
-    summary: ""
-    info: ""
-  weather.ice_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.icy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.misty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.monsoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.muggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.overcast:
-    label: ""
-    summary: ""
-    info: ""
-  weather.partly_cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainbow:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sandstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.shower:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sleet:
-    label: ""
-    summary: ""
-    info: ""
-  weather.slush:
-    label: ""
-    summary: ""
-    info: ""
-  weather.snowy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.stormy:
-    label: ""
-    summary: ""
-    info: ""
   weather.sunny:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunrise:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunset:
-    label: ""
-    summary: ""
-    info: ""
-  weather.thunderstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.tornado:
-    label: ""
-    summary: ""
-    info: ""
-  weather.typhoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.waterspout:
-    label: ""
-    summary: ""
-    info: ""
-  weather.whiteout:
-    label: ""
-    summary: ""
-    info: ""
+    label: soligt
+    summary: Strålande sol och blå himmel
+    info: |
+      En solig dag skiner solen och det finns få eller inga moln.
+      Solkräm och hatt skyddar huden mot solbränna.
+      Titta aldrig rakt in i solen, för det kan skada ögonen.
+  weather.rainy:
+    label: regnigt
+    summary: Vattendroppar som faller från molnen
+    info: |
+      Det regnar när de små dropparna i ett moln slår ihop sig och blir för tunga för att sväva.
+      Växter och djur behöver regn för att leva.
+      En regnig dag håller gummistövlar och paraply dig torr.
+  weather.snowy:
+    label: snöigt
+    summary: Vita snöflingor som faller från himlen
+    info: |
+      Det snöar när det är så kallt i molnen att vattnet fryser till iskristaller.
+      Varje snöflinga har sex armar eller sex sidor.
+      Nysnö är perfekt för att bygga en snögubbe.
+  weather.cloudy:
+    label: molnigt
+    summary: Många moln på himlen
+    info: |
+      Moln består av pyttesmå vattendroppar eller iskorn som svävar i luften.
+      En molnig dag täcker de en stor del av himlen och gömmer solen då och då.
+      Vita, fluffiga moln betyder oftast torrt väder, medan mörkgrå kan ge regn.
   weather.windy:
-    label: ""
-    summary: ""
-    info: ""
+    label: blåsigt
+    summary: Stark vind som böjer träden
+    info: |
+      Vind är luft som rör sig.
+      Du kan inte se den, men du kan se hur den böjer träden och blåser löven.
+      En blåsig dag är perfekt för att flyga drake.
+  weather.foggy:
+    label: dimmigt
+    summary: Tjockt moln nere vid marken
+    info: |
+      Dimma är ett moln som ligger alldeles nere vid marken.
+      I tjock dimma ser man bara en liten bit framåt.
+      Bilarna tänder sina dimljus så att andra kan se dem.
+  weather.stormy:
+    label: stormigt
+    summary: Mörka moln, stark vind och kraftigt regn
+    info: |
+      Stormigt väder ger mörka moln, stark vind och kraftigt regn.
+      Ofta åskar och blixtrar det också.
+      Under en storm är det säkrast att stanna inomhus.
+  weather.rainbow:
+    label: regnbåge
+    summary: Färgglad båge på himlen efter regn
+    info: |
+      En regnbåge syns när solljuset lyser genom regndroppar.
+      Dropparna delar upp det vita ljuset i färger, från rött ytterst till violett innerst.
+      För att se en behöver du ha solen bakom dig och regnet framför dig.
+  weather.hailing:
+    label: hagel
+    summary: Iskulor som faller från ett åskmoln
+    info: |
+      Hagelkorn är iskulor som växer inne i stora åskmoln.
+      De faller oftast vid sommarens åskväder.
+      Stora hagelkorn kan skada bilar, tak och grödor.
+  weather.thunderstorm:
+    label: åskväder
+    summary: Oväder med åska, blixtar och kraftigt regn
+    info: |
+      Ett åskväder växer fram ur ett enormt, högt moln.
+      Åskan är ljudet som blixten gör.
+      När du hör åskan är det dags att gå inomhus.
+  weather.lightning:
+    label: blixt
+    summary: Starkt elektriskt ljussken på himlen
+    info: |
+      En blixt är en jättelik elektrisk gnista mellan ett moln och marken, eller mellan moln.
+      Under ett ögonblick är den hetare än solens yta.
+      Räkna sekunderna mellan blixten och åskknallen: var tredje sekund betyder ungefär en kilometer bort.
+  weather.frosty:
+    label: frost
+    summary: Vita iskristaller på gräset på morgonen
+    info: |
+      Frost bildas under kalla, klara nätter när temperaturen sjunker under 0 °C.
+      Vattnet i luften fryser till små vita kristaller på gräs, löv och bilar.
+      Den brukar smälta när morgonsolen värmer upp.
+  weather.icy:
+    label: halt
+    summary: Is på vägar och trottoarer, väldigt halt
+    info: |
+      När det är halt är vägar och trottoarer täckta av ett tunt lager is.
+      Isen är väldigt hal, så folk går långsamt och bilarna kör försiktigt.
+      Man strör grus eller salt på vägarna för att göra dem säkrare.
+  weather.humid:
+    label: fuktigt
+    summary: Varm luft full av vattenånga
+    info: |
+      Fuktig luft innehåller mycket osynlig vattenånga.
+      När det är fuktigt torkar inte svetten lätt, så man känner sig klibbig.
+      I regnskogen är det fuktigt året runt.
+  weather.hot:
+    label: hett
+    summary: Mycket hög temperatur och stark sol
+    info: |
+      En het dag är solen stark och luften känns varm till och med i skuggan.
+      Drick mycket vatten och ha hatt på dig.
+      Försök hålla dig i skuggan mitt på dagen, när solen är som starkast.
+  weather.cold:
+    label: kallt
+    summary: Låg temperatur som får dig att huttra
+    info: |
+      När det är kallt kan du se din andedräkt som ett litet moln.
+      Det beror på att den varma, fuktiga luften du andas ut blir till pyttesmå droppar i den kalla luften.
+      Jacka, mössa, halsduk och vantar håller dig varm.
+  weather.tornado:
+    label: tornado
+    summary: Roterande luftpelare från molnet ner till marken
+    info: |
+      En tornado är en snabbt roterande luftpelare som når ner från ett åskmoln till marken.
+      Dess vindar är de starkaste av alla stormar på jorden.
+      De flesta tornador inträffar i USA.
+  weather.hurricane:
+    label: orkan
+    summary: Enorm roterande storm från ett varmt hav
+    info: |
+      En orkan är en enorm, roterande storm som bildas över varma hav.
+      I mitten finns en lugn, klar plats som kallas ögat.
+      Vindarna blåser med 119 km/h eller mer och kan välta träd och hus.
+  weather.blizzard:
+    label: snöstorm
+    summary: Snöoväder med stark, iskall vind
+    info: |
+      En snöstorm är ett snöoväder med väldigt stark vind.
+      Den yrande snön gör att man knappt ser någonting alls.
+      I en snöstorm är det säkrast att stanna inomhus.
+  weather.heatwave:
+    label: värmebölja
+    summary: Många väldigt varma dagar i rad
+    info: |
+      En värmebölja är när det är mycket varmare än vanligt i flera dagar.
+      Det är jobbigt för människor, djur och växter.
+      Drick mycket vatten och håll dig undan från middagssolen.
+  weather.drought:
+    label: torka
+    summary: Lång tid utan regn
+    info: |
+      Det blir torka när det inte regnar på väldigt länge.
+      Marken torkar ut och spricker, och växterna vissnar.
+      Floder och sjöar krymper, och det kanske inte finns tillräckligt med vatten till gårdarna.
+  weather.flood:
+    label: översvämning
+    summary: Vatten som täcker mark som brukar vara torr
+    info: |
+      Det blir översvämning när vatten täcker mark som normalt är torr.
+      Det kan hända efter väldigt kraftigt regn eller när massor av snö smälter på en gång.
+      Gå eller lek aldrig i översvämningsvatten, för det kan vara djupt och strömma fort.
+  weather.sandstorm:
+    label: sandstorm
+    summary: Stark ökenvind full av sand
+    info: |
+      I en sandstorm lyfter stark vind upp sand från öknen och blåser iväg den.
+      Sanden svider mot huden och kommer in i ögonen.
+      Kameler har långa ögonfransar och kan stänga näsborrarna så att sanden inte kommer in.
+  weather.partly_cloudy:
+    label: halvklart
+    summary: Lite moln och lite sol
+    info: |
+      När det är halvklart finns det moln på himlen men också blå fläckar.
+      Solen gömmer sig hela tiden bakom molnen och tittar fram igen.
+      Det är ett väldigt vanligt slags väder.
+  weather.overcast:
+    label: mulet
+    summary: Himlen helt täckt av grå moln
+    info: |
+      När det är mulet täcker grå moln hela himlen.
+      Solen syns inte alls.
+      Det kanske inte regnar än, men dagen ser trist ut.
+  weather.sleet:
+    label: snöblandat regn
+    summary: Regn och snö som faller samtidigt
+    info: |
+      Snöblandat regn är en blandning av regn och halvsmält snö.
+      Det faller när luften är runt 0 °C.
+      Det är blött och kallt, och allt blir moddigt.
+  weather.drizzle:
+    label: duggregn
+    summary: Väldigt lätt regn i små droppar
+    info: |
+      Duggregn är väldigt lätt regn av pyttesmå droppar.
+      Dropparna är så små att de verkar sväva i stället för att falla.
+      Duggregn kan hålla på i timmar och sakta göra kläderna genomblöta.
+  weather.shower:
+    label: regnskur
+    summary: Kort, plötsligt regn
+    info: |
+      En regnskur är regn som börjar plötsligt och slutar ganska snart.
+      Det faller från ett enda stort moln som drar förbi.
+      Efteråt tittar solen ofta fram igen, och kanske ser du en regnbåge.
+  weather.sunrise:
+    label: soluppgång
+    summary: Solen som går upp på morgonen
+    info: |
+      Vid soluppgången syns solen över horisonten och dagen börjar.
+      Den går upp i öster.
+      På sommaren går solen upp tidigt och på vintern sent.
+  weather.sunset:
+    label: solnedgång
+    summary: Solen som går ner på kvällen
+    info: |
+      Vid solnedgången går solen ner under horisonten och dagen tar slut.
+      Den går ner i väster.
+      Himlen blir ofta orange, rosa och röd.
+  weather.aurora:
+    label: norrsken
+    summary: Lysande färgade ljus på natthimlen
+    info: |
+      Norrsken är lysande ljusridåer på natthimlen, ofta gröna.
+      De uppstår när pyttesmå partiklar från solen träffar luften högt ovanför jorden.
+      De syns bäst långt i norr, till exempel i Norge, på Island eller i Kanada.
+  weather.misty:
+    label: lätt dimma
+    summary: Tunn dimma som gör allt mjukt och suddigt
+    info: |
+      Lätt dimma är som dimma, men tunnare.
+      I lätt dimma kan du fortfarande se saker mer än en kilometer bort, men i tjock dimma kan du inte det.
+      Den ligger ofta i dalar och över floder tidigt på morgonen.
+  weather.freezing:
+    label: minusgrader
+    summary: Temperatur under 0 °C
+    info: |
+      Minusgrader betyder att temperaturen är under 0 °C.
+      Vattnet blir till is, vattenpölarna fryser och istappar hänger från taken.
+      Klä dig varmt, särskilt om fingrarna, tårna och öronen.
+  weather.muggy:
+    label: kvavt
+    summary: Varm, fuktig och klibbig luft
+    info: |
+      Kvavt väder är varmt och fuktigt på samma gång.
+      Luften känns tung och man blir svettig och trött.
+      Det är ofta kvavt strax före ett sommaråskväder.
+  weather.breezy:
+    label: bris
+    summary: Skön, lätt vind
+    info: |
+      En bris är en lätt vind.
+      Den prasslar i löven och rufsar lite i håret.
+      En varm dag känns en bris härligt sval.
+  weather.gloomy:
+    label: dystert
+    summary: Mörkgrå himmel och dåligt ljus
+    info: |
+      En dyster dag hänger mörkgrå moln lågt och det är ont om ljus.
+      Det kan kännas mörkt till och med mitt på dagen.
+      Det är en bra dag för en bok och något varmt att dricka.
+  weather.clear:
+    label: klar himmel
+    summary: Himmel helt utan moln
+    info: |
+      En klar himmel har inga moln alls.
+      På dagen är den klarblå, och på natten kan du se massor av stjärnor.
+      Klara nätter är ofta kallare, eftersom det inte finns några moln som håller kvar värmen.
+  weather.dew:
+    label: dagg
+    summary: Små vattendroppar på gräset på morgonen
+    info: |
+      Dagg består av pyttesmå vattendroppar som dyker upp på gräs och löv under natten.
+      Det är inte regn: det kommer från vattenånga i luften som möter den svala marken.
+      Om du går genom gräset tidigt på morgonen blir skorna blöta.
+  weather.avalanche:
+    label: lavin
+    summary: Snö som rusar nerför ett berg
+    info: |
+      En lavin är när en enorm mängd snö plötsligt glider nerför ett berg.
+      Den rör sig väldigt snabbt och är mycket farlig.
+      Skidåkare och klättrare kollar varningarna innan de ger sig ut i bergen.
+  weather.typhoon:
+    label: tyfon
+    summary: Enorm roterande storm i Asien
+    info: |
+      En tyfon är samma sorts storm som en orkan, men den bildas i nordvästra Stilla havet.
+      Den kan ge väldigt stark vind och kraftigt regn i länder som Japan, Filippinerna och Kina.
+      Precis som en orkan har den ett lugnt öga i mitten.
+  weather.monsoon:
+    label: monsun
+    summary: Årstid med kraftigt regn i södra Asien
+    info: |
+      En monsun är en vind som byter riktning med årstiderna.
+      På sommaren ger den en lång regnperiod i länder som Indien.
+      Bönderna där behöver monsunregnet för att kunna odla ris.
+  weather.dust_storm:
+    label: dammstorm
+    summary: Vind som bär ett enormt moln av damm
+    info: |
+      I en dammstorm lyfter stark vind fint damm från torr mark högt upp i luften.
+      Dammet kan täcka himlen och göra ljuset orange eller brunt.
+      Det händer på torra platser där jorden saknar växter som håller den på plats.
+  weather.haze:
+    label: dis
+    summary: Mjölkig luft som gör saker långt bort suddiga
+    info: |
+      Dis består av pyttesmå partiklar av damm, rök eller föroreningar som svävar i luften.
+      Det gör himlen mjölkig och saker långt bort suddiga.
+      Det är vanligt över storstäder heta, vindstilla dagar.
+  weather.frost_flowers:
+    label: isblommor
+    summary: Ismönster på ett kallt fönster
+    info: |
+      Isblommor är ismönster som ser ut som ormbunkar eller fjädrar.
+      De växer på ett väldigt kallt fönster när vattenånga fryser fast på glaset.
+      De smälter så fort rummet blir varmt.
+  weather.ice_storm:
+    label: isstorm
+    summary: Underkylt regn som täcker allt med is
+    info: |
+      Vid en isstorm fryser regnet så fort det nuddar den kalla marken.
+      Träd, bilar och elledningar blir täckta av ett tjockt lager klar is.
+      Isen är så tung att grenar kan gå av.
+  weather.heat_lightning:
+    label: kornblixt
+    summary: Blixtar långt borta utan åska
+    info: |
+      Kornblixtar är blixtljus från ett åskväder som är väldigt långt bort.
+      Ovädret är så långt borta att du inte kan höra åskan.
+      Man ser dem ofta varma sommarnätter.
+  weather.waterspout:
+    label: skydrag
+    summary: Roterande luftpelare över vatten
+    info: |
+      Ett skydrag över vatten är som en tornado, men över havet eller en sjö.
+      Det är en roterande luftpelare som når ner från ett moln till vattnet.
+      Båtar ska hålla sig långt borta från det.
+  weather.whiteout:
+    label: vitt mörker
+    summary: Så tät snö att allt ser vitt ut
+    info: |
+      I vitt mörker gör snön och molnen att allt ser helt vitt ut.
+      Man kan inte se var marken slutar och himlen börjar.
+      Det är lätt att gå vilse, så man väntar tills det går över.
+  weather.heat_shimmer:
+    label: värmedallring
+    summary: Luft som dallrar ovanför en het väg
+    info: |
+      En het dag blir luften alldeles ovanför marken väldigt varm.
+      Varm luft böjer ljuset, så saker bakom den ser ut att dallra.
+      En het väg kan till och med se ut som om den var täckt av vatten.
+  weather.slush:
+    label: snömodd
+    summary: Blöt, halvsmält snö
+    info: |
+      Snömodd är snö som har börjat smälta.
+      Den är blöt, grå och sörjig, och den skvätter när bilar kör igenom den.
+      Den gör skorna genomblöta, så gummistövlar är bäst.

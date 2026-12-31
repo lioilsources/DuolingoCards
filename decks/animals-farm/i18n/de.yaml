@@ -1,228 +1,354 @@
 lang: de
 pivot: false
-title: Nutztiere
+title: Bauernhoftiere
 cards:
-  farm.alpaca:
-    label: Amerikanisches Kamel
-    summary: Kleinere Verwandte der Lama werden für ihre feine Wolle gezüchtet.
-    info: 'Das Alpaca ist ein kleineres verwandtes Tier zur Lama und wird auf den Hochgebirgsanden gehalten. Sein Fell gehört zu den feinsten natürlichen Fasern weltweit – es ist warm, hypoallergisch und sogar dünner als Kaschmir. Es gibt zwei Rassen: die flauschige Huacaya sowie das glänzende Suri.'
-  farm.barn_cat:
-    label: Katzenteiler
-    summary: Ein Haustier-Kater gehalten auf einem Bauernhof zur Kontrolle von Nagetieren.
-    info: Eine Ställekatze ist eine Hauskatze, die im landwirtschaftlichen Umfeld lebt und Mäuse sowie Ratten jagt. Sie beschützt Futterreserven vor Schädlingen wie Nager. Im Gegensatz zu Stubenkätzchen sind sie weniger sozialisiert mit Menschen.
-  farm.beehive:
-    label: Bienenstock
-    summary: Holzkonstrukt als künstliches Zuhause für Honigbienenvölker.
-    info: Ein Bienentock ist ein kunstvolles Wohnort einer Bienenkolonie und ersetzt die Baumhöhlen von wilden Bienenpopulationen. Eine Kolonie besteht normalerweise aus etwa 50 000 bis 80 000 Tieren. Jährlich erzeugt jede solche Gruppe zwischen 20 und 30 Kilogramm Honig.
-  farm.boar:
-    label: Eber
-    summary: Wildes oder gezüchtetes Sauengefährte.
-    info: Ein Eber ist ein nicht gekastrierter Männchen des Hausschweins oder Wildschweines. Auf Farmen werden Ebere zum Zuchtzweck gehalten und ihr Samens wird für die kunstliche Besamung verwendet. Der wilde Eber hat starke Stoßzähne und kann aggressiven Verteidigung zeigen. In der Gastronomie gilt das Fleisch vom Eber als wertvolle Jagdbeute.
-  farm.calf:
-    label: Kalb
-    summary: Kühekalb bis zu einem Jahr alt.
-    info: Ein Kalb ist das Jungtier der Rinder vom Geburtstag an bis zum Absetzen oder etwa ein Jahr lang. Ein geborenes Kalb steht rasch auf die Beine und zeigt starke Mutterinstinkte bei den Kühen. Kälber für Milcherzeugung werden oft früh von ihrer Mama getrennt. Kalbfleisch gilt als Delicatesse in vielen europäischen Kochtraditionen.
-  farm.carp:
-    label: Hecht
-    summary: Große Süßwasserfischart und traditionelles Weihnachtsgericht im Tschechischen Raum.
-    info: Der Hecht ist die größte Fischart, welche auf den tschechischen Teichen gezüchtet wird, und er gehört untrennbar zu den tschechischen Feiertagen dazu. Er wurde bereits während des Mittelalters vor allem in Böhmen domestiziert – insbesondere an der Třebonische Seenplatte bekannt geworden. Der Raubfisch ernährt sich von Allem, wächst schnell heran und kann ein Gewicht über dreißig Kilogramme erreichen.
-  farm.chicken:
-    label: Huhn
-    summary: Haustierart, die Eier legt.
-    info: Das Huhn ist die am weitesten verbreitete Geflügelart der Welt. Es wird gezüchtet für seine Eier und sein Fleisch; es gibt mehr als 25 Milliarden Tiere.
   farm.cow:
-    label: Rind
-    summary: Großes Nutztier, das Milch gibt.
-    info: Das Hausrind wird für seine Milch und sein Fleisch gehalten. Es ist eine der wichtigsten Nahrungsquellen weltweit; eine Melkkuh kann täglich 20 bis 30 Liter Milch liefern.
-  farm.deer:
-    label: Hirsche aus der Farmhaltung
-    summary: Im Rahmen der Landwirtschaft werden Rehe oder Hirsche gezüchtet für Wildbret und Geweihherstellung.
-    info: In Tschechien wird im Jagdbereich sowie auf speziellen Höfen zwischen Rehen und Fasanen unterschieden; hierbei handelt es sich um Tiere mit besonderem Wert als Nahrungsmittelquelle durch ihre Fleischqualität. Rotrehs sind kleiner als Rothirschen und tragen typische kräftige Geweihteile. Diese verlieren sie jedes Jahr erneut, wachsen aber nach. Das von solcher Tierart stammende Wildfleisch gilt als gesunde Alternative zum Rindfleisch.
-  farm.donkey:
-    label: Esels
-    summary: Ein robustes und zuverlässiges Arbeitsgetier mit sicheren Schritten.
-    info: Der Hausesel ist ein domestiziertes Tier aus der Gattung des afrikanischen Wildesels, das seit Jahrhunderten als Arbeitstier genutzt wird. Er ist widerstandsfähig, vertrauenswürdig und fähig schwere Lasten zu tragen.
-  farm.duck:
-    label: Gans
-    summary: Wasservogel mit flachem Schnabel, der auf Farmen gehalten wird.
-    info: Die Hauggans ist ein Geflügel, das zur Fleisch- und Eiergewinnung gezüchtet wird. Sie schwimmt gut dank den Schwimmhäuten zwischen ihren Zehen und gibt typisches Gackern von sich.
-  farm.emu:
-    label: Kasuarifarm
-    summary: Zucht von Emus für Öl, Fleisch und Leder in Australien.
-    info: In Farmen werden Emus hauptsächlich wegen ihres Fettes zur Herstellung eines Öls genutzt, das unter anderem im Kosmetikbereich Anwendung findet sowie um Leberwurstfett zu gewinnen; außerdem wird die Haut der Tiere verarbeitet. Das aus dem Fett extrahierte Öl hat entzündungshemmende Eigenschaften und kommt sowohl traditionell als auch heutzutage noch häufiger zum Einsatz. Die Zuchtbusiness mit diesen Vögeln breitet sich mittlerweile bis nach Nordamerika hinüber. Interessant ist dabei besonders ihre Neugier – sie nähern sich Menschen oft ohne Scheu.
-  farm.farm_shrimp:
-    label: Geflügelte Garnelen
-    summary: Meeresshrimp intensiv im Küstenbereichen gezüchtet.
-    info: |-
-      Die TIGER-Garnelensorte Litopenaeus vannamei ist weltweit am meisten angebaute Art von Shrimps.
-      Farms befinden sich hauptsächlich Südosten und Lateinamerika.
-      Der intensive Anbau dieser Garnellen wird umstritten wegen Auswirkungen auf Mangrovebestände.
-      Shrimps sind die zweitbeliebteste Meeresfrucht der Welt nach Thunfisch.
-  farm.foal:
-    label: Fohlen
-    summary: Ein Fohl ist ein Jungtier eines Pferdes bis zu einem Jahr alt und steht bereits Stunden nach der Geburt auf.
-    info: ' Ein Fohl ist das junge Tier des Pferds im ersten Lebensjahr. Innerhalb weniger Stunden nach seiner Geburt kann es sich aufrichten und beginnt mit dem Trinken von Muttermilch. Es hat besonders lange Beine gegenüber seinem Körperbau – diese verkürzen sich später beim Wachsen.'
-  farm.freshwater_crayfish:
-    label: Flusskrebs
-    summary: Ein Süßwasser-Krustentier landwirtschaftlich gezüchtet als Delicatesse.
-    info: Der Flusskrebs war einstmals häufig im Binnenland vertreten, wurde aber fast ausgerottet durch Krebserkrankungen und Wasserverschmutzung. Heute wird er auf speziellen Farmen angebaut. Er ist Anzeiger für sauberes Wasser – nur dort kann er überleben.
-  farm.garden_snail:
-    label: Gartenfrösche
-    summary: Großer Landkrebs als Delicatesse im französischen Escargotteller.
-    info: Der Gartenschnecke ist die größte Landschildkuar Europas und wird unter dem Namen 'Escargotte' geschätzt. Er verbringt den Winter durch eine Schale aus Membrane abgedichtet an einem sicheren Ort. Sein Anbau ('Héliiculture') erfolgt hauptsächlich in Frankreich sowie auch anderen Ländern.
-  farm.goat:
-    label: Ziege
-    summary: Haustier mit Hörnern, das aromatisches Milch gibt.
-    info: Die Haunziege wird für ihre Milch, ihr Fleisch und ihren Wolle gehalten. Sie ist anpassungsfähig und kann auf unterschiedlichen Vegetationstypen überleben, einschließlich trockener Gebiete.
-  farm.goat_dairy:
-    label: Milchkuh
-    summary: Eine Ziege gezüchtet für ihre Milch zur Herstellung von Käse und Joghurt.
-    info: Die Haarziege wurde vor mehr als 10 000 Jahren domestiziert und ist eines der verbreitetsten Nutztiere. Ihre Milch enthält viele Nährstoffe und wird leichter vertragen als Rindermilch – sie eignet sich daher gut für Menschen mit Lactoseintoleranz. Aus ihrer Milch werden berühmte Käsesorten wie Chèvre, Fetakäse oder Halloumi hergestellt. Die Tiere sind robust und anpassungsfähig genug dazu, um auf felsigen Bergböden zu grasen.
-  farm.goose:
-    label: Haushuhn
-    summary: Großes domestiziertes Geflügel für Fleisch, Eier und Federn gezüchtet.
-    info: Das Haushuhn entstand vor mehr als 3 000 Jahren aus wilden Hühnerarten. Es war eines der ersten domestizierten Tiere – im antiken Rom bewachten die Kappenhähne den Capitol. Das Tier wird geschätzt wegen seiner Legehennen-Eigenschaften wie auch des Schlachtfleisches sowie speziell von Enteneiern oder Foie Gras.
-  farm.guinea_fowl:
-    label: Steinperlhuhn
-    summary: Afrikantier gezüchtet für das Fleisch und als Wächter vor Schlangen.
-    info: |-
-      Das Steinperlhuhn stammt aus Afrika, wo es wild im Buschland lebt.
-      Auf Farmen wird es geschätzt wegen seiner natürlichen Aufmerksamkeit – durch sein lautes Geklapper warnt es vor Schlangen, Raubtieren sowie unbekanntem Personal.
-      Es hat typisches graues Federnkleid mit weißen Punkten und einen rostroten bis bläulichen nacktfarbenen Kopf.
-      Sein Fleisch schmeckt ähnlich wie Wildgeflügel.
-  farm.guinea_pig_farm:
-    label: Haussüßer
-    summary: Süßlinge aus Südamerika gezogen für Fleisch oder als Haustier.
-    info: |-
-      Der Haussüssling stammt von den Anden ab und wurde vor mehr als 3 000 Jahren vom Inkareich domestiziert, um ihn als Nahrungsquelle zu nutzen.
-      Heute ist er eine traditionelle Speise im Perú, Ecuador und Kolumbien unter dem Namen cuy.
-      In Europa und Nordamerika wird der Süßling hingegen häufiger als Kindertiere gehalten.
-      Er kommuniziert durch komplexe Geräusche wie Schnauben, Jaulen und Pfeifen.
-  farm.highland_cattle:
-    label: Highland-Rind
-    summary: Schottisches Rinder mit langer rötlicher Mähne und kräftigen Hörnern.
-    info: Die schottische Hochgebirgsrindsrasse ist ein altes Schaftrierpferd aus den anspruchsvollen Lebensräumen der schottischen Highlands. Ihre markante lange braune Wolle bietet Schutz vor Nässe und Kälte. Sie sind widerstandsfähig und weniger anfällig für Krankheiten als andere Rassen.
-  farm.horse:
-    label: Horse
-    summary: Strong domesticated animal used for riding and work.
-    info: The domestic horse has been essential for transportation, agriculture, and warfare for thousands of years. Today it is also bred for sports and recreation.
-  farm.lamb:
-    label: Lamm
-    summary: Ein Jungtier einer Schafherde bis zu einem Jahr alt; Symbol für den Frühling und Unschuld.
-    info: Eine Lämmer ist ein junges Schaf im Alter von maximal einem Jahr. Es wird mit Flaum geboren und beginnt kurz nach der Geburt zu grasen. Im Christentum steht es als Zeichen der Unschuld sowie des Gotteslamms Jesu.
-  farm.llama:
-    label: ' Lama'
-    summary: ' Südamericaner Kameltier zur Faserproduktion und als Lasttier.'
-    info: Die Lamas wurden vor mehr als 5 000 Jahren von den Inkas gezüchtet. Sie waren das wichtigste Transportmittel der Andenregionen und können bis zu 30 Prozent ihres Eigengewichts tragen. Das weiche Wollkleid wird wegen seiner wärmenden Eigenschaft geschätzt. Bei Bedrohung oder Unzufriedenheit ist es bekannt, dass die Tiere speien.
-  farm.mule:
-    label: Hengstling
-    summary: Unfruchtbares Mischwesen aus Pferd und Esel mit außergewöhnlicher Ausdauer und Stärke.
-    info: Ein Hengstling entsteht durch die Kreuzung einer Stute (Pferdinchen) mit einem Eselbullen (Eselfalter). Der umgekehrte Vorgang ergibt eine Mulle oder Mauleselin. Er ist unfruchbar aber sehr widerstandsfähig, stark und robust. Seine Orientierung im Gelände ist guter als bei dem Pferden; er reagiert ruhiger auf Herausforderungen.
-  farm.mussel:
-    label: Schale
-    summary: Essiger Miesmuschel gezüchtet an Seilen im Meerwasser.
-    info: Die Edelschal ist eine Muschelart, die auf Farmen entlang der Atlantikküste Europas weit verbreitet angebaut wird. Sie wächst an Leinen oder Körben und profitiert vom Gezeitenwechsel. Die Schalentiere filtern das Wasser und gelten als umweltfreundliche Nahrung mit geringer CO₂-Bilanz.
-  farm.ostrich:
-    label: Strauß der Farm
-    summary: Ein Strauß wird für Fleisch, Federn und Leder gezüchtet.
-    info: Der Strauß ist das schnellste Zweibeinertier auf dem Planeten und wird auf Farms wegen des Fettes-, Cholesterinspiegels sowie seiner Haut und Federwerte gehalten.
-  farm.ox:
-    label: Ochse
-    summary: Gekastrierter Rindvieh-Bulle war im Laufe der Geschichte das wichtigste Zugtier des Ackerbaus.
-    info: "Ein Ochs ist ein gekastrierter männlicher Hausrinderartig geborener und für die Arbeit gezüchteter Tierbauernbetrieb. \nEr bildete Jahrtausende lang das grundlegende Zugpferd der Landwirtschaft fast überall auf der Welt ab. \nSeine starke und gehorsame Natur ermöglichte es ihm, mehr Boden zu ackern als Pferde bei früherer landwirtschaftlichen Produktion. \nIn heutiger Zeit haben ihn Traktoren weitgehend verdrängt; dennoch wird er immer noch in Entwicklungsländern genutzt."
-  farm.oyster:
-    label: Zuchthammermuschel
-    summary: Ein Meeresweichtier gezüchtet an Seilen und Käfigen im Küstenwasser.
-    info: Die Zuchthummermuschel wird in küstennahem Wasser auf Leinen oder Gittern gezüchtet und erreift nach etwa drei bis fünf Jahren die Reifezeit. Sie filtert das Wasser und trägt so zur Reinigung der marinen Ökosysteme bei. Als Delicatesse kann sie roh oder gekocht verzehrt werden. Die Perlmuschel ist eine weitere Art von Muscheln, aus denen natürliche Perlmutterperlen entstanden sind.
-  farm.peacock:
-    label: Hahnenvogel
-    summary: Männlicher Hahnen mit schillerndem Schwanzgefieder wird oft auf Gutsbesitzern gehalten.
-    info: Der blaue Pfau stammt aus der Region von Indien und wurde vor tausenden Jahren als Ziergeflügel gezähmte. Der Männchen entfaltet über einhundert verzierte Federn zu einem beeindruckendem Fächer um Weibchen anzulocken. Sein Ruf ist sehr laut und durchdringend.
-  farm.pheasant:
-    label: aufgezogene Rebhenne
-    summary: Rebhenne auf Farmen gezogen und für die Jagd freigelassen.
-    info: Die Rebhenne wird in der Tschechoslowakei auf Farmen gehalten und regelmäßig zur Jagdzwecken ins Freie ausgewildert. Ihr Ursprung liegt in Asien; sie wurde von den Römern nach Europa gebracht. Der Männchen hat ein auffälliges Gefieder mit langem Schwanzflugzeug, während das Weibchen unauffällig braun gefärbt ist. Das Fleisch der Rebhenne gilt als wertvolle Beuteart mit feiner Geschmack.
+    label: Kuh
+    summary: Großes Hoftier, das Milch gibt
+    info: |
+      Die schwarz-weiße Holstein-Kuh ist die häufigste Milchkuh der Welt.
+      Eine Kuh frisst Gras, würgt es wieder hoch und kaut es noch einmal – das nennt man Wiederkäuen.
+      Aus ihrer Milch macht man Butter, Käse und Joghurt.
   farm.pig:
     label: Schwein
-    summary: Ein rosa Haustier mit knorpeligem Schnauzbart.
-    info: Das Haus-Schwein ist ein intelligenter Nutztiertyp, der zum Fleischgewinn gezüchtet wird. Es ist Allesfresser und kann komplexe Aufgaben merken.
-  farm.pigeon_farm:
-    label: Haushuhn
-    summary: Hausgezüchteter Taube für Fleisch (Putenfleisch von Jungtieren) oder Rennen.
-    info: Die Haustaube ist eine gezähmtte Felsentaube; durch Zucht entstanden hunderte Rassen. Putenfleisch vom jungen Hahn wird als Delikatesse vieler Kulturen geschätzt. Wettflugtauben werden auf Geschwindigkeit gezüchtet und können über 150 Kilometer die Stunde fliegen. In der Tschechischen Republik hat das Tiersport stark verbreitet.
-  farm.piglet:
-    label: Schweinchen
-    summary: Jungtier des Hausschwines, meist rosa und spielerisch.
-    info: |-
-      Ein Schweinchen ist das Junges eines Haushuhnes im ersten Lebensmonaten.
-      Neugeborenen Schweinchens sind sehr klein aber wachsen schnell heran.
-      Weibliche Tiere (Hühnerinnen oder Sauen), gebären durchschnittlich zehn bis zwölf Junge auf einmal.
-      Die Jungen von Hühnern sind intelligent – Forscher haben festgestellt dass die Intelligenz der Schafe dem Hund ähnelt.
-  farm.pony:
-    label: Müller
-    summary: Kleiner Pferderassen-Typ mit einer Widerristhöhe von maximal 14,2 Händen.
-    info: Ein Pony ist eine kleine Rasse des Vollblutpferdes und überschreitet die Höhe von nicht mehr als 14,2 Handsbreiten im Widerristmaß (ca. 147 Zentimeter). Das schottische Shetlands-Pony stammt aus den Schären Islands der Highlands und gilt als das kleinste Vertretung dieser Gruppe. Diese Tiere sind widerstandsfähig gegen harte Wetterbedingungen sowie beliebt sowohl für Reitunterrichte bei Kindern wie auch zur Arbeit unter Tage.
-  farm.quail:
-    label: Japanische Rebhuhn
-    summary: Ein kleiner Haustierart für Eier und Fleisch gezüchteter Vogel.
-    info: Das Japanische Rebhuhn ist eine domestizierte Art von Rebhuhen intensiv gehaltenen zur Gewinnung von Eiern und Fleisch. Die Hennen legen fast täglich Eier – diese gelten als Delicatesse in vielen Küchen. Sie reifen schnell heran und beginnen bereits nach sechs Wochen mit dem Legen. In Japan werden sie auch als Gesangsvögel gehalten, wobei ihre Zucht dort zu einer alten Tradition gehört.
-  farm.rabbit:
-    label: Hase
-    summary: Haussame Hasen werden für Fleisch, Pelz oder als Haustiere gehalten.
-    info: Der Europäische Wildhas ist der Vorfahre des heutigen Haushasens und wurde im Mittelalter gezähmt. Es gibt über 50 anerkannte Rassen mit unterschiedlicher Größe, Farbe und Felltypologie. Die Weibchen können Würfe von vier bis zwölf Jungtieren haben und mehrere Mal jährlich Junge zur Welt bringen.
-  farm.ram:
-    label: Bock
-    summary: Erwachsener Rammel mit kräftigen schraubenförmigen Hörnern.
-    info: Ein Bock ist ein erwachsender Männchen der Hausschafart Ovis aries. Er hat markante螺旋förmige Hörner; die Weibchen haben entweder keine oder nur sehr kleine. Im Herbst kämpfen sich männliche Schafe durch direkte Kopfstöße und Hornkämpfe um Partnerinnen an. In Symbolik und Mythologie steht das Bild des Bocks für Stärke, Fruchtbarkeit und Führungsqualitäten.
-  farm.rooster:
-    label: Hahn
-    summary: Männchen der Haushühnerart Gallus gallus domesticus mit farbenfrohem Gefieder und kräftigem Hahnenbesen.
-    info: Ein Hahn ist das männliche Exemplar des Hausgeflügels und erkennt man an seinem prächtigen Federkleid sowie dem sogenannten Kamm am Kopf oder den Federn im Schwanzbereich – auch als 'Schwimmfedern' bekannt. Sein Gockelrufen hat einen territorial markierenden Charakter und kann nicht nur zum Sonnenaufgang auftreten sondern zu jeder Tageszeit. In Tschechien gilt der Hahn traditionell als Symbol für Wachsamkeit; innerhalb des chinischen Tierkreises gehört er ebenfalls zur Gruppe von zwölf Zeichen. Die alten Griechen opferten ihm sogar Askлепios unter anderem Namen Apollo, da sie ihn als Sinnbild eines neuen Anfangs betrachteten.
-  farm.salmon:
-    label: Lachs
-    summary: Große Meeresfischart mit Wanderung zu Flüssen zum Laichen und weit verbreitet im Fischzuchtgewerbe.
-    info: |-
-      Der atlantische Lachsmüller ist eine Anadrome-Fishart – er wächst auf dem Meer heran, kehrt aber zur Fortpflanzung zurück ins Geburtsflußbett seiner Eltern.
-      Die Orientierung nach der Heimatquelle erfolgt durch das Erdmagnetfeld sowie Geruchssinn.
-      In Norwegen und Schottland wird die kommerzielle Aufzucht von Atlantischen Lachsen als einer der größten Zweige des Aquakulturmarktes betrieben.
-      Atlantischer Lachs enthält reiche Mengen Omega-3 Fettsäuren, welche gesundheitlich fördernd wirken.
+    summary: Rosa Hoftier mit Ringelschwanz
+    info: |
+      Schweine schwitzen kaum, deshalb suhlen sie sich im Schlamm, um sich abzukühlen.
+      Sie haben einen hervorragenden Geruchssinn und wühlen mit ihrem flachen Rüssel in der Erde.
+      Schweine sind schlau und können ihren eigenen Namen lernen.
   farm.sheep:
     label: Schaf
-    summary: Wolliges Nutztier, das Wolle und Milch gibt.
-    info: Das Hausschaf wird für seine Wolle, sein Fleisch und ihre Milch gehalten. Es lebt in Herden und gehört zu den ersten domestizierten Tieren der Geschichte.
-  farm.sheepdog:
-    label: Schäferhund
-    summary: Ein Hundeart, der speziell trainiert wird, um eine Schafsherde zu lenken und zu beschützen.
-    info: Der Border-Kollie ist die beliebteste Rasse von Herdenschutzhunden; er führt das Vieh durch Blickkontakt sowie sanfte Kommandos an. Er zählt zu den intelligentesten Hunderrassen überhaupt. Seine Arbeitsfähigkeit vererbt sich genetisch und muss bereits im Welpenalter gezielt gefördert werden. In Großbritannien sind Wettkämpfe wie Sheepdog Trials ein verbreiteter Sport.
-  farm.silkworm:
-    label: Seidenraupeneule
-    summary: Die Raupe der Seidenspinner eiert natürlichen Seide an.
-    info: Der Seidendomestizit ist die Rauppe des kultivierten Züchterseiderspinners (Bombyx mori), den man vor mehr als 5 000 Jahren im heutigen China gezähmt hat. Der Kokon dieser Motte enthält ein Faden von über 900 Metern Länge und dient somit als Quelle für Naturseide. Sie war so wertvoll, dass sich das Reich Jahrhunderte lang strikt um ihre Geheimhaltung bemühte; sogar nach außen hin verbot es jegliche Verbreitung ihrer Herstellungsmethode.
-  farm.sow:
-    label: Schweinemutter
-    summary: Erwachsene Sau im Stallbetrieb und Mutter von Ferkeln.
-    info: Eine Schweinemutter ist eine erwachsene weibliche Haussau auf der Landwirtschaftlichen Betriebe. Sie kann jährlich zwei Würfe mit durchschnittlich etwa elf bis vierzehn Jungtieren haben. Der intensive Halt von Schweinen unter Boxenbedingungen wird heutzutage kritisch beobachtet wegen möglicher Tierquälerei. Zudem sind die Tiere sehr intelligent; bei natürlichen Lebensumständen kümmern sie sich über einen Zeitraum von zwölf bis sechszehn Wochen intensiv um ihre Jungen.
-  farm.tilapia:
-    label: Maulbars
-    summary: Eine tropische Süßwasserfischart mit weltweit großflächigem Anbau.
-    info: Der Nilenmaulbar ist eine der am weitest verbreiteten gezüchteten Fischen auf der Welt und jährlich werden Millionen Tonnen produziert. Er stammt originär aus dem Nilbecken sowie afrikanischen Seen, wird aber mittlerweile bereits überall auf den Kontinenten angezuchtet. Seine Robustheit, schnelle Wachstumsrate und geringe Futternahrung machen ihn besonders attraktiv für die Aquakultur.
-  farm.trout:
-    label: Bachforelle
-    summary: Lachsartige Fischart aus Zuchtfarmen und freier Wildbeute.
-    info: |-
-      Die Regenböckerring ist ein nordamerikanischer Lachsen nach Europa eingeführt für die Aquakultur.
-      Der Bachfaden hingegen stammt von hierher – er bewohnt saubere Flüsse mit schnellem Wasserfluss im europäischen Raum.
-      Beide Arten geliebt sowohl als Jagdbeutel wie auch kulinarische Delikatesse.
-      In Tschechiens Bergregionen hat sich Forellenhaltung zu einer etablierten Tradition entwickelt.
+    summary: Hoftier mit dichter Wolle
+    info: |
+      Schafe hält man wegen ihrer Wolle, ihrer Milch und ihres Fleisches.
+      Ihre Wolle wächst immer weiter, deshalb wird sie einmal im Jahr geschoren, meist im Frühling.
+      Zusammen fühlen sich Schafe am sichersten, darum bleiben sie dicht beieinander in der Herde.
+  farm.chicken:
+    label: Henne
+    summary: Hofvogel, der Eier legt
+    info: |
+      Eine Henne ist ein weibliches Huhn, und eine gute Legehenne legt fast jeden Tag ein Ei.
+      Hühner stammen vom Bankivahuhn ab, einem wilden Vogel aus Südostasien.
+      Hennen scharren auf dem Boden und picken nach Körnern, Würmern und Insekten.
+  farm.goat:
+    label: Ziege
+    summary: Hoftier mit Hörnern und Bart
+    info: |
+      Ziegen klettern hervorragend und können auf steilen, schmalen Felsen stehen.
+      Sie sind neugierig und knabbern fast alles an, sogar Rinde und Blätter.
+      Die schwarzen Pupillen in ihren Augen sind nicht rund, sondern rechteckig.
+  farm.horse:
+    label: Pferd
+    summary: Großes, starkes Tier zum Reiten
+    info: |
+      Seit Tausenden von Jahren reiten Menschen auf Pferden und lassen sie für sich arbeiten.
+      Pferde fressen Gras und Heu und können im Stehen dösen.
+      Die Augen eines Pferdes sitzen seitlich am Kopf, so sieht es fast einmal rundherum.
+  farm.donkey:
+    label: Esel
+    summary: Fleißiges Tier mit langen Ohren
+    info: |
+      Esel sind kräftig und trittsicher, deshalb tragen sie Lasten auch auf steilen, steinigen Wegen.
+      Mit ihren langen Ohren hören sie gut und bleiben kühl.
+      Den lauten Ruf des Esels nennt man Iahen: „I-aah“.
+  farm.duck:
+    label: Ente
+    summary: Hofvogel, der watschelt und schwimmt
+    info: |
+      Weiße Hausenten wie die Pekingente stammen von der wilden Stockente ab.
+      Ihr Gefieder ist wasserdicht, und mit ihren Schwimmfüßen können sie gut paddeln.
+      Enten watscheln, weil ihre Beine weit hinten am Körper sitzen.
   farm.turkey:
     label: Truthahn
-    summary: Großes Haustiergeflügel für Fleisch gezogen und Symbol des US-Dankfests.
-    info: Der Truthuhn stammt aus Mexico, wo er vor mehr als 2 000 Jahren von den Azteken domestiziert wurde. Der Hahn hat ein typisches Kinnhöcker-Federkleid und kann sein Schwanzgefieder zu einem Fächer aufstellen. In Amerika ist der Truthahn traditionell das Festessen zum Tag der Dankbarkeit – weltweit gehört die Art außerdem zur zweithäufigsten domestizierten Geflügelsorte.
-  farm.water_buffalo:
-    label: Haubitze
-    summary: Großes asiatisches Rind als Zugtier für Reisanbau.
-    info: Die Haunitz ist eine gezähmte Form des Wasserkühe und das grundlegende Nutztier im Asiengraum. Sie pflügen seit Jahrtausenden Reispolder oder transportieren Lasten. Ihre Milch hat einen höheren Fettgehalt als Kuhmilch und wird zur Herstellung von Mozzarella aus Buffalo-Milch verwendet. In Indien gilt sie außerdem als heilig bei Hindus.
+    summary: Großer Hofvogel, der kollert
+    info: |
+      Der Truthahn fächert seinen Schwanz auf und kollert, um den Weibchen zu imponieren.
+      Truthühner stammen aus Nordamerika.
+      In den USA essen viele Familien an Thanksgiving Truthahn.
+  farm.rabbit:
+    label: Kaninchen
+    summary: Pelziges Tier mit langen Ohren
+    info: |
+      Haus- und Stallkaninchen stammen vom Europäischen Wildkaninchen ab.
+      Ihre Vorderzähne wachsen ein Leben lang, deshalb brauchen sie viel Heu zum Kauen.
+      Kaninchen mit herabhängenden Ohren nennt man Widderkaninchen.
+  farm.rooster:
+    label: Hahn
+    summary: Männliches Huhn, das kräht
+    info: |
+      Ein Hahn ist ein männliches Huhn, auch Gockel genannt.
+      Er kräht laut, oft bei Tagesanbruch, um zu zeigen, dass dies sein Revier ist.
+      Er hat einen großen roten Kamm auf dem Kopf und lange, glänzende Schwanzfedern.
+  farm.goose:
+    label: Gans
+    summary: Großer weißer Hofvogel, der schnattert
+    info: |
+      Hausgänse stammen von der wilden Graugans ab.
+      Sie sind gute Wächter, denn sie schnattern und zischen laut, wenn ein Fremder kommt.
+      Mit ihren weichen Daunen füllt man Bettdecken und Kissen.
+  farm.guinea_fowl:
+    label: Perlhuhn
+    summary: Gepunkteter Hofvogel aus Afrika
+    info: |
+      Perlhühner stammen aus Afrika und haben graue Federn voller weißer Punkte.
+      Sie sind laut und rufen kräftig, wenn sie Gefahr bemerken.
+      Bauern mögen sie, weil sie Zecken, Insekten und andere Schädlinge fressen.
+  farm.quail:
+    label: Wachtel
+    summary: Kleiner Hofvogel mit winzigen Eiern
+    info: |
+      Japanwachteln sind kleine Vögel, die man auf Höfen wegen ihrer Eier und ihres Fleisches hält.
+      Ihre Eier sind winzig und mit braunen Sprenkeln bedeckt.
+      Eine junge Wachtel legt schon mit etwa zwei Monaten ihre ersten Eier.
+  farm.llama:
+    label: Lama
+    summary: Wolliges Tier mit langem Hals aus Südamerika
+    info: |
+      Lamas stammen aus den Anden in Südamerika.
+      Die Menschen halten sie wegen ihrer Wolle und als Lasttiere auf Bergpfaden.
+      Wenn ein Lama verärgert ist, spuckt es manchmal.
+  farm.alpaca:
+    label: Alpaka
+    summary: Flauschiger Verwandter des Lamas
+    info: |
+      Das Alpaka ist kleiner als ein Lama und wird vor allem wegen seiner weichen, warmen Wolle gehalten.
+      Es stammt aus den hohen Anden Südamerikas.
+      Alpakas leben in Herden und summen leise miteinander.
   farm.yak:
     label: Yak
-    summary: Großes langhaariges Rind der Tibetischen Hochebene; liefert Milch, Fleisch und Zug.
-    info: Der Yak ist eine domesticisierte Form des wildlebenden Bos grunniens auf dem Tibe-tan Plateau zwischen etwa 3 000 bis 5 500 Metern Höhe. Er bildet die Grundlage für die Wirtschaft im Hochgebirge durch seine Produktion von Milch, Fleisch sowie Wolle – diese ist besonders fein und warm. Ein Mule oder Dzomo entsteht aus einer Kreuzung eines Yaks mit einem Hausrind und gibt mehr Milch ab als ein reinerblütiger Yak.
+    summary: Zotteliges Rind aus dem Hochgebirge
+    info: |
+      Der Yak lebt in den hohen, kalten Bergen Tibets und des Himalaja.
+      Sein langes, dichtes Fell hält ihn bei eisiger Kälte warm.
+      Die Menschen nutzen Yaks als Lasttiere und halten sie wegen Milch, Fleisch und Wolle.
+  farm.ox:
+    label: Ochse
+    summary: Starkes Tier, das Pflug und Wagen zieht
+    info: |
+      Ein Ochse ist ein ausgewachsenes männliches Rind, das für die Arbeit abgerichtet ist.
+      Ochsen arbeiten oft zu zweit, verbunden durch ein hölzernes Joch.
+      Bevor es Traktoren gab, erledigten Ochsen einen Großteil der schweren Arbeit auf dem Hof.
+  farm.mule:
+    label: Maultier
+    summary: Kreuzung aus Pferd und Esel
+    info: |
+      Ein Maultier hat einen Esel als Vater und eine Pferdestute als Mutter.
+      Es ist groß und stark wie ein Pferd und trittsicher wie ein Esel.
+      Maultiere bekommen fast nie eigene Junge.
+  farm.pony:
+    label: Pony
+    summary: Kleines, kräftiges Pferd
+    info: |
+      Ein Pony ist ein kleines Pferd.
+      Das Shetlandpony stammt von Inseln vor der Nordküste Schottlands und hat ein dichtes Fell gegen Wind und Kälte.
+      Für ihre Größe sind Ponys sehr stark.
+  farm.lamb:
+    label: Lamm
+    summary: Schafkind
+    info: |
+      Ein Lamm ist ein junges Schaf.
+      Schon kurz nach der Geburt kann es aufstehen und laufen.
+      Lämmer trinken die Milch ihrer Mutter und rennen und hüpfen gern zusammen herum.
+  farm.piglet:
+    label: Ferkel
+    summary: Schweinekind
+    info: |
+      Ein Ferkel ist ein junges Schwein.
+      Eine Muttersau kann mehr als zehn Ferkel auf einmal bekommen.
+      Jedes Ferkel lernt schnell, welche Zitze der Mutter ihm gehört.
+  farm.calf:
+    label: Kalb
+    summary: Kuhkind
+    info: |
+      Ein Kalb ist ein junges Rind.
+      Schon etwa eine Stunde nach der Geburt kann es stehen.
+      Zuerst trinkt es nur Milch, und nach ein paar Wochen beginnt es, an Gras zu knabbern.
+  farm.foal:
+    label: Fohlen
+    summary: Pferdekind
+    info: |
+      Ein Fohlen ist ein junges Pferd.
+      Schon wenige Stunden nach der Geburt kann es stehen und laufen.
+      Seine Beine sind so lang, dass es sie weit spreizen muss, um ans Gras zu kommen.
+  farm.peacock:
+    label: Pfau
+    summary: Vogel mit riesigem Fächer aus Schwanzfedern
+    info: |
+      Pfauen werden oft in Parks und auf großen Landgütern gehalten.
+      Die langen Schwanzfedern des Pfaus fallen nach dem Sommer aus und wachsen jedes Jahr nach.
+      Nachts schlafen Pfauen hoch oben in Bäumen.
+  farm.pheasant:
+    label: Fasan
+    summary: Kupferfarbener Vogel mit langem Schwanz
+    info: |
+      Viele Fasane werden auf Höfen aufgezogen und dann in der freien Natur ausgesetzt.
+      Der Hahn ist kupfergolden mit rotem Gesicht, die Henne schlicht braun.
+      Fasane halten sich meist am Boden auf, fliegen aber plötzlich auf, wenn sie sich erschrecken.
+  farm.emu:
+    label: Emu
+    summary: Großer Vogel, der in Australien gezüchtet wird
+    info: |
+      In Australien und anderen Ländern züchtet man Emus wegen ihres Fleisches, ihres Leders und ihres Öls.
+      Emu-Eier sind groß und dunkelgrün.
+      Emus können nicht fliegen, rennen aber schnell auf ihren langen Beinen.
+  farm.ostrich:
+    label: Strauß
+    summary: Riesiger Vogel, der auf Farmen gehalten wird
+    info: |
+      Strauße züchtet man wegen ihres Fleisches, ihres Leders und ihrer Federn, zum Beispiel in Südafrika.
+      Ein einziges Straußenei wiegt ungefähr so viel wie 20 Hühnereier.
+      Strauße haben an jedem Fuß nur zwei Zehen.
+  farm.deer:
+    label: Damhirsch
+    summary: Gefleckter Hirsch, der in Gehegen gehalten wird
+    info: |
+      Der Damhirsch hat ein rotbraunes Fell mit weißen Flecken.
+      Nur das Männchen trägt ein Geweih; es ist breit und flach wie eine Schaufel und wird jedes Frühjahr abgeworfen.
+      Damhirsche werden auf Höfen und in Wildparks gehalten.
+  farm.boar:
+    label: Eber
+    summary: Männliches Schwein mit Hauern
+    info: |
+      Ein Eber ist ein männliches Schwein.
+      Ein ausgewachsener Eber hat scharfe Hauer, die immer weiterwachsen.
+      Bauern halten einen Eber, damit er der Vater der Ferkel wird.
+  farm.barn_cat:
+    label: Katze
+    summary: Katze, die auf dem Hof Mäuse fängt
+    info: |
+      Auf vielen Höfen hält man Katzen, damit sie in Scheunen und Ställen Mäuse und Ratten fangen.
+      Hofkatzen verbringen den größten Teil ihres Lebens draußen.
+      Katzen sehen im Dämmerlicht gut, deshalb jagen sie gern in der Dämmerung und nachts.
+  farm.sheepdog:
+    label: Hütehund
+    summary: Hund, der Schafe hütet
+    info: |
+      Der Border Collie gehört zu den besten Hütehunden der Welt.
+      Er treibt die Schafe zusammen und lenkt sie dorthin, wo der Schäfer sie haben will, und achtet dabei auf Pfiffe und Rufe.
+      Border Collies sind sehr schlau und voller Energie.
+  farm.beehive:
+    label: Bienenstock
+    summary: Hölzernes Zuhause für Honigbienen
+    info: |
+      Ein Bienenstock ist ein Zuhause für Honigbienen, das ein Imker gebaut hat.
+      In einem Stock können Zehntausende Bienen leben, aber nur eine einzige Königin.
+      Die Bienen lagern den Honig in Waben aus Wachs in den Holzrahmen.
+  farm.silkworm:
+    label: Seidenraupe
+    summary: Raupe, die Seide spinnt
+    info: |
+      Die Seidenraupe ist die Raupe des Seidenspinners und frisst Maulbeerblätter.
+      Sie spinnt einen Kokon aus einem einzigen, sehr langen Seidenfaden, den die Menschen abwickeln, um Seide herzustellen.
+      Seide wurde vor Tausenden von Jahren zuerst in China hergestellt.
+  farm.garden_snail:
+    label: Schnecke
+    summary: Langsames Tier, das sein Haus trägt
+    info: |
+      Die Weinbergschnecke ist eine der größten Landschnecken Europas.
+      Sie trägt ihr Haus auf dem Rücken und zieht sich hinein, wenn es trocken ist oder Gefahr droht.
+      In Frankreich werden Schnecken gekocht und als Gericht namens Escargots gegessen.
+  farm.freshwater_crayfish:
+    label: Flusskrebs
+    summary: Kleines, hummerähnliches Tier aus Flüssen
+    info: |
+      Ein Flusskrebs sieht aus wie ein kleiner Hummer und lebt im Süßwasser.
+      Tagsüber versteckt er sich unter Steinen, nachts kommt er heraus, um Futter zu suchen.
+      Mit einem schnellen Schlag seines Schwanzes schießt er rückwärts durchs Wasser.
+  farm.trout:
+    label: Forelle
+    summary: Gepunkteter Fisch aus kühlem, sauberem Wasser
+    info: |
+      Die Regenbogenforelle hat einen rosa Streifen an der Seite und viele kleine schwarze Punkte.
+      Sie lebt in kühlem, sauberem Wasser.
+      Sie gehört zu den häufigsten Fischen, die in Fischzuchten aufgezogen werden.
+  farm.salmon:
+    label: Lachs
+    summary: Silberner Fisch, der vom Fluss ins Meer schwimmt
+    info: |
+      Atlantische Lachse schlüpfen in Flüssen, schwimmen zum Wachsen ins Meer und kehren zum Laichen in ihren Fluss zurück.
+      Auf dem Weg flussaufwärts springen Lachse sogar Wasserfälle hinauf.
+      Heute stammt der meiste Lachs, den wir essen, aus Zuchtanlagen im Meer.
+  farm.tilapia:
+    label: Tilapia
+    summary: Süßwasserfisch, der in warmen Ländern gezüchtet wird
+    info: |
+      Tilapias stammen aus Afrika und leben in warmem Süßwasser.
+      Sie wachsen schnell und fressen vor allem Pflanzen und Algen, deshalb lassen sie sich leicht züchten.
+      Die Mutter schützt ihre Eier und Jungen in ihrem Maul.
+  farm.carp:
+    label: Karpfen
+    summary: Großer Fisch, der in Teichen gezüchtet wird
+    info: |
+      Der Karpfen ist ein großer Fisch, der in Teichen und langsam fließenden Flüssen lebt.
+      Mit kleinen Barteln am Maul sucht er auf dem schlammigen Grund nach Futter.
+      In Mitteleuropa züchtet man Karpfen schon seit Hunderten von Jahren in Teichen.
+  farm.farm_shrimp:
+    label: Garnele
+    summary: Kleines Meerestier, das als Nahrung gezüchtet wird
+    info: |
+      Weißbeingarnelen werden in Teichen am Meer gezüchtet, vor allem in Asien und Lateinamerika.
+      Eine Garnele hat zehn Beine und sehr lange Fühler.
+      Lebende Garnelen sind fast durchsichtig, beim Kochen werden sie rosa.
+  farm.oyster:
+    label: Auster
+    summary: Meerestier mit rauer Schale
+    info: |
+      Eine Auster lebt in einer rauen Schale und sitzt fest an Felsen, Seilen oder anderen Schalen.
+      Sie ernährt sich, indem sie winzige Nahrungsteilchen aus dem Meerwasser filtert.
+      Austernzuchten helfen, das Meer sauber zu halten, denn Austern filtern jeden Tag viel Wasser.
+  farm.mussel:
+    label: Miesmuschel
+    summary: Meerestier mit blauschwarzer Schale
+    info: |
+      Die Miesmuschel lebt in großen Gruppen an Felsen und Seilen im Meer.
+      Sie hält sich mit zähen Fäden fest, die sie selbst herstellt.
+      Muschelzüchter ziehen sie an langen Seilen auf, die ins Wasser hängen.
+  farm.pigeon_farm:
+    label: Taube
+    summary: Vogel, der in einem Taubenschlag lebt
+    info: |
+      Seit Tausenden von Jahren halten Menschen Tauben – als Nahrung, für den Sport und um Nachrichten zu überbringen.
+      Tauben leben in einem Taubenschlag und fliegen immer dorthin zurück.
+      Brieftauben finden sogar aus Hunderten Kilometern Entfernung nach Hause.
+  farm.guinea_pig_farm:
+    label: Meerschweinchen
+    summary: Kleines Nagetier aus den Anden
+    info: |
+      Meerschweinchen stammen aus den Anden in Südamerika.
+      Die Menschen dort halten sie seit Tausenden von Jahren, vor allem als Nahrung.
+      Trotz ihres Namens sind sie keine Schweine, sondern Nagetiere.
+  farm.water_buffalo:
+    label: Wasserbüffel
+    summary: Großes asiatisches Hoftier, das Wasser liebt
+    info: |
+      Der Wasserbüffel ist ein großes, starkes Tier aus Asien, das am liebsten im Wasser und im Schlamm liegt.
+      Bauern pflügen mit ihm Reisfelder und halten ihn wegen seiner Milch.
+      Manche Mozzarella wird aus Büffelmilch hergestellt.
+  farm.goat_dairy:
+    label: Milchziege
+    summary: Ziege, die man wegen ihrer Milch hält
+    info: |
+      Milchziegen hält man wegen ihrer Milch, die man trinkt oder zu Käse und Joghurt verarbeitet.
+      Eine Milchziege wird meist zweimal am Tag gemolken.
+      Ziegenjunge nennt man Zicklein.
+  farm.highland_cattle:
+    label: Hochlandrind
+    summary: Zotteliges Rind aus Schottland
+    info: |
+      Hochlandrinder stammen aus den kalten, windigen Hügeln Schottlands.
+      Ihr langes, zotteliges Fell hält sie warm, und ein Haarschopf hängt ihnen über die Augen.
+      Sowohl die Bullen als auch die Kühe haben lange Hörner.
+  farm.ram:
+    label: Widder
+    summary: Männliches Schaf mit gedrehten Hörnern
+    info: |
+      Ein Widder ist ein männliches Schaf, und viele Widder haben große, gedrehte Hörner.
+      Im Herbst rennen Widder aufeinander los und stoßen mit den Köpfen zusammen, um zu sehen, wer der Stärkste ist.
+      Ihre dicken Schädel schützen sie vor den Stößen.
+  farm.sow:
+    label: Sau
+    summary: Mutterschwein
+    info: |
+      Eine Sau ist ein Mutterschwein.
+      Sie bekommt oft mehr als zehn Ferkel auf einmal.
+      Sie legt sich auf die Seite und grunzt, um die Ferkel zum Trinken zu rufen.

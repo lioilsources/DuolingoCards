@@ -36,6 +36,9 @@ class AppLocalizationsOr extends AppLocalizations {
   String get badgePurchased => 'କିଣାଯାଇଛି';
 
   @override
+  String get badgeNew => 'ନୂଆ';
+
+  @override
   String get badgePaidDeck => 'ଦେୟଯୁକ୍ତ ଡେକ୍';
 
   @override
@@ -376,6 +379,124 @@ class AppLocalizationsOr extends AppLocalizations {
   String get styleVanGoghDesc => 'ପୋଷ୍ଟ-ଇମ୍ପ୍ରେସନିଷ୍ଟ ଘୂର୍ଣ୍ଣି ଟାଣ';
 
   @override
+  String get styleVectorFlat => 'ଜ୍ୟାମିତିକ ଆକୃତି';
+
+  @override
+  String get styleVectorFlatDesc => 'ସ୍ପଷ୍ଟ ରେଖା ସହ ତୀକ୍ଷ୍ଣ ସମତଳ ଆକୃତି';
+
+  @override
+  String get styleGouache => 'ଗୁଆଶ';
+
+  @override
+  String get styleGouacheDesc => 'ଗାଢ଼ ରଙ୍ଗରେ ଅସ୍ୱଚ୍ଛ ମ୍ୟାଟ୍ ରଙ୍ଗ';
+
+  @override
+  String get styleWatercolorWet => 'ଓଦା ଜଳରଙ୍ଗ';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'ଓଦା କାଗଜରେ କୋମଳ ଭାବେ ବ୍ୟାପିଯାଉଥିବା ରଙ୍ଗ';
+
+  @override
+  String get styleWatercolorInkLine => 'ଶାହୀ ଓ ଜଳରଙ୍ଗ';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'ହାଲୁକା ରଙ୍ଗର ପ୍ରଲେପ ସହ ସୂକ୍ଷ୍ମ ଶାହୀ ରେଖା';
+
+  @override
+  String get styleEtching => 'ଏଚିଂ';
+
+  @override
+  String get styleEtchingDesc => 'ପୁରୁଣା ଛାପ ପରି ସୂକ୍ଷ୍ମ ଖୋଦିତ ରେଖା';
+
+  @override
+  String get styleLinocut => 'ଲିନୋକଟ୍';
+
+  @override
+  String get styleLinocutDesc => 'ଅଳ୍ପ କେଇଟି ରଙ୍ଗରେ ଛପା ଦୃଢ଼ ଖୋଦିତ ଆକୃତି';
+
+  @override
+  String get styleCrayon => 'କ୍ରେୟନ୍';
+
+  @override
+  String get styleCrayonDesc => 'ଶିଶୁର ଚିତ୍ର ପରି ମହମ କ୍ରେୟନ୍ ଟାଣ';
+
+  @override
+  String get styleLowPoly => 'ଲୋ ପଲି';
+
+  @override
+  String get styleLowPolyDesc => 'ସମତଳ ରଙ୍ଗର ତ୍ରିଭୁଜରେ ତିଆରି';
+
+  @override
+  String get styleClaymation => 'ମାଟି';
+
+  @override
+  String get styleClaymationDesc => 'କୋମଳ ପ୍ଲାଷ୍ଟିସିନରେ ଗଢ଼ା';
+
+  @override
+  String get styleStickerCollage => 'ଷ୍ଟିକର୍ କୋଲାଜ୍';
+
+  @override
+  String get styleStickerCollageDesc => 'ଧଳା କଡ଼ ସହ କଟା ଷ୍ଟିକର୍';
+
+  @override
+  String get stylePressedFlowers => 'ଚାପିତ ଫୁଲ';
+
+  @override
+  String get stylePressedFlowersDesc => 'ଶୁଖିଲା ପାଖୁଡ଼ା ଓ ପତ୍ରରେ ତିଆରି';
+
+  @override
+  String get stylePaperSculptureLayered => 'କାଗଜ କଟଆଉଟ୍';
+
+  @override
+  String get stylePaperSculptureLayeredDesc => 'କୋମଳ ଛାୟା ସହ କଟା କାଗଜର ସ୍ତର';
+
+  @override
+  String get stylePolishPoster => 'ରେଟ୍ରୋ ପୋଷ୍ଟର୍';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'ବିଂଶ ଶତାବ୍ଦୀର ମଧ୍ୟଭାଗର ସାହସିକ ପୋଷ୍ଟର୍ କଳା';
+
+  @override
+  String get styleChalkboard => 'ଚକ୍ବୋର୍ଡ';
+
+  @override
+  String get styleChalkboardDesc => 'ଗାଢ଼ ବୋର୍ଡରେ ଚକ୍ ଚିତ୍ର';
+
+  @override
+  String get styleBlueprint => 'ବ୍ଲୁପ୍ରିଣ୍ଟ';
+
+  @override
+  String get styleBlueprintDesc => 'ନୀଳ ଉପରେ ଧଳା ବୈଷୟିକ ରେଖା';
+
+  @override
+  String get styleIllumination => 'ସଚିତ୍ର ପାଣ୍ଡୁଲିପି';
+
+  @override
+  String get styleIlluminationDesc => 'ସୁନା ପତ୍ର ସହ ମଧ୍ୟଯୁଗୀୟ ପୁସ୍ତକ କଳା';
+
+  @override
+  String get styleRackham => 'ପରୀକଥା ଶାହୀ';
+
+  @override
+  String get styleRackhamDesc =>
+      'ପୁରୁଣା ପରୀକଥା ବହି ପରି ନାଜୁକ ଶାହୀ ରେଖା ଓ ମନ୍ଦ ରଙ୍ଗ ପ୍ରଲେପ';
+
+  @override
+  String get styleMoebius => 'କମିକ୍ ରେଖାଚିତ୍ର';
+
+  @override
+  String get styleMoebiusDesc => 'ସ୍ୱଚ୍ଛ କମିକ୍ ରେଖା ଓ ଉଜ୍ଜ୍ୱଳ ସମତଳ ରଙ୍ଗ';
+
+  @override
+  String get styleHiroshige => 'କାଠ ଛାପ';
+
+  @override
+  String get styleHiroshigeDesc => 'କୋମଳ ରଙ୍ଗ ପରିବର୍ତ୍ତନ ସହ ଜାପାନୀ ଦୃଶ୍ୟପଟ ଛାପ';
+
+  @override
   String get langAr => 'ଆରବୀ';
 
   @override
@@ -425,4 +546,77 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get langZhCN => 'ଚାଇନିଜ୍';
+
+  @override
+  String get allDecksTitle => 'ସମସ୍ତ ଡେକ୍';
+
+  @override
+  String get allDecksSubtitle => 'ପରେ ଯୋଡ଼ାଯାଇଥିବା ଡେକ୍ ସହ ପ୍ରତ୍ୟେକ ଡେକ୍';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'ଆପଣଙ୍କ ପାଖରେ ଆଗରୁ $countଟି ଡେକ୍ ଅଛି, ଆମେ ସେଗୁଡ଼ିକୁ ବାଦ୍ ଦେଇଛୁ',
+      one: 'ଆପଣଙ୍କ ପାଖରେ ଆଗରୁ 1ଟି ଡେକ୍ ଅଛି, ଆମେ ତାକୁ ବାଦ୍ ଦେଇଛୁ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'କିଣିବା ଦ୍ୱାରା ପରେ ଯୋଡ଼ାଯାଇଥିବା ଡେକ୍ ସହ ସମସ୍ତ ଡେକ୍ ଖୋଲିଯାଏ — ପ୍ରତ୍ୟେକ ଭାଷା ଓ ପ୍ରତ୍ୟେକ ଶୈଳୀ। ଏହି ମିଶ୍ରଣ ଆପଣଙ୍କ ହୋମ୍ ସ୍କ୍ରିନରେ ଯୋଡ଼ାଯିବ।';
+
+  @override
+  String get langBg => 'ବୁଲଗେରିଆନ୍';
+
+  @override
+  String get langDa => 'ଡାନିଶ୍';
+
+  @override
+  String get langHr => 'କ୍ରୋଏସିଆନ୍';
+
+  @override
+  String get langIt => 'ଇଟାଲୀୟ';
+
+  @override
+  String get langNb => 'ନରୱେଜିଆନ୍';
+
+  @override
+  String get langNl => 'ଡଚ୍';
+
+  @override
+  String get langPl => 'ପୋଲିଶ୍';
+
+  @override
+  String get langRo => 'ରୋମାନିଆନ୍';
+
+  @override
+  String get langSk => 'ସ୍ଲୋଭାକ୍';
+
+  @override
+  String get langSl => 'ସ୍ଲୋଭେନିଆନ୍';
+
+  @override
+  String get langSr => 'ସର୍ବିଆନ୍';
+
+  @override
+  String get langSv => 'ସ୍ୱିଡିଶ୍';
+
+  @override
+  String get langUk => 'ୟୁକ୍ରେନୀୟ';
+
+  @override
+  String get settingsTitle => 'ସେଟିଂସ';
+
+  @override
+  String get statsToggle => 'ବେନାମ ବ୍ୟବହାର ପରିସଂଖ୍ୟାନ';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ଆପ୍ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରେ। କୌଣସି ଖାତା ନାହିଁ, କୌଣସି ପରିଚୟକାରୀ ନାହିଁ, ଆପଣ ଟାଇପ୍ କରିଥିବା କିଛି ନୁହେଁ। ବନ୍ଦ କଲେ ଏପର୍ଯ୍ୟନ୍ତ ପଠାଯାଇନଥିବା ତଥ୍ୟ ଲିଭିଯାଏ।';
+
+  @override
+  String get rateApp => 'ଆପ୍କୁ ରେଟ୍ କରନ୍ତୁ';
 }

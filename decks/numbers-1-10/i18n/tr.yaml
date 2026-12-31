@@ -1,284 +1,312 @@
 lang: tr
 pivot: false
-title: Sayılar 1-50
+title: 1–50 Arası Sayılar
 cards:
-  num.eight:
-    label: sekiz
-    summary: Sayı 8, yengeçlerin sekiz koluna sahip olması.
-    info: Sekizin rakamı 2³'tür (iki üssü üç). Yatay duran bir sekiz (∞), sonsuzluk sembolüdür; Çin kültüründe sekiz en şanslı sayı olarak bilinir.
-  num.eighteen:
-    label: onsekiz
-    summary: '''On Sekiz''; Sira Numarasi:'' On Sekizinici'', Roman Rakamiyla : ''XVIII'''
-    info: 'Sayi 18 sayısı önceki sayı olan 17''den sonra ve sonraki sayının yani 19''un gelmeden öncesindedir.Roman rakamıyla ''XVIII'' olarak yazılır.Sıra numarasında on sekizinci sıraya denmektedir.Onluk sistemde bu şekilde yazılmaktır: 8+10.'
-  num.eleven:
-    label: onbir
-    summary: '''On bir''; sıralama haliyle ''onbircü'', roma rakamlarıyla ise ''XII'''
-    info: Sayı 11 sayısı önceki sayı olan ondan sonra ve sonraki sayi yirmiden evvel gelir. Sayısal değeri olarak Roma rakamıyla 'XI' ile gösterilir.
-  num.fifteen:
-    label: On beş
-    summary: Sayısal değer on beş
-    info: Sayı 15 sayısı önceki sayı olan 14'ün ardından gelir ve sonraki sayıyla birlikte gelen doğal sayıdır.
-  num.fifty:
-    label: Elli
-    summary: Numaralama sistemindeki 50 sayısı; pozisyona göre Elli inci ; Roma rakamlarıyla L
-    info: |-
-      Sayi elli doğal sayıdır ve sayının önünde kırkdokuz vardır sonra ellibir gelir
-      Roma rakamı olarak 'L' ile gösterilir.
-      Pozisyon sırasındaki numara ise "ellinci"dir.
-  num.five:
-    label: beş
-    summary: Sayı 5, elinizde beş parmak vardır.
-    info: Beş rakamı onluk sayma sistemine temel teşkil eder çünkü insanlar her elinde beş parmak sahiptir. Venüs gezegeni gökyüzünde beş köşeli bir yıldız çizmektedir.
-  num.forty:
-    label: Kırk
-    summary: '''Dört haneli kırk''; pozisyona göre ''kırkıncı'', Roma rakamlarıyla ise ''XL''.'
-    info: |-
-      Sayi 40 sayısı önceki sayı olan 39'dan sonra ve sonraki sayının olduğu yerde gelen doğal bir sayıdır.
-      Roma rakamıyla XLI olarak yazılır.
-      Pozisyonel sıralama için 'kırkıncı' kullanılır.
-  num.forty_eight:
-    label: kırkdokuz
-    summary: Kardinal Sayısı 48'dir.
-    info: |-
-      Sayi 48 doğal sayıdır ve sayının önünde 47 sayısı gelirken arkasında ise 49 sayısı yer alır.
-      Romen rakamıyla XLVIII olarak yazılır.
-      Pozisyonel sıralama için 'çeyricatı yirmici' kullanılır.
-  num.forty_five:
-    label: kırkpbeş
-    summary: Numaralı rakam 45'ten sonra gelen sıra sayısı kırkıncı beşinci olarak geçer.
-    info: Sayi 45 doğal sayıdır ve sayının önünde gelen 44'ün ardından gelirken sonraki numara olan 46'dan önce yer alır.
-  num.forty_four:
-    label: kırkdört
-    summary: Kırkdördüncü sıra numarasıdır.
-    info: Sayı 44 doğalsayıdır ve sayılar arasında önceki sayının ardından gelir. Roma rakamıyla 'XLIV' olarak yazılır.
-  num.forty_nine:
-    label: kırkdoksan
-    summary: 'Kırkdoksan numara; sıralı kırkdokuzuncu; Roma rakamlarıyla: XLIX.'
-    info: |-
-      Sayi 49 sayısı önceki sayı olan 48'den sonra ve sonraki sayi olan 50'ye kadar gelir.
-      Roma rakamıyla yazımı 'XLIX'tür.
-      Pozisyonel olarak dördüncü dokuzuncu diyoruz.
-      Onluk sistemde bu şekilde yazılmıştır: 9+40.
-  num.forty_one:
-    label: kırkdokuz
-    summary: '''Kırkdokuz''; sıralı haliyle kırkıncı birinci; romen harfleri ile XLI.'
-    info: Sayi 41 sayısı önceki sayı olan 40'dan sonra ve sonraki sayının olduğu 42 öncesi yer alır. Roma rakamıyla 'XLI' olarak yazılır.
-  num.forty_seven:
-    label: kırkdört
-    summary: '''Dördebir''; pozisyona göre kırkıdokuzuncu; Roma rakamlarıyla: XLIX.'
-    info: |-
-      Sayi 47 sayısı önceki sayı olan 46'dan sonra ve sonraki sayının olduğu 48'e gelmeden önce gelen doğal bir numaralardır.
-      Roma rakamıyla yazımı 'XLVII' şeklindedir.
-      Pozisyonel sıralama ismi ise dördüncü yediinci olarak ifade edilir.
-      On tabanlı sistemde bu sayı ondalık biçiminde 7 ile 40 toplanarak elde edilebilinir.
-  num.forty_six:
-    label: kırkdokuz
-    summary: '''Dört altmış''; sıra: kırkıncı altıncı; romen harfiyle: XLIX.'
-    info: Sayi 46 doğal sayıdır ve sayının önünde 45 sayısı gelirken arkasında ise 47 sayısı yer alır. Roma rakamıyla 'XLVI' olarak yazılır. Sıra numarasıysa yirmili dördüncü şeklindedir.
-  num.forty_three:
-    label: '"Dörtyüz üç"'
-    summary: '''Forty three''; sıra sayısı: Dördüncü Üçüncü; Roma rakamlarıyla: XLIII.'
-    info: |-
-      Sayı 43 doğal sayıdır ve önceki sayının ardından gelirken sonraki sayıdan öncelidir
-      Roma rakamıyla yazımı 'XLIII' şeklindedir.
-      Sırada dördüncü olan bu numara sıfat hâlinde kullanıldığında ise "dörtüncü" olarak ifade edilir.
-  num.forty_two:
-    label: kırkdokuz
-    summary: '''Kırküç'' sayısının sıra numarası kırkıncı ikinci olup Roma rakamlarıyla bu şekilde yazılır.'
-    info: |-
-      Sayı 42'nin doğal sayılar arasında sırasıyla önce geleni 41 ve sonra gelen ise 43'tür
-      Roma rakamı ile gösterimi 'XLII'dir.
-      Pozisyonel ondalık sistemdeki yazılışı olarak da 2+40 şeklinde ifade edilir.
-  num.four:
-    label: dört
-    summary: Sayı 4, dört kenarlı bir karedir.
-    info: Dört iki sayının çarpım sonucudur - 2 × 2. Japon ve Çin kültürlerinde bu sayı kötü şans getiren bir sayı olarak kabul edilir (kelimenin sesi 'ölüm' kelimesine benzer).
-  num.fourteen:
-    label: on dort
-    summary: On Dort Sayısı
-    info: |-
-      Sayi 14 sayısı önceki sayı olan 13'ten sonra ve sonraki sayının olduğu yerde gelir.
-      Romen rakamı olarak bu dört onluk sisteminin toplamlarına göre yazılır.
-  num.nine:
-    label: dokuz
-    summary: Sayı 9, son bir basamaklı sayıdır.
-    info: 'Dokuz en yüksek tek basamaklı sayıdır. İlginç bir özelliği vardır: dokuzla çarpılan herhangi bir sayının rakamları toplamı daima dokuzun katıdır.'
-  num.nineteen:
-    label: on dokuzu
-    summary: Bulunduğu sıra 19; sırasına göre ondokuzu; romen harfiyle IX.
-    info: |-
-      Sayi 19 sayısı önceki sayı olan 18'den sonra ve sonraki sayının olduğu 20'ye kadar gelir.
-      Romen rakamıyla IX olarak yazılır.
-      Sıra numarası on dokuzuncu olur.
-      Onluk sistemde bu şekilde ifade edilirse dokuza eklenmiştir.
   num.one:
     label: bir
-    summary: Sayı 1, ilk doğal sayıdır.
-    info: Bir, en küçük doğal sayıdır. Bir ile çarpılan herhangi bir sayı değişmez; bu yüzden "çarpma işleminin etkisiz elemanı" olarak bilinir.
-  num.seven:
-    label: yedi
-    summary: Sayı 7, gökkuşağı bu kadar renktir.
-    info: Yedi sayısı birçok kültürde uğurlu bir sayı olarak kabul edilir. Gökkuşağı yedi renkte, hafta yedi gün ve dünyada yedi kıta vardır.
-  num.seventeen:
-    label: On Yedi
-    summary: '''Siyahı on yedi''; Pozisyona göre sırası ''ondokuzuncu'', Rönesans dilindeyse ''XIX''.'
-    info: |-
-      Sayi 17 sayısı önceki sayı olan 16'dan sonra ve sonraki sayının olduğu 18'e gelmeden önce gelen doğal bir numaralardır.
-      Romen rakamıyla yazımı 'XVII' şeklindedir.
-      Pozisyonel sıralama için kullanılan kelimeli ifadesi ise 'on yedinci'seklidir.
-  num.six:
-    label: altı
-    summary: Sayı 6, arı petekleri altıgen hücrelere sahiptir.
-    info: Altı "mükemmel sayıdır" - tüm bölenlerinin toplamına eşittir (1 + 2 + 3 = 6). Altıgen şekiller alan kaplamada en verimli yoldur.
-  num.sixteen:
-    label: '''On Altı'''
-    summary: Altın onluk sistemdeki kardinal değeri 16 dır.
-    info: |-
-      Sayi 16 sayısı önceki sayı olan 15'ten sonra ve sonraki sayının olduğu 17'den evvel gelir.
-      Romen rakamıyla: XVI olarak yazılır.
-      Pozisyonel sıralama numarası ise 'on altılı' olur.
-  num.ten:
-    label: "on"
-    summary: Sayı 10, onluk sayma sisteminin temelidir.
-    info: On, ondalık sistemde kullanılan tabandır çünkü insanlar toplamda elinde on parmak sahiptir. On, eski zamanlardan beri saymayı ölçmede doğal bir standarttır.
-  num.thirteen:
-    label: '"onüç"'
-    summary: '"")'
-    info: '{"hint":"sayısal rakam on üç","info":"Sayi 13 sayısı önceki sayı olan 12''den sonra ve sonraki sayi olarak da 14''ün öncesinde yer alır\nRomen Rakamlarıyla ifade edilirse: XIII\nSıra Numarasıyla gösterimi ise ''onüçüncü''.dir\nOnluk sistemde bu şekilde yazılır: 3+10."}'
-  num.thirty:
-    label: otuz
-    summary: Otuz; sıralama olarak 'otuzuncu'; Roma rakamlarıyla 'XXX'.
-    info: |-
-      Sayi 30 sayısı önceki sayı olan 29'dan sonra ve sonraki sayının olduğu yerde gelir.
-      Roma rakamıyla bu şekilde yazılır: XXX
-      Sıra numarası ise otuzuncu olur.
-  num.thirty_eight:
-    label: otuz sekiz
-    summary: Otuz Sekiz
-    info: Sayi 38 doğal sayıdır ve sayma sırasına göre önceki sayısı 37'dir sonraki ise 39 durumundan gelmektedir.
-  num.thirty_five:
-    label: otuzbeş
-    summary: '''Oturmuş Otuz Beşim'' demektir.'
-    info: |-
-      Sayi 35 doğal sayıdır ve sayma sırasına göre önceki sayısı 34'tür sonraki ise 36'dır
-      Roma rakamıyla gösterimi 'XXXV' şeklindedir.
-      Sıra numarasında oturduğu yeri ifade ederken kullanılır bu durumda da "Otuz beşinci" olarak okunabilir.
-  num.thirty_four:
-    label: otuz dört
-    summary: Sayısal değer 34'ten sonra gelen sıralama değeri 'XXXIV' olarak ifade edilmiştir.
-    info: |-
-      Sayı 34 doğal sayıdır ve önceki sayının ardından gelirken sonraki sayıdan öncelidir
-      Roma rakamıyla gösterimi: XXXIV'dür.
-      Pozisyon numarası ise otuzdördüncü şeklindedir.
-  num.thirty_nine:
-    label: otuz dokuz
-    summary: Otuz Dokuz Sayısı
-    info: Sayi 39 sayısı önceki sayı olan 38'den sonra ve sonraki sayının olduğu yerde gelir.
-  num.thirty_one:
-    label: Otuz Bir
-    summary: '''Oturz bir''; sıra numarası oturzuncu birinci; Roma rakamlarıyla XXXI.'
-    info: |-
-      Sayi 31 sayısı önceki sayı olan 30'dan sonra ve sonraki sayının olduğu 32 öncesindedir.
-      Romen rakamı ile yazımı 'XXXI' şeklindedir.
-      Pozisyonel sıralama için kullanılırken 'otuz birinci' olarak ifade edilir.
-  num.thirty_seven:
-    label: Otuz Yedi
-    summary: Numara otuz yedi; pozisyona göre otuzuncu yedinci; Roma rakamlarıyla XXXVII.
-    info: |-
-      Sayi 37 sayısı önceki sayı olan 36'dan sonra ve sonraki sayının olduğu yerde gelir.
-      Romen rakamıyla XXXVII olarak yazılır.
-      Pozisyonel sıralama numarası 'otuz yedinci' dir.
-      Onluk sistemde bu şekilde ifade edilir: 7+30.
-  num.thirty_six:
-    label: otuzaltı
-    summary: 'Sayısal değer 36; sıralama biçimi: Otuzaltılıncı; Rönesans diliyle: XXXVI.'
-    info: |-
-      Sayi 36 sayısı önceki sayı olan sayının ardından gelir ve sonraki sayı ise 37'dir.
-      Romen rakamıyla XXXVI olarak yazılır.
-      Pozisyonel sistemde ondalık sisteme göre altı artı otuz şeklinde ifade edilir.
-  num.thirty_three:
-    label: otuz üç
-    summary: 'Numara 33; sıra: Üçüncü Otuzuncu; Romalılarca: XXXIII.'
-    info: Sayı 33 doğal sayıdır ve önceki sayıyla birlikte sıradaki sayı olan 34'ün hemen öncesindedir. Roma rakamında 'XXXIII', sıra numarası olarak ise 'üçüncü otuzuncu' şeklinde yazılır.
-  num.thirty_two:
-    label: otuz iki
-    summary: Sıra numarası otuz ikinci; roma rakamlarıyla XXXII
-    info: Sayi 32 sayısı önceki sayı olan 31'den sonra ve sonraki sayının olduğu yerde gelir. Roma rakamıyla 'XXXII' olarak yazılır.
-  num.three:
-    label: üç
-    summary: Sayı 3, ilk tek asal sayıdır.
-    info: Üç sayısı birçok kültürde sihirli bir sayı olarak kabul edilir – üç dilek hikayeleri vardır, üçgenin üç kenarı ve günün üç parçasına ayrılması gibi.
-  num.twelve:
-    label: On iki
-    summary: '''Siyah on ikinin yazılışı: On iki; pozisyona göre: on ikinci; Romen rakamlarıyla: XII.'
-    info: |-
-      Sayı 12 sayısı önceki sayı olan 11'den sonra ve sonraki sayı olan 13'ten evvel gelir.
-      Romen rakamıyla: XII olarak yazılır.
-      Pozisyonel sıfat hâlinde 'on ikinci' diye ifade edilir.
-  num.twenty:
-    label: yirmi
-    summary: '''Yirmi''; sıra sayma ismiyle ''İkincisi'', Romen rakamlarıyla ise ''XX''.'
-    info: |-
-      Sayi 20 sayısı önceki sayı olan 19'dan sonra ve sonraki sayı olan 21'den evvel gelir.
-      Romen rakamıyla yazımı 'XX' şeklindedir.
-      Pozisyonel sıralama numarası olarak da yirminci anlamına gelen "dwaci" ile ifade edilir.
-  num.twenty_eight:
-    label: Yirmisekiz
-    summary: '''Dvacet osm''; pozisyona göre ikinci onluk sistemin sekizi; Rönesans dönemi Latin harfleriyle yazıldığında ''XXVIII''.'
-    info: |-
-      Sayi 28 sayısı önceki sayı olan 27'den sonra ve sonraki sayının olduğu yerde gelir.
-      Romen rakamı olarak bu sayı 'XXVIII' ile ifade edilir.
-      Pozisyonel sıralama için ise 'ikinci yirmiliğin sekizincisi', yani Türkçe dilinde yaygın bir şekilde kullanılırken genellikle "yaklaşık otuz" gibi anlatım biçimlerine dönüşebilen doğal bir tam sayıdır.
-  num.twenty_five:
-    label: Yirmi Beş
-    summary: '''Dvact pet'' kelimesinin karşılığı olan numara 25''ten önceki sıra beşiği ''dvacatý patý'', Romen haliyle de ''XXV''.'
-    info: |-
-      Sayi 25 doğal sayıdır ve sayının önünde 24 sayısı gelirken arkasında ise 26 sayısı yer alır.
-      Romen rakamıyla gösterimi 'XXV'dür.
-      Pozisyonel sıralama olarak yirmibeşinci anlamına gelen "yirmibesincilik" ifadesine sahiptir.
-  num.twenty_four:
-    label: yirmidört
-    summary: '''Yirmidördüncü''; sıralama numarası yirmibirinci.'
-    info: Sayı 24 doğal sayıdır ve önceki sayıyla birlikte sonra gelenin öncesi olarak gelirken Roma rakamlarıyla 'XXIV' şeklinde yazılır.
-  num.twenty_nine:
-    label: yakım doku
-    summary: '''Yakım dokuzuncu''; Rönesans Latincesinde: XIX.'
-    info: |-
-      Sayi 29 sayısı önceki sayı olan 28'den sonra ve sonraki sayı olan 30’dan evvel gelir.
-      Romen rakamıyla IX olarak yazılır.
-      Pozisyonel sistemde bu sayıyı ifade etmek için 'doksan artı yirmi' kullanılır.
-  num.twenty_one:
-    label: yirmi bir
-    summary: '''Yirmi Bir''; Sira numarasi: Yirmibircinici'
-    info: |-
-      Sayi 21 sayısı önceki sayı olan sayıyla ve sonraki sayı arasında yer alır
-      Roma rakamı ile yazımı 'XXI' şeklindedir.
-      Siralama olarak yirmibirinci sıradır.
-  num.twenty_seven:
-    label: yirmi yedi
-    summary: 'Numara 27; sıra olarak: İkincisi Yedinci; Roma rakamlarıyla: XXVII.'
-    info: |-
-      Sayı 27 doğal sayıdır ve önceki sayının ardından gelir yani sıradaki sayısı ise 28'dır.
-      Roma rakamıyla yazımı 'XXVII' şeklindedir.
-      Sıra numarasında ikinci sırada yer alır.
-      Onlu sistemde bu şekilde ifade edilir: 7+20.
-  num.twenty_six:
-    label: yirmi altı
-    summary: Numara 26'dır.
-    info: Sayi 26 sayısı önceki sayı olan sayıyla ve sonraki sayıdan sonra gelen doğal bir numaralıdır.
-  num.twenty_three:
-    label: yirmi üç
-    summary: Sayısal olarak 23'e karşılık gelmektedir.
-    info: Sayı 23 doğal sayıdır ve önceki sayının ardından gelir yani 22'den sonra gelen ve bir sonraki olan 24'te yer alır.
-  num.twenty_two:
-    label: yirmi iki
-    summary: 'Numara 22; sıra numarasi: ikinci yirmi; Roma rakamlarıyla: XXII.'
-    info: |-
-      Sayı 22 doğal sayıdır ve sayma sırasına göre önceki sayısı 21'dir sonraki ise 23'tür.
-      Roma rakamıyla gösterimi: XXII
-      Sıra numarası olarak okunuşu 'ikinci yirmi' şeklindedir.
-      Onlu sistemde bu şekilde yazılır: 2+20.
+    summary: 1 sayısı · Roma rakamıyla I
+    info: |
+      Bir, saymaya başladığımız ilk sayıdır.
+      Bir burnun ve bir ağzın vardır.
+      Tek tekerlekli bisikletin yalnızca bir tekerleği vardır.
   num.two:
     label: iki
-    summary: Sayı 2, tek çift asal sayıdır.
-    info: İkili, tek çift asal sayıdır ve ikilik (binary) sistemin temelini oluşturur; bu sistemde tüm bilgisayarlar çalışır.
+    summary: 2 sayısı · Roma rakamıyla II
+    info: |
+      İki, bir ve bir daha demektir.
+      İki gözün, iki kulağın ve iki elin vardır.
+      Bisikletin iki tekerleği vardır.
+  num.three:
+    label: üç
+    summary: 3 sayısı · Roma rakamıyla III
+    info: |
+      Üçgenin üç kenarı ve üç köşesi vardır.
+      Üç tekerlekli bisikletin üç tekerleği vardır.
+      Trafik ışıklarının üç rengi vardır: kırmızı, sarı ve yeşil.
+  num.four:
+    label: dört
+    summary: 4 sayısı · Roma rakamıyla IV
+    info: |
+      Karenin dört kenarı ve dört köşesi vardır.
+      Köpekler, kediler ve atlar dört ayak üstünde yürür.
+      Bir yılda dört mevsim vardır.
+  num.five:
+    label: beş
+    summary: 5 sayısı · Roma rakamıyla V
+    info: |
+      Her elinde beş parmak, her ayağında beş parmak vardır.
+      Deniz yıldızlarının çoğunun beş kolu vardır.
+  num.six:
+    label: altı
+    summary: 6 sayısı · Roma rakamıyla VI
+    info: |
+      Böceklerin altı bacağı vardır.
+      Zarın altı yüzü vardır.
+      Bal peteğindeki her gözün altı kenarı vardır.
+  num.seven:
+    label: yedi
+    summary: 7 sayısı · Roma rakamıyla VII
+    info: |
+      Bir haftada yedi gün vardır.
+      Genellikle gökkuşağında yedi renk sayarız.
+  num.eight:
+    label: sekiz
+    summary: 8 sayısı · Roma rakamıyla VIII
+    info: |
+      Ahtapotun sekiz kolu, örümceğin sekiz bacağı vardır.
+      Sekiz, iki kere dört ya da dört kere ikidir.
+  num.nine:
+    label: dokuz
+    summary: 9 sayısı · Roma rakamıyla IX
+    info: |
+      Dokuz, tek basamaklı en büyük sayıdır.
+      Dokuzdan sonra, iki basamak gereken on gelir.
+      Üçerli üç sıra dokuz eder.
+  num.ten:
+    label: on
+    summary: 10 sayısı · Roma rakamıyla X
+    info: |
+      On el parmağın ve on ayak parmağın vardır.
+      On, iki basamaklı ilk sayıdır: bir bir ve bir sıfır.
+  num.eleven:
+    label: on bir
+    summary: 11 sayısı · Roma rakamıyla XI
+    info: |
+      On bir, on ve bir daha demektir.
+      Bir futbol takımının sahada on bir oyuncusu vardır.
+      Rakamla yan yana iki bir olarak yazılır.
+  num.twelve:
+    label: on iki
+    summary: 12 sayısı · Roma rakamıyla XII
+    info: |
+      Bir yılda on iki ay vardır.
+      Saat kadranında 1'den 12'ye kadar sayılar bulunur.
+      On iki tane şeye bir düzine denir.
+  num.thirteen:
+    label: on üç
+    summary: 13 sayısı · Roma rakamıyla XIII
+    info: |
+      On üç, on ile üçün toplamıdır.
+      Tek bir sayıdır, bu yüzden on üç şeker iki çocuk arasında eşit paylaştırılamaz.
+  num.fourteen:
+    label: on dört
+    summary: 14 sayısı · Roma rakamıyla XIV
+    info: |
+      On dört, iki kere yedidir.
+      Bu yüzden iki haftada on dört gün vardır.
+  num.fifteen:
+    label: on beş
+    summary: 15 sayısı · Roma rakamıyla XV
+    info: |
+      On beş, on ile beşin toplamıdır.
+      Çeyrek saat on beş dakikadır.
+  num.sixteen:
+    label: on altı
+    summary: 16 sayısı · Roma rakamıyla XVI
+    info: |
+      On altı, dört kere dörttür: dörderli dört sıra on altı eder.
+      Aynı zamanda sekiz artı sekizdir.
+  num.seventeen:
+    label: on yedi
+    summary: 17 sayısı · Roma rakamıyla XVII
+    info: |
+      On yedi, on ile yedinin toplamıdır.
+      On yedi şeyi, birerli gruplar dışında eşit gruplara ayıramazsın; bu yüzden ona asal sayı denir.
+  num.eighteen:
+    label: on sekiz
+    summary: 18 sayısı · Roma rakamıyla XVIII
+    info: |
+      On sekiz, iki kere dokuz ya da üç kere altıdır.
+      Birçok ülkede on sekiz yaşında yetişkin olursun.
+  num.nineteen:
+    label: on dokuz
+    summary: 19 sayısı · Roma rakamıyla XIX
+    info: |
+      On dokuz, on ile dokuzun toplamıdır.
+      Yirmiden bir eksiktir.
+      On yedi gibi o da bir asal sayıdır.
+  num.twenty:
+    label: yirmi
+    summary: 20 sayısı · Roma rakamıyla XX
+    info: |
+      Yirmi, iki tane ondur.
+      El ve ayak parmakların birlikte yirmi eder.
+  num.twenty_one:
+    label: yirmi bir
+    summary: 21 sayısı · Roma rakamıyla XXI
+    info: |
+      Yirmi bir, yirmi ile birin toplamıdır.
+      Üç haftada yirmi bir gün vardır.
+  num.twenty_two:
+    label: yirmi iki
+    summary: 22 sayısı · Roma rakamıyla XXII
+    info: |
+      Yirmi iki, iki kere on birdir; tıpkı sahadaki iki futbol takımının oyuncuları gibi.
+      Rakamla iki tane ikiyle yazılır.
+  num.twenty_three:
+    label: yirmi üç
+    summary: 23 sayısı · Roma rakamıyla XXIII
+    info: |
+      Yirmi üç, yirmi ile üçün toplamıdır.
+      Hem tek sayı hem de asal sayıdır.
+  num.twenty_four:
+    label: yirmi dört
+    summary: 24 sayısı · Roma rakamıyla XXIV
+    info: |
+      Bir günde yirmi dört saat vardır.
+      Yirmi dört, iki düzinedir.
+  num.twenty_five:
+    label: yirmi beş
+    summary: 25 sayısı · Roma rakamıyla XXV
+    info: |
+      Yirmi beş, beş kere beştir.
+      Dört tane yirmi beş yüz eder.
+  num.twenty_six:
+    label: yirmi altı
+    summary: 26 sayısı · Roma rakamıyla XXVI
+    info: |
+      İngiliz alfabesinde yirmi altı harf vardır.
+      Yirmi altı, iki kere on üçtür.
+  num.twenty_seven:
+    label: yirmi yedi
+    summary: 27 sayısı · Roma rakamıyla XXVII
+    info: |
+      Yirmi yedi, üç kere dokuzdur.
+      Yirmi yedi küçük küp üst üste dizilerek eni, derinliği ve yüksekliği üçer küp olan büyük bir küp yapılabilir.
+  num.twenty_eight:
+    label: yirmi sekiz
+    summary: 28 sayısı · Roma rakamıyla XXVIII
+    info: |
+      Dört haftada yirmi sekiz gün vardır.
+      Şubat genellikle yirmi sekiz çeker.
+  num.twenty_nine:
+    label: yirmi dokuz
+    summary: 29 sayısı · Roma rakamıyla XXIX
+    info: |
+      Artık yıllarda şubat yirmi dokuz çeker.
+      Yirmi dokuz bir asal sayıdır.
+  num.thirty:
+    label: otuz
+    summary: 30 sayısı · Roma rakamıyla XXX
+    info: |
+      Otuz, üç tane ondur.
+      Nisan, haziran, eylül ve kasım otuzar gün çeker.
+      Yarım saat otuz dakikadır.
+  num.thirty_one:
+    label: otuz bir
+    summary: 31 sayısı · Roma rakamıyla XXXI
+    info: |
+      Otuz bir, bir ayın sahip olabileceği en fazla gün sayısıdır.
+      Ocak, mart, mayıs, temmuz, ağustos, ekim ve aralık otuz birer gün çeker.
+  num.thirty_two:
+    label: otuz iki
+    summary: 32 sayısı · Roma rakamıyla XXXII
+    info: |
+      Birden başla ve beş kez ikiyle çarp: 2, 4, 8, 16, 32.
+      Bir yetişkinin otuz ikiye kadar dişi olabilir.
+  num.thirty_three:
+    label: otuz üç
+    summary: 33 sayısı · Roma rakamıyla XXXIII
+    info: |
+      Otuz üç, üç kere on birdir.
+      Rakamla iki tane üçle yazılır.
+  num.thirty_four:
+    label: otuz dört
+    summary: 34 sayısı · Roma rakamıyla XXXIV
+    info: |
+      Otuz dört, otuz ile dördün toplamıdır.
+      Çift sayıdır, bu yüzden on yedişerlik iki eşit gruba ayrılır.
+  num.thirty_five:
+    label: otuz beş
+    summary: 35 sayısı · Roma rakamıyla XXXV
+    info: |
+      Otuz beş, beş kere yedidir; bu yüzden beş haftada otuz beş gün vardır.
+      Aynı zamanda yedi kere beştir.
+  num.thirty_six:
+    label: otuz altı
+    summary: 36 sayısı · Roma rakamıyla XXXVI
+    info: |
+      Otuz altı, altı kere altıdır: altışarlı altı sıra.
+      Aynı zamanda üç düzinedir.
+  num.thirty_seven:
+    label: otuz yedi
+    summary: 37 sayısı · Roma rakamıyla XXXVII
+    info: |
+      Otuz yedi, otuz ile yedinin toplamıdır ve bir asal sayıdır.
+      Sağlıklı bir insanın vücut sıcaklığı yaklaşık 37 °C'dir.
+  num.thirty_eight:
+    label: otuz sekiz
+    summary: 38 sayısı · Roma rakamıyla XXXVIII
+    info: |
+      Otuz sekiz, iki kere on dokuzdur.
+      Vücut sıcaklığın 38 °C'ye ulaşırsa ateşin var demektir.
+  num.thirty_nine:
+    label: otuz dokuz
+    summary: 39 sayısı · Roma rakamıyla XXXIX
+    info: |
+      Otuz dokuz, üç kere on üçtür.
+      Kırktan bir eksiktir.
+  num.forty:
+    label: kırk
+    summary: 40 sayısı · Roma rakamıyla XL
+    info: |
+      Kırk, dört tane on ya da iki tane yirmidir.
+  num.forty_one:
+    label: kırk bir
+    summary: 41 sayısı · Roma rakamıyla XLI
+    info: |
+      Kırk bir, kırk ile birin toplamıdır.
+      Bir asal sayıdır.
+  num.forty_two:
+    label: kırk iki
+    summary: 42 sayısı · Roma rakamıyla XLII
+    info: |
+      Kırk iki, altı kere yedidir; bu yüzden altı haftada kırk iki gün vardır.
+  num.forty_three:
+    label: kırk üç
+    summary: 43 sayısı · Roma rakamıyla XLIII
+    info: |
+      Kırk üç, kırk ile üçün toplamıdır.
+      Hem tek sayı hem de asal sayıdır.
+  num.forty_four:
+    label: kırk dört
+    summary: 44 sayısı · Roma rakamıyla XLIV
+    info: |
+      Kırk dört, dört kere on birdir.
+      Rakamla iki tane dörtle yazılır.
+  num.forty_five:
+    label: kırk beş
+    summary: 45 sayısı · Roma rakamıyla XLV
+    info: |
+      Kırk beş dakika, üç çeyrek saattir.
+      Kırk beş, beş kere dokuzdur.
+  num.forty_six:
+    label: kırk altı
+    summary: 46 sayısı · Roma rakamıyla XLVI
+    info: |
+      Kırk altı, kırk ile altının toplamıdır.
+      Çift sayıdır: iki kere yirmi üç.
+  num.forty_seven:
+    label: kırk yedi
+    summary: 47 sayısı · Roma rakamıyla XLVII
+    info: |
+      Kırk yedi, kırk ile yedinin toplamıdır.
+      Asal sayı olduğu için birden büyük eşit gruplara ayrılamaz.
+  num.forty_eight:
+    label: kırk sekiz
+    summary: 48 sayısı · Roma rakamıyla XLVIII
+    info: |
+      Kırk sekiz, dört düzinedir.
+      İki günde kırk sekiz saat vardır.
+  num.forty_nine:
+    label: kırk dokuz
+    summary: 49 sayısı · Roma rakamıyla XLIX
+    info: |
+      Kırk dokuz, yedi kere yedidir: yedişerli yedi sıra.
+      Yedi haftada kırk dokuz gün vardır.
+  num.fifty:
+    label: elli
+    summary: 50 sayısı · Roma rakamıyla L
+    info: |
+      Elli, beş tane on ya da yüzün yarısıdır.
+      Amerika Birleşik Devletleri bayrağında elli yıldız vardır.

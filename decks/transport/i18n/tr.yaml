@@ -1,0 +1,214 @@
+lang: tr
+pivot: false
+title: Taşıtlar
+cards:
+  transport.bicycle:
+    label: bisiklet
+    summary: Kara yolu · pedal gücü
+    info: |
+      İlk bisiklet 1817'de Almanya'da yapıldı ve pedalı yoktu: sürücüler ayaklarıyla yeri iterek ilerlerdi.
+      Pedal çevirdiğinde zincir bu dönüşü arka tekerleğe aktarır.
+      Bisikletin hiç yakıta ihtiyacı yoktur, sadece senin bacaklarına.
+  transport.kick_scooter:
+    label: scooter
+    summary: Kara yolu · ayak gücü
+    info: |
+      Scooter'a ayakta binilir ve tek ayakla itilerek ilerlenir.
+      Durmak için ayağınla arka tekerleğin üstündeki frene basarsın.
+      Çocuklar 100 yılı aşkın süredir evde yapılmış tahta scooter'lara biniyor.
+  transport.motorbike:
+    label: motosiklet
+    summary: Kara yolu · motor
+    info: |
+      İlk motosiklet 1885'te Almanya'da yapıldı ve büyük kısmı tahtadandı.
+      Viraj dönerken sürücü bütün motosikleti yana yatırır.
+      Motosiklet sürücüleri başlarını korumak için her zaman kask takar.
+  transport.bus:
+    label: otobüs
+    summary: Kara yolu · toplu taşıma
+    info: |
+      "Otobüs" sözcüğü, "herkes için" anlamına gelen Latince "omnibus" sözcüğünden gelir.
+      Bir otobüs onlarca araba kadar insan taşıyabilir, bu yüzden sokaklar daha az kalabalık olur.
+      Bazı uzun otobüsler ortadan bükülür, böylece dar virajları dönebilirler.
+  transport.double_decker_bus:
+    label: iki katlı otobüs
+    summary: Kara yolu · iki kat
+    info: |
+      İki katlı otobüste üst üste iki kat koltuk vardır.
+      Londra'da yeni iki katlı otobüsler devrilmeden çok dik bir açıyla yana yatabilmelidir.
+      En güzel manzara üst kattaki ön koltuktan görülür.
+  transport.fire_engine:
+    label: itfaiye arabası
+    summary: Kara yolu · acil durum
+    info: |
+      İtfaiye arabası kendi su tankını ve suyu uzun hortumlarla püskürten bir pompayı taşır.
+      Tank boşalınca bir yangın musluğundan, hatta bir gölden su çekebilir.
+      Uzun merdiveni, itfaiyecilerin yüksek pencerelere ulaşmasına yardım eder.
+  transport.ambulance:
+    label: ambulans
+    summary: Kara yolu · acil durum
+    info: |
+      Ambulans hasta ve yaralı insanları hızla hastaneye götürür.
+      İçi sedyesi, oksijeni ve ilaçlarıyla minicik bir hastane gibidir.
+      Birçok ambulansın kaputunda yazı ters yazılır, böylece sürücüler onu aynalarında okuyabilir.
+  transport.police_car:
+    label: polis arabası
+    summary: Kara yolu · acil durum
+    info: |
+      Polis arabasının yanıp sönen ışıkları ve yüksek sesli bir sireni vardır, böylece öteki sürücüler yol vermeleri gerektiğini bilir.
+      Polisler motosikletle, bisikletle, atla ve tekneyle de devriye gezer.
+      Acil bir durumda yardım için polisi ararsın.
+  transport.tractor:
+    label: traktör
+    summary: Çiftlik · çekme gücü
+    info: |
+      Traktörün derin dişli kocaman arka tekerlekleri vardır, bu yüzden yumuşak, çamurlu tarlalarda sıkıca tutunur.
+      Pulluk, römork ve daha birçok tarım makinesini çeker.
+      Çek Zetor traktörleri 1946'dan beri Brno'da yapılıyor.
+  transport.lorry:
+    label: tır
+    summary: Kara yolu · yük
+    info: |
+      Büyük bir tırın iki parçası vardır: önde motorlu çekici, arkada uzun bir dorse.
+      Avrupa'da böyle bir tır 16,5 metreye kadar uzun olabilir; bu, bir şehir otobüsünden daha uzundur.
+      Tırlar neredeyse her dükkâna yiyecek ve mal getirir.
+  transport.auto_rickshaw:
+    label: tuk tuk
+    summary: Kara yolu · üç tekerlek
+    info: |
+      Tuk tuk, Hindistan'da ve Tayland'da çok yaygın olan üç tekerlekli küçük bir taksidir.
+      Adını motorunun çıkardığı "tuk-tuk-tuk" sesinden alır.
+      "Rikşa" sözcüğü Japoncadan gelir ve "bir insanın çektiği araba" anlamına gelir.
+  transport.horse_carriage:
+    label: at arabası
+    summary: Kara yolu · at gücü
+    info: |
+      Otomobillerden önce insanlar atların çektiği arabalarla yolculuk ederdi.
+      İlk otomobillere "atsız arabalar" bile denirdi.
+      Motorlar hâlâ "beygir gücü" ile ölçülür; bu söz, buhar makinelerini atlarla karşılaştırmak için uydurulmuştu.
+  transport.snowmobile:
+    label: kar motosikleti
+    summary: Kar · palet ve kayaklar
+    info: |
+      Kar motosikleti öndeki iki kayakla yön değiştirir ve arkadaki lastik bir paletle ileri itilir.
+      Geniş palet ağırlığını yayar, bu yüzden derin karda batmaz.
+      Dağ kurtarıcıları kışın insanlara hızla ulaşmak için kar motosikleti kullanır.
+  transport.tram:
+    label: tramvay
+    summary: Raylar · şehir
+    info: |
+      Tramvay sokağa döşenmiş raylarda gider ve elektriğini üstündeki bir telden alır.
+      İlk elektrikli tramvay hattı 1881'de Berlin'de açıldı.
+      Ondan önce tramvayları atlar çekerdi.
+  transport.steam_locomotive:
+    label: buharlı lokomotif
+    summary: Raylar · buhar gücü
+    info: |
+      Buharlı lokomotif suyu kaynatmak için kömür yakar, buhar da tekerlekleri döndüren pistonları iter.
+      Gelmiş geçmiş en hızlı buharlı lokomotif olan Mallard, 1938'de saatte 203 kilometreye ulaştı.
+      Çıkardığı beyaz bulutlar duman değil, buhardır.
+  transport.high_speed_train:
+    label: hızlı tren
+    summary: Raylar · çok hızlı
+    info: |
+      Hızlı trenler yolcuları saatte yaklaşık 300 kilometre hızla taşır.
+      İlk hızlı tren hattı 1964'te Japonya'da açıldı.
+      Bir Japon treninin uzun burnu, tünellere girerken daha sessiz olsun diye yalıçapkını gagası gibi tasarlandı.
+  transport.metro_train:
+    label: metro
+    summary: Raylar · yer altı
+    info: |
+      Metro treni şehrin altındaki tünellerde gider, bu yüzden asla trafiğe takılmaz.
+      Dünyanın ilk yer altı demiryolu 1863'te Londra'da açıldı.
+      Prag metrosu 1974'ten beri çalışıyor.
+  transport.cable_car:
+    label: teleferik
+    summary: Hava · halat
+    info: |
+      Teleferik, yerin çok yukarısında kalın bir çelik halata asılıdır.
+      Kabinin motoru yoktur: istasyondaki büyük bir motor halatı çeker.
+      Teleferikler, yol yapılamayacak kadar dik dağlara tırmanır.
+  transport.aeroplane:
+    label: uçak
+    summary: Hava · kanatlar ve jet motorları
+    info: |
+      Büyük bir yolcu uçağı yaklaşık 10 kilometre yükseklikte, Everest Dağı'nın zirvesinden daha yüksekte uçar.
+      Wright kardeşler ilk motorlu uçuşu 1903'te yaptı ve bu uçuş sadece 12 saniye sürdü.
+      Kanatları kavislidir, böylece yanlarından akan hava uçağı yukarı kaldırır.
+  transport.helicopter:
+    label: helikopter
+    summary: Hava · rotor
+    info: |
+      Helikopter dimdik havalanabilir, bir yerde asılı durabilir, hatta geri geri uçabilir.
+      Kuyruğundaki küçük rotor, gövdenin fırıl fırıl dönmesini engeller.
+      Leonardo da Vinci 500 yıldan daha uzun zaman önce uçan bir vida makinesi çizmişti.
+  transport.hot_air_balloon:
+    label: sıcak hava balonu
+    summary: Hava · sıcak hava
+    info: |
+      Sıcak hava soğuk havadan hafiftir, bu yüzden sıcak havayla dolu bir balon yükselir.
+      1783'teki ilk yolcular bir koyun, bir ördek ve bir horozdu.
+      Balon yönlendirilemez; rüzgâr onu nereye götürürse oraya gider.
+  transport.airship:
+    label: zeplin
+    summary: Hava · havadan hafif
+    info: |
+      Zeplin, havadan hafif bir gazla dolu olduğu için havada süzülür.
+      Ünlü zeplin Hindenburg 245 metre uzunluğundaydı; bu, bir futbol sahasının iki katından daha uzundur.
+      Bugünün zeplinlerinde, alev alamayan bir gaz olan helyum kullanılır.
+  transport.glider:
+    label: planör
+    summary: Hava · motorsuz
+    info: |
+      Planörün hiç motoru yoktur.
+      Bir uçak ya da bir vinç onu gökyüzüne çeker, sonra süzülen bir kuş gibi yükselen sıcak havayla yol alır.
+      Çok uzun ve ince kanatları, fazla yükseklik kaybetmeden uzağa süzülmesine yardım eder.
+  transport.dog_sled:
+    label: köpek kızağı
+    summary: Kar · köpek gücü
+    info: |
+      Köpek kızağını haski gibi köpeklerden oluşan bir ekip çeker ve kızak iki ince demirin üzerinde karda kayar.
+      Öndeki lider köpekler sürücünün seslenişlerini dinler ve yolu seçer.
+      1925'te köpek ekipleri, Nome kasabasındaki hasta çocukları kurtarmak için donmuş Alaska'nın içinden ilaç taşıdı.
+  transport.ferry:
+    label: feribot
+    summary: Su · arabalar ve insanlar
+    info: |
+      Feribot insanları, çoğu zaman da arabaları ve tırları bir nehrin, gölün ya da denizin karşı yakasına taşır.
+      Arabalar doğrudan geminin içindeki büyük bir güverteye girer.
+      Prag'da küçük feribotlar toplu taşımanın bir parçasıdır ve Vltava Nehri'ni geçer.
+  transport.sailing_boat:
+    label: yelkenli tekne
+    summary: Su · rüzgâr gücü
+    info: |
+      Yelkenli tekneyi yelkenine dolan rüzgâr iter.
+      Doğrudan rüzgâra karşı gidemez, bu yüzden o yöne gitmek için zikzak çizer.
+      Yelken, biraz dik duran bir uçak kanadı gibi çalışır.
+  transport.canoe:
+    label: kano
+    summary: Su · kürek
+    info: |
+      Kano, tek palalı bir kürekle çekilen açık bir teknedir.
+      Bulunmuş en eski tekne, yaklaşık 10.000 yıl önce bir ağaç gövdesi oyularak yapılmış bir kanodur.
+      Kayak da ona benzer, ama üstü kapalıdır ve küreğinin iki palası vardır.
+  transport.monorail:
+    label: monoray
+    summary: Raylar · tek kiriş
+    info: |
+      Monoray iki ray yerine tek bir kiriş üzerinde, genellikle sokağın çok yukarısında gider.
+      Almanya'nın Wuppertal kentindeki monoray, kirişinin altında asılı gider ve 1901'den beri çalışıyor.
+      Birçok monoray lastik tekerlekler üzerinde gider, bu yüzden sıradan trenlerden daha sessizdir.
+  transport.seaplane:
+    label: deniz uçağı
+    summary: Hava ve su · şamandıralar
+    info: |
+      Deniz uçağının tekerlek yerine şamandıraları vardır, bu yüzden sudan kalkar ve suya iner.
+      İlk deniz uçağı 1910'da Fransa'da uçtu.
+      Çok sayıda göl ya da ada olan yerlerde deniz uçakları uçan taksiler gibi çalışır.
+  transport.cargo_ship:
+    label: yük gemisi
+    summary: Su · yük
+    info: |
+      En büyük konteyner gemileri yaklaşık 400 metre uzunluğundadır; bu, Eyfel Kulesi'nin yüksekliğinden fazladır.
+      Metal konteynerlerin hepsi aynı boydadır, bu yüzden tırlara ve trenlere de sığarlar.
+      Dükkânlarımızdaki birçok şey yolunun bir kısmını gemiyle gelmiştir.

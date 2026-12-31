@@ -1,204 +1,353 @@
 lang: ro
 pivot: false
-title: ""
+title: Părțile corpului
 cards:
-  body.ankle:
-    label: ""
-    summary: ""
-    info: ""
-  body.arm:
-    label: ""
-    summary: ""
-    info: ""
-  body.back:
-    label: ""
-    summary: ""
-    info: ""
-  body.belly_button:
-    label: ""
-    summary: ""
-    info: ""
-  body.bone:
-    label: ""
-    summary: ""
-    info: ""
-  body.brain:
-    label: ""
-    summary: ""
-    info: ""
-  body.calf:
-    label: ""
-    summary: ""
-    info: ""
-  body.cheek:
-    label: ""
-    summary: ""
-    info: ""
-  body.chest:
-    label: ""
-    summary: ""
-    info: ""
-  body.chin:
-    label: ""
-    summary: ""
-    info: ""
-  body.ear:
-    label: ""
-    summary: ""
-    info: ""
-  body.elbow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eye:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyebrow:
-    label: ""
-    summary: ""
-    info: ""
-  body.eyelash:
-    label: ""
-    summary: ""
-    info: ""
-  body.finger:
-    label: ""
-    summary: ""
-    info: ""
-  body.foot:
-    label: ""
-    summary: ""
-    info: ""
-  body.forehead:
-    label: ""
-    summary: ""
-    info: ""
-  body.hair:
-    label: ""
-    summary: ""
-    info: ""
-  body.hand:
-    label: ""
-    summary: ""
-    info: ""
   body.head:
-    label: ""
-    summary: ""
-    info: ""
-  body.heart:
-    label: ""
-    summary: ""
-    info: ""
-  body.heel:
-    label: ""
-    summary: ""
-    info: ""
-  body.hip:
-    label: ""
-    summary: ""
-    info: ""
-  body.jaw:
-    label: ""
-    summary: ""
-    info: ""
-  body.kidney:
-    label: ""
-    summary: ""
-    info: ""
-  body.knee:
-    label: ""
-    summary: ""
-    info: ""
-  body.leg:
-    label: ""
-    summary: ""
-    info: ""
-  body.lip:
-    label: ""
-    summary: ""
-    info: ""
-  body.liver:
-    label: ""
-    summary: ""
-    info: ""
-  body.lung:
-    label: ""
-    summary: ""
-    info: ""
-  body.mouth:
-    label: ""
-    summary: ""
-    info: ""
-  body.muscle:
-    label: ""
-    summary: ""
-    info: ""
-  body.nail:
-    label: ""
-    summary: ""
-    info: ""
-  body.neck:
-    label: ""
-    summary: ""
-    info: ""
+    label: cap
+    summary: Creierul nostru este în cap.
+    info: |
+      În cap se află creierul, iar fața este în partea din față a capului.
+      Dai din cap în sus și în jos ca să spui da și dintr-o parte în alta ca să spui nu.
+      Când mergi cu bicicleta sau cu trotineta, casca îți apără capul.
+  body.hand:
+    label: mână
+    summary: Ținem lucrurile în mâini.
+    info: |
+      Fiecare mână are patru degete și un deget mare.
+      Cu mâinile poți ține, desena, construi și face cu mâna în semn de salut.
+      Spală-te pe mâini cu săpun înainte de masă și după ce mergi la toaletă.
+  body.foot:
+    label: laba piciorului
+    summary: Stăm în picioare pe tălpi.
+    info: |
+      Labele picioarelor îți duc tot corpul când stai în picioare, mergi și sari.
+      Fiecare are în față cinci degete, iar în spate un călcâi.
+      Picioarele copiilor cresc repede, așa că deseori au nevoie de pantofi mai mari.
+  body.eye:
+    label: ochi
+    summary: Vedem cu ochii.
+    info: |
+      Ochii te lasă să vezi culori, forme și mișcare.
+      Punctul negru din mijloc, numit pupilă, se mărește la întuneric și se micșorează în lumină puternică.
+      Nu te uita niciodată direct la soare, pentru că îți poate face rău la ochi.
+  body.ear:
+    label: ureche
+    summary: Auzim cu urechile.
+    info: |
+      Urechile prind sunetele și le trimit la creier.
+      Adânc în fiecare ureche este o părticică micuță care te ajută să-ți păstrezi echilibrul.
+      Zgomotul foarte puternic îți poate strica auzul, așa că acoperă-ți urechile când e prea tare.
   body.nose:
-    label: ""
-    summary: ""
-    info: ""
-  body.palm:
-    label: ""
-    summary: ""
-    info: ""
+    label: nas
+    summary: Mirosim cu nasul.
+    info: |
+      Prin nas respiri și miroși.
+      Firișoarele mici și mucusul lipicios din el prind praful și microbii.
+      Mirosul te ajută și să simți gustul mâncării, de aceea mâncarea are mai puțin gust când ești răcit.
+  body.mouth:
+    label: gură
+    summary: Mâncăm și vorbim cu gura.
+    info: |
+      Cu gura mănânci, bei, vorbești, cânți și zâmbești.
+      În ea se află dinții și limba.
+      Saliva înmoaie mâncarea, ca să o poți înghiți ușor.
+  body.heart:
+    label: inimă
+    summary: Inima pompează sângele prin tot corpul.
+    info: |
+      Inima este un mușchi puternic, cam cât pumnul tău, aflat în piept.
+      Bate tot timpul, zi și noapte, și pompează sângele prin tot corpul.
+      Când alergi sau sari, bate mai repede.
+  body.arm:
+    label: braț
+    summary: Ridicăm și cărăm lucruri cu brațele.
+    info: |
+      Fiecare braț merge de la umăr până la mână, iar la mijloc are cotul.
+      Cu brațele ridici, cari, arunci și îmbrățișezi.
+      Cățăratul și joaca îți întăresc mușchii brațelor.
+  body.leg:
+    label: picior
+    summary: Mergem și alergăm pe picioare.
+    info: |
+      Picioarele te duc când mergi, alergi, sari și urci scările.
+      Fiecare picior are o coapsă, un genunchi, o gambă și o labă.
+      Îți îndoi picioarele din genunchi și din șolduri.
+  body.knee:
+    label: genunchi
+    summary: Genunchiul lasă piciorul să se îndoaie.
+    info: |
+      Genunchiul este încheietura de la mijlocul piciorului.
+      Datorită lui îți poți îndoi piciorul ca să stai jos, să îngenunchezi, să sari și să mergi cu bicicleta.
+      Genunchierele îl apără când mergi cu rolele sau cu trotineta.
+  body.elbow:
+    label: cot
+    summary: Cotul lasă brațul să se îndoaie.
+    info: |
+      Cotul este încheietura de la mijlocul brațului.
+      Datorită lui îți poți îndoi brațul ca să mănânci, să te speli pe dinți și să arunci mingea.
+      Dacă te lovești la cot în locul acela sensibil din spate, te furnică tot brațul.
   body.shoulder:
-    label: ""
-    summary: ""
-    info: ""
-  body.skin:
-    label: ""
-    summary: ""
-    info: ""
-  body.spine:
-    label: ""
-    summary: ""
-    info: ""
+    label: umăr
+    summary: Brațul se prinde de corp la umăr.
+    info: |
+      Umărul este locul unde brațul se prinde de corp.
+      Te lasă să rotești brațul într-un cerc mare, mai mult decât orice altă încheietură.
+      Ghiozdanul îl porți pe umeri.
+  body.neck:
+    label: gât
+    summary: Gâtul ține capul.
+    info: |
+      Gâtul îți ține capul și te lasă să-l întorci, să dai din cap și să te uiți în sus.
+      Prin el, aerul coboară spre plămâni, iar mâncarea spre stomac.
+      Girafa are tot atâtea oase la gât cât ai și tu: șapte.
+  body.chest:
+    label: piept
+    summary: Inima și plămânii sunt în piept.
+    info: |
+      Pieptul este partea din față a corpului, între gât și burtă.
+      Înăuntru, coastele îți apără inima și plămânii.
+      Când tragi adânc aer în piept, pieptul se mărește.
+  body.back:
+    label: spate
+    summary: Purtăm ghiozdanul în spate.
+    info: |
+      Spatele este toată partea din spate a corpului, de la gât până la fund.
+      Pe mijlocul lui coboară coloana vertebrală.
+      Să porți ghiozdanul pe ambii umeri și să stai drept îi fac bine spatelui.
   body.stomach:
-    label: ""
-    summary: ""
-    info: ""
-  body.temple:
-    label: ""
-    summary: ""
-    info: ""
-  body.thigh:
-    label: ""
-    summary: ""
-    info: ""
-  body.throat:
-    label: ""
-    summary: ""
-    info: ""
+    label: burtă
+    summary: Ne chiorăie burta când ne e foame.
+    info: |
+      Burta este partea moale din față a corpului, sub piept.
+      Înăuntrul ei, mâncarea este descompusă, ca să o poată folosi corpul.
+      Când ți-e foame, îți poate chiorăi burta.
+  body.hip:
+    label: șold
+    summary: Șoldurile sunt chiar sub talie.
+    info: |
+      Șoldurile sunt în părțile laterale ale corpului, acolo unde se prind picioarele.
+      Încheieturile șoldurilor te lasă să mergi, să alergi, să lovești cu piciorul și să stai jos.
+      Când îți pui mâinile în șolduri, ele stau chiar sub talie.
+  body.finger:
+    label: deget
+    summary: Arătăm cu degetul.
+    info: |
+      Fiecare mână are un deget mare și patru degete: arătătorul, mijlociul, inelarul și degetul mic.
+      Cu degetele arăți, scrii, numeri și ridici lucruri mici.
+      Vârfurile degetelor simt foarte bine atingerea.
   body.thumb:
-    label: ""
-    summary: ""
-    info: ""
+    label: degetul mare
+    summary: Degetul mare ridicat înseamnă „bravo”!
+    info: |
+      Degetul mare este degetul scurt și gros din partea laterală a mâinii.
+      Poate atinge toate celelalte degete, iar asta te ajută să ții un creion sau o lingură.
+      Degetul mare ridicat înseamnă „bravo” sau „e în regulă”.
   body.toe:
-    label: ""
-    summary: ""
-    info: ""
-  body.tongue:
-    label: ""
-    summary: ""
-    info: ""
-  body.tooth:
-    label: ""
-    summary: ""
-    info: ""
-  body.vein:
-    label: ""
-    summary: ""
-    info: ""
+    label: deget de la picior
+    summary: Avem cinci degete la fiecare picior.
+    info: |
+      Fiecare picior are cinci degete, iar degetul mare este cel mai mare.
+      Degetele de la picioare te ajută să-ți păstrezi echilibrul când stai în picioare și când mergi.
+      Le poți mișca, dar nu apucă la fel de bine ca degetele de la mâini.
   body.wrist:
-    label: ""
-    summary: ""
-    info: ""
+    label: încheietura mâinii
+    summary: Purtăm ceasul la încheietura mâinii.
+    info: |
+      Încheietura mâinii leagă mâna de braț.
+      Datorită ei, mâna se poate îndoi, răsuci și face cu mâna.
+      Mulți oameni poartă ceasul la încheietura mâinii.
+  body.ankle:
+    label: gleznă
+    summary: Glezna leagă laba piciorului de picior.
+    info: |
+      Glezna leagă laba piciorului de picior.
+      Datorită ei, laba piciorului se poate întinde, îndoi și întoarce, așa că poți merge pe teren denivelat.
+      Dacă îți scrântești glezna, se poate umfla și te poate durea.
+  body.heel:
+    label: călcâi
+    summary: Călcâiul este în spatele labei piciorului.
+    info: |
+      Călcâiul este partea rotunjită din spatele labei piciorului.
+      Când mergi, de obicei călcâiul atinge primul pământul.
+      Chiar deasupra lui este un tendon puternic, numit tendonul lui Ahile.
+  body.palm:
+    label: palmă
+    summary: Batem din palme.
+    info: |
+      Palma este partea dinăuntru a mâinii.
+      Liniile și cutele ei ajută mâna să se îndoaie și să apuce.
+      Cu palmele bați din palme, bați palma cu cineva și faci cu mâna.
+  body.forehead:
+    label: frunte
+    summary: Fruntea este deasupra sprâncenelor.
+    info: |
+      Fruntea este partea feței de deasupra sprâncenelor și de sub păr.
+      Când te gândești intens sau ești îngrijorat, se încrețește.
+      Un adult îți poate pune mâna pe frunte ca să vadă dacă ai febră.
+  body.chin:
+    label: bărbie
+    summary: Bărbia este sub gură.
+    info: |
+      Bărbia este partea de jos a feței, sub buza de jos.
+      Este partea din față a maxilarului de jos.
+      Când te gândești, poate îți sprijini bărbia în palmă.
+  body.cheek:
+    label: obraz
+    summary: Obrajii ni se înroșesc când ne e frig.
+    info: |
+      Obrajii sunt părțile moi ale feței, de sub ochi.
+      Când zâmbești se rotunjesc, iar când ți-e frig sau ești rușinos se pot înroși.
+      Îi poți umfla cu aer ca pe un balon.
+  body.tongue:
+    label: limbă
+    summary: Simțim gustul mâncării cu limba.
+    info: |
+      Limba este un mușchi puternic din gură.
+      Simte gustul dulce, sărat, acru și amar și te ajută să vorbești și să înghiți.
+      Este acoperită cu niște umflături micuțe, în care se află papilele gustative.
+  body.tooth:
+    label: dinte
+    summary: Mușcăm și mestecăm cu dinții.
+    info: |
+      Dinții mușcă și mestecă mâncarea.
+      Copiii au 20 de dinți de lapte, care cad și sunt înlocuiți de dinții definitivi.
+      Spală-te pe dinți de două ori pe zi, ca să rămână sănătoși.
+  body.lip:
+    label: buze
+    summary: Zâmbim cu buzele.
+    info: |
+      Buzele sunt marginile moi și roz ale gurii.
+      Te ajută să vorbești, să mănânci, să fluieri și să zâmbești, iar cu ele dai pupici.
+      Pe vreme rece și cu vânt se pot usca și crăpa.
+  body.eyebrow:
+    label: sprânceană
+    summary: Sprâncenele sunt deasupra ochilor.
+    info: |
+      Sprâncenele sunt liniile de păr de deasupra ochilor.
+      Ele împiedică transpirația și ploaia să-ți curgă în ochi.
+      Arată și ce simți: se ridică atunci când ești surprins și coboară când ești supărat.
+  body.hair:
+    label: păr
+    summary: Pe cap ne crește păr.
+    info: |
+      Părul crește pe cap și pe aproape tot corpul, dar nu și în palme sau pe tălpi.
+      Îți ține capul cald și îl apără de soare.
+      Părul nu se oprește niciodată din crescut, de aceea mergem la tuns.
+  body.nail:
+    label: unghie
+    summary: Unghiile cresc la degetele de la mâini și de la picioare.
+    info: |
+      Unghiile sunt niște învelișuri tari la capătul degetelor de la mâini și de la picioare.
+      Apără vârfurile degetelor și te ajută să te scarpini și să ridici lucruri.
+      Cresc mereu, așa că trebuie tăiate, iar cele de la mâini cresc mai repede decât cele de la picioare.
+  body.brain:
+    label: creier
+    summary: Gândim cu creierul.
+    info: |
+      Creierul se află în cap, apărat de craniu.
+      El conduce tot ce faci: gânditul, mișcarea, ce simți și ce ții minte.
+      Chiar și când dormi, el lucrează în continuare.
+  body.lung:
+    label: plămâni
+    summary: Respirăm cu plămânii.
+    info: |
+      Ai doi plămâni în piept, câte unul de fiecare parte a inimii.
+      Când inspiri, se umplu cu aer și iau din el oxigenul de care are nevoie corpul.
+      Când expiri, dau afară aerul folosit.
+  body.liver:
+    label: ficat
+    summary: Ficatul ne ajută să digerăm mâncarea.
+    info: |
+      Ficatul este un organ mare, brun-roșcat, în partea dreaptă a burții, sub coaste.
+      Te ajută să digeri mâncarea și curăță sângele de lucrurile dăunătoare.
+      Este cel mai mare organ din interiorul corpului.
+  body.kidney:
+    label: rinichi
+    summary: Rinichii ne curăță sângele.
+    info: |
+      Ai doi rinichi în formă de boabe de fasole, spre spate, chiar sub coaste.
+      Ei curăță sângele și transformă resturile și apa în plus în pipi.
+      Dacă bei destulă apă, îi ajuți să lucreze bine.
+  body.spine:
+    label: coloană vertebrală
+    summary: Coloana vertebrală ne ține spatele drept.
+    info: |
+      Coloana vertebrală este un șir lung de oase mici, numite vertebre, care coboară pe mijlocul spatelui.
+      Te ține drept și te lasă să te apleci și să te răsucești.
+      Apără și măduva spinării, care duce mesajele între creier și corp.
+  body.bone:
+    label: os
+    summary: Oasele ne țin corpul.
+    info: |
+      Oasele sunt tari și puternice, iar împreună formează scheletul.
+      Un om adult are 206 oase.
+      Laptele, brânza și multă mișcare te ajută să ai oase puternice.
+  body.muscle:
+    label: mușchi
+    summary: Mușchii ne ajută să ne mișcăm.
+    info: |
+      Mușchii trag de oase ca să te poți mișca.
+      Ai în corp peste 600 de mușchi.
+      Sportul și joaca îți întăresc mușchii.
+  body.skin:
+    label: piele
+    summary: Pielea ne acoperă tot corpul.
+    info: |
+      Pielea îți acoperă tot corpul și este cel mai mare organ al lui.
+      Nu lasă microbii și apa să intre și te lasă să simți atingerea, căldura și frigul.
+      Crema de soare o apără de arsuri.
+  body.throat:
+    label: gâtlej
+    summary: Înghițim mâncarea pe gâtlej.
+    info: |
+      Gâtlejul este canalul din interiorul gâtului, în spatele gurii.
+      Pe el coboară mâncarea și băutura spre stomac, iar aerul spre plămâni.
+      Când ești răcit, te poate durea în gât.
+  body.calf:
+    label: gambă
+    summary: Gamba este partea din spate a piciorului, sub genunchi.
+    info: |
+      Gamba este partea moale și musculoasă din spatele piciorului, sub genunchi.
+      Mușchii ei îți ridică călcâiul, așa că poți merge, sări și sta pe vârfuri.
+  body.thigh:
+    label: coapsă
+    summary: Coapsa este partea de sus a piciorului.
+    info: |
+      Coapsa este partea de sus a piciorului, între șold și genunchi.
+      În ea se află femurul, cel mai lung os din corp.
+      Mușchii ei puternici te ajută să lovești mingea, să te cațeri și să pedalezi.
+  body.belly_button:
+    label: buric
+    summary: Buricul este în mijlocul burții.
+    info: |
+      Buricul este gropița sau umflătura mică din mijlocul burții.
+      Înainte să te naști, acolo era un cordon care te lega de mama și îți aducea hrana.
+      După ce te-ai născut, cordonul a fost tăiat, iar buricul este ce a rămas.
+  body.temple:
+    label: tâmplă
+    summary: Tâmplele sunt în părțile laterale ale capului.
+    info: |
+      Tâmplele sunt părțile netede de pe fiecare parte a capului, între ochi și urechi.
+      Când mesteci, simți un mușchi mișcându-se sub tâmplă.
+      Osul de acolo este subțire, încă un motiv să porți cască.
+  body.jaw:
+    label: maxilar
+    summary: Maxilarul se mișcă atunci când mestecăm.
+    info: |
+      Maxilarele sunt oasele în care stau dinții.
+      Maxilarul de jos este singurul os din cap care se poate mișca.
+      Se mișcă în sus, în jos și dintr-o parte în alta când mesteci și vorbești.
+  body.eyelash:
+    label: geană
+    summary: Genele ne apără ochii.
+    info: |
+      Genele sunt firele de păr scurte și curbate de pe marginea pleoapelor.
+      Ajută să nu-ți intre în ochi praf, nisip și insecte micuțe.
+      Când ceva se apropie de ochi, pleoapele clipesc și se închid ca să-l apere.
+  body.vein:
+    label: venă
+    summary: Venele duc sângele înapoi la inimă.
+    info: |
+      Venele sunt tuburi care duc sângele înapoi la inimă.
+      Pe încheietura mâinii sau în partea dinăuntru a cotului le poți vedea deseori ca pe niște linii subțiri și albastre sub piele.
+      Sângele din ele este de fapt roșu închis; doar prin piele pare albastru.

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart' show SchedulerBinding;
-import 'package:flutter/services.dart' show HapticFeedback, rootBundle;
+import 'package:flutter/services.dart' show HapticFeedback;
 import 'package:path_provider/path_provider.dart';
 import '../l10n/app_localizations.dart';
 import '../models/language_deck.dart';
@@ -10,9 +10,13 @@ import '../services/entitlement_service.dart';
 import '../services/home_order_service.dart';
 import '../services/language_deck_service.dart';
 import '../services/priority_service.dart';
+import '../telemetry/telemetry_dictionary.dart';
+import '../utils/bundled_images.dart';
 import '../widgets/deck_cover_tile.dart';
 import 'deck_store_screen.dart';
 import 'language_deck_study_screen.dart';
+import 'settings_screen.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -58,6 +62,10 @@ class _HomeScreenState extends State<HomeScreen> {
   final Set<String> _fetching = {};
   final Set<String> _attempted = {};
 
+  /// Guards [_offerFreeDecks] against the reload its own activations trigger.
+  bool _offering = false;
+  final Set<String> _offerFetched = {};
+
   @override
   void initState() {
     super.initState();
@@ -83,15 +91,7 @@ class _HomeScreenState extends State<HomeScreen> {
     )) {
       return true;
     }
-    if (deck.cards.isEmpty) return false;
-    try {
-      await rootBundle.load(
-        'decks/${deck.slug}/images/$style/${deck.cards.first.image}',
-      );
-      return true;
-    } catch (_) {
-      return false;
-    }
+    return isFullyBundled(deck, style);
   }
 
   /// [quiet] keeps the current tiles on screen while reloading (after a study
@@ -101,7 +101,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
     try {
       await _entitlements.initialize();
-      if (_entitlements.shouldSeedFreeDecks) await _seedFreeDecks();
+      if (_entitlements.unofferedFreeSlugs.isNotEmpty) await _offerFreeDecks();
       _docsDir ??= await getApplicationDocumentsDirectory()
           .then((d) => d.path)
           .catchError((Object _) => '');
@@ -118,14 +118,25 @@ class _HomeScreenState extends State<HomeScreen> {
             }
             final deck = await _langDeckService.load(e.deckSlug);
             // download-before-show: only show when images are accessible.
-            if (!await _imagesReady(deck, e.style)) return null;
+            // A style the deck has since dropped (2.4.0 replaced most) still
+            // works if its pictures were downloaded; a free deck's old
+            // bundled default is gone from the binary, so it moves to the
+            // deck's current default rather than vanishing from home.
+            var style = e.style;
+            if (!await _imagesReady(deck, style)) {
+              if (deck.styles.contains(style) ||
+                  !await _imagesReady(deck, deck.preferredStyle)) {
+                return null;
+              }
+              style = deck.preferredStyle;
+            }
             await _priorityService.loadPriorities(e.deckSlug, deck.cards);
             stats[e.deckSlug] = _priorityService.getStats(deck.cards);
             return (
                   deck: deck,
                   l1: e.sourceLang,
                   l2: e.targetLang,
-                  style: e.style,
+                  style: style,
                   entitlement: e,
                   stats: stats[e.deckSlug],
                   coverCards: PriorityService.leastKnown(
@@ -165,24 +176,52 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
-  /// Put every free deck on home, so a first launch opens on something to
-  /// learn instead of an empty screen and a trip to the store.
-  Future<void> _seedFreeDecks() async {
-    final deviceLang =
-        SchedulerBinding.instance.platformDispatcher.locale.languageCode;
-    for (final slug in _entitlements.freeDeckSlugs) {
-      try {
-        final deck = await _langDeckService.load(slug);
-        final style = deck.preferredStyle;
-        if (style.isEmpty) continue;
-        final (l1, l2) = EntitlementService.defaultPair(
-            deck.availableLanguages, deviceLang);
-        await _entitlements.activate(slug, l1, l2, style, tier: deck.tier);
-      } catch (_) {
-        // A free deck missing from the bundle is skipped, not fatal.
+  /// Put every free deck the learner has not been offered yet on home: all of
+  /// them on a first launch, so it opens on something to learn instead of an
+  /// empty screen; later, only decks the catalog has since made free.
+  ///
+  /// A deck is marked offered once it lands on home, so removing it is final.
+  /// One that cannot be loaded yet (a remote-only deck whose deck.json did not
+  /// download) stays unoffered and is tried again on the next load.
+  Future<void> _offerFreeDecks() async {
+    if (_offering) return;
+    _offering = true;
+    try {
+      final deviceLang =
+          SchedulerBinding.instance.platformDispatcher.locale.languageCode;
+      for (final slug in _entitlements.unofferedFreeSlugs) {
+        try {
+          if (!await _langDeckService.isAvailableLocally(slug)) {
+            // One network try per session; the next launch tries again.
+            if (!_offerFetched.add(slug)) continue;
+            if (!await DeckDownloadService.instance.downloadDeckJson(slug)) {
+              continue;
+            }
+            _langDeckService.invalidateCache(slug);
+          }
+          final deck = await _langDeckService.load(slug);
+          final style = deck.preferredStyle;
+          if (style.isEmpty) continue;
+          final (l1, l2) = EntitlementService.defaultPair(
+            deck.availableLanguages,
+            deviceLang,
+          );
+          if (await _entitlements.activate(
+            slug,
+            l1,
+            l2,
+            style,
+            tier: deck.tier,
+          )) {
+            await _entitlements.markFreeDeckOffered(slug);
+          }
+        } catch (_) {
+          // A free deck that fails to load is skipped, not fatal.
+        }
       }
+    } finally {
+      _offering = false;
     }
-    await _entitlements.markFreeDecksSeeded();
   }
 
   /// Download [missing] one at a time, so the first deck shows up as soon as
@@ -195,8 +234,16 @@ class _HomeScreenState extends State<HomeScreen> {
     if (todo.isEmpty || !mounted) return;
     setState(() => _fetching.addAll(todo.map((e) => e.storageKey)));
     for (final e in todo) {
-      final ok =
-          await DeckDownloadService.instance.downloadDeck(e.deckSlug, e.style);
+      final flow = Telemetry.flow('download', {
+        'deck': telemetryDeck(e.deckSlug),
+        'style': telemetryStyle(e.style),
+        'from': 'home',
+      });
+      final ok = await DeckDownloadService.instance.downloadDeck(
+        e.deckSlug,
+        e.style,
+      );
+      flow.end(ok ? 'ok' : 'error');
       if (ok) _langDeckService.invalidateCache(e.deckSlug);
       if (!mounted) return;
       setState(() => _fetching.remove(e.storageKey));
@@ -205,6 +252,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _reorder(int oldIndex, int newIndex) {
+    Telemetry.feature('reorder');
     setState(() {
       // onReorder reports the index before the dragged tile is removed.
       if (newIndex > oldIndex) newIndex--;
@@ -217,6 +265,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Future<void> _openLangDeck(_LangTile tile) async {
     await Navigator.of(context).push(
       MaterialPageRoute(
+        settings: const RouteSettings(name: '/study'),
         builder: (context) => LanguageDeckStudyScreen(
           deck: tile.deck,
           l1: tile.l1,
@@ -232,7 +281,17 @@ class _HomeScreenState extends State<HomeScreen> {
   void _openStore() {
     Navigator.of(
       context,
-    ).push(MaterialPageRoute(builder: (context) => const DeckStoreScreen()));
+    ).push(MaterialPageRoute(
+          settings: const RouteSettings(name: '/store'),
+          builder: (context) => const DeckStoreScreen(),
+        ));
+  }
+
+  Future<void> _openSettings() async {
+    await Navigator.of(context).push(MaterialPageRoute(
+      settings: const RouteSettings(name: '/settings'),
+      builder: (context) => const SettingsScreen(),
+    ));
   }
 
   @override
@@ -252,6 +311,14 @@ class _HomeScreenState extends State<HomeScreen> {
             onPressed: _openStore,
             tooltip: l10n.homeStoreTooltip,
           ),
+          // Only where a setting exists: the statistics switch or the rate
+          // row (iOS and Android).
+          if (settingsVisible())
+            IconButton(
+              icon: const Icon(Icons.settings_outlined),
+              onPressed: _openSettings,
+              tooltip: l10n.settingsTitle,
+            ),
         ],
       ),
       body: _isLoading

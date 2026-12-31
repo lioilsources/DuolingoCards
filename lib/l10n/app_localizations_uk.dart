@@ -37,6 +37,9 @@ class AppLocalizationsUk extends AppLocalizations {
   String get badgePurchased => 'Придбано';
 
   @override
+  String get badgeNew => 'Нове';
+
+  @override
   String get badgePaidDeck => 'Платна колода';
 
   @override
@@ -386,6 +389,130 @@ class AppLocalizationsUk extends AppLocalizations {
   String get styleVanGoghDesc => 'Постімпресіоністські закручені мазки';
 
   @override
+  String get styleVectorFlat => 'Геометричні фігури';
+
+  @override
+  String get styleVectorFlatDesc => 'Чіткі пласкі форми з чистими контурами';
+
+  @override
+  String get styleGouache => 'Гуаш';
+
+  @override
+  String get styleGouacheDesc => 'Кришна матова фарба в насичених кольорах';
+
+  @override
+  String get styleWatercolorWet => 'Акварель по вологому';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Кольори, що м’яко розпливаються по вологому паперу';
+
+  @override
+  String get styleWatercolorInkLine => 'Туш і акварель';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Тонкі лінії туші з легкими акварельними заливками';
+
+  @override
+  String get styleEtching => 'Офорт';
+
+  @override
+  String get styleEtchingDesc =>
+      'Тонкі гравійовані лінії, як на старому відбитку';
+
+  @override
+  String get styleLinocut => 'Лінорит';
+
+  @override
+  String get styleLinocutDesc =>
+      'Сміливі вирізані форми, надруковані в кількох кольорах';
+
+  @override
+  String get styleCrayon => 'Воскові олівці';
+
+  @override
+  String get styleCrayonDesc => 'Воскові штрихи, як у дитячому малюнку';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Складено з пласко зафарбованих трикутників';
+
+  @override
+  String get styleClaymation => 'Пластилін';
+
+  @override
+  String get styleClaymationDesc => 'Виліплено з м’якого пластиліну';
+
+  @override
+  String get styleStickerCollage => 'Колаж із наліпок';
+
+  @override
+  String get styleStickerCollageDesc => 'Вирізані наліпки з білою облямівкою';
+
+  @override
+  String get stylePressedFlowers => 'Засушені квіти';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Зроблено із засушених пелюсток і листя';
+
+  @override
+  String get stylePaperSculptureLayered => 'Паперова вирізка';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Шари вирізаного паперу з м’якими тінями';
+
+  @override
+  String get stylePolishPoster => 'Ретро-плакат';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Сміливий плакатний стиль середини XX століття';
+
+  @override
+  String get styleChalkboard => 'Крейдова дошка';
+
+  @override
+  String get styleChalkboardDesc => 'Малюнок крейдою на темній дошці';
+
+  @override
+  String get styleBlueprint => 'Креслення';
+
+  @override
+  String get styleBlueprintDesc => 'Білі технічні лінії на синьому тлі';
+
+  @override
+  String get styleIllumination => 'Ілюмінований рукопис';
+
+  @override
+  String get styleIlluminationDesc =>
+      'Середньовічне книжкове малярство із золотом';
+
+  @override
+  String get styleRackham => 'Казкова туш';
+
+  @override
+  String get styleRackhamDesc =>
+      'Ніжні лінії туші й стримані заливки, як у старих книжках казок';
+
+  @override
+  String get styleMoebius => 'Комікс-графіка';
+
+  @override
+  String get styleMoebiusDesc => 'Чіткі лінії коміксу й яскраві пласкі кольори';
+
+  @override
+  String get styleHiroshige => 'Дереворит';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Японський краєвид із м’якими переходами кольорів';
+
+  @override
   String get langAr => 'Арабська';
 
   @override
@@ -435,4 +562,79 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get langZhCN => 'Китайська';
+
+  @override
+  String get allDecksTitle => 'Усі колоди';
+
+  @override
+  String get allDecksSubtitle => 'Кожна колода, також додані пізніше';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'У тебе вже є $count колоди, ми їх врахували',
+      many: 'У тебе вже є $count колод, ми їх врахували',
+      few: 'У тебе вже є $count колоди, ми їх врахували',
+      one: 'У тебе вже є $count колода, ми її врахували',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Покупка відкриває всі колоди, також додані пізніше — усі мови й усі стилі. Ця комбінація з’явиться на твоєму головному екрані.';
+
+  @override
+  String get langBg => 'Болгарська';
+
+  @override
+  String get langDa => 'Данська';
+
+  @override
+  String get langHr => 'Хорватська';
+
+  @override
+  String get langIt => 'Італійська';
+
+  @override
+  String get langNb => 'Норвезька';
+
+  @override
+  String get langNl => 'Нідерландська';
+
+  @override
+  String get langPl => 'Польська';
+
+  @override
+  String get langRo => 'Румунська';
+
+  @override
+  String get langSk => 'Словацька';
+
+  @override
+  String get langSl => 'Словенська';
+
+  @override
+  String get langSr => 'Сербська';
+
+  @override
+  String get langSv => 'Шведська';
+
+  @override
+  String get langUk => 'Українська';
+
+  @override
+  String get settingsTitle => 'Налаштування';
+
+  @override
+  String get statsToggle => 'Анонімна статистика використання';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Допомагає покращувати застосунок. Без облікового запису, без ідентифікатора, нічого з того, що ти вводиш. Вимкнення видаляє ще не надіслане.';
+
+  @override
+  String get rateApp => 'Оцінити застосунок';
 }

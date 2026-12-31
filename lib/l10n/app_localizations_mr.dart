@@ -36,6 +36,9 @@ class AppLocalizationsMr extends AppLocalizations {
   String get badgePurchased => 'खरेदी केलेले';
 
   @override
+  String get badgeNew => 'नवीन';
+
+  @override
   String get badgePaidDeck => 'सशुल्क डेक';
 
   @override
@@ -377,6 +380,126 @@ class AppLocalizationsMr extends AppLocalizations {
   String get styleVanGoghDesc => 'पोस्ट-इम्प्रेशनिस्ट भोवऱ्यासारखे फटकारे';
 
   @override
+  String get styleVectorFlat => 'भौमितिक आकार';
+
+  @override
+  String get styleVectorFlatDesc => 'स्वच्छ रेषांसह धारदार सपाट आकार';
+
+  @override
+  String get styleGouache => 'ग्वाश';
+
+  @override
+  String get styleGouacheDesc => 'गडद रंगांतील अपारदर्शक मॅट रंग';
+
+  @override
+  String get styleWatercolorWet => 'ओले जलरंग';
+
+  @override
+  String get styleWatercolorWetDesc => 'ओल्या कागदावर हळुवारपणे पसरणारे रंग';
+
+  @override
+  String get styleWatercolorInkLine => 'शाई आणि जलरंग';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'हलक्या रंगाच्या छटांसह बारीक शाईच्या रेषा';
+
+  @override
+  String get styleEtching => 'एचिंग';
+
+  @override
+  String get styleEtchingDesc => 'जुन्या छापचित्रासारख्या बारीक कोरलेल्या रेषा';
+
+  @override
+  String get styleLinocut => 'लिनोकट';
+
+  @override
+  String get styleLinocutDesc => 'थोड्या रंगांत छापलेले ठळक कोरीव आकार';
+
+  @override
+  String get styleCrayon => 'क्रेयॉन';
+
+  @override
+  String get styleCrayonDesc =>
+      'लहान मुलाच्या चित्रासारखे मेणाचे क्रेयॉन फटकारे';
+
+  @override
+  String get styleLowPoly => 'लो पॉली';
+
+  @override
+  String get styleLowPolyDesc => 'सपाट रंगाच्या त्रिकोणांपासून बनवलेले';
+
+  @override
+  String get styleClaymation => 'माती';
+
+  @override
+  String get styleClaymationDesc => 'मऊ प्लॅस्टिसिनपासून घडवलेले';
+
+  @override
+  String get styleStickerCollage => 'स्टिकर कोलाज';
+
+  @override
+  String get styleStickerCollageDesc => 'पांढऱ्या कडा असलेले कापलेले स्टिकर';
+
+  @override
+  String get stylePressedFlowers => 'दाबलेली फुले';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'वाळलेल्या पाकळ्या आणि पानांपासून बनवलेले';
+
+  @override
+  String get stylePaperSculptureLayered => 'कागदी कटआउट';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'मऊ सावल्यांसह कापलेल्या कागदाचे थर';
+
+  @override
+  String get stylePolishPoster => 'रेट्रो पोस्टर';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'विसाव्या शतकाच्या मध्यातील ठळक पोस्टर कला';
+
+  @override
+  String get styleChalkboard => 'खडूचा फळा';
+
+  @override
+  String get styleChalkboardDesc => 'गडद फळ्यावर खडूने काढलेले चित्र';
+
+  @override
+  String get styleBlueprint => 'ब्लूप्रिंट';
+
+  @override
+  String get styleBlueprintDesc => 'निळ्यावर पांढऱ्या तांत्रिक रेषा';
+
+  @override
+  String get styleIllumination => 'सचित्र हस्तलिखित';
+
+  @override
+  String get styleIlluminationDesc => 'सोनेरी वर्खासह मध्ययुगीन पुस्तककला';
+
+  @override
+  String get styleRackham => 'परीकथेतील शाई';
+
+  @override
+  String get styleRackhamDesc =>
+      'जुन्या परीकथांच्या पुस्तकांसारख्या नाजूक शाईच्या रेषा आणि मंद रंगछटा';
+
+  @override
+  String get styleMoebius => 'कॉमिक रेखाटन';
+
+  @override
+  String get styleMoebiusDesc => 'स्वच्छ कॉमिक रेषा आणि तेजस्वी सपाट रंग';
+
+  @override
+  String get styleHiroshige => 'लाकडी ठोकळा छाप';
+
+  @override
+  String get styleHiroshigeDesc => 'मऊ रंगछटांसह जपानी निसर्गचित्र छाप';
+
+  @override
   String get langAr => 'अरबी';
 
   @override
@@ -426,4 +549,77 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get langZhCN => 'चिनी';
+
+  @override
+  String get allDecksTitle => 'सर्व डेक';
+
+  @override
+  String get allDecksSubtitle => 'नंतर जोडलेल्या डेकसह प्रत्येक डेक';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'तुमच्याकडे आधीच $count डेक आहेत, आम्ही ते वजा केले आहेत',
+      one: 'तुमच्याकडे आधीच १ डेक आहे, आम्ही तो वजा केला आहे',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'खरेदीमुळे नंतर जोडलेल्या डेकसह सर्व डेक उघडतात — प्रत्येक भाषा आणि प्रत्येक शैली. हे संयोजन तुमच्या होम स्क्रीनवर जोडले जाईल.';
+
+  @override
+  String get langBg => 'बल्गेरियन';
+
+  @override
+  String get langDa => 'डॅनिश';
+
+  @override
+  String get langHr => 'क्रोएशियन';
+
+  @override
+  String get langIt => 'इटालियन';
+
+  @override
+  String get langNb => 'नॉर्वेजियन';
+
+  @override
+  String get langNl => 'डच';
+
+  @override
+  String get langPl => 'पोलिश';
+
+  @override
+  String get langRo => 'रोमानियन';
+
+  @override
+  String get langSk => 'स्लोव्हाक';
+
+  @override
+  String get langSl => 'स्लोव्हेनियन';
+
+  @override
+  String get langSr => 'सर्बियन';
+
+  @override
+  String get langSv => 'स्वीडिश';
+
+  @override
+  String get langUk => 'युक्रेनियन';
+
+  @override
+  String get settingsTitle => 'सेटिंग्ज';
+
+  @override
+  String get statsToggle => 'निनावी वापर आकडेवारी';
+
+  @override
+  String get statsToggleSubtitle =>
+      'अ‍ॅप सुधारण्यास मदत करते. खाते नाही, ओळखकर्ता नाही, तुम्ही टाइप केलेले काहीही नाही. बंद केल्यास अजून न पाठवलेले हटवले जाते.';
+
+  @override
+  String get rateApp => 'अ‍ॅपला रेट करा';
 }

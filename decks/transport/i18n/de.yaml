@@ -1,0 +1,214 @@
+lang: de
+pivot: false
+title: Verkehrsmittel
+cards:
+  transport.bicycle:
+    label: Fahrrad
+    summary: Straße · Pedalkraft
+    info: |
+      Das erste Fahrrad, 1817 in Deutschland gebaut, hatte keine Pedale: Die Fahrer stießen sich mit den Füßen am Boden ab.
+      Wenn du in die Pedale trittst, überträgt eine Kette die Drehung auf das Hinterrad.
+      Ein Fahrrad braucht überhaupt keinen Treibstoff, nur deine Beine.
+  transport.kick_scooter:
+    label: Tretroller
+    summary: Straße · Fußkraft
+    info: |
+      Auf einem Tretroller fährt man im Stehen und schiebt ihn mit einem Fuß an.
+      Zum Anhalten drückt man mit dem Fuß auf die Bremse über dem Hinterrad.
+      Kinder fahren schon seit mehr als 100 Jahren auf selbst gebauten Rollern aus Holz.
+  transport.motorbike:
+    label: Motorrad
+    summary: Straße · Motor
+    info: |
+      Das erste Motorrad wurde 1885 in Deutschland gebaut, und es bestand größtenteils aus Holz.
+      Um durch eine Kurve zu fahren, legt sich der Fahrer mit dem ganzen Motorrad zur Seite.
+      Motorradfahrer tragen immer einen Helm, der ihren Kopf schützt.
+  transport.bus:
+    label: Bus
+    summary: Straße · öffentlicher Verkehr
+    info: |
+      Das Wort „Bus“ kommt vom lateinischen Wort „omnibus“, das „für alle“ bedeutet.
+      Ein Bus kann so viele Menschen befördern wie Dutzende Autos, deshalb sind die Straßen weniger voll.
+      Manche langen Busse haben in der Mitte ein Gelenk, damit sie um enge Kurven kommen.
+  transport.double_decker_bus:
+    label: Doppeldeckerbus
+    summary: Straße · zwei Etagen
+    info: |
+      Ein Doppeldeckerbus hat zwei Etagen mit Sitzen, eine über der anderen.
+      In London müssen neue Doppeldecker sich stark zur Seite neigen können, ohne umzukippen.
+      Die beste Aussicht hat man vom vorderen Sitz oben.
+  transport.fire_engine:
+    label: Feuerwehrauto
+    summary: Straße · Notfall
+    info: |
+      Ein Feuerwehrauto hat einen eigenen Wassertank und eine Pumpe dabei, die das Wasser durch lange Schläuche spritzt.
+      Wenn der Tank leer ist, kann es Wasser aus einem Hydranten oder sogar aus einem Teich pumpen.
+      Mit seiner langen Leiter kommen die Feuerwehrleute an hohe Fenster heran.
+  transport.ambulance:
+    label: Krankenwagen
+    summary: Straße · Notfall
+    info: |
+      Ein Krankenwagen bringt kranke und verletzte Menschen schnell ins Krankenhaus.
+      Innen ist er wie ein winziges Krankenhaus, mit einer Trage, Sauerstoff und Medikamenten.
+      Auf vielen Krankenwagen steht die Aufschrift auf der Motorhaube spiegelverkehrt, damit Autofahrer sie in ihrem Spiegel lesen können.
+  transport.police_car:
+    label: Polizeiauto
+    summary: Straße · Notfall
+    info: |
+      Ein Polizeiauto hat Blaulicht und eine laute Sirene, damit andere Fahrer wissen, dass sie Platz machen müssen.
+      Polizisten sind auch auf Motorrädern, Fahrrädern, Pferden und Booten unterwegs.
+      Im Notfall rufst du die Polizei, damit sie dir hilft.
+  transport.tractor:
+    label: Traktor
+    summary: Bauernhof · Zugkraft
+    info: |
+      Ein Traktor hat riesige Hinterräder mit tiefem Profil, damit er auf weichen, matschigen Feldern Halt findet.
+      Er zieht Pflüge, Anhänger und viele andere Landmaschinen.
+      Tschechische Zetor-Traktoren werden seit 1946 in Brünn gebaut.
+  transport.lorry:
+    label: Lastwagen
+    summary: Straße · Waren
+    info: |
+      Ein großer Lastwagen hat zwei Teile: vorn die Zugmaschine mit dem Motor und dahinter einen langen Auflieger.
+      In Europa darf so ein Lastwagen bis zu 16,5 Meter lang sein, länger als ein Stadtbus.
+      Lastwagen bringen Lebensmittel und Waren in fast jedes Geschäft.
+  transport.auto_rickshaw:
+    label: Tuk-Tuk
+    summary: Straße · drei Räder
+    info: |
+      Ein Tuk-Tuk ist ein kleines Taxi mit drei Rädern, das in Indien und Thailand sehr verbreitet ist.
+      Seinen Namen hat es vom „Tuk-tuk-tuk“-Geräusch seines Motors.
+      Das Wort „Rikscha“ kommt aus dem Japanischen und bedeutet „Wagen, der von einem Menschen gezogen wird“.
+  transport.horse_carriage:
+    label: Kutsche
+    summary: Straße · Pferdekraft
+    info: |
+      Bevor es Autos gab, reisten die Menschen in Kutschen, die von Pferden gezogen wurden.
+      Die ersten Autos nannte man sogar „pferdelose Kutschen“.
+      Motoren misst man noch heute in „Pferdestärken“, ein Wort, das erfunden wurde, um Dampfmaschinen mit Pferden zu vergleichen.
+  transport.snowmobile:
+    label: Schneemobil
+    summary: Schnee · Raupe und Kufen
+    info: |
+      Ein Schneemobil lenkt mit zwei Kufen vorn und wird hinten von einer Gummiraupe angetrieben.
+      Die breite Raupe verteilt sein Gewicht, deshalb sinkt es nicht in tiefen Schnee ein.
+      Bergretter fahren im Winter mit Schneemobilen, um schnell bei Menschen in Not zu sein.
+  transport.tram:
+    label: Straßenbahn
+    summary: Schienen · Stadt
+    info: |
+      Eine Straßenbahn fährt auf Schienen, die in der Straße liegen, und bekommt ihren Strom aus einer Leitung über ihr.
+      Die erste elektrische Straßenbahn fuhr 1881 in Berlin.
+      Vorher wurden Straßenbahnen von Pferden gezogen.
+  transport.steam_locomotive:
+    label: Dampflokomotive
+    summary: Schienen · Dampfkraft
+    info: |
+      Eine Dampflokomotive verbrennt Kohle, um Wasser zu kochen, und der Dampf drückt die Kolben, die ihre Räder drehen.
+      Die schnellste Dampflok aller Zeiten, Mallard, erreichte 1938 eine Geschwindigkeit von 203 Kilometern pro Stunde.
+      Ihre weißen Wolken sind Dampf, kein Rauch.
+  transport.high_speed_train:
+    label: Hochgeschwindigkeitszug
+    summary: Schienen · sehr schnell
+    info: |
+      Hochgeschwindigkeitszüge bringen Fahrgäste mit etwa 300 Kilometern pro Stunde ans Ziel.
+      Die erste Schnellfahrstrecke wurde 1964 in Japan eröffnet.
+      Die lange Nase eines japanischen Zuges wurde wie der Schnabel eines Eisvogels geformt, damit er leiser in Tunnel einfährt.
+  transport.metro_train:
+    label: U-Bahn
+    summary: Schienen · unter der Erde
+    info: |
+      Eine U-Bahn fährt in Tunneln unter der Stadt, deshalb steht sie nie im Stau.
+      Die erste U-Bahn der Welt wurde 1863 in London eröffnet.
+      Die Prager Metro fährt seit 1974.
+  transport.cable_car:
+    label: Seilbahn
+    summary: Luft · Seil
+    info: |
+      Eine Seilbahngondel hängt hoch über dem Boden an einem dicken Stahlseil.
+      Die Kabine hat keinen Motor: Ein großer Motor in der Station zieht das Seil.
+      Seilbahnen fahren auf Berge, die viel zu steil für eine Straße sind.
+  transport.aeroplane:
+    label: Flugzeug
+    summary: Luft · Flügel und Düsen
+    info: |
+      Ein großes Passagierflugzeug fliegt in etwa 10 Kilometern Höhe, höher als der Gipfel des Mount Everest.
+      Die Brüder Wright schafften 1903 den ersten Motorflug, und er dauerte nur 12 Sekunden.
+      Seine Flügel sind so gewölbt, dass die Luft, die an ihnen vorbeiströmt, das Flugzeug nach oben hebt.
+  transport.helicopter:
+    label: Hubschrauber
+    summary: Luft · Rotor
+    info: |
+      Ein Hubschrauber kann senkrecht abheben, an einer Stelle in der Luft stehen bleiben und sogar rückwärts fliegen.
+      Der kleine Rotor am Heck verhindert, dass sich der Rumpf im Kreis dreht.
+      Leonardo da Vinci zeichnete vor mehr als 500 Jahren eine fliegende Schraubenmaschine.
+  transport.hot_air_balloon:
+    label: Heißluftballon
+    summary: Luft · heiße Luft
+    info: |
+      Heiße Luft ist leichter als kühle Luft, deshalb steigt ein Ballon voller heißer Luft auf.
+      Die ersten Passagiere im Jahr 1783 waren ein Schaf, eine Ente und ein Hahn.
+      Ein Ballon kann nicht lenken, er fliegt dorthin, wohin der Wind ihn weht.
+  transport.airship:
+    label: Luftschiff
+    summary: Luft · leichter als Luft
+    info: |
+      Ein Luftschiff schwebt, weil es mit einem Gas gefüllt ist, das leichter als Luft ist.
+      Das berühmte Luftschiff Hindenburg war 245 Meter lang, mehr als doppelt so lang wie ein Fußballplatz.
+      Heutige Luftschiffe verwenden Helium, ein Gas, das nicht brennen kann.
+  transport.glider:
+    label: Segelflugzeug
+    summary: Luft · kein Motor
+    info: |
+      Ein Segelflugzeug hat überhaupt keinen Motor.
+      Es wird von einem Flugzeug oder einer Winde in den Himmel gezogen und gleitet dann auf aufsteigender warmer Luft, wie ein segelnder Vogel.
+      Seine sehr langen, schmalen Flügel helfen ihm, weit zu gleiten, ohne viel Höhe zu verlieren.
+  transport.dog_sled:
+    label: Hundeschlitten
+    summary: Schnee · Hundekraft
+    info: |
+      Ein Hundeschlitten gleitet auf zwei schmalen Kufen über den Schnee und wird von einem Gespann Hunde gezogen, zum Beispiel Huskys.
+      Die Leithunde vorn hören auf die Rufe des Schlittenführers und suchen den Weg aus.
+      Im Jahr 1925 brachten Hundegespanne Medizin quer durch das gefrorene Alaska, um die kranken Kinder der Stadt Nome zu retten.
+  transport.ferry:
+    label: Fähre
+    summary: Wasser · Autos und Menschen
+    info: |
+      Eine Fähre bringt Menschen und oft auch Autos und Lastwagen über einen Fluss, einen See oder das Meer.
+      Die Autos fahren direkt auf ein großes Deck im Inneren des Schiffes.
+      In Prag gehören kleine Fähren zum öffentlichen Nahverkehr und überqueren die Moldau.
+  transport.sailing_boat:
+    label: Segelboot
+    summary: Wasser · Windkraft
+    info: |
+      Ein Segelboot wird vom Wind in seinem Segel angetrieben.
+      Es kann nicht direkt gegen den Wind segeln, deshalb fährt es im Zickzack, um in diese Richtung zu kommen.
+      Ein Segel funktioniert ein bisschen wie ein Flugzeugflügel, der aufrecht steht.
+  transport.canoe:
+    label: Kanu
+    summary: Wasser · Paddel
+    info: |
+      Ein Kanu ist ein offenes Boot, das man mit einem Paddel mit nur einem Blatt paddelt.
+      Das älteste Boot, das je gefunden wurde, ist ein Kanu, das vor etwa 10.000 Jahren aus einem Baumstamm geschnitzt wurde.
+      Ein Kajak sieht ähnlich aus, ist aber oben geschlossen, und sein Paddel hat zwei Blätter.
+  transport.monorail:
+    label: Einschienenbahn
+    summary: Schienen · ein Träger
+    info: |
+      Eine Einschienenbahn fährt an einem einzigen Träger statt auf zwei Schienen, meistens hoch über der Straße.
+      Die Schwebebahn in Wuppertal in Deutschland hängt unter ihrem Träger und fährt seit 1901.
+      Viele Einschienenbahnen fahren auf Gummireifen, deshalb sind sie leiser als normale Züge.
+  transport.seaplane:
+    label: Wasserflugzeug
+    summary: Luft und Wasser · Schwimmer
+    info: |
+      Ein Wasserflugzeug hat Schwimmer statt Räder, deshalb startet und landet es auf dem Wasser.
+      Das erste Wasserflugzeug flog 1910 in Frankreich.
+      In Gegenden mit vielen Seen oder Inseln sind Wasserflugzeuge so etwas wie fliegende Taxis.
+  transport.cargo_ship:
+    label: Containerschiff
+    summary: Wasser · Waren
+    info: |
+      Die größten Containerschiffe sind etwa 400 Meter lang, länger als der Eiffelturm hoch ist.
+      Die Metallcontainer haben alle dieselbe Größe, deshalb passen sie auch auf Lastwagen und Züge.
+      Viele Dinge in unseren Geschäften haben einen Teil ihres Weges auf einem Schiff zurückgelegt.

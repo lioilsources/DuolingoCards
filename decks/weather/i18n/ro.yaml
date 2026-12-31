@@ -1,204 +1,354 @@
 lang: ro
 pivot: false
-title: ""
+title: Vremea
 cards:
-  weather.aurora:
-    label: ""
-    summary: ""
-    info: ""
-  weather.avalanche:
-    label: ""
-    summary: ""
-    info: ""
-  weather.blizzard:
-    label: ""
-    summary: ""
-    info: ""
-  weather.breezy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.clear:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.cold:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dew:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drizzle:
-    label: ""
-    summary: ""
-    info: ""
-  weather.drought:
-    label: ""
-    summary: ""
-    info: ""
-  weather.dust_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.flood:
-    label: ""
-    summary: ""
-    info: ""
-  weather.foggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.freezing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frost_flowers:
-    label: ""
-    summary: ""
-    info: ""
-  weather.frosty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.gloomy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hailing:
-    label: ""
-    summary: ""
-    info: ""
-  weather.haze:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heat_shimmer:
-    label: ""
-    summary: ""
-    info: ""
-  weather.heatwave:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hot:
-    label: ""
-    summary: ""
-    info: ""
-  weather.humid:
-    label: ""
-    summary: ""
-    info: ""
-  weather.hurricane:
-    label: ""
-    summary: ""
-    info: ""
-  weather.ice_storm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.icy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.lightning:
-    label: ""
-    summary: ""
-    info: ""
-  weather.misty:
-    label: ""
-    summary: ""
-    info: ""
-  weather.monsoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.muggy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.overcast:
-    label: ""
-    summary: ""
-    info: ""
-  weather.partly_cloudy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainbow:
-    label: ""
-    summary: ""
-    info: ""
-  weather.rainy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sandstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.shower:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sleet:
-    label: ""
-    summary: ""
-    info: ""
-  weather.slush:
-    label: ""
-    summary: ""
-    info: ""
-  weather.snowy:
-    label: ""
-    summary: ""
-    info: ""
-  weather.stormy:
-    label: ""
-    summary: ""
-    info: ""
   weather.sunny:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunrise:
-    label: ""
-    summary: ""
-    info: ""
-  weather.sunset:
-    label: ""
-    summary: ""
-    info: ""
-  weather.thunderstorm:
-    label: ""
-    summary: ""
-    info: ""
-  weather.tornado:
-    label: ""
-    summary: ""
-    info: ""
-  weather.typhoon:
-    label: ""
-    summary: ""
-    info: ""
-  weather.waterspout:
-    label: ""
-    summary: ""
-    info: ""
-  weather.whiteout:
-    label: ""
-    summary: ""
-    info: ""
+    label: însorit
+    summary: Soare strălucitor și cer albastru
+    info: |
+      Într-o zi însorită strălucește soarele și sunt puțini nori sau deloc.
+      Crema de soare și pălăria îți apără pielea de arsuri.
+      Nu te uita niciodată direct la soare, pentru că îți poate face rău la ochi.
+  weather.rainy:
+    label: ploios
+    summary: Picături de apă care cad din nori
+    info: |
+      Ploaia cade atunci când picăturile micuțe dintr-un nor se unesc și devin prea grele ca să mai plutească.
+      Plantele și animalele au nevoie de ploaie ca să trăiască.
+      Într-o zi ploioasă, cizmele de cauciuc și umbrela te țin uscat.
+  weather.snowy:
+    label: ninsoare
+    summary: Fulgi albi de zăpadă care cad din cer
+    info: |
+      Ninge atunci când în nori e atât de frig, încât apa îngheață în cristale de gheață.
+      Fiecare fulg de zăpadă are șase brațe sau șase laturi.
+      Zăpada proaspătă e numai bună de făcut un om de zăpadă.
+  weather.cloudy:
+    label: înnorat
+    summary: Mulți nori pe cer
+    info: |
+      Norii sunt făcuți din picături micuțe de apă sau din bucățele de gheață care plutesc în aer.
+      Într-o zi înnorată, acoperă mare parte din cer și din când în când ascund soarele.
+      Norii albi și pufoși înseamnă de obicei vreme uscată, iar cei gri închis pot aduce ploaie.
   weather.windy:
-    label: ""
-    summary: ""
-    info: ""
+    label: vânt
+    summary: Aer care se mișcă tare și îndoaie copacii
+    info: |
+      Vântul este aer care se mișcă.
+      Nu-l poți vedea, dar vezi cum îndoaie copacii și spulberă frunzele.
+      O zi cu vânt e bună de înălțat zmeul.
+  weather.foggy:
+    label: ceață
+    summary: Nor gros, coborât la pământ
+    info: |
+      Ceața este un nor care stă chiar pe pământ.
+      Prin ceață deasă vezi doar până la o mică distanță în față.
+      Mașinile își aprind farurile de ceață ca să poată fi văzute de ceilalți.
+  weather.stormy:
+    label: furtună
+    summary: Nori întunecați, vânt puternic și ploaie torențială
+    info: |
+      Vremea furtunoasă aduce nori întunecați, vânt puternic și ploaie torențială.
+      Deseori vin împreună cu ea tunete și fulgere.
+      În timpul furtunii, cel mai sigur e să stai în casă.
+  weather.rainbow:
+    label: curcubeu
+    summary: Arc colorat pe cer după ploaie
+    info: |
+      Curcubeul apare când lumina soarelui trece prin picăturile de ploaie.
+      Picăturile desfac lumina albă în culori, de la roșu pe margine până la violet înăuntru.
+      Ca să vezi unul, trebuie să ai soarele în spate și ploaia în față.
+  weather.hailing:
+    label: grindină
+    summary: Bile de gheață care cad dintr-un nor de furtună
+    info: |
+      Boabele de grindină sunt bile de gheață care cresc în norii mari de furtună.
+      De obicei cad în timpul furtunilor de vară.
+      Boabele mari de grindină pot strica mașini, acoperișuri și recolte.
+  weather.thunderstorm:
+    label: furtună cu tunete
+    summary: Furtună cu tunete, fulgere și ploaie torențială
+    info: |
+      Furtuna cu tunete se naște dintr-un nor uriaș și înalt.
+      Tunetul este sunetul pe care îl face fulgerul.
+      Când auzi tunete, e momentul să intri în casă.
+  weather.lightning:
+    label: fulger
+    summary: Sclipire puternică de electricitate pe cer
+    info: |
+      Fulgerul este o scânteie uriașă de electricitate între un nor și pământ sau între nori.
+      Pentru o clipă, este mai fierbinte decât suprafața Soarelui.
+      Numără secundele dintre sclipire și tunet: fiecare trei secunde înseamnă cam un kilometru distanță.
+  weather.frosty:
+    label: brumă
+    summary: Cristale albe de gheață pe iarbă, dimineața
+    info: |
+      Bruma se formează în nopțile reci și senine, când temperatura scade sub 0 °C.
+      Apa din aer îngheață în cristale albe și micuțe pe iarbă, pe frunze și pe mașini.
+      De obicei se topește când soarele de dimineață încălzește totul.
+  weather.icy:
+    label: polei
+    summary: Gheață pe drumuri și trotuare, foarte alunecoasă
+    info: |
+      Când e polei, drumurile și trotuarele sunt acoperite cu un strat subțire de gheață.
+      Gheața este foarte alunecoasă, așa că oamenii merg încet, iar mașinile circulă cu grijă.
+      Pe drumuri se împrăștie nisip sau sare ca să fie mai sigure.
+  weather.humid:
+    label: umed
+    summary: Aer cald, plin de vapori de apă
+    info: |
+      Aerul umed conține mulți vapori de apă, pe care nu-i vezi.
+      Când e umed, transpirația nu se usucă ușor, așa că te simți lipicios.
+      În pădurile tropicale e umed tot anul.
+  weather.hot:
+    label: cald
+    summary: Temperatură foarte ridicată și soare puternic
+    info: |
+      Într-o zi caldă, soarele e puternic și aerul e cald chiar și la umbră.
+      Bea multă apă și poartă pălărie.
+      Încearcă să stai la umbră pe la prânz, când soarele e cel mai puternic.
+  weather.cold:
+    label: frig
+    summary: Temperatură scăzută, care te face să tremuri
+    info: |
+      Când e frig, îți vezi respirația ca pe un norișor.
+      Asta pentru că aerul cald și umed pe care îl expiri se transformă în picături micuțe în aerul rece.
+      Haina, căciula, fularul și mănușile te țin la cald.
+  weather.tornado:
+    label: tornadă
+    summary: Coloană de aer care se rotește din nor până la pământ
+    info: |
+      Tornada este o coloană de aer care se rotește foarte repede și coboară dintr-un nor de furtună până la pământ.
+      Vânturile ei sunt cele mai puternice dintre toate furtunile de pe Pământ.
+      Cele mai multe tornade au loc în Statele Unite.
+  weather.hurricane:
+    label: uragan
+    summary: Furtună uriașă care se rotește, născută deasupra unui ocean cald
+    info: |
+      Uraganul este o furtună uriașă care se rotește și se formează deasupra mărilor calde.
+      În mijloc are un loc liniștit și senin, numit ochi.
+      Vânturile lui bat cu 119 km/h sau mai mult și pot dărâma copaci și case.
+  weather.blizzard:
+    label: viscol
+    summary: Furtună de zăpadă cu vânt puternic și înghețat
+    info: |
+      Viscolul este o furtună de zăpadă cu vânt foarte puternic.
+      Zăpada spulberată face să nu mai vezi aproape nimic.
+      Pe viscol, cel mai sigur e să stai în casă.
+  weather.heatwave:
+    label: caniculă
+    summary: Multe zile foarte calde la rând
+    info: |
+      Canicula este o perioadă în care, mai multe zile la rând, e mult mai cald decât de obicei.
+      Este obositoare pentru oameni, animale și plante.
+      Bea multă apă și ferește-te de soarele de la amiază.
+  weather.drought:
+    label: secetă
+    summary: O perioadă lungă fără ploaie
+    info: |
+      Seceta vine atunci când nu plouă foarte multă vreme.
+      Pământul se usucă și crapă, iar plantele se ofilesc.
+      Râurile și lacurile scad, iar fermele pot rămâne fără destulă apă.
+  weather.flood:
+    label: inundație
+    summary: Apă care acoperă pământul de obicei uscat
+    info: |
+      Inundația are loc atunci când apa acoperă pământul care de obicei e uscat.
+      Poate veni după ploi foarte mari sau când se topește multă zăpadă deodată.
+      Nu merge și nu te juca niciodată în apa de inundație, pentru că poate fi adâncă și repede.
+  weather.sandstorm:
+    label: furtună de nisip
+    summary: Vânt puternic de deșert, plin de nisip
+    info: |
+      Într-o furtună de nisip, vântul puternic ridică nisipul din deșert și îl poartă cu el.
+      Nisipul te înțeapă pe piele și îți intră în ochi.
+      Cămilele au gene lungi și își pot închide nările ca să nu le intre nisip.
+  weather.partly_cloudy:
+    label: parțial înnorat
+    summary: Câțiva nori și puțin soare
+    info: |
+      Când e parțial înnorat, pe cer sunt nori, dar și petice de albastru.
+      Soarele tot se ascunde după nori și iese din nou.
+      Este un fel de vreme foarte obișnuit.
+  weather.overcast:
+    label: cer acoperit
+    summary: Cer acoperit în întregime de nori gri
+    info: |
+      Când cerul e acoperit, norii gri îl îmbracă în întregime.
+      Soarele nu se vede deloc.
+      Poate că încă nu plouă, dar ziua arată posomorâtă.
+  weather.sleet:
+    label: lapoviță
+    summary: Ploaie și zăpadă care cad împreună
+    info: |
+      Lapovița este un amestec de ploaie și zăpadă pe jumătate topită.
+      Cade când aerul are în jur de 0 °C.
+      Este udă și rece și face totul plin de zloată.
+  weather.drizzle:
+    label: burniță
+    summary: Ploaie foarte slabă, în picături micuțe
+    info: |
+      Burnița este o ploaie foarte slabă, făcută din picături micuțe.
+      Picăturile sunt atât de mici, încât parcă plutesc în loc să cadă.
+      Burnița poate ține ore întregi și îți udă încet hainele.
+  weather.shower:
+    label: aversă
+    summary: Ploaie scurtă și bruscă
+    info: |
+      Aversa este o ploaie care începe brusc și se oprește destul de repede.
+      Cade dintr-un singur nor mare care trece pe deasupra.
+      După ea, deseori iese din nou soarele și poate vezi un curcubeu.
+  weather.sunrise:
+    label: răsărit
+    summary: Soarele care urcă dimineața
+    info: |
+      La răsărit, soarele apare deasupra orizontului și începe ziua.
+      Răsare la est.
+      Vara, soarele răsare devreme, iar iarna răsare târziu.
+  weather.sunset:
+    label: apus
+    summary: Soarele care coboară seara
+    info: |
+      La apus, soarele coboară sub orizont și ziua se termină.
+      Apune la vest.
+      Cerul se face deseori portocaliu, roz și roșu.
+  weather.aurora:
+    label: aurora boreală
+    summary: Lumini colorate care strălucesc pe cerul nopții
+    info: |
+      Aurora boreală este ca niște perdele de lumină strălucitoare pe cerul nopții, deseori verzi.
+      Apare atunci când niște particule micuțe venite de la Soare lovesc aerul de sus, departe deasupra Pământului.
+      Se vede cel mai bine în nordul îndepărtat, de exemplu în Norvegia, Islanda sau Canada.
+  weather.misty:
+    label: ceață ușoară
+    summary: Ceață subțire care face totul să pară estompat
+    info: |
+      Ceața ușoară e ca ceața, dar mai subțire.
+      Prin ea poți vedea în continuare lucruri aflate la peste un kilometru, pe când prin ceața deasă nu.
+      Stă deseori în văi și deasupra râurilor, dimineața devreme.
+  weather.freezing:
+    label: ger
+    summary: Temperatură sub 0 °C
+    info: |
+      Gerul înseamnă că temperatura este sub 0 °C.
+      Apa se face gheață, bălțile îngheață, iar de pe acoperișuri atârnă țurțuri.
+      Îmbracă-te bine, mai ales la degetele de la mâini și de la picioare și la urechi.
+  weather.muggy:
+    label: zăpușeală
+    summary: Aer cald, umed și lipicios
+    info: |
+      Zăpușeala înseamnă vreme caldă și umedă în același timp.
+      Aerul pare greu, iar tu transpiri și obosești.
+      Deseori e zăpușeală chiar înaintea unei furtuni de vară.
+  weather.breezy:
+    label: adiere
+    summary: Vânt blând și plăcut
+    info: |
+      Adierea este un vânt blând.
+      Foșnește frunzele și îți mișcă puțin părul.
+      Într-o zi caldă, adierea e plăcută și răcoroasă.
+  weather.gloomy:
+    label: vreme mohorâtă
+    summary: Cer gri închis și lumină slabă
+    info: |
+      Într-o zi mohorâtă, norii gri închis atârnă jos și e puțină lumină.
+      Poate părea întuneric chiar și la amiază.
+      E o zi bună pentru o carte și o băutură caldă.
+  weather.clear:
+    label: cer senin
+    summary: Cer fără niciun nor
+    info: |
+      Cerul senin nu are niciun nor.
+      Ziua e albastru luminos, iar noaptea poți vedea o mulțime de stele.
+      Nopțile senine sunt deseori mai reci, pentru că nu sunt nori care să țină căldura.
+  weather.dew:
+    label: rouă
+    summary: Picături micuțe de apă pe iarbă, dimineața
+    info: |
+      Roua este făcută din picături micuțe de apă, care apar peste noapte pe iarbă și pe frunze.
+      Nu este ploaie: vine din vaporii de apă din aer care ating pământul rece.
+      Dacă mergi prin iarbă dimineața devreme, te uzi la pantofi.
+  weather.avalanche:
+    label: avalanșă
+    summary: Zăpadă care se prăbușește pe munte
+    info: |
+      Avalanșa are loc atunci când o cantitate uriașă de zăpadă alunecă deodată pe munte în jos.
+      Se mișcă foarte repede și este foarte periculoasă.
+      Schiorii și alpiniștii verifică avertizările înainte să plece pe munte.
+  weather.typhoon:
+    label: taifun
+    summary: Furtună uriașă care se rotește, în Asia
+    info: |
+      Taifunul este același fel de furtună ca uraganul, dar se formează în nord-vestul Oceanului Pacific.
+      Poate aduce vânt foarte puternic și ploi torențiale în locuri precum Japonia, Filipine și China.
+      Ca și uraganul, are la mijloc un ochi liniștit.
+  weather.monsoon:
+    label: muson
+    summary: Anotimpul ploilor torențiale din Asia de Sud
+    info: |
+      Musonul este un vânt care își schimbă direcția odată cu anotimpurile.
+      Vara aduce un anotimp ploios lung în țări precum India.
+      Fermierii de acolo au nevoie de ploile musonului ca să crească orez.
+  weather.dust_storm:
+    label: furtună de praf
+    summary: Vânt care poartă un nor uriaș de praf
+    info: |
+      Într-o furtună de praf, vântul puternic ridică praful fin de pe pământul uscat sus în aer.
+      Praful poate acoperi cerul și poate face lumina portocalie sau maronie.
+      Se întâmplă în locuri uscate, unde pământul nu are plante care să-l țină.
+  weather.haze:
+    label: pâclă
+    summary: Aer lăptos, care face ca lucrurile îndepărtate să pară încețoșate
+    info: |
+      Pâcla este făcută din bucățele micuțe de praf, fum sau poluare care plutesc în aer.
+      Face cerul să pară lăptos, iar lucrurile îndepărtate să pară încețoșate.
+      Este des întâlnită deasupra orașelor mari, în zilele calde și fără vânt.
+  weather.frost_flowers:
+    label: flori de gheață
+    summary: Desene de gheață pe un geam rece
+    info: |
+      Florile de gheață sunt desene de gheață care seamănă cu ferigile sau cu penele.
+      Cresc pe un geam foarte rece, când vaporii de apă îngheață pe sticlă.
+      Se topesc imediat ce camera se încălzește.
+  weather.ice_storm:
+    label: ploaie înghețată
+    summary: Ploaie care îngheață și acoperă totul cu gheață
+    info: |
+      Când cade ploaie înghețată, picăturile îngheață imediat ce ating pământul rece.
+      Copacii, mașinile și firele electrice ajung acoperite cu un strat gros de gheață transparentă.
+      Gheața e atât de grea, încât crengile se pot rupe.
+  weather.heat_lightning:
+    label: fulgere fără tunet
+    summary: Sclipiri îndepărtate, fără niciun tunet
+    info: |
+      Fulgerele fără tunet sunt lumini care sclipesc de la o furtună foarte îndepărtată.
+      Furtuna e atât de departe, încât nu auzi tunetul.
+      Se văd deseori în nopțile calde de vară.
+  weather.waterspout:
+    label: trombă de apă
+    summary: Coloană de aer care se rotește deasupra apei
+    info: |
+      Tromba de apă seamănă cu o tornadă, dar deasupra mării sau a unui lac.
+      Este o coloană de aer care se rotește și coboară dintr-un nor până la apă.
+      Bărcile trebuie să stea cât mai departe de ea.
+  weather.whiteout:
+    label: ceață albă
+    summary: Zăpadă atât de deasă, încât totul pare alb
+    info: |
+      Când e ceață albă, zăpada și norii fac totul să pară complet alb.
+      Nu-ți dai seama unde se termină pământul și unde începe cerul.
+      E ușor să te rătăcești, așa că oamenii așteaptă să treacă.
+  weather.heat_shimmer:
+    label: aer care tremură
+    summary: Aer care unduiește deasupra unui drum fierbinte
+    info: |
+      Într-o zi caldă, aerul de chiar deasupra pământului se încinge foarte tare.
+      Aerul fierbinte îndoaie lumina, așa că lucrurile din spatele lui par să tremure.
+      Un drum încins poate părea chiar acoperit cu apă.
+  weather.slush:
+    label: zăpadă topită
+    summary: Zăpadă udă, pe jumătate topită
+    info: |
+      Zăpada topită este zăpadă care a început să se topească.
+      E udă, gri și moale și stropește când trec mașinile prin ea.
+      Îți udă pantofii, așa că cel mai bine e să porți cizme de cauciuc.

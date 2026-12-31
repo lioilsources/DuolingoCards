@@ -1,204 +1,354 @@
 lang: sv
 pivot: false
-title: ""
+title: Kräldjur och groddjur
 cards:
-  reptile.agama:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.alligator:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.anaconda:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.anole:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.axolotl:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.basilisk:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.boa_constrictor:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.box_turtle:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.caecilian:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.caiman:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.chameleon:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.cobra:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.crocodile:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.flying_dragon:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.frilled_lizard:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.frog:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.gecko:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.gharial:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.gila_monster:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.glass_lizard:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.hawksbill_turtle:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.horned_lizard:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.iguana:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.king_snake:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.komodo_dragon:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.leatherback_turtle:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.lizard:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.mamba:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.matamata:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.monitor_lizard:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.mud_turtle:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.mudskipper:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.newt:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.poison_dart_frog:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.python:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.rattlesnake:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.salamander:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.sea_snake:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.skink:
-    label: ""
-    summary: ""
-    info: ""
   reptile.snake:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.snapping_turtle:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.thorny_devil:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.toad:
-    label: ""
-    summary: ""
-    info: ""
+    label: orm
+    summary: Långt kräldjur utan ben
+    info: |
+      Ormar har inga ben och tar sig fram genom att böja sin långa kropp.
+      De känner lukter i luften med sin kluvna tunga.
+      Den gröna trädpytonen på bilden slingrar sig runt en gren och väntar på byte.
+  reptile.lizard:
+    label: ödla
+    summary: Fjälligt kräldjur med fyra ben och svans
+    info: |
+      Ödlor är kräldjur med fjällig hud, fyra ben och en lång svans.
+      Många ödlor kan släppa svansen för att komma undan, och sedan växer en ny ut.
+      Det finns tusentals sorter, från pyttesmå geckor till den enorma komodovaranen.
+  reptile.crocodile:
+    label: krokodil
+    summary: Stort kräldjur med starka käkar som lever i floder
+    info: |
+      Nilkrokodilen lever i floder och sjöar i Afrika och kan bli längre än 5 meter.
+      Den har ett av de starkaste betten av alla djur.
+      Mamman bär sina nykläckta ungar till vattnet i munnen.
+  reptile.gecko:
+    label: gecko
+    summary: Liten ödla med stora ögon
+    info: |
+      De flesta geckor har klibbiga tådynor som gör att de kan springa uppför väggar och till och med i taket.
+      Till skillnad från de flesta ödlor kan många geckor kvittra och klicka.
+      Leopardgeckon på bilden är en av få geckor utan klibbiga tår.
+  reptile.chameleon:
+    label: kameleont
+    summary: Trädödla som byter färg
+    info: |
+      Kameleonten lever i träd och håller sig fast i grenarna med fötterna och den krulliga svansen.
+      Ögonen rör sig var för sig, så den kan titta framåt och bakåt samtidigt.
+      Jemenkameleonten har en hög hjälm på huvudet.
   reptile.tortoise:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.tree_frog:
-    label: ""
-    summary: ""
-    info: ""
+    label: landsköldpadda
+    summary: Långsamt kräldjur på land med välvt skal
+    info: |
+      Jättesköldpaddor lever på öar som Galápagos och kan väga mer än 200 kilo.
+      De äter gräs, blad och kaktusar.
+      En del jättesköldpaddor har levt i mer än 150 år.
+  reptile.frog:
+    label: groda
+    summary: Djur med slät hud som hoppar och kväker
+    info: |
+      Grodor börjar livet som grodyngel i vattnet och får ben senare.
+      De fångar insekter med en lång, klibbig tunga.
+      En groda dricker vatten genom huden, inte genom munnen.
+  reptile.salamander:
+    label: salamander
+    summary: Groddjur med lång svans och fuktig hud
+    info: |
+      Eldsalamandern är svart med klargula fläckar som varnar fienderna för att den är giftig.
+      Den lever i fuktiga skogar i Europa och kommer fram efter regn.
+      Huden måste hålla sig fuktig, så på dagen gömmer den sig under stockar och stenar.
+  reptile.alligator:
+    label: alligator
+    summary: Stort kräldjur med bred, rundad nos
+    info: |
+      Mississippialligatorn lever i träsk och floder i sydöstra USA.
+      Nosen är bred och rundad, medan krokodilens är smalare och spetsig.
+      När en alligator stänger munnen syns inte tänderna i underkäken, men hos en krokodil syns de fortfarande.
+  reptile.python:
+    label: pytonorm
+    summary: Stor orm som kramar ihjäl sitt byte
+    info: |
+      Den burmesiska pytonormen från Sydostasien är en av världens största ormar.
+      Den är inte giftig; den kramar ihjäl sitt byte.
+      Efter en stor måltid behöver den kanske inte äta igen på flera veckor.
+  reptile.cobra:
+    label: kobra
+    summary: Giftorm som spänner ut en sköld
+    info: |
+      När kobran känner sig hotad reser den sig och spänner ut en sköld runt halsen.
+      Den indiska kobran har ett mönster på baksidan av skölden som ser ut som ett par glasögon.
+      Dess gift är mycket farligt, så den ska man helst titta på långt ifrån.
+  reptile.boa_constrictor:
+    label: kungsboa
+    summary: Stor orm från Sydamerika som kramar ihjäl sitt byte
+    info: |
+      Kungsboan lever i Central- och Sydamerika.
+      Den är inte giftig; den slingrar sig runt bytet och kramar till.
+      I stället för att lägga ägg föder mamman levande ungar.
+  reptile.monitor_lizard:
+    label: varan
+    summary: Stor ödla med kluven tunga
+    info: |
+      Varaner är stora, kloka ödlor med lång hals och kraftig svans.
+      De slickar ut sin kluvna tunga, som ormar, för att känna lukter i luften.
+      Nilvaranen lever nära floder i Afrika och simmar bra.
+  reptile.iguana:
+    label: leguan
+    summary: Stor grön ödla med taggig kam
+    info: |
+      Den gröna leguanen lever i träd nära vatten i Central- och Sydamerika.
+      Under hakan har den en stor hudflik, en så kallad strupsäck.
+      Uppe på huvudet har den ett ”tredje öga” som känner av ljus och skuggan av rovfåglar.
   reptile.tuatara:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.uromastyx:
-    label: ""
-    summary: ""
-    info: ""
+    label: tuatara
+    summary: Uråldrigt kräldjur från Nya Zeeland
+    info: |
+      Tuataran lever bara på Nya Zeeland och ser ut som en ödla, men den tillhör en egen uråldrig grupp av kräldjur.
+      Dess släktingar levde samtidigt som de första dinosaurierna.
+      Den kan leva i mer än 100 år.
+  reptile.skink:
+    label: skink
+    summary: Slät, glänsande ödla med korta ben
+    info: |
+      Skinkar är ödlor med släta, glänsande fjäll och korta ben.
+      Den blåtungade skinken skrämmer bort fiender genom att visa sin klarblå tunga.
+      Många skinkar kan släppa svansen för att komma undan.
+  reptile.anole:
+    label: anolis
+    summary: Liten grön ödla som byter färg
+    info: |
+      Den gröna anolisen lever i sydöstra USA.
+      Den kan skifta från grönt till brunt, men den är ingen riktig kameleont.
+      Hanen visar upp en rosa hudflik under strupen.
+  reptile.komodo_dragon:
+    label: komodovaran
+    summary: Världens största ödla
+    info: |
+      Komodovaranen är världens största ödla och kan bli upp till 3 meter lång.
+      Den lever bara på några få öar i Indonesien.
+      Dess bett är giftigt, och den kan äta en enorm måltid på en gång.
+  reptile.caiman:
+    label: kajman
+    summary: Litet krokodillikt kräldjur från Sydamerika
+    info: |
+      Glasögonkajmanen lever i floder och träsk i Central- och Sydamerika.
+      En benig kant mellan ögonen ser ut som bryggan på ett par glasögon.
+      Den är mindre än de flesta krokodiler, oftast ungefär 2 meter lång.
+  reptile.gharial:
+    label: gavial
+    summary: Krokodillikt kräldjur med lång, smal nos
+    info: |
+      Gavialen lever i floder i Indien och Nepal.
+      Den långa, smala nosen är full av vassa tänder, perfekta för att fånga fisk.
+      Hanen har en rund knöl längst ut på nosen.
+  reptile.horned_lizard:
+    label: paddödla
+    summary: Platt, taggig ökenödla
+    info: |
+      Den texanska paddödlan är platt och taggig och lever på torra platser i USA och Mexiko.
+      Den äter mest myror.
+      När den är i stor fara kan den spruta blod ur ögonen.
+  reptile.gila_monster:
+    label: gilaödla
+    summary: Giftig ödla med pärlig hud
+    info: |
+      Gilaödlan lever i öknarna i sydvästra USA och Mexiko.
+      Den är en av få giftiga ödlor i världen.
+      Den lagrar fett i sin tjocka svans och kanske bara äter några stora måltider om året.
+  reptile.rattlesnake:
+    label: skallerorm
+    summary: Giftorm med skallra på svansen
+    info: |
+      Skallerormen skakar skallran längst ut på svansen för att varna: ”Håll dig undan!”
+      Skallran består av lösa ringar, och det kommer till en ny ring varje gång ormen ömsar skinn.
+      Gropar i ansiktet känner av djurens värme, till och med i mörker.
   reptile.viper:
-    label: ""
-    summary: ""
-    info: ""
-  reptile.wall_lizard:
-    label: ""
-    summary: ""
-    info: ""
+    label: huggorm
+    summary: Giftorm med sicksackmönster
+    info: |
+      Huggormen hör till familjen huggormar och är den enda giftiga ormen i många delar av Europa.
+      Den har en mörk sicksackrand längs ryggen.
+      Huggormar lägger inga ägg; de föder levande ungar.
+  reptile.tree_frog:
+    label: lövgroda
+    summary: Klargrön groda som klättrar i träd
+    info: |
+      Den rödögda lövgrodan lever i regnskogarna i Centralamerika.
+      På dagen sover den på ett blad med slutna ögon och de klara färgerna gömda.
+      Om något stör den slår den plötsligt upp sina stora röda ögon för att skrämma fienden.
+  reptile.poison_dart_frog:
+    label: pilgiftsgroda
+    summary: Pytteliten, färgglad och giftig groda
+    info: |
+      Pilgiftsgrodor är pyttesmå grodor från regnskogarna i Central- och Sydamerika.
+      Deras klara färger varnar: ”Jag är giftig!”
+      En del människor i Sydamerika stryker deras gift på spetsen av pilar till blåsrör.
+  reptile.axolotl:
+    label: axolotl
+    summary: Salamander med fjäderlika gälar
+    info: |
+      Axolotln är ett groddjur som behåller sina fjäderlika gälar och lever i vatten hela livet.
+      I det vilda finns den bara i några få sjöar och kanaler nära Mexico City.
+      Den är berömd för att den kan få förlorade kroppsdelar att växa ut igen.
+  reptile.newt:
+    label: vattensalamander
+    summary: Litet groddjur med platt svans
+    info: |
+      Den större vattensalamandern lever i dammar på våren och på land resten av året.
+      På våren får hanen en hög, taggig kam längs ryggen.
+      Magen är klarorange med svarta fläckar.
+  reptile.toad:
+    label: padda
+    summary: Vårtigt groddjur med torr hud
+    info: |
+      Den vanliga paddan har torr, vårtig hud och går hellre än hoppar.
+      Varje vår vandrar paddorna tillbaka till dammen där de kläcktes för att lägga sina ägg.
+      Körtlar på huvudet gör en illasmakande vätska som skyddar den mot fiender.
+  reptile.sea_snake:
+    label: havsorm
+    summary: Giftorm som lever i havet
+    info: |
+      Havsormar lever i varma hav och simmar med platta svansar formade som paddlar.
+      De andas luft, så de måste upp till ytan.
+      De flesta havsormar har starkt gift, men de är skygga och biter sällan människor.
+  reptile.king_snake:
+    label: kungssnok
+    summary: Orm som äter andra ormar
+    info: |
+      Den kaliforniska kungssnoken är svart eller brun med vita eller gula band.
+      Den är inte giftig; den kramar ihjäl sitt byte.
+      Den äter andra ormar, till och med skallerormar, eftersom deras gift inte skadar den.
+  reptile.mamba:
+    label: mamba
+    summary: Snabb, mycket giftig afrikansk orm
+    info: |
+      Den svarta mamban lever i Afrika och är en av världens snabbaste ormar.
+      Den har fått sitt namn efter insidan av munnen, som är svart.
+      Den är mycket giftig, men oftast försöker den hellre fly än slåss.
+  reptile.anaconda:
+    label: anakonda
+    summary: Världens tyngsta orm
+    info: |
+      Den gröna anakondan är världens tyngsta orm.
+      Den lever i träsk och floder i Sydamerika.
+      Den tillbringar mycket tid i vattnet, med bara ögonen och näsborrarna ovanför ytan.
+  reptile.glass_lizard:
+    label: glasödla
+    summary: Benlös ödla som ser ut som en orm
+    info: |
+      Glasödlan har inga ben och ser ut som en orm, men den är en ödla.
+      Till skillnad från en orm har den ögonlock och öronöppningar.
+      Svansen går av väldigt lätt, som glas, och därför heter den som den gör.
+  reptile.frilled_lizard:
+    label: kragödla
+    summary: Ödla som fäller ut en stor krage runt halsen
+    info: |
+      Kragödlan tillbringar större delen av tiden i träd i norra Australien och på Nya Guinea.
+      Kragen ligger oftast platt hopvikt, som en mantel.
+      När den spänner ut kragen och väser ser den mycket större ut än den egentligen är.
+  reptile.basilisk:
+    label: basilisk
+    summary: Ödla som kan springa på vatten
+    info: |
+      Den gröna basilisken är en klargrön ödla från regnskogarna i Centralamerika.
+      Den springer så fort på bakbenen att den kan rusa över vattenytan.
+      De långa tårna med hudfransar hjälper den att inte sjunka.
+  reptile.uromastyx:
+    label: taggsvansagam
+    summary: Ökenödla med taggig svans
+    info: |
+      Taggsvansagamer lever i heta, steniga öknar i Nordafrika och Mellanöstern.
+      De svingar sin tjocka, taggiga svans som en klubba för att försvara sig.
+      De äter växter och får det mesta av sitt vatten från maten.
+  reptile.agama:
+    label: agam
+    summary: Färgglad ödla som lever på klippor
+    info: |
+      Hanen hos rödhuvad agam har klart orangerött huvud och blå kropp.
+      Den lever på klippor i Afrika och nickar med huvudet upp och ner för att visa upp sig.
+      När den fryser eller blir rädd bleknar de klara färgerna till brunt.
+  reptile.mud_turtle:
+    label: slamsköldpadda
+    summary: Liten sköldpadda i dammar och kärr
+    info: |
+      Slamsköldpaddor är små sköldpaddor som lever i dammar, kärr och lugna bäckar i Nord- och Centralamerika.
+      De går hellre längs den gyttjiga botten än simmar.
+      När det är torrt eller kallt gräver de ner sig i gyttjan och sover.
+  reptile.box_turtle:
+    label: dossköldpadda
+    summary: Sköldpadda som stänger in sig i skalet
+    info: |
+      Den karolinska dossköldpaddan lever i skogar i östra USA.
+      Bukskölden har ett gångjärn, så den kan stänga in sig helt, som i en dosa.
+      Den äter maskar, insekter, svampar och bär.
+  reptile.snapping_turtle:
+    label: kajmansköldpadda
+    summary: Stor sköldpadda med kraftiga käkar
+    info: |
+      Kajmansköldpaddan lever i dammar och floder i Nordamerika.
+      Den har starka käkar med en vass näbb och nafsar snabbt om den blir störd.
+      Den kan inte dra in sig helt i skalet, så den försvarar sig genom att bita.
+  reptile.matamata:
+    label: matamata
+    summary: Märklig flodsköldpadda som ser ut som döda löv
+    info: |
+      Matamatan lever i lugna floder och träsk i Sydamerika.
+      Det platta huvudet och det knöliga skalet ser ut som döda löv och bark, så fiskarna märker den inte.
+      När en fisk simmar nära gapar den stort och suger in den.
   reptile.worm_lizard:
-    label: ""
-    summary: ""
-    info: ""
+    label: masködla
+    summary: Benlöst kräldjur som gräver som en mask
+    info: |
+      Masködlor är kräldjur som lever under jorden och ser ut som stora daggmaskar.
+      Huden sitter i ringar, och ögonen är gömda under huden.
+      De kan ta sig både framåt och bakåt i sina gångar lika bra.
+  reptile.mudskipper:
+    label: slamkrypare
+    summary: Fisk som går på gyttja
+    info: |
+      Slamkryparen är en fisk som tillbringar mycket tid uppe ur vattnet på gyttjiga stränder.
+      Den går på sina starka bröstfenor och kan också hoppa.
+      Den andas genom sin våta hud och håller kvar vatten i gälarna, så den klarar sig på land.
+  reptile.leatherback_turtle:
+    label: havslädersköldpadda
+    summary: Världens största sköldpadda
+    info: |
+      Havslädersköldpaddan är världens största sköldpadda och kan väga mer än ett halvt ton.
+      Skalet är inte hårt utan täckt av seg, läderartad hud.
+      Den äter mest maneter och simmar över hela oceaner.
+  reptile.hawksbill_turtle:
+    label: karettsköldpadda
+    summary: Havssköldpadda med näbb som en fågel
+    info: |
+      Karettsköldpaddan lever på korallrev i varma hav.
+      Den spetsiga munnen ser ut som en fågelnäbb och når in i springor i korallerna.
+      Den äter mest havssvampar och är akut hotad av utrotning.
+  reptile.caecilian:
+    label: maskgroddjur
+    summary: Benlöst groddjur som ser ut som en mask
+    info: |
+      Maskgroddjur är groddjur utan ben som ser ut som stora daggmaskar.
+      De flesta av dem gräver i fuktig jord i tropiska länder.
+      Ögonen är pyttesmå eller täckta av hud, och de hittar maten med små känselspröt på huvudet.
+  reptile.flying_dragon:
+    label: flygdrake
+    summary: Liten ödla som glidflyger mellan träden
+    info: |
+      Flygdraken är en liten ödla från Sydostasien.
+      Den spänner ut vinglika hudflikar, som hålls uppe av de långa revbenen, och glidflyger från träd till träd.
+      Den kan inte flyga på riktigt, men den kan glidflyga långt.
+  reptile.thorny_devil:
+    label: taggdjävul
+    summary: Taggig australisk ökenödla
+    info: |
+      Taggdjävulen lever i Australiens öknar och är täckt av taggar.
+      Den kan dricka bara genom att stå i blöt sand: små skåror i huden leder vattnet till munnen.
+      Den äter myror, tusentals på en enda måltid.
+  reptile.wall_lizard:
+    label: murödla
+    summary: Smal ödla som solar sig på stenmurar
+    info: |
+      Murödlan lever i stora delar av Europa, på klippor, gamla murar och i stenbrott.
+      Den älskar att sola sig och kilar in i en springa när fara hotar.
+      Om något griper tag i den kan den släppa svansen och få en ny.

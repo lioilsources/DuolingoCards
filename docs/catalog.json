@@ -1,0 +1,1213 @@
+{
+  "schema": 1,
+  "free": [
+    "numbers-1-10",
+    "colors-basic",
+    "animals-pets",
+    "geo-flags"
+  ],
+  "products": [
+    {
+      "code": "deck.animals-birds",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.animals_birds",
+        "google": "com.ol1n.duolingocards.deck.animals_birds"
+      },
+      "unlocks": [
+        "animals-birds"
+      ]
+    },
+    {
+      "code": "deck.animals-farm",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.animals_farm",
+        "google": "com.ol1n.duolingocards.deck.animals_farm"
+      },
+      "unlocks": [
+        "animals-farm"
+      ]
+    },
+    {
+      "code": "deck.animals-insects",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.animals_insects",
+        "google": "com.ol1n.duolingocards.deck.animals_insects"
+      },
+      "unlocks": [
+        "animals-insects"
+      ]
+    },
+    {
+      "code": "deck.animals-reptiles",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.animals_reptiles",
+        "google": "com.ol1n.duolingocards.deck.animals_reptiles"
+      },
+      "unlocks": [
+        "animals-reptiles"
+      ]
+    },
+    {
+      "code": "deck.animals-sea",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.animals_sea",
+        "google": "com.ol1n.duolingocards.deck.animals_sea"
+      },
+      "unlocks": [
+        "animals-sea"
+      ]
+    },
+    {
+      "code": "deck.animals-wild",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.animals_wild",
+        "google": "com.ol1n.duolingocards.deck.animals_wild"
+      },
+      "unlocks": [
+        "animals-wild"
+      ]
+    },
+    {
+      "code": "deck.body-parts",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.body_parts",
+        "google": "com.ol1n.duolingocards.deck.body_parts"
+      },
+      "unlocks": [
+        "body-parts"
+      ]
+    },
+    {
+      "code": "deck.construction-machines",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.construction_machines",
+        "google": "com.ol1n.duolingocards.deck.construction_machines"
+      },
+      "unlocks": [
+        "construction-machines"
+      ]
+    },
+    {
+      "code": "deck.emotions",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.emotions",
+        "google": "com.ol1n.duolingocards.deck.emotions"
+      },
+      "unlocks": [
+        "emotions"
+      ]
+    },
+    {
+      "code": "deck.dinosaurs",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.dinosaurs",
+        "google": "com.ol1n.duolingocards.deck.dinosaurs"
+      },
+      "unlocks": [
+        "dinosaurs"
+      ]
+    },
+    {
+      "code": "deck.food-fruits",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.food_fruits",
+        "google": "com.ol1n.duolingocards.deck.food_fruits"
+      },
+      "unlocks": [
+        "food-fruits"
+      ]
+    },
+    {
+      "code": "deck.food-vegetables",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.food_vegetables",
+        "google": "com.ol1n.duolingocards.deck.food_vegetables"
+      },
+      "unlocks": [
+        "food-vegetables"
+      ]
+    },
+    {
+      "code": "deck.cars-iconic",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.cars_iconic",
+        "google": "com.ol1n.duolingocards.deck.cars_iconic"
+      },
+      "unlocks": [
+        "cars-iconic"
+      ]
+    },
+    {
+      "code": "deck.weather",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.weather",
+        "google": "com.ol1n.duolingocards.deck.weather"
+      },
+      "unlocks": [
+        "weather"
+      ]
+    },
+    {
+      "code": "deck.space",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.space",
+        "google": "com.ol1n.duolingocards.deck.space"
+      },
+      "unlocks": [
+        "space"
+      ]
+    },
+    {
+      "code": "deck.toys",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.toys",
+        "google": "com.ol1n.duolingocards.deck.toys"
+      },
+      "unlocks": [
+        "toys"
+      ]
+    },
+    {
+      "code": "deck.transport",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.transport",
+        "google": "com.ol1n.duolingocards.deck.transport"
+      },
+      "unlocks": [
+        "transport"
+      ]
+    },
+    {
+      "code": "deck.musical-instruments",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.musical_instruments",
+        "google": "com.ol1n.duolingocards.deck.musical_instruments"
+      },
+      "unlocks": [
+        "musical-instruments"
+      ]
+    },
+    {
+      "code": "deck.ships",
+      "sku": {
+        "apple": "com.ol1n.duolingocards.deck.ships",
+        "google": "com.ol1n.duolingocards.deck.ships"
+      },
+      "unlocks": [
+        "ships"
+      ]
+    }
+  ],
+  "decks": [
+    {
+      "slug": "animals-birds",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "vector-flat",
+      "styles": [
+        "vector-flat",
+        "gouache"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الطيور",
+        "bg": "Птици",
+        "cs": "Ptáci",
+        "da": "Fugle",
+        "de": "Vögel",
+        "el": "Πουλιά",
+        "en": "Birds",
+        "es-419": "Aves",
+        "fr": "Oiseaux",
+        "he": "ציפורים",
+        "hi": "पक्षी",
+        "hr": "Ptice",
+        "id": "Burung",
+        "it": "Uccelli",
+        "ja": "鳥",
+        "ko": "새",
+        "nb": "Fugler",
+        "nl": "Vogels",
+        "pl": "Ptaki",
+        "pt-BR": "Aves",
+        "ro": "Păsări",
+        "ru": "Птицы",
+        "sk": "Vtáky",
+        "sl": "Ptiči",
+        "sr": "Птице",
+        "sv": "Fåglar",
+        "tr": "Kuşlar",
+        "uk": "Птахи",
+        "vi": "Các loài chim",
+        "zh-CN": "鸟类"
+      }
+    },
+    {
+      "slug": "animals-farm",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "ink",
+      "styles": [
+        "ink",
+        "watercolor"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "حيوانات المزرعة",
+        "bg": "Домашни животни",
+        "cs": "Hospodářská zvířata",
+        "da": "Husdyr",
+        "de": "Bauernhoftiere",
+        "el": "Ζώα της φάρμας",
+        "en": "Farm Animals",
+        "es-419": "Animales de granja",
+        "fr": "Animaux de la ferme",
+        "he": "חיות המשק",
+        "hi": "खेत के जानवर",
+        "hr": "Domaće životinje",
+        "id": "Hewan Ternak",
+        "it": "Animali della fattoria",
+        "ja": "牧場の動物",
+        "ko": "농장 동물",
+        "nb": "Gårdsdyr",
+        "nl": "Boerderijdieren",
+        "pl": "Zwierzęta z gospodarstwa",
+        "pt-BR": "Animais da fazenda",
+        "ro": "Animale de la fermă",
+        "ru": "Домашние животные",
+        "sk": "Zvieratá na farme",
+        "sl": "Domače živali",
+        "sr": "Домаће животиње",
+        "sv": "Djur på bondgården",
+        "tr": "Çiftlik Hayvanları",
+        "uk": "Свійські тварини",
+        "vi": "Vật nuôi trong trang trại",
+        "zh-CN": "农场动物"
+      }
+    },
+    {
+      "slug": "animals-insects",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-06-22",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "illustrious-flat"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الحشرات",
+        "bg": "Насекоми",
+        "cs": "Hmyz",
+        "da": "Insekter",
+        "de": "Insekten",
+        "el": "Έντομα",
+        "en": "Insects",
+        "es-419": "Insectos",
+        "fr": "Insectes",
+        "he": "חרקים",
+        "hi": "कीड़े-मकोड़े",
+        "hr": "Kukci",
+        "id": "Serangga",
+        "it": "Insetti",
+        "ja": "虫",
+        "ko": "곤충",
+        "nb": "Insekter",
+        "nl": "Insecten",
+        "pl": "Owady",
+        "pt-BR": "Insetos",
+        "ro": "Insecte",
+        "ru": "Насекомые",
+        "sk": "Hmyz",
+        "sl": "Žuželke",
+        "sr": "Инсекти",
+        "sv": "Insekter",
+        "tr": "Böcekler",
+        "uk": "Комахи",
+        "vi": "Côn trùng",
+        "zh-CN": "昆虫"
+      }
+    },
+    {
+      "slug": "animals-pets",
+      "version": 1,
+      "tier": 0,
+      "added": "2026-08-18",
+      "defaultStyle": "pony-cartoon",
+      "styles": [
+        "pony-cartoon",
+        "pastel"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الحيوانات الأليفة",
+        "bg": "Домашни любимци",
+        "cs": "Domácí mazlíčci",
+        "da": "Kæledyr",
+        "de": "Haustiere",
+        "el": "Κατοικίδια",
+        "en": "Pets",
+        "es-419": "Mascotas",
+        "fr": "Animaux de compagnie",
+        "he": "חיות מחמד",
+        "hi": "पालतू जानवर",
+        "hr": "Kućni ljubimci",
+        "id": "Hewan Peliharaan",
+        "it": "Animali domestici",
+        "ja": "ペット",
+        "ko": "반려동물",
+        "nb": "Kjæledyr",
+        "nl": "Huisdieren",
+        "pl": "Zwierzęta domowe",
+        "pt-BR": "Bichos de estimação",
+        "ro": "Animale de companie",
+        "ru": "Домашние питомцы",
+        "sk": "Domáce zvieratá",
+        "sl": "Hišni ljubljenčki",
+        "sr": "Кућни љубимци",
+        "sv": "Husdjur",
+        "tr": "Evcil Hayvanlar",
+        "uk": "Домашні улюбленці",
+        "vi": "Thú cưng",
+        "zh-CN": "宠物"
+      }
+    },
+    {
+      "slug": "animals-reptiles",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "watercolor",
+      "styles": [
+        "watercolor",
+        "pastel"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الزواحف والبرمائيات",
+        "bg": "Влечуги и земноводни",
+        "cs": "Plazi a obojživelníci",
+        "da": "Krybdyr og padder",
+        "de": "Reptilien und Amphibien",
+        "el": "Ερπετά και αμφίβια",
+        "en": "Reptiles and Amphibians",
+        "es-419": "Reptiles y anfibios",
+        "fr": "Reptiles et amphibiens",
+        "he": "זוחלים ודו־חיים",
+        "hi": "सरीसृप और उभयचर",
+        "hr": "Gmazovi i vodozemci",
+        "id": "Reptil dan Amfibi",
+        "it": "Rettili e anfibi",
+        "ja": "は虫類と両生類",
+        "ko": "파충류와 양서류",
+        "nb": "Krypdyr og amfibier",
+        "nl": "Reptielen en amfibieën",
+        "pl": "Gady i płazy",
+        "pt-BR": "Répteis e anfíbios",
+        "ro": "Reptile și amfibieni",
+        "ru": "Рептилии и амфибии",
+        "sk": "Plazy a obojživelníky",
+        "sl": "Plazilci in dvoživke",
+        "sr": "Гмизавци и водоземци",
+        "sv": "Kräldjur och groddjur",
+        "tr": "Sürüngenler ve Amfibiler",
+        "uk": "Плазуни та земноводні",
+        "vi": "Bò sát và lưỡng cư",
+        "zh-CN": "爬行动物和两栖动物"
+      }
+    },
+    {
+      "slug": "animals-sea",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "ink",
+      "styles": [
+        "ink",
+        "gouache"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الحيوانات البحرية",
+        "bg": "Морски животни",
+        "cs": "Mořská zvířata",
+        "da": "Havdyr",
+        "de": "Meerestiere",
+        "el": "Θαλάσσια ζώα",
+        "en": "Marine Animals",
+        "es-419": "Animales marinos",
+        "fr": "Animaux marins",
+        "he": "חיות ים",
+        "hi": "समुद्री जीव",
+        "hr": "Morske životinje",
+        "id": "Hewan Laut",
+        "it": "Animali marini",
+        "ja": "海の生き物",
+        "ko": "바다 동물",
+        "nb": "Havdyr",
+        "nl": "Zeedieren",
+        "pl": "Zwierzęta morskie",
+        "pt-BR": "Animais marinhos",
+        "ro": "Animale marine",
+        "ru": "Морские животные",
+        "sk": "Morské živočíchy",
+        "sl": "Morske živali",
+        "sr": "Морске животиње",
+        "sv": "Havets djur",
+        "tr": "Deniz Hayvanları",
+        "uk": "Морські тварини",
+        "vi": "Động vật biển",
+        "zh-CN": "海洋动物"
+      }
+    },
+    {
+      "slug": "animals-wild",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "watercolor"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الحيوانات البرية",
+        "bg": "Диви животни",
+        "cs": "Divoká zvířata",
+        "da": "Vilde dyr",
+        "de": "Wildtiere",
+        "el": "Άγρια ζώα",
+        "en": "Wild Animals",
+        "es-419": "Animales salvajes",
+        "fr": "Animaux sauvages",
+        "he": "חיות בר",
+        "hi": "जंगली जानवर",
+        "hr": "Divlje životinje",
+        "id": "Hewan Liar",
+        "it": "Animali selvatici",
+        "ja": "野生の動物",
+        "ko": "야생 동물",
+        "nb": "Ville dyr",
+        "nl": "Wilde dieren",
+        "pl": "Dzikie zwierzęta",
+        "pt-BR": "Animais selvagens",
+        "ro": "Animale sălbatice",
+        "ru": "Дикие животные",
+        "sk": "Divé zvieratá",
+        "sl": "Divje živali",
+        "sr": "Дивље животиње",
+        "sv": "Vilda djur",
+        "tr": "Vahşi Hayvanlar",
+        "uk": "Дикі тварини",
+        "vi": "Động vật hoang dã",
+        "zh-CN": "野生动物"
+      }
+    },
+    {
+      "slug": "body-parts",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "illustrious-flat"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "أعضاء الجسم",
+        "bg": "Части на тялото",
+        "cs": "Části těla",
+        "da": "Kroppens dele",
+        "de": "Körperteile",
+        "el": "Μέρη του σώματος",
+        "en": "Parts of the Body",
+        "es-419": "Partes del cuerpo",
+        "fr": "Les parties du corps",
+        "he": "איברי הגוף",
+        "hi": "शरीर के अंग",
+        "hr": "Dijelovi tijela",
+        "id": "Bagian Tubuh",
+        "it": "Parti del corpo",
+        "ja": "体の部分",
+        "ko": "우리 몸",
+        "nb": "Kroppens deler",
+        "nl": "Lichaamsdelen",
+        "pl": "Części ciała",
+        "pt-BR": "Partes do corpo",
+        "ro": "Părțile corpului",
+        "ru": "Части тела",
+        "sk": "Časti tela",
+        "sl": "Deli telesa",
+        "sr": "Делови тела",
+        "sv": "Kroppens delar",
+        "tr": "Vücudun Bölümleri",
+        "uk": "Частини тіла",
+        "vi": "Các bộ phận cơ thể",
+        "zh-CN": "身体部位"
+      }
+    },
+    {
+      "slug": "cars-iconic",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-02",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "سيارات مشهورة",
+        "bg": "Известни коли",
+        "cs": "Slavná auta",
+        "da": "Berømte biler",
+        "de": "Legendäre Autos",
+        "el": "Διάσημα αυτοκίνητα",
+        "en": "Iconic Cars",
+        "es-419": "Autos legendarios",
+        "fr": "Voitures de légende",
+        "he": "מכוניות מפורסמות",
+        "hi": "मशहूर कारें",
+        "hr": "Slavni automobili",
+        "id": "Mobil Terkenal",
+        "it": "Auto leggendarie",
+        "ja": "有名な車",
+        "ko": "유명한 자동차",
+        "nb": "Berømte biler",
+        "nl": "Beroemde auto's",
+        "pl": "Słynne samochody",
+        "pt-BR": "Carros lendários",
+        "ro": "Mașini celebre",
+        "ru": "Знаменитые автомобили",
+        "sk": "Slávne autá",
+        "sl": "Slavni avtomobili",
+        "sr": "Чувени аутомобили",
+        "sv": "Kända bilar",
+        "tr": "Ünlü arabalar",
+        "uk": "Відомі автомобілі",
+        "vi": "Những chiếc xe nổi tiếng",
+        "zh-CN": "著名汽车"
+      }
+    },
+    {
+      "slug": "colors-basic",
+      "version": 1,
+      "tier": 0,
+      "added": "2026-08-18",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "low-poly"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الألوان الأساسية",
+        "bg": "Основни цветове",
+        "cs": "Základní barvy",
+        "da": "Farver",
+        "de": "Grundfarben",
+        "el": "Βασικά χρώματα",
+        "en": "Basic Colours",
+        "es-419": "Colores básicos",
+        "fr": "Couleurs de base",
+        "he": "צבעים בסיסיים",
+        "hi": "रंग",
+        "hr": "Osnovne boje",
+        "id": "Warna Dasar",
+        "it": "Colori",
+        "ja": "色",
+        "ko": "기본 색깔",
+        "nb": "Farger",
+        "nl": "Kleuren",
+        "pl": "Podstawowe kolory",
+        "pt-BR": "Cores básicas",
+        "ro": "Culori de bază",
+        "ru": "Основные цвета",
+        "sk": "Základné farby",
+        "sl": "Osnovne barve",
+        "sr": "Основне боје",
+        "sv": "Grundfärger",
+        "tr": "Temel Renkler",
+        "uk": "Основні кольори",
+        "vi": "Màu sắc cơ bản",
+        "zh-CN": "基本颜色"
+      }
+    },
+    {
+      "slug": "construction-machines",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-02",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "claymation"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "آلات البناء",
+        "bg": "Багери и строителни машини",
+        "cs": "Bagry a stavební stroje",
+        "da": "Gravemaskiner og byggemaskiner",
+        "de": "Baumaschinen",
+        "el": "Εκσκαφείς και μηχανήματα έργων",
+        "en": "Construction Machines",
+        "es-419": "Máquinas de construcción",
+        "fr": "Engins de chantier",
+        "he": "כלים הנדסיים",
+        "hi": "निर्माण की मशीनें",
+        "hr": "Bageri i građevinski strojevi",
+        "id": "Ekskavator dan Alat Berat",
+        "it": "Macchine da cantiere",
+        "ja": "はたらく車",
+        "ko": "건설 기계",
+        "nb": "Gravemaskiner og anleggsmaskiner",
+        "nl": "Bouwmachines",
+        "pl": "Koparki i maszyny budowlane",
+        "pt-BR": "Máquinas de construção",
+        "ro": "Excavatoare și utilaje de construcții",
+        "ru": "Экскаваторы и строительная техника",
+        "sk": "Bagre a stavebné stroje",
+        "sl": "Bagri in gradbeni stroji",
+        "sr": "Багери и грађевинске машине",
+        "sv": "Byggmaskiner",
+        "tr": "Kepçeler ve iş makineleri",
+        "uk": "Екскаватори та будівельна техніка",
+        "vi": "Máy móc công trường",
+        "zh-CN": "工程车"
+      }
+    },
+    {
+      "slug": "dinosaurs",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-02",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "linocut"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الديناصورات",
+        "bg": "Динозаври",
+        "cs": "Dinosauři",
+        "da": "Dinosaurer",
+        "de": "Dinosaurier",
+        "el": "Δεινόσαυροι",
+        "en": "Dinosaurs",
+        "es-419": "Dinosaurios",
+        "fr": "Dinosaures",
+        "he": "דינוזאורים",
+        "hi": "डायनासोर",
+        "hr": "Dinosauri",
+        "id": "Dinosaurus",
+        "it": "Dinosauri",
+        "ja": "恐竜",
+        "ko": "공룡",
+        "nb": "Dinosaurer",
+        "nl": "Dinosaurussen",
+        "pl": "Dinozaury",
+        "pt-BR": "Dinossauros",
+        "ro": "Dinozauri",
+        "ru": "Динозавры",
+        "sk": "Dinosaury",
+        "sl": "Dinozavri",
+        "sr": "Диносауруси",
+        "sv": "Dinosaurier",
+        "tr": "Dinozorlar",
+        "uk": "Динозаври",
+        "vi": "Khủng long",
+        "zh-CN": "恐龙"
+      }
+    },
+    {
+      "slug": "emotions",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "ink",
+      "styles": [
+        "ink",
+        "claymation"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "المشاعر",
+        "bg": "Емоции",
+        "cs": "Emoce",
+        "da": "Følelser",
+        "de": "Gefühle",
+        "el": "Συναισθήματα",
+        "en": "Emotions",
+        "es-419": "Emociones",
+        "fr": "Émotions",
+        "he": "רגשות",
+        "hi": "भावनाएँ",
+        "hr": "Osjećaji",
+        "id": "Perasaan",
+        "it": "Emozioni",
+        "ja": "気持ち",
+        "ko": "감정",
+        "nb": "Følelser",
+        "nl": "Gevoelens",
+        "pl": "Emocje",
+        "pt-BR": "Emoções",
+        "ro": "Emoții",
+        "ru": "Эмоции",
+        "sk": "Emócie",
+        "sl": "Čustva",
+        "sr": "Осећања",
+        "sv": "Känslor",
+        "tr": "Duygular",
+        "uk": "Емоції",
+        "vi": "Cảm xúc",
+        "zh-CN": "情绪"
+      }
+    },
+    {
+      "slug": "food-fruits",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-06-24",
+      "defaultStyle": "ink",
+      "styles": [
+        "ink",
+        "sticker-collage"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الفواكه",
+        "bg": "Плодове",
+        "cs": "Ovoce",
+        "da": "Frugt",
+        "de": "Obst",
+        "el": "Φρούτα",
+        "en": "Fruit",
+        "es-419": "Frutas",
+        "fr": "Fruits",
+        "he": "פירות",
+        "hi": "फल",
+        "hr": "Voće",
+        "id": "Buah-buahan",
+        "it": "Frutta",
+        "ja": "果物",
+        "ko": "과일",
+        "nb": "Frukt",
+        "nl": "Fruit",
+        "pl": "Owoce",
+        "pt-BR": "Frutas",
+        "ro": "Fructe",
+        "ru": "Фрукты",
+        "sk": "Ovocie",
+        "sl": "Sadje",
+        "sr": "Воће",
+        "sv": "Frukt",
+        "tr": "Meyveler",
+        "uk": "Фрукти",
+        "vi": "Trái cây",
+        "zh-CN": "水果"
+      }
+    },
+    {
+      "slug": "food-vegetables",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "ink",
+      "styles": [
+        "ink",
+        "vector-flat"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الخضروات",
+        "bg": "Зеленчуци",
+        "cs": "Zelenina",
+        "da": "Grøntsager",
+        "de": "Gemüse",
+        "el": "Λαχανικά",
+        "en": "Vegetables",
+        "es-419": "Verduras",
+        "fr": "Légumes",
+        "he": "ירקות",
+        "hi": "सब्ज़ियाँ",
+        "hr": "Povrće",
+        "id": "Sayur-sayuran",
+        "it": "Verdure",
+        "ja": "野菜",
+        "ko": "채소",
+        "nb": "Grønnsaker",
+        "nl": "Groente",
+        "pl": "Warzywa",
+        "pt-BR": "Legumes e verduras",
+        "ro": "Legume",
+        "ru": "Овощи",
+        "sk": "Zelenina",
+        "sl": "Zelenjava",
+        "sr": "Поврће",
+        "sv": "Grönsaker",
+        "tr": "Sebzeler",
+        "uk": "Овочі",
+        "vi": "Rau củ",
+        "zh-CN": "蔬菜"
+      }
+    },
+    {
+      "slug": "geo-flags",
+      "version": 1,
+      "tier": 0,
+      "added": "2026-10-05",
+      "defaultStyle": "flag",
+      "styles": [
+        "flag"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "أعلام العالم",
+        "bg": "Знамена на света",
+        "cs": "Vlajky světa",
+        "da": "Verdens flag",
+        "de": "Flaggen der Welt",
+        "el": "Σημαίες του κόσμου",
+        "en": "Flags of the World",
+        "es-419": "Banderas del mundo",
+        "fr": "Drapeaux du monde",
+        "he": "דגלי העולם",
+        "hi": "दुनिया के झंडे",
+        "hr": "Zastave svijeta",
+        "id": "Bendera dunia",
+        "it": "Bandiere del mondo",
+        "ja": "世界の国旗",
+        "ko": "세계의 국기",
+        "nb": "Verdens flagg",
+        "nl": "Vlaggen van de wereld",
+        "pl": "Flagi świata",
+        "pt-BR": "Bandeiras do mundo",
+        "ro": "Steagurile lumii",
+        "ru": "Флаги мира",
+        "sk": "Vlajky sveta",
+        "sl": "Zastave sveta",
+        "sr": "Заставе света",
+        "sv": "Världens flaggor",
+        "tr": "Dünya bayrakları",
+        "uk": "Прапори світу",
+        "vi": "Quốc kỳ các nước",
+        "zh-CN": "世界国旗"
+      }
+    },
+    {
+      "slug": "musical-instruments",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "linocut"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الآلات الموسيقية",
+        "bg": "Музикални инструменти",
+        "cs": "Hudební nástroje",
+        "da": "Musikinstrumenter",
+        "de": "Musikinstrumente",
+        "el": "Μουσικά όργανα",
+        "en": "Musical Instruments",
+        "es-419": "Instrumentos musicales",
+        "fr": "Les instruments de musique",
+        "he": "כלי נגינה",
+        "hi": "वाद्ययंत्र",
+        "hr": "Glazbeni instrumenti",
+        "id": "Alat Musik",
+        "it": "Gli strumenti musicali",
+        "ja": "楽器",
+        "ko": "악기",
+        "nb": "Musikkinstrumenter",
+        "nl": "Muziekinstrumenten",
+        "pl": "Instrumenty muzyczne",
+        "pt-BR": "Instrumentos musicais",
+        "ro": "Instrumente muzicale",
+        "ru": "Музыкальные инструменты",
+        "sk": "Hudobné nástroje",
+        "sl": "Glasbila",
+        "sr": "Музички инструменти",
+        "sv": "Musikinstrument",
+        "tr": "Müzik Aletleri",
+        "uk": "Музичні інструменти",
+        "vi": "Nhạc cụ",
+        "zh-CN": "乐器"
+      }
+    },
+    {
+      "slug": "numbers-1-10",
+      "version": 1,
+      "tier": 0,
+      "added": "2026-08-18",
+      "defaultStyle": "chalkboard",
+      "styles": [
+        "chalkboard",
+        "ink"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الأعداد 1–50",
+        "bg": "Числата от 1 до 50",
+        "cs": "Čísla 1–50",
+        "da": "Tal 1–50",
+        "de": "Zahlen 1–50",
+        "el": "Αριθμοί 1–50",
+        "en": "Numbers 1–50",
+        "es-419": "Números del 1 al 50",
+        "fr": "Nombres de 1 à 50",
+        "he": "המספרים 1–50",
+        "hi": "संख्याएँ 1–50",
+        "hr": "Brojevi od 1 do 50",
+        "id": "Angka 1–50",
+        "it": "Numeri da 1 a 50",
+        "ja": "数字 1〜50",
+        "ko": "숫자 1–50",
+        "nb": "Tall 1–50",
+        "nl": "Getallen 1–50",
+        "pl": "Liczby 1–50",
+        "pt-BR": "Números de 1 a 50",
+        "ro": "Numerele 1–50",
+        "ru": "Числа 1–50",
+        "sk": "Čísla 1–50",
+        "sl": "Števila od 1 do 50",
+        "sr": "Бројеви 1–50",
+        "sv": "Talen 1–50",
+        "tr": "1–50 Arası Sayılar",
+        "uk": "Числа 1–50",
+        "vi": "Các số từ 1 đến 50",
+        "zh-CN": "数字1–50"
+      }
+    },
+    {
+      "slug": "ships",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "etching"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "السفن والقوارب",
+        "bg": "Кораби и лодки",
+        "cs": "Lodě a čluny",
+        "da": "Skibe og både",
+        "de": "Schiffe und Boote",
+        "el": "Πλοία και βάρκες",
+        "en": "Ships and Boats",
+        "es-419": "Barcos y botes",
+        "fr": "Navires et bateaux",
+        "he": "ספינות וסירות",
+        "hi": "जहाज़ और नावें",
+        "hr": "Brodovi i čamci",
+        "id": "Kapal dan Perahu",
+        "it": "Navi e barche",
+        "ja": "船とボート",
+        "ko": "배와 보트",
+        "nb": "Skip og båter",
+        "nl": "Schepen en boten",
+        "pl": "Statki i łodzie",
+        "pt-BR": "Navios e barcos",
+        "ro": "Nave și bărci",
+        "ru": "Корабли и лодки",
+        "sk": "Lode a člny",
+        "sl": "Ladje in čolni",
+        "sr": "Бродови и чамци",
+        "sv": "Skepp och båtar",
+        "tr": "Gemiler ve Tekneler",
+        "uk": "Кораблі та човни",
+        "vi": "Tàu và thuyền",
+        "zh-CN": "大船和小船"
+      }
+    },
+    {
+      "slug": "space",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "moebius"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الفضاء",
+        "bg": "Космос",
+        "cs": "Vesmír",
+        "da": "Rummet",
+        "de": "Weltraum",
+        "el": "Διάστημα",
+        "en": "Space",
+        "es-419": "El espacio",
+        "fr": "L'espace",
+        "he": "החלל",
+        "hi": "अंतरिक्ष",
+        "hr": "Svemir",
+        "id": "Luar Angkasa",
+        "it": "Lo spazio",
+        "ja": "宇宙",
+        "ko": "우주",
+        "nb": "Verdensrommet",
+        "nl": "De ruimte",
+        "pl": "Kosmos",
+        "pt-BR": "Espaço",
+        "ro": "Spațiul cosmic",
+        "ru": "Космос",
+        "sk": "Vesmír",
+        "sl": "Vesolje",
+        "sr": "Свемир",
+        "sv": "Rymden",
+        "tr": "Uzay",
+        "uk": "Космос",
+        "vi": "Vũ trụ",
+        "zh-CN": "太空"
+      }
+    },
+    {
+      "slug": "toys",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "crayon"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "الألعاب",
+        "bg": "Играчки",
+        "cs": "Hračky",
+        "da": "Legetøj",
+        "de": "Spielzeug",
+        "el": "Παιχνίδια",
+        "en": "Toys",
+        "es-419": "Juguetes",
+        "fr": "Les jouets",
+        "he": "צעצועים",
+        "hi": "खिलौने",
+        "hr": "Igračke",
+        "id": "Mainan",
+        "it": "I giocattoli",
+        "ja": "おもちゃ",
+        "ko": "장난감",
+        "nb": "Leker",
+        "nl": "Speelgoed",
+        "pl": "Zabawki",
+        "pt-BR": "Brinquedos",
+        "ro": "Jucării",
+        "ru": "Игрушки",
+        "sk": "Hračky",
+        "sl": "Igrače",
+        "sr": "Играчке",
+        "sv": "Leksaker",
+        "tr": "Oyuncaklar",
+        "uk": "Іграшки",
+        "vi": "Đồ chơi",
+        "zh-CN": "玩具"
+      }
+    },
+    {
+      "slug": "transport",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-12-03",
+      "defaultStyle": "photo",
+      "styles": [
+        "photo",
+        "crayon"
+      ],
+      "cards": 30,
+      "titles": {
+        "ar": "وسائل النقل",
+        "bg": "Превозни средства",
+        "cs": "Doprava",
+        "da": "Transportmidler",
+        "de": "Verkehrsmittel",
+        "el": "Μέσα μεταφοράς",
+        "en": "Transport",
+        "es-419": "Transportes",
+        "fr": "Les transports",
+        "he": "כלי תחבורה",
+        "hi": "यातायात के साधन",
+        "hr": "Prijevozna sredstva",
+        "id": "Transportasi",
+        "it": "I mezzi di trasporto",
+        "ja": "乗り物",
+        "ko": "탈것",
+        "nb": "Transport",
+        "nl": "Vervoer",
+        "pl": "Środki transportu",
+        "pt-BR": "Meios de transporte",
+        "ro": "Mijloace de transport",
+        "ru": "Транспорт",
+        "sk": "Doprava",
+        "sl": "Prevozna sredstva",
+        "sr": "Превозна средства",
+        "sv": "Transportmedel",
+        "tr": "Taşıtlar",
+        "uk": "Транспорт",
+        "vi": "Phương tiện giao thông",
+        "zh-CN": "交通工具"
+      }
+    },
+    {
+      "slug": "weather",
+      "version": 1,
+      "tier": 1,
+      "added": "2026-08-18",
+      "defaultStyle": "ink",
+      "styles": [
+        "ink",
+        "hiroshige"
+      ],
+      "cards": 50,
+      "titles": {
+        "ar": "الطقس",
+        "bg": "Времето",
+        "cs": "Počasí",
+        "da": "Vejret",
+        "de": "Wetter",
+        "el": "Καιρός",
+        "en": "Weather",
+        "es-419": "El tiempo",
+        "fr": "La météo",
+        "he": "מזג אוויר",
+        "hi": "मौसम",
+        "hr": "Vrijeme",
+        "id": "Cuaca",
+        "it": "Il tempo",
+        "ja": "天気",
+        "ko": "날씨",
+        "nb": "Været",
+        "nl": "Het weer",
+        "pl": "Pogoda",
+        "pt-BR": "O tempo",
+        "ro": "Vremea",
+        "ru": "Погода",
+        "sk": "Počasie",
+        "sl": "Vreme",
+        "sr": "Време",
+        "sv": "Väder",
+        "tr": "Hava Durumu",
+        "uk": "Погода",
+        "vi": "Thời tiết",
+        "zh-CN": "天气"
+      }
+    }
+  ]
+}

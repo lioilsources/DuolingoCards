@@ -67,6 +67,15 @@ type Style struct {
 	// steps ControlNet stays applied. Releasing it before the end lets the style
 	// model finish the surface (brushwork, shading) unconstrained. 0 → default.
 	ControlEnd float64
+	// Checkpoint overrides the backend's SDXL checkpoint for this style. Some
+	// media are beyond Illustrious (an anime model): claymation, linocut and
+	// chalk on a blackboard only take on Juggernaut XL, which shares the SDXL
+	// architecture and so the same ControlNet. Empty → the backend default.
+	Checkpoint string
+	// DropBackground strips the card brief's background/surface tags (e.g.
+	// "white background") from the prompt: a style whose medium *is* the
+	// background, like chalkboard, cannot take while the brief asks for white.
+	DropBackground bool
 }
 
 // Prompt is the expanded result for one (brief, style) pair.
@@ -214,13 +223,13 @@ var (
 	StyleInk = Style{
 		Name:    "ink",
 		Backend: BackendIllustrious,
-		PositiveSuffix: "(ink brush painting:1.5), (sumi-e brushwork:1.3), " +
-			"(black ink outlines:1.2), expressive loose brushstrokes, wet ink bleeding into fibres, " +
-			"dry brush texture, large areas of empty washi paper, minimal restrained composition, " +
-			"single accent of vermilion seal",
+		PositiveSuffix: "(sumi-e:1.4), (ink wash painting:1.4), (black ink outlines:1.2), " +
+			"expressive loose brushwork texture, ink bleeding into paper fibres, " +
+			"large areas of empty washi paper, minimal restrained composition",
 		ExtraNegative: "(photorealistic:1.4), (photograph:1.3), 3d render, hdr, realistic texture, " +
-			"digital vector, flat solid fill, smooth gradient, " +
-			"busy background, hard mechanical outlines, (rice:1.2), bowl of rice, food",
+			"digital vector, flat solid fill, smooth gradient, busy background, " +
+			"(paintbrush:1.6), (brush:1.4), calligraphy brush, pen, ink bottle, art supplies, hand, holding, " +
+			"(rice:1.2), bowl of rice, food",
 		Img2Img:         true,
 		BaseStyle:       "photo",
 		Denoise:         0.90,
@@ -315,22 +324,279 @@ var (
 	}
 )
 
+// Release Lab styles (Ol1nLLM wave 7 + media candidates): restyles of the
+// photo base with the ink/watercolor ControlNet balance the Lab previews used.
+var (
+	StyleLabVectorFlat = Style{
+		Name:            "vector-flat",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(flat vector illustration:1.5), (vector trace:1.3), clean geometric shapes, solid color fills, limited palette, simple background, no lineart",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, gradient, painterly, brush stroke, paper texture",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabGouache = Style{
+		Name:            "gouache",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(gouache (medium):1.5), (painting (medium):1.2), flat opaque brushwork, matte even color, clean poster-like shapes, chalky surface, paper texture",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, glossy, smooth gradient",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabWatercolorWet = Style{
+		Name:            "watercolor-wet",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(watercolor (medium):1.5), wet-on-wet washes, bleeding edges, pigment blooms, granulating pigment, paper texture, white paper preserved, no lineart",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, flat solid fill, hard outlines",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabWatercolorInkLine = Style{
+		Name:            "watercolor-ink-line",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(watercolor (medium):1.4), (ink (medium):1.3), thin loose pen lineart, light transparent wash overrunning the outlines, sketchbook paper, white paper left open",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, flat solid fill, heavy shading",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabEtching = Style{
+		Name:            "etching",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(etching:1.5), (crosshatching:1.3), hatching (texture), fine parallel lines, monochrome, sepia, warm black ink, plate mark border, cotton paper texture",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, color, colorful, smooth gradient, digital vector",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabLinocut = Style{
+		Name:            "linocut",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(black and white linocut print:1.6), (high contrast:1.4), monochrome, thick white gouged grooves, solid black ink areas, carving marks, thick outlines, paper texture",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, color, colorful, smooth gradient, soft shading",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         1.0,
+		ControlNet:      true,
+		ControlStrength: 0.85,
+		ControlEnd:      0.70,
+		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+	}
+	StyleLabCrayon = Style{
+		Name:            "crayon",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(crayon (medium):1.5), wax crayon drawing, rough grainy strokes, childlike scribbled fill, paper showing through, colorful, white background, paper texture",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, smooth gradient, clean lineart",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabLowPoly = Style{
+		Name:            "low-poly",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(low poly:1.5), 3d, flat triangular facets, hard faceted shading, visible polygon edges, flat color, no lineart, depth of field",
+		ExtraNegative:   "(photograph:1.3), painterly, brush stroke, paper texture, sketch",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabClaymation = Style{
+		Name:            "claymation",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(claymation:1.6), (plasticine figure:1.4), 3d clay render, stop-motion puppet look, thumbprints in clay, lumpy hand-shaped surface, matte saturated color, depth of field",
+		ExtraNegative:   "anime, 2d, flat illustration, lineart, painterly, brush stroke, sketch",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.85,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.50,
+		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+	}
+	StyleLabStickerCollage = Style{
+		Name:            "sticker-collage",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(die-cut sticker:1.5), (single sticker:1.3), thick white outline border, flat cartoon colors, simple cel shading, glossy vinyl, pastel background",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, brush stroke, paper texture, monochrome, (text:1.4), letters, words, logo, label, (small stickers:1.4), (stickers on object:1.4), multiple stickers, patches, badges",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.85,
+		DropBackground:  true,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabPressedFlowers = Style{
+		Name:            "pressed-flowers",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(dried flower:1.4), (pressed flower art:1.4), collage, flattened translucent petals, herbarium sheet, faded natural colors, muted colors, paper texture",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, glossy, neon",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabPaperSculptureLayered = Style{
+		Name:            "paper-sculpture-layered",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(papercraft (medium):1.5), (paper cutout:1.3), layered cut paper light box, stacked silhouette sheets, glowing backlight, diorama, soft shadow gradients",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, brush stroke, sketch",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabPolishPoster = Style{
+		Name:            "polish-poster",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(polish poster school:1.4), (gouache (medium):1.3), poster (medium), rough dry-brush shapes, surreal, painterly, limited palette, muted background, one acid accent color, ragged paper grain",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, glossy, text, lettering",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabChalkboard = Style{
+		Name:            "chalkboard",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(chalk drawing on a black chalkboard:1.6), (black background:1.4), (bright white and pastel chalk lines:1.4), high contrast, light chalk numerals and shapes, dusty soft edges, smudge, eraser haze",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, white background, paper, digital vector, glossy, (black shapes:1.3), dark on dark, low contrast",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         1.0,
+		ControlNet:      true,
+		ControlStrength: 0.80,
+		ControlEnd:      0.60,
+		Checkpoint:      "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+		DropBackground:  true,
+	}
+	StyleLabBlueprint = Style{
+		Name:            "blueprint",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(blueprint (medium):1.5), blue background, blue theme, thin white technical lineart, diagram, dimension marks, fine grid, monochrome",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, colorful, painterly, photograph, text",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabIllumination = Style{
+		Name:            "illumination",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(illuminated manuscript:1.5), medieval, gold leaf, ornate vine border, flat jewel tones, parchment, vellum, traditional media",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, modern, glossy, text",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabRackham = Style{
+		Name:            "rackham",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(edwardian book illustration:1.4), (ink (medium):1.3), (watercolor (medium):1.2), sinuous sepia pen line, muted transparent washes, gnarled contours, brown theme, grey-green, aged paper texture",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, saturated colors, glossy",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabMoebius = Style{
+		Name:            "moebius",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(french comic art:1.4), fine even pen lineart, stippling (texture), hatching (texture), soft pastel flat color, spacious clean composition, airy luminous light",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, painterly, oil painting, heavy shading, dark",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+	StyleLabHiroshige = Style{
+		Name:            "hiroshige",
+		Backend:         BackendIllustrious,
+		PositiveSuffix:  "(ukiyo-e woodblock print:1.5), bokashi gradient from deep indigo into pale sky, flat color shapes, thin dark outline, slanting fine lines, washi paper texture, traditional media",
+		ExtraNegative:   "(photorealistic:1.4), (photograph:1.3), hdr, realistic texture, digital vector, smooth shading, glossy",
+		Img2Img:         true,
+		BaseStyle:       "photo",
+		Denoise:         0.88,
+		ControlNet:      true,
+		ControlStrength: 0.72,
+		ControlEnd:      0.52,
+	}
+)
+
 // DefaultStyles maps style name → Style for the built-ins.
 var DefaultStyles = map[string]Style{
-	StylePhoto.Name:              StylePhoto,
-	StylePonyCartoon.Name:           StylePonyCartoon,
-	StylePonyWatercolor.Name:        StylePonyWatercolor,
-	StylePonyOil.Name:               StylePonyOil,
-	StyleIllustriousAnime.Name:      StyleIllustriousAnime,
-	StyleIllustriousStorybook.Name:  StyleIllustriousStorybook,
-	StyleIllustriousFlat.Name:       StyleIllustriousFlat,
-	StyleIllustriousUkiyoe.Name:     StyleIllustriousUkiyoe,
-	StyleInk.Name:        StyleInk,
-	StyleWatercolor.Name: StyleWatercolor,
-	StyleIllustriousOil.Name:        StyleIllustriousOil,
-	StylePastel.Name:     StylePastel,
-	StyleIllustriousMucha.Name:      StyleIllustriousMucha,
-	StyleIllustriousVanGogh.Name:    StyleIllustriousVanGogh,
+	StylePhoto.Name:                    StylePhoto,
+	StylePonyCartoon.Name:              StylePonyCartoon,
+	StylePonyWatercolor.Name:           StylePonyWatercolor,
+	StylePonyOil.Name:                  StylePonyOil,
+	StyleIllustriousAnime.Name:         StyleIllustriousAnime,
+	StyleIllustriousStorybook.Name:     StyleIllustriousStorybook,
+	StyleIllustriousFlat.Name:          StyleIllustriousFlat,
+	StyleIllustriousUkiyoe.Name:        StyleIllustriousUkiyoe,
+	StyleInk.Name:                      StyleInk,
+	StyleWatercolor.Name:               StyleWatercolor,
+	StyleIllustriousOil.Name:           StyleIllustriousOil,
+	StylePastel.Name:                   StylePastel,
+	StyleIllustriousMucha.Name:         StyleIllustriousMucha,
+	StyleIllustriousVanGogh.Name:       StyleIllustriousVanGogh,
+	StyleLabVectorFlat.Name:            StyleLabVectorFlat,
+	StyleLabGouache.Name:               StyleLabGouache,
+	StyleLabWatercolorWet.Name:         StyleLabWatercolorWet,
+	StyleLabWatercolorInkLine.Name:     StyleLabWatercolorInkLine,
+	StyleLabEtching.Name:               StyleLabEtching,
+	StyleLabLinocut.Name:               StyleLabLinocut,
+	StyleLabCrayon.Name:                StyleLabCrayon,
+	StyleLabLowPoly.Name:               StyleLabLowPoly,
+	StyleLabClaymation.Name:            StyleLabClaymation,
+	StyleLabStickerCollage.Name:        StyleLabStickerCollage,
+	StyleLabPressedFlowers.Name:        StyleLabPressedFlowers,
+	StyleLabPaperSculptureLayered.Name: StyleLabPaperSculptureLayered,
+	StyleLabPolishPoster.Name:          StyleLabPolishPoster,
+	StyleLabChalkboard.Name:            StyleLabChalkboard,
+	StyleLabBlueprint.Name:             StyleLabBlueprint,
+	StyleLabIllumination.Name:          StyleLabIllumination,
+	StyleLabRackham.Name:               StyleLabRackham,
+	StyleLabMoebius.Name:               StyleLabMoebius,
+	StyleLabHiroshige.Name:             StyleLabHiroshige,
 }
 
 // ponyQualityTags is the conventional Pony quality preamble.
@@ -458,8 +724,8 @@ func expandTags(b content.VisualBrief, s Style, qualityTags, baseNegative string
 	if b.Subject != "" {
 		tags = append(tags, b.Subject)
 	}
-	tags = append(tags, b.Attrs...)
-	tags = append(tags, b.Setting...)
+	tags = append(tags, keepTags(b.Attrs, s.DropBackground)...)
+	tags = append(tags, keepTags(b.Setting, s.DropBackground)...)
 	if s.PositiveSuffix != "" {
 		tags = append(tags, s.PositiveSuffix)
 	}
@@ -478,4 +744,20 @@ func expandTags(b content.VisualBrief, s Style, qualityTags, baseNegative string
 		Positive: pos,
 		Negative: strings.Join(negParts, ", "),
 	}
+}
+
+// keepTags returns tags without background/surface descriptions when drop is set.
+func keepTags(tags []string, drop bool) []string {
+	if !drop {
+		return tags
+	}
+	out := make([]string, 0, len(tags))
+	for _, t := range tags {
+		l := strings.ToLower(t)
+		if strings.Contains(l, "background") || strings.Contains(l, "surface") {
+			continue
+		}
+		out = append(out, t)
+	}
+	return out
 }

@@ -36,6 +36,9 @@ class AppLocalizationsTh extends AppLocalizations {
   String get badgePurchased => 'ซื้อแล้ว';
 
   @override
+  String get badgeNew => 'ใหม่';
+
+  @override
   String get badgePaidDeck => 'ชุดการ์ดแบบชำระเงิน';
 
   @override
@@ -372,6 +375,123 @@ class AppLocalizationsTh extends AppLocalizations {
   String get styleVanGoghDesc => 'ฝีแปรงหมุนวนแบบโพสต์อิมเพรสชันนิสม์';
 
   @override
+  String get styleVectorFlat => 'รูปทรงเรขาคณิต';
+
+  @override
+  String get styleVectorFlatDesc => 'รูปทรงแบนคมชัดพร้อมเส้นขอบเรียบสะอาด';
+
+  @override
+  String get styleGouache => 'กวอช';
+
+  @override
+  String get styleGouacheDesc => 'สีด้านทึบแสงในโทนเข้มสด';
+
+  @override
+  String get styleWatercolorWet => 'สีน้ำเปียก';
+
+  @override
+  String get styleWatercolorWetDesc => 'สีที่ซึมไหลนุ่มนวลบนกระดาษเปียก';
+
+  @override
+  String get styleWatercolorInkLine => 'หมึกและสีน้ำ';
+
+  @override
+  String get styleWatercolorInkLineDesc => 'เส้นหมึกละเอียดกับสีน้ำบางเบา';
+
+  @override
+  String get styleEtching => 'งานแกะกรด';
+
+  @override
+  String get styleEtchingDesc => 'เส้นแกะสลักละเอียดเหมือนภาพพิมพ์เก่า';
+
+  @override
+  String get styleLinocut => 'ภาพพิมพ์แกะลิโนเลียม';
+
+  @override
+  String get styleLinocutDesc => 'รูปทรงแกะสลักชัดเจนพิมพ์ด้วยสีไม่กี่สี';
+
+  @override
+  String get styleCrayon => 'สีเทียน';
+
+  @override
+  String get styleCrayonDesc => 'ลายเส้นสีเทียนแบบเนื้อไข เหมือนภาพวาดของเด็ก';
+
+  @override
+  String get styleLowPoly => 'โลว์โพลี';
+
+  @override
+  String get styleLowPolyDesc => 'ประกอบจากสามเหลี่ยมสีเรียบ';
+
+  @override
+  String get styleClaymation => 'ดินน้ำมัน';
+
+  @override
+  String get styleClaymationDesc => 'ปั้นจากดินน้ำมันนุ่ม ๆ';
+
+  @override
+  String get styleStickerCollage => 'สติกเกอร์คอลลาจ';
+
+  @override
+  String get styleStickerCollageDesc => 'สติกเกอร์ตัดเป็นรูปพร้อมขอบสีขาว';
+
+  @override
+  String get stylePressedFlowers => 'ดอกไม้อัดแห้ง';
+
+  @override
+  String get stylePressedFlowersDesc => 'ทำจากกลีบดอกไม้และใบไม้แห้ง';
+
+  @override
+  String get stylePaperSculptureLayered => 'กระดาษตัด';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'กระดาษตัดซ้อนหลายชั้นพร้อมเงานุ่ม ๆ';
+
+  @override
+  String get stylePolishPoster => 'โปสเตอร์เรโทร';
+
+  @override
+  String get stylePolishPosterDesc => 'งานโปสเตอร์โดดเด่นจากกลางศตวรรษที่ 20';
+
+  @override
+  String get styleChalkboard => 'กระดานดำ';
+
+  @override
+  String get styleChalkboardDesc => 'ภาพวาดด้วยชอล์กบนกระดานสีเข้ม';
+
+  @override
+  String get styleBlueprint => 'พิมพ์เขียว';
+
+  @override
+  String get styleBlueprintDesc => 'เส้นเทคนิคสีขาวบนพื้นสีน้ำเงิน';
+
+  @override
+  String get styleIllumination => 'ต้นฉบับตกแต่งลายมือ';
+
+  @override
+  String get styleIlluminationDesc => 'ศิลปะหนังสือยุคกลางพร้อมทองคำเปลว';
+
+  @override
+  String get styleRackham => 'หมึกนิทานเทพนิยาย';
+
+  @override
+  String get styleRackhamDesc =>
+      'เส้นหมึกบอบบางและสีน้ำอ่อนแบบหนังสือนิทานเก่า';
+
+  @override
+  String get styleMoebius => 'ลายเส้นการ์ตูน';
+
+  @override
+  String get styleMoebiusDesc => 'เส้นการ์ตูนคมสะอาดและสีเรียบสดใส';
+
+  @override
+  String get styleHiroshige => 'ภาพพิมพ์แกะไม้';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'ภาพพิมพ์ทิวทัศน์ญี่ปุ่นพร้อมการไล่สีนุ่มนวล';
+
+  @override
   String get langAr => 'อาหรับ';
 
   @override
@@ -421,4 +541,76 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get langZhCN => 'จีน';
+
+  @override
+  String get allDecksTitle => 'ทุกชุด';
+
+  @override
+  String get allDecksSubtitle => 'ทุกชุด รวมถึงชุดที่เพิ่มในภายหลัง';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'คุณมี $count ชุดอยู่แล้ว เราหักให้แล้ว',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'การซื้อจะปลดล็อกทุกชุด รวมถึงชุดที่เพิ่มในภายหลัง — ทุกภาษาและทุกสไตล์ ชุดค่านี้จะถูกเพิ่มลงในหน้าจอหลักของคุณ';
+
+  @override
+  String get langBg => 'บัลแกเรีย';
+
+  @override
+  String get langDa => 'เดนมาร์ก';
+
+  @override
+  String get langHr => 'โครเอเชีย';
+
+  @override
+  String get langIt => 'อิตาลี';
+
+  @override
+  String get langNb => 'นอร์เวย์';
+
+  @override
+  String get langNl => 'ดัตช์';
+
+  @override
+  String get langPl => 'โปแลนด์';
+
+  @override
+  String get langRo => 'โรมาเนีย';
+
+  @override
+  String get langSk => 'สโลวัก';
+
+  @override
+  String get langSl => 'สโลวีเนีย';
+
+  @override
+  String get langSr => 'เซอร์เบีย';
+
+  @override
+  String get langSv => 'สวีเดน';
+
+  @override
+  String get langUk => 'ยูเครน';
+
+  @override
+  String get settingsTitle => 'การตั้งค่า';
+
+  @override
+  String get statsToggle => 'สถิติการใช้งานแบบไม่ระบุตัวตน';
+
+  @override
+  String get statsToggleSubtitle =>
+      'ช่วยปรับปรุงแอป ไม่มีบัญชี ไม่มีตัวระบุ ไม่มีสิ่งที่คุณพิมพ์ การปิดจะลบข้อมูลที่ยังไม่ได้ส่ง';
+
+  @override
+  String get rateApp => 'ให้คะแนนแอป';
 }

@@ -1,217 +1,354 @@
 lang: de
 pivot: false
-title: Meeresgetier
+title: Meerestiere
 cards:
-  animal.anglerfish:
-    label: Meeresdämon
-    summary: Tiefseefisch mit einer am Kopf befestigten biolu-minescenz ausgestatteten Köder.
-    info: Der Meeresdämon (Lophius) lebt im Dunkel des Oceans unterhalb von etwa tausend Metern Tiefe. Weibchen besitzen an der Stirn eine bioleuchtende Angelhakenstruktur namens Illicitum zur Anziehung ihrer Beute und Männchen. Der männliche Dämon ist außergewöhnlich klein – nachdem er ein Weibchen gefunden hat, hängt sich daran fest und verschmilzt mit ihm auf biologistische Art.
-  animal.barnacle:
-    label: Thyreobräu
-    summary: Kleine Krustentierart, die auf Steinen oder Schiffsgehäusen sesshaft ist.
-    info: Barnen sind sesshafte Krebstiere der Unterklasse Cirripedia und heften sich mit einem Zementabsonderung an Felsen, Schiffsrümpfe sowie Wale an. Sie ernähren sich durch Filtration von Plankton mithilfe ihrer aus dem Gehäuse hervorstehenden Beine.
-  animal.beluga_whale:
-    label: Belaug
-    summary: Kleine weißer Nordpolwalfisch mit gerundeter Kopfform.
-    info: Die Beluga ist eine kleine weiße Wale aus den Meeren des Arktischen und Subarctischen Raums mit einem markanten runden Stirnteil namens Melone zur Echoortung.
-  animal.blue_tang:
-    label: Blaues Meer
-    summary: Helle blaue Riffschwärme; Star aus Finding Nemo.
-    info: Der Blaue Tang (Paracantheirus hepatus) ist eine kleine Meeresfischart mit hellblauer Färbung und einem gelben Schwanz aus den Korallenriffen des Indischen Ozeans und Pazifiks. Der Film 'Finding Nemo' steigerte das Interesse an seiner Tierhaltung, obwohl er anspruchsvoll im Käfigleben ist. Er besitzt einen Schneidrand am Grund der Flosse (Skalpell), von dem sich die Bezeichnung Surgeonfish ableitet.
-  animal.carp_river:
-    label: Flußbarbe
-    summary: Große goldbraune Süßwasserfischart, welche sich vor allem an Flüssen oder Teichen ansiedelt.
-    info: Der Flussbarsch ist von asiatischem Ursprung und wurde bereits im Mittelalter nach Europa eingeführt. Er frisst alles und grabbelt am Boden herum, wobei er das Wasser verschmutzen kann. Der Flussbarsch symbolisiert die tschechischen Weihnachten – Händler verkaufen ihn auf dem Markt lebend aus Becken. Zu den weltweit meistgezüchteten Fischen gehört der Flussbarsch mit über hundert Zuchtrassen.
-  animal.catfish:
-    label: Welse
-    summary: Großer Fisch mit Schnurrhaaren am Boden der Flüsse verborgen.
-    info: Der Große Welse ist die größte Süßwasserfischart Europas und kann eine Länge von über zwei Metern sowie ein Gewicht von mehr als 100 Kilogramm erreichen.
-  animal.clam:
-    label: Großer Muschelnachtmahr
-    summary: Die weltweit größten Muscheln leben an Korallenriffen des Tropik.
-    info: Der Große Muschelkrebsschwanzfisch ist die größte Schnecke der Welt und erreicht eine Länge von über einem Meter sowie ein Gewicht von mehr als 200 Kilogramm. Er lebt im Symbiosenverhältnis mit photosynthetischen Algen namens Zooxantellen innerhalb seiner Mantelfläche. Der Tier kann älter werden als 100 Jahre alt sein.
-  animal.clown_triggerfish:
-    label: Clownpfefferfisch
-    summary: Farbfroh gestaltetes tropisches Riff-Fischen mit weißlichen Punkten und orange gefärbtem Maul.
-    info: "{\"hint\":\"fremdgestylte Korallengestaltete Fische (Balistoides conspicillum)\",\"info\":\"Die Clown-Puffer ist eine große tropische Meeresfischart aus der Familie Balistidae mit einem der farbenprächtigsten Erscheinungsbilder unter den Meeresschildkröten.\r\nSie hat starke Zähne zum Brechen harter Korallen und Muscheln\r\nDer Name Puffer stammt von dem ersten Rückenstachel, der wie ein Sicherungsmechanismus funktioniert, um die Beweglichkeit des zweiten Stachels zu blockieren.\r\nIm Brutzeitraum kann sie gegenüber Tauchern aggressiv sein\",\"label\":\"Clownpfefferfisch\",\"summary\":\"Farbfrohe tropische Fischart mit weißen Flecken und orangefarbenem Mund.\"}"
-  animal.clownfish:
-    label: Augen-Klappfisch
-    summary: Ein orangefarbener Fisch aus der Familie Amphiprionidae, der eng verbunden mit giftigen Meeresseesternen lebt.
-    info: Der Augenklappfisch lebt mit Seesternebielen zusammen und ist gegen deren Gifte durch eine Schutzschicht immun. Er hält die Anemonen sauber und vertreibt Raubtiere, während sie ihm Sicherheit bieten. Alle Klappfische werden zunächst als Männchen geboren – das dominante Individuum kann sich später zu einer Weiblichkeit entwickeln.
-  animal.crab:
-    label: Hummer
-    summary: Zehnfüßiger Krebs mit Panzer und Scherenklauen, der seitlich bewegt.
-    info: Ein Hummer ist ein Gliederfußtier aus dem Unterstamm der Kurzschwänge (Brachyura). Er hat einen harten Chitinkorpuspanzer, den er regelmäßig abstoßen muss (Ecdyse), um wachsen zu können. Seine Bewegung erfolgt charakteristisch zur Seite. Die Scheren dienen sowohl der Verteidigung als auch der Beutefangtechnik und Kommunikation. Sie leben sowohl im Meer, als auch in Süßwasser oder auf Land.
   animal.dolphin:
-    label: Delphin
-    summary: Intelligenter Meeresbewohner, der in Gruppen lebt und aus dem Wasser springt.
-    info: Der Delphin ist ein Meeressäuger aus der Familie der Delphine. Er ist bekannt für seine hohe Intelligenz, die Fähigkeit zur Echolokation sowie sein spielerisches Verhalten – Delphine lieben es, über Wellen zu springen und kommunizieren durch Pfeifen und Klicken. Sie leben in Gruppen namens Schwärme und sind nahe Verwandte der Wale.
-  animal.dugong:
-    label: Mantelhai
-    summary: Stiller Meerbewohner aus dem Indischen und pazifischen Raum nahe Verwandtschaft zum Mantel.
-    info: |-
-      Der Delfin ist ein mit dem Manati verwandter Meersäuger im Indischen und Pazifischen Ozean,
-      der ausschließlich von Seegras ernährt wird
-      und als mögliche Inspiration für Meerjungfrauen gilt;
-      die Seeleute verwechselten ihn fälschlicherweise mit anderen Meereswesen.
-  animal.eel:
-    label: Aal/Morra
-    summary: Schlangeartiger Fisch bewegend durch Spalten des Korallentanks.
-    info: Eine Morähe ist ein großer Meeresfisch aus der Familie Muraniden, die sich hinter Rissen im Korallenreefs versteckt. Sie hat zwei Kieferpaare – zusätzlich zu den Mundkiefern besitzt sie innere Schlundkiefe zum Zerren ihrer Beute ins Halsbereich rein. Sie greift nicht aggressiv an und beißt meist nur nach Provokation.
-  animal.flying_fish:
-    label: Lettorneurfisch
-    summary: Ein tropischer Fisch mit flügelartigen Brustflossen zum Gleiten über dem Meer.
-    info: Der Letourneurfisch ist eine Tiefseefische aus der Familie Exocoetiden und kann von Wasser abheben sowie durch die Luft gleiten.
-  animal.frogfish:
-    label: Froschangel
-    summary: Versteckt auf Korallenriffen lauerndes Raubtier, das seine Opfer anlockt.
-    info: Der Anglerfisch (Anglerfish), auch als Antennarius bezeichnet, ist eine kleine Meeresfischart aus der Familie der Antennarier mit hervorragender Tarnung. Er hat Brustflossen geformt wie Füße und bewegt sich damit über den Grund. An seiner ersten Rückenfinne trägt er einen mobilen Köder zum Locken von Beute.
-  animal.giant_squid:
-    label: riesiger Oktopus
-    summary: Das weltweit grössste weichteilige Lebewesen aus den Tiefseebereichen.
-    info: Riesengroße Tintenfische (Architeuthis dux) sind die größten Weichtiere der Welt und erreichen Längen von über 13 Metern. Sie besitzen die grössten Augen im Tierreich mit einem Durchmesser von mehr als 25 Zentimetern – angepasst an das Dunkel der Tiefe. Sie leben auf Meerestiefen zwischen 300 bis 1 000 Meter tief und bilden eine Hauptbeute für Wale. Erstmals wurde ein lebender Riesen-Tintenfisch am Meeresgrund fotografisch festgehalten erst ab dem Jahr 2004.
-  animal.hammerhead_shark:
-    label: Hammerhai
-    summary: Ein Haifisch mit einem typischen breiten kopfartigen Körper.
-    info: Der Hammerhai ist eine Gruppe von Haien mit einer ungewöhnlich verbreiterten flachen Kopfform (Cephaloflex). Der ausgedehnte Schädel ermöglicht bessere Beuteerkennung durch die elektrosensiblen Organe und verbessertes Manövriervermögen im Wasser.
-  animal.horseshoe_crab:
-    label: Hufeißenkrabs
-    summary: Ein uralter Tierschwimmer der seit über vierfünfig Million Jahren fast gleich geblieben.
-    info: Der Hufeisenkrebs ist ein etwa 450 Millionen Jahre alter Gliederfußtier aus dem Devon mit kaum verändertem Aussehen bis heute. Er steht nicht im Verwandtschaftsverband zu den wahren Krustentieren wie Krebstierchen oder Garnelen und ist näher verwandt mit Spinnentieren als solche. Sein blaues Blut enthält eine besondere Substanz namens Koagulin genutzt für Tests auf Sicherheit von Medikamenten sowie Impfstoffen.
-  animal.jellyfish:
-    label: Muschelwurm
-    summary: Transparents marines Tier im Glockenform mit giftigen Tentakeln.
-    info: Ein Muschelwurm ist ein mariner Lebewesen aus dem Stamm der Nesseltiere ohne Gehirn, Herz oder Knochen – sein Körper besteht zu 95 % aus Wasser. Es bewegt sich durch die pulsierende Bewegung seiner glockenförmigen Form voran. Die Tentakel enthalten stechende Zellen (Nematocyten), die Beute lähmen können. Einige Arten sind fast unsterblich – sie können in einen jugendlichen Zustand zurückkehren.
-  animal.lionfish:
-    label: Seeadler
-    summary: Giftiger Tropenfish mit dramatischen Dörntern und gestreiftem Erscheinungsbild.
-    info: Der Rotfleckige Seeadler ist eine giftige Meeresfischart aus der Familie der Steinfische mit markanten roten und weißen Streifen sowie schmerzhaften Dornen. Der Giftstoff verursacht starke Schmerzen; Lebensgefahr entsteht selten. Er gilt als invasive Art im karibischen Raum und Mittelmeer, wo er einheimische Fischarten stark dezimierte.
-  animal.lobster:
-    label: Krebs
-    summary: Großmarinischer Krebstier mit Scherenklauen; kocht rötlich aber lebt blaugrün.
-    info: Der Atlantische Hummer ist ein großer mariner Krebs aus der Familie der Neprowiden und kann eine Länge von über 60 Zentimetern erreichen. Er hat im rohen Zustand einen dunkelbläulich-grünen Farbton und färbt sich erst beim Kochen rot durch die Bildung eines Ketons. Der Hummer kann mehr als fünfzig Jahre alt werden.
-  animal.manatee:
-    label: Dugongs/Mantische
-    summary: Langsam bewegender mariner Pflanzenfresser genannt Seebulle.
-    info: Der Delfinartige Hai (Manati) ist ein großer Meeresbewohner, der ausschließlich von Meergras ernährt wird.
-  animal.manta_ray:
-    label: Rai-Manta
-    summary: Eine große elegante Fischflosse, welche das Phytoplankton nahe der Meeresoberfläche filternd aufnimmt.
-    info: Der Riffmanta ist die größere Art der Mantas mit einer Flügelspanne von über sieben Metern und einem Gewicht von mehr als zweitausend Kilogramm. Er fängt Plankton durch Kiemenbleche während des Schwimmens mit offener Kiefer an. Der Manta hat keinen giftigen Stachel und stellt für den Menschen keine Gefahr dar.
-  animal.mussel:
-    label: Edelmuschel
-    summary: Dunkle Muschelschwärme auf Steinen im Gezeitengebiet.
-    info: Die Edelmuschel ist eine Muschelart aus den Flutzonen des Atlantiks und Pazifiks. Sie hält sich an Felsen mit festen Seidenfäden namens Byssus fest. Die Miesmuscheln filtern das Wasser und dienen als Indikator für die Verschmutzung der Ozeane durch Toxine sowie Schwermetalle.
-  animal.narwhal:
-    label: Walros
-    summary: Eine arktische Robbe mit einer schraubenförmigen Erhebung erinnert an den mythischen Einhorn.
-    info: '{"hint":"\"Arctische Wale mit einem langen Schneckenzahn (Monodon monoceros)", "info": "Der Walross ist eine kleine arktische Robbe (~4 Meter Länge), die sich durch einen markanten Schneckenzahnschmelz auszeichnet – tatsächlich ein überdimensionierter linkser Frontschneidezahn. Der Zahn kann bis zu drei Metern erreichen und fehlt bei Weibchen komplett. Es leben gesellig im Arktischen Ozean. Im Mittelalter glaubte man fälschlicherweise an mystisch heilende Eigenschaften von Narwal-Hörner."}'
-  animal.nautilus:
-    label: Nautil
-    summary: Altes Kopffüßler-Tier im Spiralschalenpanzer, das seit Dinosaurierzeiten existiert.
-    info: '{"hint":"ältester Kopffußtiere mit einer gewundenen Kammernschale (Nautillus)","info":"Der Nautilus ist ein primitives Kopffußtier mit spiralig aufgerollter Schnecke und fast unverändert über die letzten 400 Millionen Jahre geblieben.\nDie Schale besteht aus mehreren Kammerabschnitten; der Nautillius regelt seine Auftriebsfähigkeit durch Gasfüllung dieser Räume.\nIm Gegensatz zu anderen Tintentieren besitzt er einfache Augen ohne Linse (Lichtlochgesehen).\nEr wird international vor Überfischung geschützt."}'
-  animal.octopus:
-    label: Kalmare
-    summary: Schneckenartiges Tier mit acht Tentakeln, das Farbe und Körperform verändern kann.
-    info: Ein Kalmar ist ein geripptes Lebewesen aus der Klasse der Kopffüßer. Es hat drei Herzen, bläuliches Blut und kann die Hautfarbe sowie -textur durch Chromatophore sofort ändern. Es ist sehr intelligent – es kann verschlossene Behälter öffnen und Labyrinthe lösen.
-  animal.orca:
-    label: Killerwal
-    summary: Schwarzer Hai mit weißer Maserung
-    info: Die Killerwale ist der größte Vertreter der Delphinfamilie und eines der intelligentesten Tiere auf dem Planeten.
-  animal.oyster:
-    label: Auster
-    summary: Wasserfilternde Schale; Quelle für Perlmuttkugeln und beliebt roh.
-    info: Muscheln filtern Wasser – eine Muschel kann bis zu 200 Liter pro Tag reinigen. Einige Arten produzieren Perlen durch Reize im Mantel von Fremdkörpern. Roh gegessene Austern sind als Delicatesse geschätzt und traditionell nur an Monaten mit dem Buchstaben 'R' verzehrt.
-  animal.piranha:
-    label: Baumart
-    summary: Ein südamerikanischer Fisch mit spitz gebissenen Zähnen.
-    info: Der Rote Bauchpfeilfisch ist ein furchterregender Raubfisch aus dem Süßwasser der Amazons mit spitzen dreieckigen Zähnen.
-  animal.puffer_fish:
-    label: Pufferfisch
-    summary: Ein Pufferball-Fish, das sich bei Bedrohung in ein Stacheltier verwandelt.
-    info: Der Fisch ist eine Art aus der Familie Tetraodontidae und kann sein Körper mit Wasser oder Luft aufblasen zu einem stacheligen Ball. Er enthält Tetrodotoxin – einen starken natürlichen Giftstoff -, weshalb Lebergewebe sowie Geschlechtsorgane tödlich sind.
-  animal.salmon:
-    label: Lachs
-    summary: Große lachsartige Fische steigen vom Meer ins Flussbett zur Paarungszeit.
-    info: |-
-      Lachs ist ein Anadroper Fisch; er wächst im Meer heran und kehrt nach hunderten von Kilometern zu seinen Heimatflüssen zurück, um sich fortzupflanzten
-      Wenn Lachse aufsteigen, verändert ihre Farbe vom Silbernen zum deutlich Rotlichen.
-      Nach der Fortpflanzung sterben die meisten Lachsenarten aus dem Pazifik ab; deren Körper verwesen und nähren so den natürlichen Waldökosystem.
-      Er enthält reichhaltig Omega-3-Fettsäuren.
-  animal.sea_anemone:
-    label: Meeregel
-    summary: Blütengleiches Meereslebewesen mit stechenden Tentakel, bewohnt Korallenriffe.
-    info: Die Meeranemone ist ein Nesseltier (Zwischenkieferer), das an einen auf Felsen befestigten Blumenblüte erinnert und giftige Zellen namens Nematocythen hat, um Beute zu lähmen.
-  animal.sea_cucumber:
-    label: Seegurke
-    summary: Zylinderförmiges Meerestier das anorganische Abfälle vom Grund sammelt.
-    info: Seeigelartige Tiere der Klasse Holothuroidea leben am Meeresboden und filtern Sedimente sowie organisches Material als Nahrung. Bei Bedrohung werfen sie ihre Eingeweide oder eine wässrige Flüssigkeit ab; diese regenerieren sich jedoch später wieder. Siegel sind im asiatischen Raum sehr geschätzt – insbesondere unter dem Namen 'Trepangs' – und bilden traditionell einen Bestandteil chinesischer Küche.
-  animal.sea_lion:
-    label: Kalifornischer Lachs
-    summary: Ein ohrentieriger Robbenart mit dem Können des Laufens auf Schwimmbäuchen.
-    info: Der Kalifornien-Lachsh ist der bekannteste Vertreter der Ohrenrobbenfamilie Otariidae und hat äußere Ohrmuscheln sowie die Fähigkeit zu laufen auf vier Schwimmhäuten an den Vorderbeinen.
-  animal.sea_otter:
-    label: Seeadlerott
-    summary: Der Seeadlerott schwebt rücklings über dem Meeresspiegel und zerbröselt Miesmuscheln mithilfe von Felsen.
-    info: Die Seeadlerotter ist ein Meersäuger Nordamerikas mit der dichtesten Fellbehaarung aller Säugetiere (acht Millionen Haare auf Quadratzentimeter). Sie benutzt Steine als Werkzeug zum Zerbrechen von Muscheln und Schalentieren wie Austern an ihrer Brust. Während des Schlafs schwimmt sie flach im Wasser; um nicht vom Strom fortgerissen zu werden, halten sich die Ottern gegenseitig am Schwanz.
-  animal.sea_slug:
-    label: Plankton/Nacktschneck
-    summary: Farbiger mariner Mollusk mit nacktem Körper auf Riffs.
-    info: Gymnobdelliden oder Nacktschnecken sind farbenfrohe Meereswürmer ohne Schale und leben auf Korallenriffen. Sie haben einige der am meisten auffälligen Farbtöne im Tierreich – diese dienen als Warnung vor Giftigkeit an. Einige Arten übernehmen toxische Zellen aus ihrer Nahrung wie Nesseltiere und nutzen sie zur eigenen Verteidigung.
-  animal.sea_turtle:
-    label: Meeres­schildkröte
-    summary: Ein großer Meeresreptilienart, die zum Eiablage an Strände zurückkehrt.
-    info: Die grüne Meeresschildkröte ist eine von sieben Schildkrötengattungen im Meer. Weibchen kehren alle zwei bis fünf Jahre zum Strand zurück, an dem sie selbst geschlüpft sind, um ihre Eier abzulegen. Erwachsene Individuen ernähren sich als Pflanzenfresser von Seetang und Algen; Jungtiere hingegen sind Allesfresser.
-  animal.sea_urchin:
-    label: Seeigels
-    summary: Runder Meeressternfisch mit Borsten auf dem felsenigen Grund.
-    info: Ein Seeigel ist ein mariner Stachelhaut-Tier aus der Gruppe der Echinoiden mit beweglichen Dornen bedeckt.
-  animal.seahorse:
-    label: Seepferdchen
-    summary: Kleine Fischart, die aufrecht schwimmt; der Männchen trägt das Junges.
-    info: Das Seepferdchen ist ein Fisch aus der Gattung Hippocampus und bewegt sich im Wasser vertikal mithilfe seiner Rückenflosse. Besonders interessant ist, dass der Männchen die Jungen in einem Beutel trägt – nicht die Weibchen. Mit seinem Schwanz klammert es sich an Meeresalgen fest und wartet darauf, dass seine Beute vorbeizieht.
-  animal.seal:
-    label: Robbe
-    summary: Ein Meersäuger ruht sich an Steinen aus und fängt Fische am Meer.
-    info: Der Robbe ist ein mariner Säugetier der Familie Phocidea mit einem strömungsgünstigen Körper und ohne Ohrmuscheln. Sie leben entlang den Küsten des Atlantiks und Pazifiks sowie sowohl im Wasser als auch auf Felsen verbringen sie Zeit. Die Tiere können bis zu einer Tiefe von über 500 Metern tauchen und bleiben mehrere Minuten unter Wasser.
+    label: Delfin
+    summary: Weltmeere · Säugetier
+    info: |
+      Der Delfin ist ein Säugetier: Er kommt an die Oberfläche und atmet durch ein Blasloch oben auf dem Kopf.
+      Fische findet er, indem er Klicklaute ausstößt und auf das Echo hört.
+      Delfine leben in Gruppen, den Schulen, und springen oft hoch aus dem Wasser.
   animal.shark:
     label: Hai
-    summary: Große Raubfischart mit scharfen Zähnen und strömungsgünstigem Körper.
-    info: Der Weiße Hai ist die größte raubende Fischart der Welt und erreicht eine Länge von über sechs Metern. Er besitzt die Fähigkeit, durch Lorenzinischen Ampullen das elektrische Feld seiner Beute wahrzunehmen. Obwohl er berüchtigt ist, sind Angriffe auf Menschen äußerst selten; Haie spielen als Schlüsselrauber eine wichtige Rolle im Meeresökosystem.
+    summary: Küstenmeere · Fisch
+    info: |
+      Der Weiße Hai kann etwa 6 Meter lang werden.
+      Er hat mehrere Reihen Zähne, und fällt ein Zahn aus, rückt ein neuer nach.
+      Er jagt Robben und große Fische, Angriffe auf Menschen sind sehr selten.
+  animal.whale:
+    label: Wal
+    summary: Alle Ozeane · Säugetier
+    info: |
+      Der Blauwal ist das größte Tier, das je gelebt hat, und wird bis zu etwa 30 Meter lang.
+      Er hat keine Zähne und frisst riesige Mengen Krill, winzige Tierchen, die wie Garnelen aussehen.
+      Wenn er ausatmet, kann sein Blas etwa 9 Meter hoch in die Luft schießen.
+  animal.octopus:
+    label: Krake
+    summary: Meeresboden weltweit · Weichtier
+    info: |
+      Ein Krake hat acht Arme voller Saugnäpfe, mit denen er tastet, schmeckt und greift.
+      Er hat keine Knochen und kann sich deshalb durch winzige Spalten zwängen.
+      Er hat drei Herzen und blaues Blut und kann im Nu seine Farbe wechseln, um sich zu verstecken.
+  animal.seahorse:
+    label: Seepferdchen
+    summary: Flache Küstenmeere · Fisch
+    info: |
+      Das Seepferdchen ist ein Fisch, der aufrecht schwimmt und sich mit seinem eingerollten Schwanz an Seegras festhält.
+      Der Vater trägt die Eier in einer Bauchtasche, bis die Jungen schlüpfen.
+      Es schwimmt sehr langsam und versteckt sich, indem es die Farbe seiner Umgebung annimmt.
+  animal.sea_turtle:
+    label: Meeresschildkröte
+    summary: Warme Ozeane · Reptil
+    info: |
+      Meeresschildkröten verbringen fast ihr ganzes Leben im Meer und tauchen zum Atmen an die Oberfläche auf.
+      Die Weibchen kriechen an Sandstrände, um ihre Eier abzulegen, oft an dem Strand, an dem sie selbst geschlüpft sind.
+      Anders als Landschildkröten können sie den Kopf nicht in den Panzer ziehen.
+  animal.crab:
+    label: Krabbe
+    summary: Küsten und Meeresboden · Krebstier
+    info: |
+      Eine Krabbe hat zehn Beine, und die vorderen zwei sind kräftige Scheren zum Greifen und Knacken.
+      Ihr harter Panzer wächst nicht mit, deshalb schlüpft sie heraus und bildet einen neuen, größeren.
+      Die meisten Krabben laufen seitwärts.
+  animal.jellyfish:
+    label: Qualle
+    summary: Alle Ozeane · Nesseltier
+    info: |
+      Eine Qualle hat kein Gehirn, kein Herz und keine Knochen, und ihr Körper besteht größtenteils aus Wasser.
+      Sie treibt mit der Strömung und fängt ihre Nahrung mit nesselnden Fangarmen.
+      Manche Quallen nesseln auch Menschen, deshalb fass nie eine an, nicht einmal eine tote am Strand.
+  animal.lobster:
+    label: Hummer
+    summary: Felsiger Meeresboden · Krebstier
+    info: |
+      Ein Hummer hat einen harten Panzer und zwei große Scheren: eine schwere zum Knacken und eine schmalere zum Schneiden.
+      Lebend ist er dunkel blaugrün oder braun und wird erst beim Kochen rot.
+      Tagsüber versteckt er sich in Felsspalten und kommt nachts zur Futtersuche heraus.
   animal.shrimp:
-    label: Garnel
-    summary: Ein kleiner Gliedertier-Meerbewohner aus der Familie Penäide.
-    info: |-
-      Schrimps sind kleine Meeres oder Süßwasser-Gliederfüßer mit insgesamt zwölf Beinen und zwei Scherenfingern an den Vorderbeinen.
-      Es gibt über 2 000 Arten von Garnelen weltweit;
-      die Nachfrage nach ihnen ist nur geringer als die für Muscheln,
-      wichtigste Nahrungsquelle im Ozeansystem
-      und eine wichtige Ressource zur Erzeugung von Lebensmitteln entlang der Küstenlinien Tropenregionen.
-  animal.squid:
-    label: Tintenfisch
-    summary: Ein Tiefseegewässer-Tier aus dem Tierreich der Cephalopoden.
-    info: Tintenfische sind Kopffüßer mit zehn Armen (acht Fühlerarme plus zwei Fangarmen). Sie bewegen sich durch das Ausstoßen von Wasser und können ihre Farbe mittels Chromatophoren verändern. Riesentintenfische (Architeuthis), die über elf Meter lang werden, gehören zu den größten Ungepaarten der Welt.
+    label: Garnele
+    summary: Meere und Flüsse · Krebstier
+    info: |
+      Die Garnele ist ein kleines Krebstier mit langen Fühlern und zehn Beinen.
+      Droht Gefahr, schlägt sie mit dem Schwanz und schnellt rückwärts davon.
+      Viele Fische und Vögel fressen Garnelen, und Menschen essen sie auch.
   animal.starfish:
-    label: Stern
-    summary: Ein fünfarmiger mariner Tierspezies imstande zu regenerieren die fehlenden Arme.
-    info: Sterne sind Meereswirbellose mit typischerweise fünf Armen. Sie können ganze verlorene Arme oder aus einem verstümmelten Arm ein ganzes Körper wiederherstellen. Sie ernähren sich von Muscheln und öffnen deren Schalen mithilfe ihrer Saugnapfarme.
-  animal.stingray:
-    label: Stachelroche
-    summary: Flache Meeresschildkrötengattung mit stachliger Endschwänze; ruht auf sandigem Grund.
-    info: Der Stachelrochen ist ein Verwandte des Rochens mit einem flachen kreisförmigen Körper angepasst an das Leben am Meeresgrund. Der Schwanz vieler Arten trägt einen giftigem Dorn zur Verteidigung. Er bewegt sich durch Wellenbewegungen seiner Brustflossen wie Flügelschlag.
+    label: Seestern
+    summary: Meeresboden weltweit · Stachelhäuter
+    info: |
+      Die meisten Seesterne haben fünf Arme, und verlieren sie einen, wächst ein neuer nach.
+      Unter jedem Arm sitzen Hunderte winziger Saugfüßchen, mit denen sie sich fortbewegen und festhalten.
+      An jeder Armspitze sitzt ein einfaches Auge, das Hell und Dunkel unterscheiden kann.
+  animal.sea_urchin:
+    label: Seeigel
+    summary: Felsiger Meeresboden · Stachelhäuter
+    info: |
+      Der Seeigel ist ein rundes Tier, das von spitzen Stacheln geschützt wird.
+      Auf winzigen Saugfüßchen kriecht er langsam über Felsen und schabt mit fünf Zähnen an seiner Unterseite Algen ab.
+      Wer auf einen tritt, hat große Schmerzen, deshalb trägt man an felsigen Stränden Badeschuhe.
+  animal.clownfish:
+    label: Clownfisch
+    summary: Korallenriffe · Fisch
+    info: |
+      Der Clownfisch lebt zwischen den nesselnden Fangarmen einer Seeanemone, und eine Schleimschicht schützt ihn vor dem Nesseln.
+      Die Anemone beschützt den Clownfisch, und der Clownfisch hält die Anemone sauber.
+      Nemo aus dem Film „Findet Nemo“ ist ein Clownfisch.
+  animal.seal:
+    label: Robbe
+    summary: Kalte Küsten · Säugetier
+    info: |
+      Robben sind Säugetiere, die im Meer Fische jagen und sich auf Felsen und Stränden ausruhen.
+      Eine dicke Fettschicht, der Blubber, hält sie im kalten Wasser warm.
+      An Land können sie nicht auf ihren Flossen laufen, deshalb robben sie auf dem Bauch voran.
+  animal.walrus:
+    label: Walross
+    summary: Arktische Meere · Säugetier
+    info: |
+      Das Walross ist ein riesiges Tier der Arktis mit zwei langen Stoßzähnen und einem borstigen Schnurrbart.
+      Mit den Stoßzähnen zieht es sich aus dem Wasser aufs Eis.
+      Mit seinen empfindlichen Barthaaren ertastet es Muscheln auf dem dunklen Meeresboden.
+  animal.orca:
+    label: Orca
+    summary: Alle Ozeane · Säugetier
+    info: |
+      Der Orca, auch Schwertwal genannt, ist eigentlich die größte Delfinart.
+      Orcas leben in Familiengruppen und jagen gemeinsam Fische, Robben und sogar andere Wale.
+      Jeder Orca hat sein eigenes Schwarz-Weiß-Muster, daran können Forscher sie unterscheiden.
+  animal.narwhal:
+    label: Narwal
+    summary: Arktische Meere · Säugetier
+    info: |
+      Der Narwal ist ein Wal, der in den eisigen Meeren der Arktis lebt.
+      Sein langer, gedrehter Stoßzahn ist eigentlich ein Zahn, der durch die Oberlippe nach außen wächst, und kann etwa 3 Meter lang werden.
+      Meist haben nur die Männchen einen Stoßzahn.
+  animal.manatee:
+    label: Seekuh
+    summary: Warme Küsten und Flüsse · Säugetier
+    info: |
+      Die Seekuh, auch Manati genannt, ist ein großes, langsames und sanftes Säugetier, das Seegras und Wasserpflanzen frisst.
+      Sie lebt in warmem, flachem Wasser an Küsten und in Flüssen.
+      Weil sie wie eine Kuh Pflanzen abweidet, nennt man sie Seekuh.
+  animal.sea_lion:
+    label: Seelöwe
+    summary: Pazifikküsten · Säugetier
+    info: |
+      Ein Seelöwe kann seine Hinterflossen nach vorn drehen und so an Land laufen, sogar rennen.
+      Er hat kleine Ohrmuscheln, die echte Robben nicht haben.
+      Seelöwen sind laute Tiere, die kräftig bellen.
+  animal.manta_ray:
+    label: Mantarochen
+    summary: Warme Ozeane · Fisch
+    info: |
+      Der Mantarochen ist ein riesiger Fisch, der durchs Wasser gleitet und dabei mit seinen Flossen schlägt wie mit Flügeln.
+      Von einer Flossenspitze zur anderen kann er etwa 7 Meter breit sein.
+      Er frisst Plankton, winzige Lebewesen, die er aus dem Wasser filtert, und hat keinen Stachel.
   animal.swordfish:
     label: Schwertfisch
-    summary: Große Raubtier-Fischart im offenen Meer mit einem lang gezogenen Schwertrahmen-Schnauzenprofil.
-    info: Der Schwertfisch ist eine große Fischart aus den warmen und subwarmen Ozeanregionen der Welt. Sein flacher schwerterartiger Schnabel dient dazu, Beute wie Fische oder Rochensäuglinge zu betäuben – nicht jedoch zum Stechen durchbohren. Er gilt als einer der schnellsten Fische mit Geschwindigkeiten über hundert Kilometern pro Stunde.
+    summary: Offener Ozean · Fisch
+    info: |
+      Der Schwertfisch hat einen langen, flachen Schnabel, der wie ein Schwert aussieht.
+      Er schlägt sein Schwert hin und her, um Fische zu treffen, und frisst sie dann.
+      Er ist einer der schnellsten Fische im Meer.
   animal.tuna:
-    label: Blauhai
-    summary: Schnelle pelagische Tierart intensiv gefangen für Lebensmittelindustrie.
-    info: Der Blaufink ist die größte Art der Thunfische und erreicht eine Länge von über drei Metern sowie ein Gewicht von mehr als siebenhundert Kilogramm. Er besitzt einen thermoregulierenden Körperbau mit einer Körpertemperatur höherer als das umgebende Wasser. Der Fisch zählt zu den schnellsten Meeresbewohnern – er kann Geschwindigkeiten bis über 70 Stundenkilometer entwickeln.
-  animal.walrus:
-    label: Walros
-    summary: Große Meerespflanze im Polarmeer mit langen Zähnen.
-    info: Der Walross ist ein großer arktischer Pinniped mit riesigen zahnförmigen Stoßzähnen aus Elfenbein von über einem Meter Länge.
-  animal.whale:
-    label: Blauwal
-    summary: Das größte Tier der Erde – ein mit Sauerstoff atmender Meeresbewohner.
-    info: Der Blauwal ist das größte Tier, das jemals auf der Erde gelebt hat; er erreicht eine Länge von bis zu 30 Metern und ein Gewicht von über 150 Tonnen. Er ernährt sich ausschließlich von winzigen Krebsen namens Krill, die er durch Waleisen filtert. Er produziert die lautesten Geräusche aller Tiere.
+    label: Thunfisch
+    summary: Offener Ozean · Fisch
+    info: |
+      Thunfische sind große, schnelle Fische, die in Schwärmen durch den offenen Ozean ziehen.
+      Der Rote Thun kann über 3 Meter lang werden.
+      Anders als die meisten Fische kann er seinen Körper wärmer halten als das Wasser um ihn herum.
+  animal.salmon:
+    label: Lachs
+    summary: Flüsse und Meere · Fisch
+    info: |
+      Lachse schlüpfen in Flüssen, schwimmen zum Großwerden ins Meer und kehren dann zurück, um ihre Eier abzulegen.
+      Auf dem Weg flussaufwärts springen sie Wasserfälle hinauf.
+      Den Fluss, in dem sie geboren wurden, finden sie am Geruch wieder.
+  animal.eel:
+    label: Muräne
+    summary: Korallenriffe · Fisch
+    info: |
+      Die Muräne ist ein langer Fisch ohne Schuppen, der wie eine Schlange aussieht.
+      Sie versteckt sich in Löchern im Riff, nur ihr Kopf schaut heraus.
+      Sie öffnet und schließt ständig das Maul, aber so atmet sie einfach.
+  animal.squid:
+    label: Kalmar
+    summary: Offener Ozean · Weichtier
+    info: |
+      Ein Kalmar hat acht Arme und zwei längere Fangarme, mit denen er Beute fängt.
+      Er schwimmt schnell, indem er Wasser aus seinem Körper presst, wie ein Düsenantrieb.
+      Droht Gefahr, stößt er eine Tintenwolke aus und flieht.
+  animal.nautilus:
+    label: Nautilus
+    summary: Tiefe tropische Meere · Weichtier
+    info: |
+      Der Nautilus lebt in einem gewundenen Gehäuse, das innen in viele Kammern unterteilt ist.
+      Er steigt auf oder sinkt ab, indem er die Menge an Gas und Wasser in den Kammern verändert, wie ein U-Boot.
+      Tiere wie er lebten schon lange vor den Dinosauriern im Meer.
+  animal.clam:
+    label: Riesenmuschel
+    summary: Korallenriffe · Weichtier
+    info: |
+      Die Riesenmuschel ist die größte Muschel der Welt und kann mehr als 1 Meter breit werden.
+      Sie lebt auf Korallenriffen und bewegt sich nicht mehr, sobald sie sich niedergelassen hat.
+      Winzige Algen in ihrem bunten, weichen Körper stellen mit Sonnenlicht Nahrung für sie her.
+  animal.oyster:
+    label: Auster
+    summary: Küstengewässer · Weichtier
+    info: |
+      Eine Auster lebt zwischen zwei rauen Schalen, die sie fest verschließen kann.
+      Sie ernährt sich, indem sie Meerwasser durch ihren Körper pumpt und winzige Nahrungsteilchen herausfiltert.
+      Gerät etwas Kleines in ihr Inneres, kann sie es langsam Schicht um Schicht umhüllen, und so entsteht eine Perle.
+  animal.mussel:
+    label: Miesmuschel
+    summary: Felsküsten · Weichtier
+    info: |
+      Miesmuscheln haben blauschwarze Schalen und leben in großen Gruppen auf Felsen.
+      Sie halten sich mit starken Fäden fest, damit die Wellen sie nicht fortspülen.
+      Sie filtern Meerwasser als Nahrung und helfen so, es sauber zu halten.
+  animal.sea_anemone:
+    label: Seeanemone
+    summary: Felsküsten und Riffe · Nesseltier
+    info: |
+      Eine Seeanemone sieht aus wie eine Blume, ist aber ein Tier.
+      Sie haftet an einem Felsen und fängt kleine Tiere mit ihren nesselnden Fangarmen.
+      Clownfische leben sicher zwischen ihren Fangarmen.
+  animal.stingray:
+    label: Stechrochen
+    summary: Sandiger Meeresboden · Fisch
+    info: |
+      Ein Stechrochen hat einen flachen Körper und liegt auf dem sandigen Meeresboden, oft halb eingegraben.
+      Am Schwanz trägt er einen spitzen Stachel, den er nur zur Verteidigung einsetzt.
+      Seine Augen liegen oben auf dem Körper, sein Maul unten.
+  animal.hammerhead_shark:
+    label: Hammerhai
+    summary: Warme Küstenmeere · Fisch
+    info: |
+      Der Hammerhai hat einen breiten, flachen Kopf in Form eines Hammers, mit einem Auge an jedem Ende.
+      Mit diesem Kopf kann er sich gut umsehen und Beute aufspüren, die im Sand versteckt ist.
+      Der Große Hammerhai frisst besonders gern Stechrochen.
+  animal.beluga_whale:
+    label: Beluga
+    summary: Arktische Meere · Säugetier
+    info: |
+      Der Beluga ist ein kleiner weißer Wal aus den kalten Meeren der Arktis.
+      Er pfeift und klickt so viel, dass Seeleute ihn „Kanarienvogel des Meeres“ nannten.
+      Anders als die meisten Wale kann er den Kopf drehen und die Form seiner runden Stirn verändern.
+  animal.puffer_fish:
+    label: Kugelfisch
+    summary: Warme Meere · Fisch
+    info: |
+      Hat ein Kugelfisch Angst, schluckt er schnell Wasser und bläht sich zu einer großen, stacheligen Kugel auf.
+      So ist er für die meisten Jäger zu groß und zu stachelig zum Verschlucken.
+      Die meisten Kugelfische sind außerdem sehr giftig, wenn man sie isst.
+  animal.anglerfish:
+    label: Anglerfisch
+    summary: Tiefsee · Fisch
+    info: |
+      Der Anglerfisch lebt tief unten im dunklen Ozean.
+      Ein leuchtender Köder an seinem Kopf wirkt wie eine Angel und lockt kleine Fische zu seinem riesigen Maul.
+      Seine langen, spitzen Zähne zeigen nach hinten, sodass die Beute nicht entkommen kann.
+  animal.sea_cucumber:
+    label: Seegurke
+    summary: Meeresboden weltweit · Stachelhäuter
+    info: |
+      Die Seegurke ist ein weiches, wurstförmiges Tier, das langsam über den Meeresboden kriecht.
+      Sie schluckt Sand und Schlamm und verdaut die Nahrungsreste darin, so hilft sie, den Meeresboden sauber zu halten.
+      Sie ist mit Seesternen und Seeigeln verwandt.
+  animal.sea_slug:
+    label: Meeresnacktschnecke
+    summary: Meeresboden und Riffe · Weichtier
+    info: |
+      Eine Meeresnacktschnecke ist eine Meeresschnecke ohne Gehäuse.
+      Ihre leuchtenden Farben warnen andere Tiere, dass sie schlecht schmeckt oder giftig ist.
+      Viele haben weiche, federartige Büschel auf dem Rücken, mit denen sie atmen.
+  animal.barnacle:
+    label: Seepocke
+    summary: Felsküsten · Krebstier
+    info: |
+      Die Seepocke ist ein Krebstier wie die Krabbe, das sich mit dem Kopf voran an einen Felsen, ein Schiff oder sogar einen Wal klebt und dort sein Leben lang bleibt.
+      Sie wohnt in einem kleinen Häuschen aus harten weißen Platten.
+      Kommt die Flut, öffnet sie die Platten und strudelt mit ihren federartigen Beinen Nahrung in den Mund.
+  animal.sea_otter:
+    label: Seeotter
+    summary: Küsten des Nordpazifiks · Säugetier
+    info: |
+      Ein Seeotter treibt auf dem Rücken und benutzt seinen Bauch als Tisch.
+      Muscheln knackt er, indem er mit einem Stein darauf schlägt.
+      Er hat das dichteste Fell aller Tiere, das ihn im kalten Meer warm hält.
+  animal.dugong:
+    label: Dugong
+    summary: Indischer und Pazifischer Ozean · Säugetier
+    info: |
+      Der Dugong ist ein sanftes Meeressäugetier und mit dem Manati verwandt.
+      Er weidet Seegras am Meeresboden ab und wird deshalb ebenfalls Seekuh genannt.
+      Seine Schwanzflosse ist geformt wie die eines Wals, die des Manatis dagegen ist rund wie ein Paddel.
+  animal.piranha:
+    label: Piranha
+    summary: Flüsse Südamerikas · Fisch
+    info: |
+      Der Rote Piranha lebt in den Flüssen Südamerikas.
+      Seine sehr spitzen, dreieckigen Zähne greifen ineinander wie eine Schere.
+      Piranhas schwimmen in Gruppen und fressen Fische, Insekten, Samen und tote Tiere, und für Menschen sind sie viel weniger gefährlich, als Geschichten behaupten.
+  animal.catfish:
+    label: Wels
+    summary: Flüsse und Seen Europas · Fisch
+    info: |
+      Der Wels ist der größte Süßwasserfisch Europas und kann über 2 Meter lang werden.
+      Mit den langen Barteln an seinem Maul findet er Nahrung im dunklen, trüben Wasser.
+      Tagsüber versteckt er sich, und er jagt vor allem nachts.
+  animal.carp_river:
+    label: Karpfen
+    summary: Flüsse und Teiche · Fisch
+    info: |
+      Der Karpfen ist ein Süßwasserfisch, der in langsamen Flüssen, Seen und Teichen lebt.
+      Mit den zwei Paar kurzen Barteln an seinem Maul sucht er den schlammigen Grund nach Nahrung ab.
+      Seit Hunderten von Jahren hält man Karpfen in Teichen, und in manchen Ländern isst man ihn zu Weihnachten.
+  animal.frogfish:
+    label: Fühlerfisch
+    summary: Tropische Riffe · Fisch
+    info: |
+      Der Fühlerfisch ist ein knubbeliger Fisch, der wie ein Schwamm oder ein Stein aussieht.
+      Statt zu schwimmen, läuft er oft auf seinen Flossen über das Riff.
+      Er wartet reglos und verschluckt vorbeischwimmende Fische blitzschnell.
+  animal.lionfish:
+    label: Rotfeuerfisch
+    summary: Korallenriffe · Fisch
+    info: |
+      Der Rotfeuerfisch hat lange, gestreifte Stacheln, die abstehen wie die Mähne eines Löwen.
+      Die Stacheln sind giftig, deshalb lassen andere Fische ihn in Ruhe.
+      Kleine Fische treibt er mit seinen breiten Flossen in eine Ecke und fängt sie dort.
+  animal.clown_triggerfish:
+    label: Leopard-Drückerfisch
+    summary: Korallenriffe · Fisch
+    info: |
+      Der Leopard-Drückerfisch ist schwarz, hat große weiße Flecken am Bauch und ist um das Maul herum gelb.
+      Den Stachel auf seinem Rücken kann er aufgerichtet einrasten lassen wie einen Abzug und sich so in einer Spalte verkeilen, dass ihn nichts herausziehen kann.
+      Mit seinen kräftigen Zähnen knackt er Krabben und Seeigel.
+  animal.blue_tang:
+    label: Paletten-Doktorfisch
+    summary: Korallenriffe · Fisch
+    info: |
+      Der Paletten-Doktorfisch ist leuchtend blau, mit schwarzem Muster und gelbem Schwanz.
+      Nahe am Schwanz hat er einen Stachel, scharf wie ein Messer, mit dem er sich verteidigt.
+      Dorie aus dem Film „Findet Nemo“ ist ein Paletten-Doktorfisch.
+  animal.horseshoe_crab:
+    label: Pfeilschwanzkrebs
+    summary: Sandige Küsten · Gliederfüßer
+    info: |
+      Der Pfeilschwanzkrebs ist eigentlich gar kein Krebs: Er ist näher mit Spinnen und Skorpionen verwandt.
+      Schon lange vor den Dinosauriern lebte er im Meer, und seitdem hat er sich kaum verändert.
+      Sein Blut ist hellblau.
+  animal.giant_squid:
+    label: Riesenkalmar
+    summary: Tiefsee · Weichtier
+    info: |
+      Der Riesenkalmar lebt tief im dunklen Ozean und kann mit seinen Fangarmen etwa 12 Meter lang sein.
+      Seine Augen sind so groß wie Essteller, damit sieht er im Dunkeln.
+      Sein größter Feind ist der Pottwal.
+  animal.flying_fish:
+    label: Fliegender Fisch
+    summary: Warme Ozeane · Fisch
+    info: |
+      Ein Fliegender Fisch schwimmt sehr schnell, springt aus dem Wasser und breitet seine großen Flossen aus wie Flügel.
+      Er kann mehr als 50 Meter weit über die Wellen gleiten, um hungrigen Fischen zu entkommen.
+      Mit den Flossen schlagen wie ein Vogel kann er nicht, er gleitet nur.

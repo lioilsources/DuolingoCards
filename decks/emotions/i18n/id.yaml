@@ -1,220 +1,354 @@
 lang: id
 pivot: false
-title: Emosi
+title: Perasaan
 cards:
-  emotion.amazed:
-    label: heran
-    summary: Perasaan positif kuat akibat bertemu hal luar biasa.
-    info: Kagum adalah perasaan intens yang muncul ketika menghadapi sesuatu besar atau menakjubkan. Rasa kagum dapat meredakan rasa penting diri sendiri dan meningkatkan hubungan dengan lingkungan di sekitar kita.
-  emotion.amused:
-    label: terkekeh
-    summary: Rasanyalah sensasi nyaman dan sedikit mengundang senyum.
-    info: |-
-      Tertawa kecil adalah perasaan positif ringan yang ditimbulkan oleh sesuatu lucu atau menarik;
-      itu berbeda dari tindakan tertawa sendiri—tawanya muncul akibat rasa terhibur ini tapi tidak semua hiburannya menyebabkan tawa;
-      tersebut merupakan emosi sosial bersama; hal-hal tampak lebih lucu ketika kita membaginya dengan orang lain;
-  emotion.angry:
-    label: marah
-    summary: Merasa sangat kesal atau marah, dalam keadaan geram.
-    info: Marah adalah emosi yang muncul sebagai respons terhadap ketidakadilan atau ancaman yang dirasakan. Emosi ini meningkatkan detak jantung dan mempersiapkan tubuh untuk bereaksi dengan cara 'bertarung atau lari'.
-  emotion.annoyed:
-    label: iritasi
-    summary: Rasa marah ringan akibat gangguan terus-menerus.
-    info: Iritasi adalah reaksi emosi ringan yang disebabkan oleh stimulus mengganggu berulang kali dan sering menjadi awal dari amarah lebih intensifnya kemarahan. Ia bisa dipicu karena kurang tidur, lapar atau kelelahan mental.
-  emotion.anxious:
-    label: kekhawatiran
-    summary: Perasaan tidak nyaman karena gelisah atau takut akan masa depan yang tidak pasti.
-    info: Cemas adalah perasaan yang mengantisipasi ancaman; kecemasan ringan bersifat adaptif dan meningkatkan kinerja.
-  emotion.bored:
-    label: bosan
-    summary: Perasaan tidak tertarik dengan hal apapun tanpa adanya sesuatu untuk terlibat.
-    info: Rasa bosan adalah kondisi emosional yang disebabkan oleh kurangnya stimulasi atau aktivitas bermakna dan dapat mendorong pencarian pengalaman baru maupun berfikir secara kreatif.
-  emotion.calm:
-    label: tenang
-    summary: Merasa damai dan nyaman secara internal, berada dalam keadaan tenang.
-    info: Tenang adalah kondisi keseimbangan psikologis dan fisik. Ini memperlambat detak jantung, mengedepankan pernapasan yang lebih dalam, serta membantu berpikir jernih dan membuat keputusan yang baik.
-  emotion.cheerful:
-    label: kebahagiaan
-    summary: Kondisi menyenangkan dari perasaan ceria dan optimis.
-    info: Keberanian adalah kondisi emosional positif yang ditandai dengan semangat hidup dan suasana hati baik. Terkait erat dengan kepribadian ekstrovert serta tingkat afeksi positif yang tinggi.
-  emotion.confident:
-    label: keyakinan
-    summary: Kepercayaan pada kemampuan dan nilai pribadi.
-    info: Keyakinan diri adalah kondisi emosional yang melibatkan kepercayaan terhadap kemampuan dan pertimbangan sendiri. Postur tegak, kontak mata langsung serta suara tenang merupakan ekspresinya. Amy Cuddy dalam TED Talk tahun 2012 mempopulerkan pose berkuasa sebagai cara meningkatkan keyakinan.
-  emotion.confused:
-    label: kebingungan
-    summary: Perasaan tidak yakin dan kurang mengerti tentang sesuatu.
-    info: Kehilangan rasa bingung terjadi ketika kita kekurang konteks atau pengetahuan untuk memahami suatu kondisi tertentu. Ini adalah bagian alamiah dari proses belajar karena konflik antara dua ide yang berbeda dapat merangsang pencarian jawaban lebih lanjut.
-  emotion.content:
-    label: ketenangan
-    summary: Perasaan jernih dan tidak tergoda oleh hal-hal baru.
-    info: Rasa nyaman dan damai adalah keadaan emosional positif yang tenang tanpa adanya dorongan untuk berubah. Berbeda dengan bahagia; ketenangan ini lebih diam dibandingkan perasaan hidup atau aktif. Dalam Buddhisme, rasa puas disebut santosa sebagai salah satu sifat penting dalam mencapai pencerahan.
-  emotion.curious:
-    label: rasa ingin tahu
-    summary: Keinginan untuk mengetahui atau belajar sesuatu.
-    info: Rasa ingin tahu adalah kondisi motivasional yang memulai pencarian informasi dan pengalaman baru. Ia terkait dengan sistem hadiah dopamine sehingga rasa penasaran benar-benak memberikan kepuasan emosional.
-  emotion.delighted:
-    label: rasa senang
-    summary: Emosi positif dari peristiwa menyenangkan.
-    info: Rasa senang yang sangat kuat adalah emosi positif intens yang diakibatkan oleh kejadian menyenangkan atau pengalaman mengejutkan.
-  emotion.determined:
-    label: tekad
-    summary: Niat kuat untuk mencapai suatu target meskipun ada rintangan.
-    info: Tekad adalah keadaan emosional motivasional yang ditandai dengan fokus pada tujuan dan ketangguhan. Terlihat dari rahang terkatup rapat, tubuh tegap, serta tatapan intensifnya. Erat kaitannya juga konsep grit menurut Angela Duckworth yaitu gabungan antara semangat tinggi dan kemampuan bertahan lama.
-  emotion.disappointed:
-    label: kekecewaan
-    summary: Perasaan negatif saat nyata tak memenuhi harapan.
-    info: Kekecewaan muncul ketika hasil tidak sesuai dengan harapan atau keinginan kita. Emosi ini lebih kuat jika ada investasi emosional maupun usaha yang tinggi di dalamnya. Penelitian telah membuktikan bahwa ekspektasi sangat penting—semakin rendah ekspektasinya maka semakin sedikit rasa kecewanya.
-  emotion.disgusted:
-    label: jijik
-    summary: Perasaaan kuat ketidaknyaman terhadap stimulus tidak nyamannya.
-    info: Jijik adalah perasaan dasar yang melindungi kita dari hal-hal berbahaya seperti makanan racun atau penyakitnya sendiri. Fungsi evolusi dari rasa ini yaitu menghindari penggunaan bahan pangan rusak dan menunjukkan ekspresi wajah khas dengan hidung menyipritkan lidah serta bentuk lain karakteristik tersebut.
-  emotion.embarrassed:
-    label: rasa malu
-    summary: Perasaan tidak nyaman akibat penyesalan atas pelanggaran norma sosial.
-    info: Rasa malu adalah emosi sosial yang muncul ketika kita percaya bahwa telah melanggar norma-norma sosial. Rasa ini terwujud dalam bentuk merahnya pipi atau wajah seseorang karena rona semburat di bawah kulit mereka dan mengalihkan pandangan serta posisi tubuh tertunduk rendah. Ini memiliki fungsi sosial yaitu menunjukkan kepada orang lain kesadarannya akan adanya aturan tersebut beserta kemauan untuk mematuhi.
-  emotion.excited:
-    label: bersemangat
-    summary: Merasakan antusiasme yang kuat dan harapan bahagia.
-    info: Antusias adalah emosi positif intens yang terkait dengan ekspektasi suatu peristiwa menyenangkan. Emosi ini meningkatkan energi, mempercepat detak jantung, serta mendukung berpikir kreatif.
-  emotion.frustrated:
-    label: kecemasan
-    summary: Perasaan tidak nyaman karena ada halangan dalam pencapaian suatu target.
-    info: Kecemasan ini muncul ketika tujuan kita terhalang oleh pengganjal tertentu dan dapat menyebabkan tindakan yang produktif seperti mencari solusi atau reaksi negatif berupa agresi. Teori frustasi-agresi adalah salah satu teori psikologi penting pada tahun-tahun awal abad kedua puluh.
-  emotion.grateful:
-    label: ketekunan
-    summary: Perasaan hangat dari penghargaan atas sesuatu baik yang dimiliki atau diterima.
-    info: '{"hint":"rasa bersyukur dan menghargai","info":"Ketekunan adalah perasaan positif yang muncul ketika kita menyadari kebaikan dalam hidup kami.\nPelatihan di bidang psikologi positif menunjukkan bahwa ekspresi rasa syukur secara teratur meningkatkan tingkat pemenuhan diri.\nHal ini memicu pusat hadiah di otak mirip seperti kesenangan fisik.\nMenulis jurnal harian tentang hal-hal untuk disyukuri merupakan salah satu teknik paling efektif untuk peningkatan suasana hati."}'
-  emotion.guilty:
-    label: penyesalan
-    summary: Perasaan tidak nyaman akibat melanggar prinsip moral sendiri.
-    info: Rasa bersalah adalah perasaan yang timbul setelah melakukan tindakan dianggap buruk atau salah. Berbeda dengan rasa malu; penyesalan fokus pada perilaku tertentu sementara rasa malu menyangkut keseluruhan diri individu tersebut.
   emotion.happy:
-    label: bahagia
-    summary: Merasa gembira atau senang, berada dalam suasana hati yang baik.
-    info: Bahagia adalah emosi menyenangkan yang terkait dengan pelepasan dopamina dan serotonin. Emosi ini muncul melalui senyuman, gerak tubuh aktif, serta sikap terbuka.
-  emotion.hopeful:
-    label: harapan
-    summary: Perasaan optimis bahwa masa depan akan indah.
-    info: Harapan adalah perasaan yang menggabungkan keinginan akan masa depan lebih baik dan keyakinan bahwa hal itu dapat dicapai.
-  emotion.hopeless:
-    label: putus harapan
-    summary: Perasaan masa depan tak akan membawa hal baik.
-    info: Putus harapan adalah kondisi emosional yang ditandai keyakinan bahwa keadaan tidak bisa membaik lebih lanjut.
-  emotion.inspired:
-    label: inspirasi
-    summary: Antusiasmenya menciptakan semacam dorongan untuk melakukan sesuatu.
-    info: Inspirasi adalah keadaan emosional yang ditandai dengan adanya dorongan dan antusiasme berkarya secara tiba-tiba. Biasanya terjadi bersama-sama atau sebagai respons atas pengalaman mengagumkan seperti menikmati sebuah karya luar biasa maupun bertemu orang hebat; dari sudut pandang neurosainsnya ini memicu korteks prefrotnal serta pusat hadiah di otak manusia.
-  emotion.irritated:
-    label: emosi marah
-    summary: Reaktivitas tinggi pada stimulus ringan.
-    info: Kecemasan emosional adalah kondisi di mana seseorang menjadi sangat sensitif dan bereaksi secara negative terhadap hal-hal kecil sekalipun. Kondisi ini bisa mengindikasikan kelelahan berkepanjangan, kurang tidur atau penumpukan tekanan psikologis.
-  emotion.jealous:
-    label: irihad
-    summary: perasaan tidak nyaman karena melihat orang lain lebih baik daripada saya
-    info: |-
-      {"hint":"merasa iri terhadap keuntungan orang lain (warna hijau adalah warna dari rasa iri)","info":"Iri hati muncul ketika kita merasakan bahwa orang lain memiliki sesuatu yang ingin dimiliki oleh diri sendiri.
-      Berbeda dengan kesewotan atau gelisah dalam hubungan; irihati berhubung dengan kelebihan milik orang lain sedangkan kesewoten berkaitan ancaman pada relasi yang sudah ada.
-      Emosi ini bisa memacu peningkatan prestasi maupun menyebabkan dendam dan permusuhan.
-      Pada budaya-budaya di seluruh dunia, warna hijau menjadi simbol dari perasaan irihatinya","label":"iráhati","summary":"Perasaan negatif akibat dibandingkan dengan orang-orang disekitar."}
-  emotion.joyful:
-    label: rasa bahagia
-    summary: Emosi positif dengan rasa senang besar serta energi melimpah.
-    info: Rasa bahagia adalah emosi positif intens yang dipenuhi kebahagian berlebihan dan antusiasme tinggi terhadap hidup atau situasi tertentu.
-  emotion.lonely:
-    label: kesedihan
-    summary: Perasaan sedih karena kurangnya kebersamaan
-    info: Kesepian adalah perasaan isolasi yang bersifat subjektif dan tidak bergantung pada jumlah orang di sekitar kita. Rasa kesepian merupakan indikator kuat masalah kesehatan; rasa kesepian kronis dapat memperpendek usia manusia otak bereaksi terhadap sakit sosial dengan cara sama seperti merasakan nyeri fisik.
-  emotion.loving:
-    label: love
-    summary: Perasaan mendalam tentang ketertarikan atau pengikutan pada orang lain.
-    info: Cinta adalah perasaan kompleks yang menggabungkan kecenderungan hati, kasih sayang, rasa percaya dan kedekatan intimasi. Dari segi neurokimia cinta terhubung dengan ocytosine, dopamine serta seratonin.
-  emotion.melancholy:
-    label: kelabuhan
-    summary: Kesedihan tenang bersama elemen pemikiran mendalam dan keindahan.
-    info: Kelabuan adalah perasaan sedih yang reflektif dan menggambarkan keadaan batin dengan kesedihan campur lamunan serta rasa manis tertentu. Kata ini berasal dari kata Yunani untuk getah hitam ('melon khol'), di mana para dokter zaman dulu menyebarkannya karena berpikir bahwa itu disebabkan oleh peningkatan cairan tersebut dalam tubuh.
-  emotion.miserable:
-    label: kesengsaraan
-    summary: Nevola dan menderita secara ekstrim; tingkat tertinggi sedih.
-    info: '{"hint":"merasakan ketidakbahagiaan ekstrem","info":"Penderitaan adalah kondisi emosional negatif yang intensif ditandai dengan rasa tidak nyaman dan penderitaan mendalam.\nPenderitaa bisa disebabkan oleh sakit fisik, cedera emosi atau kehilangan.\nKronisitas dari kesakitan ini merupakan gejala depresi.\nDukungan sosial serta pertolongan profesional sangat penting dalam mengatasi bentuk-bentuk berlebihnya dukacita."}'
-  emotion.nervous:
-    label: rasa gelis
-    summary: Cemaskan ringan menjelang acara tertentu perut bergemetar
-    info: Rasa gelis adalah kondisi cemas ringan yang biasanya terjadi karena mengantisipasi suatu kejadian penting secara psikologi dan fungsionalnya menyebabkan peningkatan kerja sistem saraf simpatetik seperti detak jantung meningkat atau berkeringat Rasa gelis sedikit bisa membantu kinerja tetapi jika berlebihan akan merusak Teknik menilai ulang rasa gelis sebagai semangat antusiasme merupakan cara efektif
-  emotion.nostalgic:
-    label: rindu
-    summary: Perasaan haru terhadap kenangan indah di masa lampau.
-    info: Rindu akan masa lalu adalah perasaan penuh rasa manis dan pedih sekaligus menyenangkan namun juga sedikit sakit. Kata ini berasal dari bahasa Yunani 'nostos' yang berarti kembali ke rumah serta 'algos', artinya nyeri atau kesakitan.
-  emotion.optimistic:
-    label: otimisme
-    summary: Kebiasaan untuk berharap pada hal-hal baik di masa depan.
-    info: Otimisme adalah gaya kognisi dan emosional yang ditandai dengan harapan terhadap hasil positif. Martin Seligman dari psikologi positif mengidentifikasi otimisme sebagai komponen penting dalam ketahanan mental. Orang-orang optimis hidup lebih panjang, sehat secara fisik maupun mental serta cenderung mencapai kesuksesan.
-  emotion.overwhelmed:
-    label: overload
-    summary: Perasaan bahwa beban tugas menjadi sangat banyak dalam waktu bersamaan.
-    info: Overload terjadi ketika permintaan melebihi kapasitas penanganan kita dan dapat menyebabkan kegagalan berpikir yang jelas atau respons emosional seperti ledakan amarah maupun penguncian diri secara mental.
-  emotion.peaceful:
-    label: tenang
-    summary: Perasaan dalam ketenangan batiniah dan nyaman.
-    info: Tenang adalah kondisi emosional positif yang bebas dari tekanan dan gangguan. Ini menjadi tujuan praktik meditasi seperti kesadaran terhadap diri sendiri serta meditasi Zen. Tenang juga memicu sistem saraf parasimpatetis dengan menurunkan detak jantung dan tekanan darah.
-  emotion.pessimistic:
-    label: pessimisme
-    summary: Kecondongan dalam menantikan hasil buruk dan fokus pada hal-hal negatif.
-    info: '{"hint":"mengantisipasi yang paling buruk; awan gelap di atas kepala","info":"Pesimisme adalah gaya kognisi dan emosi karakteristik dengan mengharapkan hasil negatif.\nPesimisme ringan bisa bersifat adaptif; penilaian risiko secara realistis membantu untuk menghindari bahaya.\nRasa pesimis kronis dikaitkan dengan tingkat depresi lebih besar serta kondisi kesehatan yang memburuk.\nTerapi perilaku-kognitif dapat membantu merubah pola pikir pesimis."}'
-  emotion.playful:
-    label: '"bermain"'
-    summary: Mood aktif dan hasrat akan tawa-tawa maupun olahan.
-    info: '{"hint":"merasa ceria dan ingin bersenang-suka","info":"Bermain adalah keadaan emosional yang ditandai dengan kesenangan bermain permainan, sarkasme serta bereksperimen\nDewasa memiliki hubungan positif antara main-main sebagai indikator awal dari kemampuan berkarya secara baik beserta kondisi mentalnya juga sehat\nPemahaman evolusi terkait hal ini yaitu pengembangan skill dalam situasi aman\nMenurut Stuart Brown (Institut Nasional untuk Bermain), aktivitas rekreatif seperti itu penting bagi proses kerja tubuh agar tetap sehat di setiap usianya."'
-  emotion.proud:
-    label: bangga
-    summary: Perasaan positif puas atas pencapaian sendiri
-    info: |-
-      Rasa percaya diri terhubung dengan perasaan sukses atau keanggotaan pada sesuatu yang bernilai tinggi
-      Postur tegak lurus dan dadanya mengembang adalah ekspresi universal dari rasa bangga ini
-      Ini bisa sehat (mendorong perkembangan), maupun tidak sehat seperti kesombongan
-  emotion.relieved:
-    label: lega
-    summary: Perasaan nyaman saat beban pikiran menghilang.
-    info: Rasa lega adalah perasaan yang muncul setelah tekanan atau kecemasan berlalu dan tubuh kembali rileks.
+    label: senang
+    summary: Merasa baik dan tersenyum
+    info: |
+      Kamu merasa senang saat sesuatu yang baik terjadi, misalnya bermain dengan teman atau dipeluk.
+      Saat senang, kamu tersenyum, matamu berbinar, dan mungkin kamu ingin melompat-lompat.
+      Rasa senang itu menular: kalau kamu tersenyum pada seseorang, ia sering membalas senyummu.
   emotion.sad:
     label: sedih
-    summary: Merasakan duka atau ketidakpuasan, berada dalam depresi.
-    info: Sedih adalah emosi alami sebagai respons terhadap kehilangan atau kekecewaan. Emosi ini muncul dengan air mata, sudut mulut yang turun, dan sikap tubuh yang tertekuk.
-  emotion.scared:
-    label: terkejut
-    summary: Merasa takut atau ketakutan karena ancaman atau bahaya.
-    info: Ketakutan adalah emosi pertahanan dasar. Ia memicu pelepasan adrenalin, mempercepat detak jantung, dan menyiapkan tubuh untuk melarikan diri atau berlindung.
-  emotion.serious:
-    label: serius
-    summary: Perasaan tenang tanpa candaan; berkonsentrasi pada hal-hal penting.
-    info: |-
-      Serius adalah sikap emosional yang ditandai dengan fokus dan tidak ada ringkihan atau ejekan kecil
-      Ia penting dalam situasi-situasi membutuhkan perhatian penuh serta berpikir hati-hati
-      dalam beberapa budaya serius dianggap sebagai nilai terpuji sedangkan pada lainnya dikaitkan dengan ketidakaksesibilitas
-  emotion.shocked:
-    label: kejutan
-    summary: Reaksi mendadak akibat keterkejutan dari suatu berita atau peristiwa.
-    info: Kejutan adalah emosi intens yang disebabkan oleh informasi atau keadaan tak terduga dan mengejutkan. Ini ditandai dengan reaksi fisik seperti mengerasnya tubuh secara tiba-tiba, mulut ternganga, serta pupil mata melebar untuk memproses situasi baru ini.
-  emotion.shy:
-    label: rasa malu
-    summary: Merupakan penarikan diri atau ketegangan dalam interaksi sosial terhadap individu baru.
-    info: Rasa malu adalah emosi sosial yang ditandai dengan kecemasan dan rasa tertutup saat berada di dekat orang lain. Ia sering dikaitkan dengan kepribadian introvert tetapi bukanlah hal yang sama. Rasa malu ringan merupakan kondisi normal; bentuk parahnya disebut fobia sosial dapat mengganggu kemampuan untuk hidup secara efektif.
+    summary: Merasa tidak bahagia dan ingin menangis
+    info: |
+      Kamu mungkin sedih saat kehilangan sesuatu, saat teman pindah jauh, atau saat rindu pada seseorang.
+      Saat sedih, sudut bibirmu turun dan kadang kamu menangis.
+      Menceritakan perasaanmu pada seseorang atau berpelukan bisa membantu.
+  emotion.angry:
+    label: marah
+    summary: Merasa kesal dan panas di dalam
+    info: |
+      Kamu mungkin marah saat ada yang tidak adil atau saat seseorang merusak barangmu.
+      Wajahmu bisa merah dan panas, dahimu berkerut, dan tanganmu mengepal.
+      Menarik napas pelan dan dalam beberapa kali membantumu tenang sebelum bicara.
   emotion.surprised:
     label: terkejut
-    summary: Merasa kaget atas kejadian yang tidak terduga.
-    info: Kejutan adalah emosi singkat yang hanya berlangsung beberapa detik. Ditandai dengan mulut terbuka, alis terangkat, dan pupil mata melebar.
+    summary: Kaget karena sesuatu yang tak terduga
+    info: |
+      Kamu terkejut saat terjadi sesuatu yang tidak kamu sangka, misalnya pesta kejutan.
+      Matamu terbuka lebar, alismu naik, dan mulutmu membentuk huruf "O".
+      Kejutan bisa menyenangkan, bisa juga tidak.
+  emotion.scared:
+    label: takut
+    summary: Merasa ngeri dan ingin bersembunyi
+    info: |
+      Kamu mungkin takut dalam gelap, saat ada badai petir, atau saat anjing besar menggonggong.
+      Jantungmu berdebar kencang, dan kamu mungkin ingin lari, bersembunyi, atau memegang tangan seseorang.
+      Rasa takut membantu menjagamu tetap aman, dan menceritakannya pada orang dewasa membuatnya mengecil.
   emotion.tired:
-    label: lelah
-    summary: Merasa kelelahan fisik atau mental dan membutuhkan istirahat.
-    info: Kelelahan adalah sinyal tubuh bahwa ia perlu beristirahat. Gejalanya meliputi kantuk, perlambatan respon, serta penurunan kemampuan berkonsentrasi.
-  emotion.upset:
-    label: kegelisangan
-    summary: Perasaan gelisah akibat suatu hal buruk.
-    info: |-
-      Kecemasan adalah kondisi emosional negatif yang menggabungkan kesedihan, kemarahan dan kecemasan secara umum
-      Ini merupakan respons terhadap peristiwa tidak menyenangkan atau penyesalan serta pertengkarannya sendiri,
-      karena itu merangsang sumbu stres fungsinya yaitu meningkatnya kadar hormon kortisol.
+    label: capek
+    summary: Merasa mengantuk dan lamban
+    info: |
+      Kamu merasa capek setelah hari yang panjang, setelah banyak berlari-lari, atau kalau tidur terlalu malam.
+      Matamu terasa berat, kamu menguap, dan tubuhmu ingin beristirahat.
+      Tidur malam yang nyenyak memberimu tenaga baru untuk besok.
+  emotion.excited:
+    label: bersemangat
+    summary: Merasa penuh energi gembira
+    info: |
+      Kamu merasa bersemangat saat sesuatu yang hebat akan terjadi, misalnya ulang tahun atau jalan-jalan.
+      Kamu mungkin melompat-lompat, bicara cepat, dan susah duduk diam.
+      Kadang rasanya begitu kuat sampai susah tidur pada malam sebelumnya.
+  emotion.calm:
+    label: tenang
+    summary: Merasa damai dan santai
+    info: |
+      Kamu merasa tenang saat tidak ada yang membuatmu khawatir, misalnya saat membaca buku atau berbaring di rumput.
+      Tubuhmu santai, dan napasmu pelan dan ringan.
+      Napas yang pelan dan dalam bisa membantumu tenang kembali saat sedang kesal.
+  emotion.bored:
+    label: bosan
+    summary: Merasa tidak ada yang bisa dilakukan
+    info: |
+      Kamu merasa bosan saat tidak ada yang menarik, misalnya saat menunggu lama atau pada sore yang hujan.
+      Kamu mungkin menguap, duduk lunglai, dan melihat ke sana kemari mencari kegiatan.
+      Saat bosan adalah waktu yang pas untuk menciptakan permainan baru.
+  emotion.confused:
+    label: bingung
+    summary: Tidak mengerti apa yang terjadi
+    info: |
+      Kamu merasa bingung saat tidak mengerti sesuatu, misalnya teka-teki yang sulit atau aturan baru.
+      Kamu mungkin memiringkan kepala, mengerutkan dahi, atau menggaruk kepala.
+      Bertanya adalah cara terbaik supaya tidak bingung lagi.
+  emotion.disgusted:
+    label: jijik
+    summary: Merasa "iih!"
+    info: |
+      Kamu merasa jijik saat sesuatu terlihat, berbau, atau terasa sangat tidak enak, misalnya makanan busuk.
+      Kamu mengernyitkan hidung, menjulurkan lidah, dan memalingkan muka.
+      Rasa jijik melindungimu supaya tidak memakan sesuatu yang bisa membuatmu sakit.
+  emotion.embarrassed:
+    label: malu
+    summary: Merasa konyol di depan orang lain
+    info: |
+      Kamu mungkin malu saat tersandung di depan orang lain atau salah bicara.
+      Wajahmu memerah, dan mungkin kamu ingin menyembunyikannya di balik tangan.
+      Semua orang kadang merasa begini, dan rasa itu cepat berlalu.
+  emotion.proud:
+    label: bangga
+    summary: Merasa senang dengan apa yang kamu lakukan
+    info: |
+      Kamu merasa bangga saat berhasil melakukan sesuatu dengan baik, misalnya belajar naik sepeda.
+      Kamu berdiri tegak, tersenyum, dan ingin menunjukkannya pada semua orang.
+      Kamu juga bisa bangga pada orang lain, misalnya pada kakak, adik, atau teman.
+  emotion.jealous:
+    label: iri
+    summary: Ingin punya apa yang dimiliki orang lain
+    info: |
+      Kamu mungkin iri saat orang lain mendapat sesuatu yang kamu inginkan, misalnya mainan baru atau lebih banyak perhatian.
+      Kamu mungkin cemberut, melipat tangan, dan melirik mereka dari sudut mata.
+      Membicarakan perasaan ini membantu, begitu juga ikut senang untuk orang itu.
+  emotion.lonely:
+    label: kesepian
+    summary: Merasa sedih karena sendirian
+    info: |
+      Kamu mungkin kesepian saat tidak punya teman bermain atau saat jauh dari rumah.
+      Kamu mungkin duduk sendirian dan merasa agak sedih.
+      Mengajak seseorang bermain atau menelepon teman atau kakek-nenek bisa membantu.
+  emotion.grateful:
+    label: bersyukur
+    summary: Merasa berterima kasih
+    info: |
+      Kamu merasa bersyukur saat seseorang menolongmu atau memberimu sesuatu.
+      Kamu tersenyum dan berkata "terima kasih", dan hatimu terasa hangat.
+      Memikirkan hal-hal baik yang terjadi hari ini membuatmu merasa bersyukur.
+  emotion.hopeful:
+    label: penuh harapan
+    summary: Menanti sesuatu yang baik terjadi
+    info: |
+      Kamu penuh harapan saat berpikir sesuatu yang baik mungkin terjadi, misalnya cuaca cerah untuk jalan-jalan.
+      Kamu mungkin tersenyum sedikit dan menantikannya.
+      Harapan membantumu terus mencoba saat keadaan sulit.
   emotion.worried:
-    label: kekhawatiran
-    summary: Pemikiran negatif secara repetitif tentang permasalahan yang akan datang.
-    info: Kecemasan adalah kondisi emosional dan kognitif yang berfokus pada antisipasi ancaman potensial. Kecemasan ringan bersifat adaptif karena mendorong persiapan diri terhadap kemungkinan masalah di masa depan.
+    label: khawatir
+    summary: Berpikir sesuatu yang buruk mungkin terjadi
+    info: |
+      Kamu mungkin khawatir sebelum ulangan, saat ada yang sakit, atau saat kehilangan sesuatu.
+      Dahimu berkerut, mungkin kamu menggigit bibir, dan pikiran itu terus datang lagi.
+      Menceritakan kekhawatiranmu pada orang dewasa sering membuatnya terasa lebih kecil.
+  emotion.frustrated:
+    label: frustrasi
+    summary: Merasa buntu karena sesuatu tidak berhasil
+    info: |
+      Kamu merasa frustrasi saat sudah berusaha keras tetapi sesuatu tetap tidak berhasil, misalnya ritsleting yang macet atau teka-teki.
+      Kamu mungkin menggertakkan gigi, mengepalkan tangan, dan ingin menyerah.
+      Beristirahat sebentar lalu mencoba lagi sering membantu.
+  emotion.relieved:
+    label: lega
+    summary: Merasa lebih baik saat kekhawatiran berakhir
+    info: |
+      Kamu merasa lega saat sesuatu yang kamu khawatirkan berakhir baik, misalnya mainan yang hilang ketemu lagi.
+      Kamu mengembuskan napas panjang, dan tubuhmu menjadi santai.
+      Orang sering berkata "fiuh!" saat merasa lega.
+  emotion.amused:
+    label: terhibur
+    summary: Merasa sesuatu itu lucu
+    info: |
+      Kamu merasa terhibur saat ada yang lucu, misalnya lelucon atau wajah konyol.
+      Kamu tersenyum, cekikikan, atau tertawa keras.
+      Tertawa bersama orang lain adalah salah satu perasaan terbaik.
+  emotion.nostalgic:
+    label: nostalgia
+    summary: Mengenang masa lalu dengan rindu
+    info: |
+      Kamu merasa nostalgia saat mengingat saat-saat indah di masa lalu, misalnya saat melihat foto lama.
+      Ini perasaan bahagia yang bercampur sedikit sedih, karena masa itu sudah lewat.
+      Mainan lama, lagu, dan bau tertentu bisa membangkitkan kenangan seperti itu.
+  emotion.curious:
+    label: penasaran
+    summary: Ingin tahu lebih banyak
+    info: |
+      Kamu merasa penasaran saat ingin tahu cara kerja sesuatu atau isi sebuah kotak.
+      Kamu mendekat, memperhatikan baik-baik, dan banyak bertanya.
+      Rasa ingin tahu adalah cara para ilmuwan dan penjelajah membuat penemuan baru.
+  emotion.confident:
+    label: percaya diri
+    summary: Merasa yakin kamu bisa
+    info: |
+      Kamu merasa percaya diri saat yakin bisa melakukan sesuatu, misalnya berenang atau bicara di depan kelas.
+      Kamu berdiri tegak, menatap mata orang, dan bicara dengan jelas.
+      Makin sering kamu berlatih, makin percaya diri kamu.
+  emotion.anxious:
+    label: cemas
+    summary: Merasa sangat gelisah dan tegang
+    info: |
+      Kamu mungkin cemas saat tidak tahu apa yang akan terjadi, misalnya pada hari pertama di sekolah baru.
+      Jantungmu berdebar kencang, tanganmu mungkin berkeringat, dan kamu susah duduk diam.
+      Bernapas pelan-pelan dan bicara dengan orang yang kamu percayai sangat membantu.
+  emotion.cheerful:
+    label: ceria
+    summary: Merasa riang dan suasana hati baik
+    info: |
+      Orang yang ceria suasana hatinya baik dan banyak tersenyum.
+      Hari yang cerah, musik, dan teman-teman yang baik bisa membuatmu ceria.
+      Orang yang ceria sering ikut membuat orang-orang di sekitarnya gembira.
+  emotion.melancholy:
+    label: murung
+    summary: Merasa sedih yang tenang sambil merenung
+    info: |
+      Murung adalah rasa sedih yang tenang dan lembut, agak mirip hari kelabu yang hujan.
+      Kamu mungkin duduk di dekat jendela, merenungkan banyak hal, dan tidak ingin bermain.
+      Biasanya rasa ini berlalu, apalagi kalau kamu melakukan sesuatu yang kamu sukai.
+  emotion.disappointed:
+    label: kecewa
+    summary: Merasa sedih karena hasilnya tidak baik
+    info: |
+      Kamu merasa kecewa saat sesuatu yang kamu nanti-nantikan tidak terjadi, misalnya jalan-jalan yang dibatalkan.
+      Bahumu turun dan kamu menunduk.
+      Membicarakannya dan merencanakan hal menyenangkan lainnya bisa membantu.
+  emotion.content:
+    label: puas
+    summary: Merasa senang dengan keadaan
+    info: |
+      Kamu merasa puas saat senang dengan apa yang kamu punya dan tidak butuh apa-apa lagi.
+      Kamu mungkin merasakannya setelah makan enak atau saat meringkuk nyaman dengan buku.
+      Ini jenis kebahagiaan yang tenang dan lembut.
+  emotion.nervous:
+    label: gugup
+    summary: Merasa deg-degan sebelum sesuatu yang besar
+    info: |
+      Kamu mungkin gugup sebelum sesuatu yang penting, misalnya pentas sekolah atau lomba lari.
+      Perutmu mungkin terasa mulas, dan tangan atau kakimu tidak bisa diam.
+      Kebanyakan orang gugup sebelum saat-saat penting, dan rasa itu sering hilang begitu kamu mulai.
+  emotion.loving:
+    label: jatuh cinta
+    summary: Merasa sayang pada seseorang yang istimewa
+    info: |
+      Jatuh cinta berarti merasakan rasa sayang yang sangat kuat pada seseorang yang istimewa.
+      Di film kartun, orang yang jatuh cinta matanya berbentuk hati dan pipinya merah muda.
+      Kita juga menyayangi keluarga, teman, dan hewan peliharaan kita.
+  emotion.shocked:
+    label: syok
+    summary: Merasa kaget yang besar dan tiba-tiba
+    info: |
+      Kamu merasa syok saat terjadi sesuatu yang besar dan tak terduga, misalnya bunyi tabrakan yang keras.
+      Mulutmu menganga, matamu terbelalak, dan mungkin kamu terpaku sejenak.
+      Syok lebih kuat daripada terkejut, dan sering bukan perasaan yang menyenangkan.
+  emotion.determined:
+    label: bertekad
+    summary: Ingin mencapai tujuan apa pun yang terjadi
+    info: |
+      Kamu merasa bertekad saat sangat ingin melakukan sesuatu dan tidak mau menyerah.
+      Wajahmu tampak serius, kamu berkonsentrasi, dan terus mencoba.
+      Tekad membantumu mempelajari hal-hal sulit, seperti mengikat tali sepatu atau berenang.
+  emotion.shy:
+    label: pemalu
+    summary: Merasa ragu di dekat orang baru
+    info: |
+      Kamu mungkin merasa malu-malu saat bertemu orang baru atau harus bicara di depan orang lain.
+      Kamu mungkin menunduk, wajahmu agak memerah, atau bersembunyi di belakang orang dewasa.
+      Rasa malu-malu sering berkurang setelah kamu mengenal orang-orang itu.
+  emotion.guilty:
+    label: merasa bersalah
+    summary: Merasa tidak enak karena berbuat salah
+    info: |
+      Kamu merasa bersalah saat tahu telah berbuat salah, misalnya memecahkan sesuatu lalu menyembunyikannya.
+      Kamu mungkin menunduk dan tidak mau menatap siapa pun.
+      Meminta maaf dan memperbaiki kesalahan membuat perasaan itu hilang.
+  emotion.overwhelmed:
+    label: kewalahan
+    summary: Merasa semuanya terlalu banyak
+    info: |
+      Kamu merasa kewalahan saat terlalu banyak hal terjadi sekaligus, misalnya banyak suara bising, tugas, atau hal baru.
+      Kamu mungkin ingin memegangi kepala, menutup telinga, atau menangis.
+      Mencari tempat yang tenang dan mengerjakan satu hal dalam satu waktu bisa membantu.
+  emotion.peaceful:
+    label: damai
+    summary: Merasa hening dan tenang di dalam hati
+    info: |
+      Kamu merasa damai saat semua di sekitarmu dan di dalam hatimu terasa hening.
+      Kamu mungkin memejamkan mata, mendengarkan burung, atau memandangi awan.
+      Berada di alam terbuka adalah cara yang baik untuk merasa damai.
+  emotion.playful:
+    label: jenaka
+    summary: Ingin bersenang-senang dan bermain
+    info: |
+      Kamu merasa jenaka saat ingin bersenang-senang, bercanda, dan bermain.
+      Kamu mungkin nyengir, mengedipkan mata, atau menggelitik seseorang.
+      Anak anjing dan anak kucing juga sangat suka bermain.
+  emotion.serious:
+    label: serius
+    summary: Tidak bercanda, berpikir keras
+    info: |
+      Kamu tampak serius saat berpikir keras atau saat sesuatu yang penting sedang terjadi.
+      Kamu tidak tersenyum atau bercanda, dan wajahmu tetap diam.
+      Orang dewasa sering tampak serius saat menjelaskan sesuatu yang penting.
+  emotion.upset:
+    label: terguncang
+    summary: Merasa tidak bahagia dan gundah
+    info: |
+      Kamu merasa terguncang saat sesuatu yang buruk atau tidak adil terjadi, misalnya bertengkar dengan teman.
+      Kamu mungkin merasa sedih dan marah sekaligus dan ingin menangis.
+      Pelukan dan obrolan dengan orang yang baik hati membantumu merasa lebih baik.
+  emotion.amazed:
+    label: takjub
+    summary: Penuh rasa kagum
+    info: |
+      Kamu merasa takjub saat melihat sesuatu yang menakjubkan, misalnya kembang api, pelangi, atau trik sulap.
+      Matamu membulat, mulutmu terbuka, dan mungkin kamu berseru "wah!".
+      Takjub adalah jenis terkejut yang menyenangkan.
+  emotion.annoyed:
+    label: jengkel
+    summary: Merasa sedikit kesal
+    info: |
+      Kamu merasa jengkel saat hal kecil mengganggumu, misalnya ada yang menendang kursimu berulang-ulang.
+      Kamu mungkin memutar bola mata, melipat tangan, dan mendesah.
+      Mengatakan dengan tenang apa yang mengganggumu sering bisa menyelesaikannya.
+  emotion.delighted:
+    label: girang
+    summary: Merasa senang sekali
+    info: |
+      Kamu merasa girang saat sesuatu membuatmu sangat bahagia, misalnya hadiah yang indah.
+      Kamu mungkin melompat kegirangan, bertepuk tangan, dan tersenyum lebar sekali.
+      Girang bahkan lebih dari sekadar senang.
+  emotion.hopeless:
+    label: putus asa
+    summary: Merasa tidak ada yang bisa membaik
+    info: |
+      Kamu mungkin putus asa saat berpikir tidak ada yang bisa kamu lakukan untuk menolong keadaan.
+      Kamu mungkin terkulai, memegangi kepala dengan kedua tangan, dan ingin menyerah.
+      Menceritakan perasaanmu pada seseorang itu penting, karena dengan bantuan keadaan bisa membaik.
+  emotion.inspired:
+    label: terinspirasi
+    summary: Penuh ide baru
+    info: |
+      Kamu merasa terinspirasi saat tiba-tiba mendapat ide hebat dan ingin langsung memulainya.
+      Di film kartun, muncul bola lampu di atas kepala orang itu.
+      Buku, musik, alam, dan orang lain bisa memberimu inspirasi.
+  emotion.irritated:
+    label: kesal
+    summary: Merasa uring-uringan dan mudah tersinggung
+    info: |
+      Kamu merasa kesal saat sesuatu terus mengganggumu, misalnya lalat yang berdengung atau sweter yang gatal.
+      Kamu mungkin menggertakkan gigi dan lebih mudah membentak orang.
+      Kalau sedang capek atau lapar, kamu bisa lebih cepat merasa kesal.
+  emotion.joyful:
+    label: gembira
+    summary: Penuh kebahagiaan besar
+    info: |
+      Kamu merasa gembira saat sangat, sangat bahagia, misalnya di pesta atau saat liburan.
+      Kamu mungkin tertawa, menari, dan ingin memeluk semua orang.
+      Rasa gembira bahkan lebih kuat daripada rasa senang.
+  emotion.miserable:
+    label: merana
+    summary: Merasa sangat tidak bahagia
+    info: |
+      Kamu merasa merana saat sangat tidak bahagia, misalnya saat sakit atau saat semuanya serba salah.
+      Rasanya seperti ada awan hujan kelabu menggantung di atas kepalamu.
+      Perhatian dan kata-kata baik dari orang lain membantu, dan perasaan itu akan berlalu.
+  emotion.optimistic:
+    label: optimis
+    summary: Menanti hal-hal baik terjadi
+    info: |
+      Orang yang optimis yakin semuanya akan berakhir baik.
+      Bahkan saat ada yang salah, ia mencari sisi baiknya dan mengacungkan jempol.
+      Bersikap optimis membantumu mencoba hal-hal baru.
+  emotion.pessimistic:
+    label: pesimis
+    summary: Menduga hal-hal buruk akan terjadi
+    info: |
+      Orang yang pesimis menduga semuanya akan berakhir buruk.
+      Ia mungkin berkata "pasti tidak akan berhasil" bahkan sebelum mencoba.
+      Mengingat saat-saat ketika semuanya berjalan baik bisa membantumu merasa lebih berharap.

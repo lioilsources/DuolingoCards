@@ -36,6 +36,9 @@ class AppLocalizationsSk extends AppLocalizations {
   String get badgePurchased => 'Zakúpené';
 
   @override
+  String get badgeNew => 'Nové';
+
+  @override
   String get badgePaidDeck => 'Platený balíček';
 
   @override
@@ -384,6 +387,128 @@ class AppLocalizationsSk extends AppLocalizations {
   String get styleVanGoghDesc => 'Postimpresionistické vírivé ťahy';
 
   @override
+  String get styleVectorFlat => 'Geometrické tvary';
+
+  @override
+  String get styleVectorFlatDesc => 'Ostré ploché tvary s čistými obrysmi';
+
+  @override
+  String get styleGouache => 'Kvaš';
+
+  @override
+  String get styleGouacheDesc => 'Krycia matná farba v sýtych tónoch';
+
+  @override
+  String get styleWatercolorWet => 'Akvarel do mokrého';
+
+  @override
+  String get styleWatercolorWetDesc =>
+      'Farby sa jemne rozplývajú na mokrom papieri';
+
+  @override
+  String get styleWatercolorInkLine => 'Tuš a akvarel';
+
+  @override
+  String get styleWatercolorInkLineDesc =>
+      'Jemné tušové línie s ľahkými akvarelovými tónmi';
+
+  @override
+  String get styleEtching => 'Lept';
+
+  @override
+  String get styleEtchingDesc => 'Jemné rytecké línie ako na starej grafike';
+
+  @override
+  String get styleLinocut => 'Linoryt';
+
+  @override
+  String get styleLinocutDesc =>
+      'Výrazné vyrezávané tvary tlačené v niekoľkých farbách';
+
+  @override
+  String get styleCrayon => 'Voskovky';
+
+  @override
+  String get styleCrayonDesc => 'Ťahy voskoviek ako na detskej kresbe';
+
+  @override
+  String get styleLowPoly => 'Low poly';
+
+  @override
+  String get styleLowPolyDesc => 'Poskladané z plochých trojuholníkov';
+
+  @override
+  String get styleClaymation => 'Modelína';
+
+  @override
+  String get styleClaymationDesc => 'Ako vymodelované z mäkkej plastelíny';
+
+  @override
+  String get styleStickerCollage => 'Koláž z nálepiek';
+
+  @override
+  String get styleStickerCollageDesc => 'Vystrihnuté nálepky s bielym okrajom';
+
+  @override
+  String get stylePressedFlowers => 'Lisované kvety';
+
+  @override
+  String get stylePressedFlowersDesc =>
+      'Poskladané zo sušených okvetných lístkov a listov';
+
+  @override
+  String get stylePaperSculptureLayered => 'Papierová vystrihovánka';
+
+  @override
+  String get stylePaperSculptureLayeredDesc =>
+      'Vrstvy vystrihnutého papiera s jemnými tieňmi';
+
+  @override
+  String get stylePolishPoster => 'Retro plagát';
+
+  @override
+  String get stylePolishPosterDesc =>
+      'Výrazná plagátová grafika z polovice 20. storočia';
+
+  @override
+  String get styleChalkboard => 'Krieda na tabuli';
+
+  @override
+  String get styleChalkboardDesc => 'Kresba kriedou na tmavej tabuli';
+
+  @override
+  String get styleBlueprint => 'Technický výkres';
+
+  @override
+  String get styleBlueprintDesc => 'Biele technické čiary na modrom podklade';
+
+  @override
+  String get styleIllumination => 'Iluminovaný rukopis';
+
+  @override
+  String get styleIlluminationDesc => 'Stredoveká knižná maľba so zlatom';
+
+  @override
+  String get styleRackham => 'Rozprávková kresba tušom';
+
+  @override
+  String get styleRackhamDesc =>
+      'Jemné tušové línie a tlmené lavírovanie ako v starých rozprávkových knihách';
+
+  @override
+  String get styleMoebius => 'Komiksová kresba';
+
+  @override
+  String get styleMoebiusDesc => 'Čisté komiksové línie a ploché žiarivé farby';
+
+  @override
+  String get styleHiroshige => 'Drevorez';
+
+  @override
+  String get styleHiroshigeDesc =>
+      'Japonská krajina s jemnými farebnými prechodmi';
+
+  @override
   String get langAr => 'Arabčina';
 
   @override
@@ -433,4 +558,79 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get langZhCN => 'Čínština';
+
+  @override
+  String get allDecksTitle => 'Všetky balíčky';
+
+  @override
+  String get allDecksSubtitle => 'Každý balíček, aj tie pridané neskôr';
+
+  @override
+  String allDecksCredited(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Už máš $count balíčkov, odpočítali sme ich',
+      many: 'Už máš $count balíčka, odpočítali sme ich',
+      few: 'Už máš $count balíčky, odpočítali sme ich',
+      one: 'Už máš 1 balíček, odpočítali sme ho',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get confirmBuyAllNote =>
+      'Nákup odomkne všetky balíčky, aj tie pridané neskôr — všetky jazyky a všetky štýly. Táto kombinácia sa pridá na tvoju domovskú obrazovku.';
+
+  @override
+  String get langBg => 'Bulharčina';
+
+  @override
+  String get langDa => 'Dánčina';
+
+  @override
+  String get langHr => 'Chorvátčina';
+
+  @override
+  String get langIt => 'Taliančina';
+
+  @override
+  String get langNb => 'Nórčina';
+
+  @override
+  String get langNl => 'Holandčina';
+
+  @override
+  String get langPl => 'Poľština';
+
+  @override
+  String get langRo => 'Rumunčina';
+
+  @override
+  String get langSk => 'Slovenčina';
+
+  @override
+  String get langSl => 'Slovinčina';
+
+  @override
+  String get langSr => 'Srbčina';
+
+  @override
+  String get langSv => 'Švédčina';
+
+  @override
+  String get langUk => 'Ukrajinčina';
+
+  @override
+  String get settingsTitle => 'Nastavenia';
+
+  @override
+  String get statsToggle => 'Anonymné štatistiky používania';
+
+  @override
+  String get statsToggleSubtitle =>
+      'Pomáhajú zlepšovať aplikáciu. Žiadny účet, žiadny identifikátor, nič z toho, čo píšeš. Vypnutím sa zmaže to, čo ešte nebolo odoslané.';
+
+  @override
+  String get rateApp => 'Ohodnotiť aplikáciu';
 }

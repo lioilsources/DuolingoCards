@@ -119,8 +119,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -128,9 +127,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -235,6 +232,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Purchased'**
   String get badgePurchased;
+
+  /// Store tile badge on a deck published in the last 14 days.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get badgeNew;
 
   /// No description provided for @badgePaidDeck.
   ///
@@ -788,6 +791,234 @@ abstract class AppLocalizations {
   /// **'Post-impressionist swirling strokes'**
   String get styleVanGoghDesc;
 
+  /// No description provided for @styleVectorFlat.
+  ///
+  /// In en, this message translates to:
+  /// **'Geometric shapes'**
+  String get styleVectorFlat;
+
+  /// No description provided for @styleVectorFlatDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Crisp flat shapes with clean outlines'**
+  String get styleVectorFlatDesc;
+
+  /// No description provided for @styleGouache.
+  ///
+  /// In en, this message translates to:
+  /// **'Gouache'**
+  String get styleGouache;
+
+  /// No description provided for @styleGouacheDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Opaque matte paint in bold colours'**
+  String get styleGouacheDesc;
+
+  /// No description provided for @styleWatercolorWet.
+  ///
+  /// In en, this message translates to:
+  /// **'Wet watercolour'**
+  String get styleWatercolorWet;
+
+  /// No description provided for @styleWatercolorWetDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Colours bleeding softly into wet paper'**
+  String get styleWatercolorWetDesc;
+
+  /// No description provided for @styleWatercolorInkLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Ink & watercolour'**
+  String get styleWatercolorInkLine;
+
+  /// No description provided for @styleWatercolorInkLineDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Fine ink lines with light colour washes'**
+  String get styleWatercolorInkLineDesc;
+
+  /// No description provided for @styleEtching.
+  ///
+  /// In en, this message translates to:
+  /// **'Etching'**
+  String get styleEtching;
+
+  /// No description provided for @styleEtchingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Fine engraved lines, like an old print'**
+  String get styleEtchingDesc;
+
+  /// No description provided for @styleLinocut.
+  ///
+  /// In en, this message translates to:
+  /// **'Linocut'**
+  String get styleLinocut;
+
+  /// No description provided for @styleLinocutDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Bold carved shapes printed in few colours'**
+  String get styleLinocutDesc;
+
+  /// No description provided for @styleCrayon.
+  ///
+  /// In en, this message translates to:
+  /// **'Crayon'**
+  String get styleCrayon;
+
+  /// No description provided for @styleCrayonDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Waxy crayon strokes, like a child\'s drawing'**
+  String get styleCrayonDesc;
+
+  /// No description provided for @styleLowPoly.
+  ///
+  /// In en, this message translates to:
+  /// **'Low poly'**
+  String get styleLowPoly;
+
+  /// No description provided for @styleLowPolyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Built from flat-shaded triangles'**
+  String get styleLowPolyDesc;
+
+  /// No description provided for @styleClaymation.
+  ///
+  /// In en, this message translates to:
+  /// **'Clay'**
+  String get styleClaymation;
+
+  /// No description provided for @styleClaymationDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Modelled from soft plasticine'**
+  String get styleClaymationDesc;
+
+  /// No description provided for @styleStickerCollage.
+  ///
+  /// In en, this message translates to:
+  /// **'Sticker collage'**
+  String get styleStickerCollage;
+
+  /// No description provided for @styleStickerCollageDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Cut-out stickers with white edges'**
+  String get styleStickerCollageDesc;
+
+  /// No description provided for @stylePressedFlowers.
+  ///
+  /// In en, this message translates to:
+  /// **'Pressed flowers'**
+  String get stylePressedFlowers;
+
+  /// No description provided for @stylePressedFlowersDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Made from dried petals and leaves'**
+  String get stylePressedFlowersDesc;
+
+  /// No description provided for @stylePaperSculptureLayered.
+  ///
+  /// In en, this message translates to:
+  /// **'Paper cut-out'**
+  String get stylePaperSculptureLayered;
+
+  /// No description provided for @stylePaperSculptureLayeredDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Layers of cut paper with soft shadows'**
+  String get stylePaperSculptureLayeredDesc;
+
+  /// No description provided for @stylePolishPoster.
+  ///
+  /// In en, this message translates to:
+  /// **'Retro poster'**
+  String get stylePolishPoster;
+
+  /// No description provided for @stylePolishPosterDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Bold mid-century poster art'**
+  String get stylePolishPosterDesc;
+
+  /// No description provided for @styleChalkboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Chalkboard'**
+  String get styleChalkboard;
+
+  /// No description provided for @styleChalkboardDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Chalk drawing on a dark board'**
+  String get styleChalkboardDesc;
+
+  /// No description provided for @styleBlueprint.
+  ///
+  /// In en, this message translates to:
+  /// **'Blueprint'**
+  String get styleBlueprint;
+
+  /// No description provided for @styleBlueprintDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'White technical lines on blue'**
+  String get styleBlueprintDesc;
+
+  /// No description provided for @styleIllumination.
+  ///
+  /// In en, this message translates to:
+  /// **'Illuminated manuscript'**
+  String get styleIllumination;
+
+  /// No description provided for @styleIlluminationDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Medieval book art with gold leaf'**
+  String get styleIlluminationDesc;
+
+  /// No description provided for @styleRackham.
+  ///
+  /// In en, this message translates to:
+  /// **'Fairy-tale ink & wash'**
+  String get styleRackham;
+
+  /// No description provided for @styleRackhamDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Delicate ink lines and muted washes from old fairy-tale books'**
+  String get styleRackhamDesc;
+
+  /// No description provided for @styleMoebius.
+  ///
+  /// In en, this message translates to:
+  /// **'Comic line art'**
+  String get styleMoebius;
+
+  /// No description provided for @styleMoebiusDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Clean comic lines and bright flat colours'**
+  String get styleMoebiusDesc;
+
+  /// No description provided for @styleHiroshige.
+  ///
+  /// In en, this message translates to:
+  /// **'Woodblock print'**
+  String get styleHiroshige;
+
+  /// No description provided for @styleHiroshigeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Japanese landscape print with soft gradients'**
+  String get styleHiroshigeDesc;
+
   /// No description provided for @langAr.
   ///
   /// In en, this message translates to:
@@ -889,6 +1120,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Chinese'**
   String get langZhCN;
+
+  /// Bundle offer on a paid deck's page: one purchase unlocks every paid deck.
+  ///
+  /// In en, this message translates to:
+  /// **'All decks'**
+  String get allDecksTitle;
+
+  /// No description provided for @allDecksSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Every deck, including ones added later'**
+  String get allDecksSubtitle;
+
+  /// Under the All decks price when earlier single-deck purchases lowered it.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{You already own 1 deck, we\'ve credited it} other{You already own {count} decks, we\'ve credited them}}'**
+  String allDecksCredited(int count);
+
+  /// No description provided for @confirmBuyAllNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Buying unlocks every deck, including ones added later — every language and every style. This combination will be added to your home screen.'**
+  String get confirmBuyAllNote;
+
+  /// No description provided for @langBg.
+  ///
+  /// In en, this message translates to:
+  /// **'Bulgarian'**
+  String get langBg;
+
+  /// No description provided for @langDa.
+  ///
+  /// In en, this message translates to:
+  /// **'Danish'**
+  String get langDa;
+
+  /// No description provided for @langHr.
+  ///
+  /// In en, this message translates to:
+  /// **'Croatian'**
+  String get langHr;
+
+  /// No description provided for @langIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Italian'**
+  String get langIt;
+
+  /// No description provided for @langNb.
+  ///
+  /// In en, this message translates to:
+  /// **'Norwegian'**
+  String get langNb;
+
+  /// No description provided for @langNl.
+  ///
+  /// In en, this message translates to:
+  /// **'Dutch'**
+  String get langNl;
+
+  /// No description provided for @langPl.
+  ///
+  /// In en, this message translates to:
+  /// **'Polish'**
+  String get langPl;
+
+  /// No description provided for @langRo.
+  ///
+  /// In en, this message translates to:
+  /// **'Romanian'**
+  String get langRo;
+
+  /// No description provided for @langSk.
+  ///
+  /// In en, this message translates to:
+  /// **'Slovak'**
+  String get langSk;
+
+  /// No description provided for @langSl.
+  ///
+  /// In en, this message translates to:
+  /// **'Slovenian'**
+  String get langSl;
+
+  /// No description provided for @langSr.
+  ///
+  /// In en, this message translates to:
+  /// **'Serbian'**
+  String get langSr;
+
+  /// No description provided for @langSv.
+  ///
+  /// In en, this message translates to:
+  /// **'Swedish'**
+  String get langSv;
+
+  /// No description provided for @langUk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ukrainian'**
+  String get langUk;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @statsToggle.
+  ///
+  /// In en, this message translates to:
+  /// **'Anonymous usage statistics'**
+  String get statsToggle;
+
+  /// Under the anonymous statistics switch in settings. Shown only on iOS, macOS and desktop builds that measure.
+  ///
+  /// In en, this message translates to:
+  /// **'Helps improve the app. No account, no identifier, nothing you type. Switching off deletes what has not been sent yet.'**
+  String get statsToggleSubtitle;
+
+  /// Settings row that opens the App Store page for writing a review. iPhone and iPad only.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate the app'**
+  String get rateApp;
 }
 
 class _AppLocalizationsDelegate

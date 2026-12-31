@@ -1,0 +1,214 @@
+lang: tr
+pivot: false
+title: Uzay
+cards:
+  space.sun:
+    label: Güneş
+    summary: Yıldız · Güneş Sistemi'nin merkezi
+    info: |
+      Güneş bir yıldızdır: parlayan sıcak gazdan oluşan dev bir top.
+      O kadar büyüktür ki bir ucundan öbür ucuna yan yana 109 Dünya sığardı.
+      Işığının bize ulaşması yaklaşık 8 dakika sürer.
+  space.mercury:
+    label: Merkür
+    summary: Gezegen · Güneş'e en yakın
+    info: |
+      Merkür en küçük gezegendir, Ay'ımızdan yalnızca biraz büyüktür.
+      Güneş'in çevresini sadece 88 günde dolaşır, yani bütün öteki gezegenlerden daha hızlı.
+      Neredeyse hiç havası yoktur, bu yüzden gündüzleri kavurucu sıcak, geceleri dondurucu soğuk olur.
+  space.venus:
+    label: Venüs
+    summary: Gezegen · en sıcak olanı
+    info: |
+      Venüs en sıcak gezegendir, oysa Merkür Güneş'e daha yakındır.
+      Kalın bulutları ısıyı bir battaniye gibi hapseder, öyle ki orası kurşunu eritecek kadar sıcaktır.
+      Kendi çevresinde o kadar yavaş döner ki orada bir gün, bütün bir yılından daha uzun sürer.
+  space.earth:
+    label: Dünya
+    summary: Gezegen · evimiz
+    info: |
+      Dünya, üzerinde canlı yaşadığını bildiğimiz tek gezegendir.
+      Yaklaşık onda yedisi suyla kaplıdır, bu yüzden uzaydan mavi görünür.
+      Güneş'in çevresini bir kez dolaşması bir yıl, kendi çevresinde bir kez dönmesi bir gün sürer.
+  space.mars:
+    label: Mars
+    summary: Gezegen · kırmızı olanı
+    info: |
+      Mars kırmızıdır, çünkü tozu pasla doludur.
+      Güneş Sistemi'nin en büyük yanardağı Mars'tadır: Everest Dağı'ndan yaklaşık iki buçuk kat yüksek olan Olympus Mons.
+      Mars'ın iki küçük uydusu vardır: Fobos ve Deimos.
+  space.jupiter:
+    label: Jüpiter
+    summary: Gezegen · en büyük olanı
+    info: |
+      Jüpiter en büyük gezegendir: içine 1.300'den fazla Dünya sığardı.
+      Çoğunlukla gazdan oluşur, bu yüzden üzerinde duramazdın.
+      Büyük Kırmızı Leke, bütün Dünya'dan daha geniş bir fırtınadır ve yüzlerce yıldır eser.
+  space.saturn:
+    label: Satürn
+    summary: Gezegen · halkalı olanı
+    info: |
+      Satürn'ün halkaları milyarlarca buz ve kaya parçasından oluşur.
+      Bazı parçalar kum taneleri kadar küçük, bazıları ise bir ev kadar büyüktür.
+      Satürn o kadar hafiftir ki yeterince büyük bir küvet olsaydı suda yüzerdi.
+  space.uranus:
+    label: Uranüs
+    summary: Gezegen · buz devi
+    info: |
+      Uranüs yan yatmış hâlde döner, Güneş'in çevresinde yuvarlanan bir top gibi.
+      Teleskopla bulunan ilk gezegendir, 1781'de keşfedildi.
+      Metan adlı bir gaz ona soluk mavi-yeşil rengini verir.
+  space.neptune:
+    label: Neptün
+    summary: Gezegen · Güneş'e en uzak
+    info: |
+      Neptün, Güneş'e en uzak gezegendir.
+      Güneş Sistemi'ndeki en hızlı rüzgârlar oradadır: saatte 2.000 kilometreden daha hızlı.
+      Güneş'in çevresinde bir tur atması bizim 165 yılımızı alır.
+  space.moon:
+    label: Ay
+    summary: Dünya'nın uydusu · doğal uydu
+    info: |
+      Ay, Dünya'nın dışında insanların yürüdüğü tek yerdir: 1969 ile 1972 arasında 12 astronot.
+      Ay'da rüzgâr yoktur, bu yüzden ayak izleri hâlâ oradadır.
+      Ay bize hep aynı yüzünü gösterir.
+  space.pluto:
+    label: Plüton
+    summary: Cüce gezegen · uzak ve buzlu
+    info: |
+      Plüton'a eskiden dokuzuncu gezegen denirdi, ama 2006'dan beri bir cüce gezegen sayılıyor.
+      Ay'ımızdan küçüktür ve çok ama çok soğuktur.
+      2015'te bir uzay sondası yanından geçti ve kalp şeklinde büyük, parlak bir ova buldu.
+  space.comet:
+    label: kuyruklu yıldız
+    summary: Buzlu ziyaretçi · parlayan kuyruk
+    info: |
+      Kuyruklu yıldız, kirli bir kartopuna benzeyen bir buz ve toz yığınıdır.
+      Güneş'e yaklaştığında buz gaza dönüşür ve uzun, parlayan bir kuyruk oluşturur.
+      Kuyruk her zaman Güneş'in ters yönünü gösterir.
+  space.asteroid:
+    label: asteroit
+    summary: Uzay kayası · artakalan kaya
+    info: |
+      Asteroitler, gezegenlerin oluştuğu zamandan artakalan kayalardır.
+      Çoğu, Mars ile Jüpiter arasındaki bir kuşakta Güneş'in çevresinde döner.
+      Yaklaşık 66 milyon yıl önce Dünya'ya çarpan büyük bir asteroit, dinozorların yok olmasında rol oynadı.
+  space.shooting_star:
+    label: kayan yıldız
+    summary: Meteor · yanan uzay tozu
+    info: |
+      Kayan yıldız aslında hiç de yıldız değildir.
+      Çoğu zaman bir kum tanesinden büyük olmayan minicik bir uzay tozu parçasıdır ve havanın çok yukarısında yanar.
+      Her ağustosta Perseid adlı bir meteor yağmurunda çok sayıda kayan yıldız görebilirsin.
+  space.meteorite:
+    label: göktaşı
+    summary: Uzay kayası · Dünya'ya düşmüş
+    info: |
+      Göktaşı, yere kadar düşmüş bir uzay kayası parçasıdır.
+      Bulunmuş en büyük göktaşı Namibya'dadır ve yaklaşık 60 ton ağırlığındadır, bu yüzden hiç yerinden oynatılmamıştır.
+      1959'da Çekya'daki Příbram göktaşı, düşerken o kadar iyi fotoğraflanan ilk göktaşı oldu ki bilim insanları uzayda nereden geldiğini hesaplayabildi.
+  space.galaxy:
+    label: gökada
+    summary: Kocaman yıldız ailesi · milyarlarca yıldız
+    info: |
+      Gökada, kütle çekiminin bir arada tuttuğu milyarlarca yıldızdan oluşan dev bir ailedir.
+      Biz Samanyolu adlı sarmal bir gökadada yaşıyoruz.
+      Andromeda Gökadası, teleskopsuz görebileceğin en uzak şeydir.
+  space.nebula:
+    label: bulutsu
+    summary: Gaz ve toz bulutu · yıldızların doğduğu yer
+    info: |
+      Bulutsu, uzaydaki devasa bir gaz ve toz bulutudur.
+      Gaz topaklandığında içinde yeni yıldızlar doğar.
+      Orion Bulutsusu'nu teleskopsuz, Orion'un Kemeri'nin altında bulanık bir leke olarak görebilirsin.
+  space.black_hole:
+    label: kara delik
+    summary: En güçlü kütle çekimi · ışık bile kaçamaz
+    info: |
+      Kara delik o kadar güçlü çeker ki hiçbir şey, ışık bile ondan kaçamaz.
+      Pek çok kara delik, dev bir yıldızın yakıtı bitip çöktüğünde oluşur.
+      Bir kara deliğin ilk gerçek fotoğrafı 2019'da gösterildi.
+  space.star_cluster:
+    label: yıldız kümesi
+    summary: Yıldız topluluğu · birlikte doğdular
+    info: |
+      Yıldız kümesi, aynı buluttan birlikte doğmuş büyük bir yıldız topluluğudur.
+      Yedi Kız Kardeş diye de bilinen Ülker, teleskopsuz görebileceğin bir kümedir.
+      Yıldızları gençtir: Dünya'da hâlâ dinozorlar yaşarken doğdular.
+  space.solar_eclipse:
+    label: Güneş tutulması
+    summary: Ay Güneş'i örter · gündüz kararır
+    info: |
+      Güneş tutulmasında Ay, Güneş'in önünden geçer ve onu gizler.
+      Güneş, Ay'dan yaklaşık 400 kat daha geniştir ama yaklaşık 400 kat da daha uzaktır, bu yüzden ikisi aynı boyda görünür.
+      Özel tutulma gözlüğü olmadan asla Güneş'e bakma.
+  space.aurora:
+    label: kutup ışıkları
+    summary: Kuzey ışıkları · parlayan gökyüzü
+    info: |
+      Kutup ışıkları, Güneş'ten gelen minicik parçacıklar Dünya'nın çok yukarısındaki havaya çarpıp onu parlattığında oluşur.
+      Yeşil renk oksijenden gelir.
+      Kutup ışıkları en çok Kuzey ve Güney kutuplarının yakınında görülür.
+  space.rocket:
+    label: roket
+    summary: Fırlatma aracı · uzaya uçar
+    info: |
+      Dünya'nın çevresinde yörüngede kalabilmek için bir roketin saatte yaklaşık 28.000 kilometre hıza ulaşması gerekir.
+      Uzayda hava yoktur, bu yüzden roket yakıtını yakmak için kendi oksijenini yanında taşır.
+      Çoğu roket kademe denen parçalardan yapılır; yakıtları bitince bu kademeler ayrılıp düşer.
+  space.astronaut:
+    label: astronot
+    summary: Uzay yolcusu · uzay giysisi içinde
+    info: |
+      Uzay giysisi minicik bir uzay gemisi gibidir: astronota hava verir, onu sıcak ya da serin tutar ve korur.
+      Kaskın üzerindeki altın renkli siperlik sert güneş ışığını engeller.
+      Uzaya çıkan ilk insan 1961'de Yuri Gagarin, ilk Çek ise 1978'de Vladimír Remek oldu.
+  space.space_station:
+    label: uzay istasyonu
+    summary: Yörüngede bir ev · laboratuvar
+    info: |
+      Uzay istasyonu, astronotların aylarca yaşadığı bir ev ve laboratuvardır.
+      Uluslararası Uzay İstasyonu aşağı yukarı bir futbol sahası büyüklüğündedir.
+      Dünya'nın çevresinde o kadar hızlı döner ki mürettebat her gün yaklaşık 16 gün doğumu görür.
+  space.satellite:
+    label: uydu
+    summary: Yörüngedeki makine · Dünya'da bize yardım eder
+    info: |
+      Uydu, Dünya'nın çevresinde döner ve televizyona, telefondaki haritalara ve hava tahminlerine yardımcı olur.
+      İlk uydu Sputnik 1, 1957'de fırlatıldı ve sadece "bip bip" diye bir sinyal gönderebiliyordu.
+      Bugün gezegenimizin çevresinde binlerce uydu dönüyor.
+  space.space_telescope:
+    label: uzay teleskobu
+    summary: Uzaydaki göz · çok uzağı görür
+    info: |
+      Havanın üstündeki bir teleskop yıldızları yerdekinden daha net görür.
+      James Webb Uzay Teleskobu'nun 6,5 metre genişliğinde, altınla kaplı 18 parçadan oluşan bir aynası vardır.
+      Güneş kalkanı aşağı yukarı bir tenis kortu büyüklüğündedir.
+  space.mars_rover:
+    label: Mars keşif aracı
+    summary: Robot kâşif · Mars'ta yol alır
+    info: |
+      Mars keşif aracı, Mars'ı keşfeden ve kayalarını inceleyen robot bir arabadır.
+      Dünya'dan gönderilen mesajların ona ulaşması birkaç dakika sürer, bu yüzden kayaların çevresinden kendi başına dolaşabilir.
+      En büyük keşif araçları aşağı yukarı bir araba büyüklüğündedir ve altı tekerlekleri vardır.
+  space.lunar_lander:
+    label: Ay iniş aracı
+    summary: Ay'a iniş aracı · astronotları indirdi
+    info: |
+      Ay iniş aracı, üçüncü astronot yörüngede beklerken iki astronotu Ay'a indirdi.
+      İçinde koltuk yoktu: astronotlar onu ayakta uçurdu.
+      Ayrılırken alt yarısı Ay'da kaldı ve fırlatma rampası olarak kullanıldı.
+  space.space_shuttle:
+    label: uzay mekiği
+    summary: Uzay uçağı · 1981'den 2011'e kadar uçtu
+    info: |
+      Uzay mekiği roket gibi kalkar, motorları çalışmadan bir planör gibi inerdi.
+      1981 ile 2011 arasında 135 görev yaptı.
+      Uluslararası Uzay İstasyonu'nun yapılmasına yardım etti ve Hubble Uzay Teleskobu'nu uzaya taşıdı.
+  space.observatory:
+    label: gözlemevi
+    summary: Yıldız gözlem binası · büyük teleskop
+    info: |
+      Gözlemevi, yıldızlara bakmak için büyük bir teleskobu olan bir binadır.
+      Kubbesi döner ve bir yarık açar, böylece teleskop gökyüzünün her yerine çevrilebilir.
+      En büyükleri yüksek dağların tepesinde, bulutların üstünde ve şehir ışıklarından uzaktadır.

@@ -1,0 +1,214 @@
+lang: id
+pivot: false
+title: Transportasi
+cards:
+  transport.bicycle:
+    label: sepeda
+    summary: Jalan raya · tenaga kayuh
+    info: |
+      Sepeda pertama, yang dibuat di Jerman pada tahun 1817, tidak punya pedal: pengendaranya mendorong tanah dengan kaki.
+      Saat kamu mengayuh, rantai meneruskan putarannya ke roda belakang.
+      Sepeda sama sekali tidak butuh bahan bakar, cukup kakimu saja.
+  transport.kick_scooter:
+    label: skuter
+    summary: Jalan raya · tenaga kaki
+    info: |
+      Kamu naik skuter sambil berdiri dan mendorongnya maju dengan satu kaki.
+      Untuk berhenti, kamu menginjak rem di atas roda belakang.
+      Anak-anak sudah naik skuter kayu buatan sendiri selama lebih dari 100 tahun.
+  transport.motorbike:
+    label: sepeda motor
+    summary: Jalan raya · mesin
+    info: |
+      Sepeda motor pertama dibuat di Jerman pada tahun 1885, dan sebagian besar terbuat dari kayu.
+      Untuk berbelok di tikungan, pengendara memiringkan seluruh sepeda motornya ke samping.
+      Pengendara sepeda motor selalu memakai helm untuk melindungi kepalanya.
+  transport.bus:
+    label: bus
+    summary: Jalan raya · angkutan umum
+    info: |
+      Kata "bus" berasal dari kata Latin "omnibus", yang artinya "untuk semua orang".
+      Satu bus bisa mengangkut orang sebanyak puluhan mobil, jadi jalanan tidak terlalu padat.
+      Beberapa bus panjang bisa menekuk di tengahnya, sehingga bisa berbelok di tikungan yang sempit.
+  transport.double_decker_bus:
+    label: bus tingkat
+    summary: Jalan raya · dua lantai
+    info: |
+      Bus tingkat punya dua lantai tempat duduk, yang satu di atas yang lain.
+      Di London, bus tingkat yang baru harus bisa miring ke samping dengan sudut yang curam tanpa terguling.
+      Pemandangan terbaik ada di kursi paling depan di lantai atas.
+  transport.fire_engine:
+    label: mobil pemadam kebakaran
+    summary: Jalan raya · darurat
+    info: |
+      Mobil pemadam kebakaran membawa tangki airnya sendiri dan pompa yang menyemprotkan air lewat selang-selang panjang.
+      Saat tangkinya kosong, mobil ini bisa memompa air dari hidran atau bahkan dari kolam.
+      Tangganya yang panjang membantu petugas pemadam kebakaran mencapai jendela yang tinggi.
+  transport.ambulance:
+    label: ambulans
+    summary: Jalan raya · darurat
+    info: |
+      Ambulans membawa orang sakit dan terluka ke rumah sakit dengan cepat.
+      Bagian dalamnya seperti rumah sakit mungil, dengan tandu, oksigen, dan obat-obatan.
+      Di banyak ambulans, tulisannya dibuat terbalik di kap mesin, supaya pengemudi lain bisa membacanya di kaca spion.
+  transport.police_car:
+    label: mobil polisi
+    summary: Jalan raya · darurat
+    info: |
+      Mobil polisi punya lampu yang berkedip dan sirene yang keras, supaya pengemudi lain tahu harus memberi jalan.
+      Polisi juga berpatroli dengan sepeda motor, sepeda, kuda, dan perahu.
+      Dalam keadaan darurat, kamu menelepon polisi untuk minta tolong.
+  transport.tractor:
+    label: traktor
+    summary: Pertanian · tenaga tarik
+    info: |
+      Traktor punya roda belakang yang sangat besar dengan alur yang dalam, supaya bisa mencengkeram ladang yang lembek dan berlumpur.
+      Traktor menarik bajak, gerobak, dan banyak mesin pertanian lainnya.
+      Traktor Zetor dari Ceko sudah dibuat di kota Brno sejak tahun 1946.
+  transport.lorry:
+    label: truk
+    summary: Jalan raya · barang
+    info: |
+      Truk besar terdiri dari dua bagian: kabin bermesin di depan dan trailer panjang di belakang.
+      Di Eropa, truk seperti itu boleh panjangnya sampai 16,5 meter, lebih panjang daripada bus kota.
+      Truk mengantarkan makanan dan barang ke hampir setiap toko.
+  transport.auto_rickshaw:
+    label: tuk-tuk
+    summary: Jalan raya · roda tiga
+    info: |
+      Tuk-tuk adalah taksi kecil beroda tiga yang sangat umum di India dan Thailand.
+      Namanya berasal dari bunyi mesinnya, "tuk-tuk-tuk".
+      Kata "rickshaw" berasal dari bahasa Jepang dan artinya "kereta yang ditarik manusia".
+  transport.horse_carriage:
+    label: kereta kuda
+    summary: Jalan raya · tenaga kuda
+    info: |
+      Sebelum ada mobil, orang bepergian dengan kereta yang ditarik kuda.
+      Mobil-mobil pertama bahkan disebut "kereta tanpa kuda".
+      Kekuatan mesin masih diukur dalam "tenaga kuda", istilah yang dibuat untuk membandingkan mesin uap dengan kuda.
+  transport.snowmobile:
+    label: mobil salju
+    summary: Salju · rantai dan ski
+    info: |
+      Mobil salju dikemudikan dengan dua ski di depan dan didorong maju oleh rantai karet di belakang.
+      Rantainya yang lebar menyebarkan beratnya, jadi mobil salju tidak tenggelam di salju yang dalam.
+      Tim penyelamat di pegunungan memakai mobil salju untuk mencapai orang dengan cepat di musim dingin.
+  transport.tram:
+    label: trem
+    summary: Rel · kota
+    info: |
+      Trem berjalan di atas rel yang dipasang di jalan dan mendapat listrik dari kabel di atasnya.
+      Jalur trem listrik pertama dibuka di Berlin pada tahun 1881.
+      Sebelum itu, trem ditarik oleh kuda.
+  transport.steam_locomotive:
+    label: lokomotif uap
+    summary: Rel · tenaga uap
+    info: |
+      Lokomotif uap membakar batu bara untuk mendidihkan air, dan uapnya mendorong piston yang memutar roda-rodanya.
+      Lokomotif uap tercepat sepanjang masa, yang bernama Mallard, mencapai 203 kilometer per jam pada tahun 1938.
+      Kepulan putihnya yang seperti awan adalah uap, bukan asap.
+  transport.high_speed_train:
+    label: kereta cepat
+    summary: Rel · sangat cepat
+    info: |
+      Kereta cepat membawa penumpang dengan kecepatan sekitar 300 kilometer per jam.
+      Jalur kereta cepat pertama dibuka di Jepang pada tahun 1964.
+      Moncong panjang salah satu kereta Jepang dibentuk seperti paruh burung raja udang, supaya lebih senyap saat masuk terowongan.
+  transport.metro_train:
+    label: kereta bawah tanah
+    summary: Rel · di bawah tanah
+    info: |
+      Kereta bawah tanah berjalan di terowongan di bawah kota, jadi tidak pernah terjebak macet.
+      Jalur kereta bawah tanah pertama di dunia dibuka di London pada tahun 1863.
+      Metro Praha sudah beroperasi sejak tahun 1974.
+  transport.cable_car:
+    label: kereta gantung
+    summary: Udara · kabel
+    info: |
+      Kereta gantung bergantung pada kabel baja yang tebal, tinggi di atas tanah.
+      Kabinnya tidak punya mesin: motor besar di stasiun yang menarik kabelnya.
+      Kereta gantung bisa naik ke gunung yang terlalu curam untuk dibuatkan jalan.
+  transport.aeroplane:
+    label: pesawat terbang
+    summary: Udara · sayap dan jet
+    info: |
+      Pesawat penumpang yang besar terbang sekitar 10 kilometer di atas tanah, lebih tinggi daripada puncak Gunung Everest.
+      Wright bersaudara melakukan penerbangan bermesin pertama pada tahun 1903, dan lamanya hanya 12 detik.
+      Sayapnya melengkung, sehingga udara yang mengalir melewatinya mengangkat pesawat ke atas.
+  transport.helicopter:
+    label: helikopter
+    summary: Udara · baling-baling
+    info: |
+      Helikopter bisa lepas landas lurus ke atas, melayang diam di satu tempat, bahkan terbang mundur.
+      Baling-baling kecil di ekornya menjaga badannya supaya tidak ikut berputar.
+      Leonardo da Vinci menggambar mesin terbang berbentuk sekrup lebih dari 500 tahun yang lalu.
+  transport.hot_air_balloon:
+    label: balon udara
+    summary: Udara · udara panas
+    info: |
+      Udara panas lebih ringan daripada udara dingin, jadi balon yang penuh udara panas naik ke atas.
+      Penumpang pertamanya pada tahun 1783 adalah seekor domba, seekor bebek, dan seekor ayam jago.
+      Balon udara tidak bisa dikemudikan, ia pergi ke mana pun angin meniupnya.
+  transport.airship:
+    label: kapal udara
+    summary: Udara · lebih ringan dari udara
+    info: |
+      Kapal udara bisa melayang karena diisi gas yang lebih ringan daripada udara.
+      Kapal udara terkenal Hindenburg panjangnya 245 meter, lebih dari dua kali panjang lapangan sepak bola.
+      Kapal udara zaman sekarang memakai helium, gas yang tidak bisa terbakar.
+  transport.glider:
+    label: pesawat layang
+    summary: Udara · tanpa mesin
+    info: |
+      Pesawat layang sama sekali tidak punya mesin.
+      Pesawat ini ditarik ke langit oleh pesawat lain atau oleh mesin derek, lalu menunggangi udara hangat yang naik, seperti burung yang membubung tinggi.
+      Sayapnya yang sangat panjang dan tipis membantunya melayang jauh tanpa banyak kehilangan ketinggian.
+  transport.dog_sled:
+    label: kereta luncur anjing
+    summary: Salju · tenaga anjing
+    info: |
+      Kereta luncur anjing meluncur di atas salju dengan dua bilah tipis, ditarik oleh sekelompok anjing seperti husky.
+      Anjing pemimpin di depan mendengarkan aba-aba pengemudi dan memilih jalannya.
+      Pada tahun 1925, tim-tim anjing membawa obat melintasi Alaska yang membeku untuk menyelamatkan anak-anak yang sakit di kota Nome.
+  transport.ferry:
+    label: kapal feri
+    summary: Air · mobil dan orang
+    info: |
+      Kapal feri mengangkut orang, dan sering juga mobil dan truk, menyeberangi sungai, danau, atau laut.
+      Mobil-mobil langsung masuk ke dek besar di dalam kapal.
+      Di Praha, feri-feri kecil adalah bagian dari angkutan umum dan menyeberangi Sungai Vltava.
+  transport.sailing_boat:
+    label: perahu layar
+    summary: Air · tenaga angin
+    info: |
+      Perahu layar didorong maju oleh angin yang mengisi layarnya.
+      Perahu ini tidak bisa berlayar lurus melawan angin, jadi ia berlayar zig-zag untuk menuju ke arah itu.
+      Layar bekerja sedikit seperti sayap pesawat yang berdiri tegak di ujungnya.
+  transport.canoe:
+    label: kano
+    summary: Air · dayung
+    info: |
+      Kano adalah perahu terbuka yang kamu dayung dengan dayung berbilah satu.
+      Perahu tertua yang pernah ditemukan adalah kano yang dipahat dari batang pohon sekitar 10.000 tahun yang lalu.
+      Kayak tampak mirip, tetapi bagian atasnya tertutup dan dayungnya berbilah dua.
+  transport.monorail:
+    label: monorel
+    summary: Rel · satu balok
+    info: |
+      Monorel berjalan di sepanjang satu balok, bukan dua rel, biasanya tinggi di atas jalan.
+      Monorel di Wuppertal, Jerman, menggantung di bawah baloknya dan sudah beroperasi sejak tahun 1901.
+      Banyak monorel berjalan di atas ban karet, jadi lebih senyap daripada kereta biasa.
+  transport.seaplane:
+    label: pesawat apung
+    summary: Udara dan air · pelampung
+    info: |
+      Pesawat apung punya pelampung sebagai pengganti roda, jadi bisa lepas landas dari air dan mendarat di air.
+      Pesawat apung pertama terbang di Prancis pada tahun 1910.
+      Di tempat yang punya banyak danau atau pulau, pesawat apung bekerja seperti taksi terbang.
+  transport.cargo_ship:
+    label: kapal kargo
+    summary: Air · barang
+    info: |
+      Kapal peti kemas terbesar panjangnya sekitar 400 meter, lebih panjang daripada tinggi Menara Eiffel.
+      Peti kemas logamnya semua berukuran sama, jadi juga pas dimuat di truk dan kereta.
+      Banyak barang di toko-toko kita menempuh sebagian perjalanannya dengan kapal.
